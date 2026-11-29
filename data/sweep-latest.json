@@ -1,123 +1,53 @@
 {
-  "generated_at": "2026-11-28T16:55:26.743715+00:00",
+  "generated_at": "2026-11-29T01:19:54.823325+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
-    "newsapi": "2026-11-28T07:55:34.919962+00:00"
+    "newsapi": "2026-11-29T01:19:54.823325+00:00"
   },
   "counts": {
     "reddit": 0,
     "hackernews": 0,
     "polymarket": 0,
-    "rss": 9,
+    "rss": 14,
     "arxiv": 0,
     "sec_edgar": 0,
-    "github": 1,
+    "github": 0,
     "github_trending": 16,
-    "gdelt": 75,
-    "newsapi": 0,
+    "gdelt": 0,
+    "newsapi": 97,
     "mediastack": 0
   },
   "items": [
     {
-      "id": "gdelt:https://www.wbaltv.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "source": "gdelt",
-      "source_id": "https://www.wbaltv.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "title": "OpenAI countersues Apple in ongoing trade secrets fight",
-      "url": "https://www.wbaltv.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://kubrick.htvapps.com/htv-prod/images/415c437d-c04c-41dd-80af-404dfc299c06.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.111xh",
-      "domain": "wbaltv.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.94,
-        "recommended": true,
-        "relevance_confidence": 0.63,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.05,
-          "2": 0.13,
-          "3": 0.63,
-          "4": 0.18
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.91,
-          "other_technology": 0.06
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.wpbf.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "source": "gdelt",
-      "source_id": "https://www.wpbf.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "title": "OpenAI countersues Apple in ongoing trade secrets fight",
-      "url": "https://www.wpbf.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://kubrick.htvapps.com/htv-prod/images/415c437d-c04c-41dd-80af-404dfc299c06.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.111xh",
-      "domain": "wpbf.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.91,
-        "recommended": true,
-        "relevance_confidence": 0.62,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.06,
-          "2": 0.13,
-          "3": 0.62,
-          "4": 0.18
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.9,
-        "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.92,
-          "other_technology": 0.05
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.kcci.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "source": "gdelt",
-      "source_id": "https://www.kcci.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "title": "OpenAI countersues Apple in ongoing trade secrets fight",
-      "url": "https://www.kcci.com/article/openai-countersues-apple-trade-secrets-fight/74554049",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://kubrick.htvapps.com/htv-prod/images/415c437d-c04c-41dd-80af-404dfc299c06.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.111xh",
-      "domain": "kcci.com",
-      "language": "English",
-      "country": "United States",
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "name": "TechCrunch AI",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 2.9,
         "recommended": true,
-        "relevance_confidence": 0.64,
+        "relevance_confidence": 0.79,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.05,
-          "2": 0.13,
-          "3": 0.64,
-          "4": 0.17
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.15,
+          "3": 0.76,
+          "4": 0.08
         },
         "topic": "policy_business",
-        "topic_confidence": 0.86,
+        "topic_confidence": 0.98,
         "topic_probabilities": {
-          "ai_models_research": 0.03,
+          "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.89,
-          "other_technology": 0.08
+          "policy_business": 0.98,
+          "other_technology": 0.02
         }
       }
     },
@@ -127,7 +57,7 @@
       "source_id": "jingyaogong/minimind",
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -151,74 +81,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.thehindu.com/business/Industry/india-must-build-domestic-ai-infrastructure-to-manufacture-tokens-sarvam-ai-co-founder/article71754741.ece",
-      "source": "gdelt",
-      "source_id": "https://www.thehindu.com/business/Industry/india-must-build-domestic-ai-infrastructure-to-manufacture-tokens-sarvam-ai-co-founder/article71754741.ece",
-      "title": "India must build domestic AI infrastructure to manufacture tokens : Sarvam AI co - founder",
-      "url": "https://www.thehindu.com/business/Industry/india-must-build-domestic-ai-infrastructure-to-manufacture-tokens-sarvam-ai-co-founder/article71754741.ece",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://th-i.thgim.com/public/incoming/sv1l4w/article71755067.ece/alternates/LANDSCAPE_1200/Pratyush%20Kumar%20-%20Sarvam.jpg",
-      "domain": "thehindu.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.78,
-        "recommended": true,
-        "relevance_confidence": 0.8,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.21,
-          "3": 0.77,
-          "4": 0.01
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.31,
-        "topic_probabilities": {
-          "ai_models_research": 0.12,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.43,
-          "policy_business": 0.45,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "gdelt:http://www.nashvilleherald.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
-      "source": "gdelt",
-      "source_id": "http://www.nashvilleherald.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
-      "title": "US report flags China use of AI personas in Taiwan local elections",
-      "url": "http://www.nashvilleherald.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
-      "published_at": "2026-11-28T14:45:00+00:00",
-      "summary": "https://chitra-api.kreatio.com/api/v1/wps/e3bc828/00627da6-1195-417e-b53f-620f8f4bacd6/0/ANI-20261128114400-600x315.png",
-      "domain": "nashvilleherald.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.64,
-        "recommended": true,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.3,
-          "3": 0.65,
-          "4": 0.01
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.69,
-        "topic_probabilities": {
-          "ai_models_research": 0.04,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.75,
-          "other_technology": 0.21
         }
       }
     },
@@ -260,7 +122,7 @@
       "source_id": "zhouxiaoka/autoclip",
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -288,46 +150,12 @@
       }
     },
     {
-      "id": "gdelt:http://www.asiabulletin.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
-      "source": "gdelt",
-      "source_id": "http://www.asiabulletin.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
-      "title": "US report flags China use of AI personas in Taiwan local elections",
-      "url": "http://www.asiabulletin.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://chitra-api.kreatio.com/api/v1/wps/e3bc828/00627da6-1195-417e-b53f-620f8f4bacd6/0/ANI-20261128114400-600x315.png",
-      "domain": "asiabulletin.com",
-      "language": "English",
-      "country": "China",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.6,
-        "recommended": true,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.32,
-          "3": 0.63,
-          "4": 0.01
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.75,
-        "topic_probabilities": {
-          "ai_models_research": 0.06,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.8,
-          "other_technology": 0.14
-        }
-      }
-    },
-    {
       "id": "github_trending:firecrawl/firecrawl",
       "source": "github_trending",
       "source_id": "firecrawl/firecrawl",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -360,7 +188,7 @@
       "source_id": "openvinotoolkit/openvino",
       "title": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -388,47 +216,13 @@
       }
     },
     {
-      "id": "gdelt:https://www.iefimerida.gr/english/greece-eu-laggard-ai-bets-174-million-small-businesses",
-      "source": "gdelt",
-      "source_id": "https://www.iefimerida.gr/english/greece-eu-laggard-ai-bets-174-million-small-businesses",
-      "title": "Greece , an EU Laggard on AI , Bets $174 Million on Small Businesses",
-      "url": "https://www.iefimerida.gr/english/greece-eu-laggard-ai-bets-174-million-small-businesses",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2026-08/theodorikakos-eurokinissi_0.jpg?itok=mpN_mYaE",
-      "domain": "iefimerida.gr",
-      "language": "English",
-      "country": "Greece",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.56,
-        "recommended": true,
-        "relevance_confidence": 0.62,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.06,
-          "2": 0.31,
-          "3": 0.62,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 1.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/mjmirza",
       "source": "github_trending",
       "source_id": "sponsors/mjmirza",
       "title": "sponsors/mjmirza",
       "url": "https://github.com/sponsors/mjmirza",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
-      "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
       "jev": {
@@ -455,104 +249,66 @@
       }
     },
     {
-      "id": "gdelt:https://www.inewsgr.com/184/Greece-an-EU-Laggard-on-AI-Bets-174-Million-on-Small-Businesses.htm",
-      "source": "gdelt",
-      "source_id": "https://www.inewsgr.com/184/Greece-an-EU-Laggard-on-AI-Bets-174-Million-on-Small-Businesses.htm",
-      "title": "Greece , an EU Laggard on AI , Bets $174 Million on Small Businesses",
-      "url": "https://www.inewsgr.com/184/Greece-an-EU-Laggard-on-AI-Bets-174-Million-on-Small-Businesses.htm",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://images32.inewsgr.com/6094/60946183/1.jpg",
-      "domain": "inewsgr.com",
-      "language": "English",
-      "country": "Greece",
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "name": "TechCrunch AI",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.49,
+        "relevance_score": 2.5,
         "recommended": true,
         "relevance_confidence": 0.57,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.06,
-          "2": 0.39,
-          "3": 0.55,
+          "1": 0.03,
+          "2": 0.45,
+          "3": 0.52,
           "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 1.0,
+        "topic": "ai_models_research",
+        "topic_confidence": 0.89,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
+          "ai_models_research": 0.91,
+          "developer_tools": 0.01,
           "hardware_datacenters": 0.0,
-          "policy_business": 1.0,
+          "policy_business": 0.08,
           "other_technology": 0.0
         }
       }
     },
     {
-      "id": "gdelt:https://www.naturalnews.com/2026-11-28-nvidia-halts-server-shipments-four-southeast-asian-nations.html",
-      "source": "gdelt",
-      "source_id": "https://www.naturalnews.com/2026-11-28-nvidia-halts-server-shipments-four-southeast-asian-nations.html",
-      "title": "Nvidia halts server shipments to four Southeast Asian nations amid new U . S . export curbs and CEO scandal – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-11-28-nvidia-halts-server-shipments-four-southeast-asian-nations.html",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/nvidia-stock-market-selloff-ai-stocks-3325-original.jpg",
-      "domain": "naturalnews.com",
-      "language": "English",
-      "country": "United States",
+      "id": "the-verge:https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published_at": "2026-11-28T18:54:58+00:00",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.45,
+        "relevance_score": 2.34,
         "recommended": true,
-        "relevance_confidence": 0.32,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.23,
-          "2": 0.19,
-          "3": 0.44,
-          "4": 0.13
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.7,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.24,
-          "policy_business": 0.76,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://aninews.in/news/business/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom20261128183327/",
-      "source": "gdelt",
-      "source_id": "https://aninews.in/news/business/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom20261128183327/",
-      "title": "AI may shrink traditional IT maintenance , call centre markets : Nasscom",
-      "url": "https://aninews.in/news/business/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom20261128183327/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "",
-      "domain": "aninews.in",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.44,
-        "recommended": true,
-        "relevance_confidence": 0.54,
+        "relevance_confidence": 0.64,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.06,
-          "2": 0.43,
-          "3": 0.51,
+          "1": 0.04,
+          "2": 0.57,
+          "3": 0.39,
           "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.98,
+        "topic": "other_technology",
+        "topic_confidence": 0.96,
         "topic_probabilities": {
           "ai_models_research": 0.01,
-          "developer_tools": 0.0,
+          "developer_tools": 0.02,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.98,
-          "other_technology": 0.01
+          "policy_business": 0.0,
+          "other_technology": 0.97
         }
       }
     },
@@ -562,7 +318,7 @@
       "source_id": "google-labs-code/stitch-skills",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -595,7 +351,7 @@
       "source_id": "mvanhorn/last30days-skill",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -623,46 +379,12 @@
       }
     },
     {
-      "id": "gdelt:https://www.thenationalnews.com/business/2026/11/28/binance-founder-acknowledges-security-complacency-on-63-hack-and-calls-for-crypto-industry-alliance/",
-      "source": "gdelt",
-      "source_id": "https://www.thenationalnews.com/business/2026/11/28/binance-founder-acknowledges-security-complacency-on-63-hack-and-calls-for-crypto-industry-alliance/",
-      "title": "Binance founder suggests security complacency before $6 . 3bn hack",
-      "url": "https://www.thenationalnews.com/business/2026/11/28/binance-founder-acknowledges-security-complacency-on-63-hack-and-calls-for-crypto-industry-alliance/",
-      "published_at": "2026-11-28T14:45:00+00:00",
-      "summary": "https://www.thenationalnews.com/resizer/v2/N2L4LOSIWNANHDJXTF7WXZVWRU.jpg?auth=414f38b5876b9175b4a56a9fc628c6e2634a2873db163bb53122ab216fc7959c&focal=1766%2C307",
-      "domain": "thenationalnews.com",
-      "language": "English",
-      "country": "",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.24,
-        "recommended": true,
-        "relevance_confidence": 0.32,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.21,
-          "2": 0.32,
-          "3": 0.43,
-          "4": 0.02
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.77,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.17,
-          "other_technology": 0.82
-        }
-      }
-    },
-    {
       "id": "github_trending:cursor/plugins",
       "source": "github_trending",
       "source_id": "cursor/plugins",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "Cursor plugin specification and official plugins",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -695,7 +417,7 @@
       "source_id": "HKUDS/CLI-Anything",
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -723,80 +445,12 @@
       }
     },
     {
-      "id": "gdelt:https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "source": "gdelt",
-      "source_id": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "title": "AI data center boom strains construction workers in Texas",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827",
-      "domain": "cnbc.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.11,
-        "recommended": true,
-        "relevance_confidence": 0.58,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.18,
-          "2": 0.52,
-          "3": 0.28,
-          "4": 0.01
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.82,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.86,
-          "policy_business": 0.12,
-          "other_technology": 0.02
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://punchng.com/gynaecologists-advocate-ai-powered-tools-to-reduce-maternal-deaths/",
-      "source": "gdelt",
-      "source_id": "https://punchng.com/gynaecologists-advocate-ai-powered-tools-to-reduce-maternal-deaths/",
-      "title": "Gynaecologists advocate AI tools to reduce maternal deaths",
-      "url": "https://punchng.com/gynaecologists-advocate-ai-powered-tools-to-reduce-maternal-deaths/",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://punchng.com/wp-content/uploads/2026/07/maternal-health_1785464243.webp",
-      "domain": "punchng.com",
-      "language": "English",
-      "country": "Nigeria",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.09,
-        "recommended": true,
-        "relevance_confidence": 0.71,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.13,
-          "2": 0.65,
-          "3": 0.22,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.3,
-        "topic_probabilities": {
-          "ai_models_research": 0.44,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.13,
-          "other_technology": 0.43
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/obra",
       "source": "github_trending",
       "source_id": "sponsors/obra",
       "title": "sponsors/obra",
       "url": "https://github.com/sponsors/obra",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "An agentic skills framework & software development methodology that works.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -824,46 +478,12 @@
       }
     },
     {
-      "id": "gdelt:https://www.sentinelandenterprise.com/2026/11/28/states-team-up-to-expand-digital-id-capabilities/",
-      "source": "gdelt",
-      "source_id": "https://www.sentinelandenterprise.com/2026/11/28/states-team-up-to-expand-digital-id-capabilities/",
-      "title": "States team up to expand digital ID capabilities",
-      "url": "https://www.sentinelandenterprise.com/2026/11/28/states-team-up-to-expand-digital-id-capabilities/",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://www.sentinelandenterprise.com/wp-content/uploads/2026/11/BHR-Z-SHNSID-112826-01.jpg",
-      "domain": "sentinelandenterprise.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.02,
-        "recommended": true,
-        "relevance_confidence": 0.48,
-        "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.23,
-          "2": 0.41,
-          "3": 0.32,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.49,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.59,
-          "other_technology": 0.41
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/elementalsouls",
       "source": "github_trending",
       "source_id": "sponsors/elementalsouls",
       "title": "sponsors/elementalsouls",
       "url": "https://github.com/sponsors/elementalsouls",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -896,7 +516,7 @@
       "source_id": "Tracer-Cloud/opensre",
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "The open-source agent for CI/CD reliability.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -924,46 +544,12 @@
       }
     },
     {
-      "id": "gdelt:https://aninews.in/news/national/general-news/kims-conclave-highlights-ais-growing-role-in-transforming-future-of-healthcare20261128185157/",
-      "source": "gdelt",
-      "source_id": "https://aninews.in/news/national/general-news/kims-conclave-highlights-ais-growing-role-in-transforming-future-of-healthcare20261128185157/",
-      "title": "KIMS conclave highlights AI growing role in transforming future of healthcare",
-      "url": "https://aninews.in/news/national/general-news/kims-conclave-highlights-ais-growing-role-in-transforming-future-of-healthcare20261128185157/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "",
-      "domain": "aninews.in",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.91,
-        "recommended": false,
-        "relevance_confidence": 0.71,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.22,
-          "2": 0.65,
-          "3": 0.13,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.4,
-        "topic_probabilities": {
-          "ai_models_research": 0.21,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.52,
-          "other_technology": 0.27
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/toeverything",
       "source": "github_trending",
       "source_id": "sponsors/toeverything",
       "title": "sponsors/toeverything",
       "url": "https://github.com/sponsors/toeverything",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -991,46 +577,12 @@
       }
     },
     {
-      "id": "gdelt:https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/gleneagles-hospital-hong-kongs-ehealth-access-suspended-after-leak-of-patients-data",
-      "source": "gdelt",
-      "source_id": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/gleneagles-hospital-hong-kongs-ehealth-access-suspended-after-leak-of-patients-data",
-      "title": "Gleneagles Hospital Hong Kong eHealth access suspended after leak of patient data",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/gleneagles-hospital-hong-kongs-ehealth-access-suspended-after-leak-of-patients-data",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://apicms.thestar.com.my/uploads/images/2026/11/28/4232117.jpg",
-      "domain": "thestar.com.my",
-      "language": "English",
-      "country": "Malaysia",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.89,
-        "recommended": false,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.28,
-          "2": 0.5,
-          "3": 0.2,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.95,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.04,
-          "other_technology": 0.96
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/cathrynlavery",
       "source": "github_trending",
       "source_id": "sponsors/cathrynlavery",
       "title": "sponsors/cathrynlavery",
       "url": "https://github.com/sponsors/cathrynlavery",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1058,440 +610,66 @@
       }
     },
     {
-      "id": "gdelt:https://english.elpais.com/spain/2026-11-28/safeguards-against-russian-interference-and-cyberattack-threats-ahead-of-november-29-elections-in-spain.html",
-      "source": "gdelt",
-      "source_id": "https://english.elpais.com/spain/2026-11-28/safeguards-against-russian-interference-and-cyberattack-threats-ahead-of-november-29-elections-in-spain.html",
-      "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain",
-      "url": "https://english.elpais.com/spain/2026-11-28/safeguards-against-russian-interference-and-cyberattack-threats-ahead-of-november-29-elections-in-spain.html",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://imagenes.elpais.com/resizer/v2/2Z3IRUTJYJANDHYE2DR6UZPBOA.jpg?auth=939e261fa74d2cb9ebe7bebe6fe0a8615c6485f9489593c2cfeb36a12bafa9c6",
-      "domain": "english.elpais.com",
-      "language": "English",
-      "country": "Spain",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.83,
-        "recommended": false,
-        "relevance_confidence": 0.54,
-        "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.29,
-          "2": 0.49,
-          "3": 0.18,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.81,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.15,
-          "other_technology": 0.85
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.livemint.com/global/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang-11795871428696.html",
-      "source": "gdelt",
-      "source_id": "https://www.livemint.com/global/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang-11795871428696.html",
-      "title": "The high political cost of Trump loyalty to Jensen Huang",
-      "url": "https://www.livemint.com/global/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang-11795871428696.html",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://www.livemint.com/lm-img/img/2026/11/28/600x338/TOPSHOT-US-POLITICS-TRUMP-0_1795871539438_ry8R_1795871554365_KCfK_b9ae4381-0db8-4d06-ae79-34563d4e9183_0hPK.jpg",
-      "domain": "livemint.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.82,
-        "recommended": false,
-        "relevance_confidence": 0.27,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.39,
-          "2": 0.34,
-          "3": 0.23,
-          "4": 0.02
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.73,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.16,
-          "policy_business": 0.78,
-          "other_technology": 0.06
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.morningstar.com/news/marketwatch/20261128101/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai",
-      "source": "gdelt",
-      "source_id": "https://www.morningstar.com/news/marketwatch/20261128101/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai",
-      "title": "These tech stocks may let you play defense without giving up on AI",
-      "url": "https://www.morningstar.com/news/marketwatch/20261128101/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
-      "domain": "morningstar.com",
-      "language": "English",
-      "country": "China",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.82,
-        "recommended": false,
-        "relevance_confidence": 0.56,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.33,
-          "2": 0.48,
-          "3": 0.18,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.87,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.04,
-          "policy_business": 0.9,
-          "other_technology": 0.05
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
-      "source": "gdelt",
-      "source_id": "https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
-      "title": "The Blind Operator Trap : Solving Power Generation OT Decision Void",
-      "url": "https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://www.powermag.com/wp-content/uploads/2026/11/figure-1-use-this-one.png",
-      "domain": "powermag.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.78,
-        "recommended": false,
-        "relevance_confidence": 0.3,
-        "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.38,
-          "2": 0.36,
-          "3": 0.22,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.46,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.37,
-          "policy_business": 0.04,
-          "other_technology": 0.57
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "id": "the-verge:https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-      "published_at": "2026-11-28T03:30:00+00:00",
-      "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
+      "source_id": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "published_at": "2026-11-28T17:15:00+00:00",
+      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]",
       "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.73,
-        "recommended": false,
-        "relevance_confidence": 0.61,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.35,
-          "2": 0.54,
-          "3": 0.1,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.02,
-          "other_technology": 0.98
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.record-bee.com/2026/11/28/as-ai-reshapes-hiring-process-recent-college-grads-feel-stuck-in-job-search-purgatory/",
-      "source": "gdelt",
-      "source_id": "https://www.record-bee.com/2026/11/28/as-ai-reshapes-hiring-process-recent-college-grads-feel-stuck-in-job-search-purgatory/",
-      "title": "As AI reshapes hiring process , recent college grads feel stuck in job - search purgatory",
-      "url": "https://www.record-bee.com/2026/11/28/as-ai-reshapes-hiring-process-recent-college-grads-feel-stuck-in-job-search-purgatory/",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://www.record-bee.com/wp-content/uploads/2026/11/jobsearch.jpg",
-      "domain": "record-bee.com",
-      "language": "English",
-      "country": "United States",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 1.71,
         "recommended": false,
-        "relevance_confidence": 0.63,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.35,
-          "2": 0.57,
-          "3": 0.07,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.54,
-        "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.63,
-          "other_technology": 0.34
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.thehindu.com/news/national/andhra-pradesh/tech-focus-key-to-quick-placements-says-prajna-semiconductors-vp/article71754549.ece",
-      "source": "gdelt",
-      "source_id": "https://www.thehindu.com/news/national/andhra-pradesh/tech-focus-key-to-quick-placements-says-prajna-semiconductors-vp/article71754549.ece",
-      "title": "Tech focus key to quick placements , says Prajna Semiconductors VP",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/tech-focus-key-to-quick-placements-says-prajna-semiconductors-vp/article71754549.ece",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://th-i.thgim.com/public/incoming/soq3ag/article71755034.ece/alternates/LANDSCAPE_1200/9774_28_11_2026_18_47_47_1_SCREENSHOT_20261128_184653.JPG",
-      "domain": "thehindu.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.7,
-        "recommended": false,
-        "relevance_confidence": 0.39,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.44,
-          "2": 0.37,
-          "3": 0.17,
-          "4": 0.0
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.76,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.81,
-          "policy_business": 0.18,
-          "other_technology": 0.01
-        }
-      }
-    },
-    {
-      "id": "gdelt:http://www.shanghaisun.com/news/279470530/senegal-dakar-china-ai-media-training-program-opening",
-      "source": "gdelt",
-      "source_id": "http://www.shanghaisun.com/news/279470530/senegal-dakar-china-ai-media-training-program-opening",
-      "title": "SENEGAL - DAKAR - CHINA - AI MEDIA TRAINING PROGRAM - OPENING",
-      "url": "http://www.shanghaisun.com/news/279470530/senegal-dakar-china-ai-media-training-program-opening",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://chitra-api.kreatio.com/api/v1/wps/9a85115/bb7e70e8-c8c7-455f-bad9-b8e1161bc1a3/0/XxjpbeE000167-20261128-PEPFN0A001-600x315.jpg",
-      "domain": "shanghaisun.com",
-      "language": "English",
-      "country": "China",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.68,
-        "recommended": false,
-        "relevance_confidence": 0.48,
-        "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.39,
-          "2": 0.42,
-          "3": 0.15,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.47,
-        "topic_probabilities": {
-          "ai_models_research": 0.04,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.38,
-          "other_technology": 0.58
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.68,
-        "recommended": false,
-        "relevance_confidence": 0.62,
+        "relevance_confidence": 0.61,
         "relevance_probabilities": {
           "0": 0.0,
           "1": 0.38,
-          "2": 0.55,
-          "3": 0.07,
+          "2": 0.53,
+          "3": 0.09,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 1.0,
+        "topic_confidence": 0.99,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
+          "policy_business": 0.01,
+          "other_technology": 0.99
         }
       }
     },
     {
-      "id": "gdelt:https://www.openpr.com/news/4702545/what-is-aim-agent-a-complete-beginner-s-guide-2027",
-      "source": "gdelt",
-      "source_id": "https://www.openpr.com/news/4702545/what-is-aim-agent-a-complete-beginner-s-guide-2027",
-      "title": "What Is AIM Agent ? A Complete Beginner Guide 2027",
-      "url": "https://www.openpr.com/news/4702545/what-is-aim-agent-a-complete-beginner-s-guide-2027",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://cdn.open-pr.com/L/b/Lb28504357_g.jpg",
-      "domain": "openpr.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.67,
-        "recommended": false,
-        "relevance_confidence": 0.56,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.41,
-          "2": 0.48,
-          "3": 0.1,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.edp24.co.uk/news/26771337.delia-smith-calls-brakes-building-keswick-data-centre/",
-      "source": "gdelt",
-      "source_id": "https://www.edp24.co.uk/news/26771337.delia-smith-calls-brakes-building-keswick-data-centre/",
-      "title": "Delia Smith calls for brakes on building Keswick data centre",
-      "url": "https://www.edp24.co.uk/news/26771337.delia-smith-calls-brakes-building-keswick-data-centre/",
-      "published_at": "2026-11-28T14:45:00+00:00",
-      "summary": "https://www.edp24.co.uk/resources/images/21754176.jpg?type=og-image",
-      "domain": "edp24.co.uk",
-      "language": "English",
-      "country": "United Kingdom",
+      "id": "the-verge:https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "published_at": "2026-11-28T16:04:47+00:00",
+      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 1.62,
         "recommended": false,
-        "relevance_confidence": 0.43,
+        "relevance_confidence": 0.52,
         "relevance_probabilities": {
-          "0": 0.03,
-          "1": 0.45,
-          "2": 0.39,
-          "3": 0.13,
-          "4": 0.0
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.61,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.69,
-          "policy_business": 0.3,
-          "other_technology": 0.01
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://sputnikglobe.com/20261128/russia-has-international-work-experience-in-ai---deputy-prime-minister-1125156074.html",
-      "source": "gdelt",
-      "source_id": "https://sputnikglobe.com/20261128/russia-has-international-work-experience-in-ai---deputy-prime-minister-1125156074.html",
-      "title": "Russia Has International Work Experience in AI - Deputy Prime Minister",
-      "url": "https://sputnikglobe.com/20261128/russia-has-international-work-experience-in-ai---deputy-prime-minister-1125156074.html",
-      "published_at": "2026-11-28T14:30:00+00:00",
-      "summary": "https://cdn.imgsputnikglobe.com/images/sharing/article/eng/1125156074.jpg",
-      "domain": "sputnikglobe.com",
-      "language": "English",
-      "country": "",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.62,
-        "recommended": false,
-        "relevance_confidence": 0.46,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.46,
-          "2": 0.42,
-          "3": 0.11,
+          "0": 0.02,
+          "1": 0.44,
+          "2": 0.45,
+          "3": 0.09,
           "4": 0.0
         },
         "topic": "policy_business",
-        "topic_confidence": 0.85,
-        "topic_probabilities": {
-          "ai_models_research": 0.08,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.88,
-          "other_technology": 0.04
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://livenews.co.nz/2026/11/29/world-leading-scientific-minds-to-gather-at-vinfuture-sci-tech-week-2026/",
-      "source": "gdelt",
-      "source_id": "https://livenews.co.nz/2026/11/29/world-leading-scientific-minds-to-gather-at-vinfuture-sci-tech-week-2026/",
-      "title": "World - Leading Scientific Minds to Gather at VinFuture Sci - Tech Week 2026 – LiveNews . co . nz",
-      "url": "https://livenews.co.nz/2026/11/29/world-leading-scientific-minds-to-gather-at-vinfuture-sci-tech-week-2026/",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "",
-      "domain": "livenews.co.nz",
-      "language": "English",
-      "country": "New Zealand",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.39,
-        "recommended": false,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.06,
-          "1": 0.56,
-          "2": 0.3,
-          "3": 0.08,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.95,
+        "topic_confidence": 0.42,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.04,
-          "other_technology": 0.96
+          "policy_business": 0.54,
+          "other_technology": 0.46
         }
       }
     },
@@ -1501,7 +679,7 @@
       "source_id": "nginx/nginx",
       "title": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "The official NGINX Open Source repository.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1525,74 +703,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://quicknews-africa.net/chinese-university-appoints-nigerian-academic-consultant-ubuntu-ai/",
-      "source": "gdelt",
-      "source_id": "https://quicknews-africa.net/chinese-university-appoints-nigerian-academic-consultant-ubuntu-ai/",
-      "title": "Chinese university appoints Nigerian academic consultant , Ubuntu AI",
-      "url": "https://quicknews-africa.net/chinese-university-appoints-nigerian-academic-consultant-ubuntu-ai/",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "",
-      "domain": "quicknews-africa.net",
-      "language": "English",
-      "country": "Nigeria",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.3,
-        "recommended": false,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.68,
-          "2": 0.22,
-          "3": 0.06,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.46,
-        "topic_probabilities": {
-          "ai_models_research": 0.22,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.57,
-          "other_technology": 0.21
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.thehindu.com/news/national/telangana/hyderabad-schools-propose-camera-monitoring-to-catch-traffic-violators-outside-campuses/article71754659.ece",
-      "source": "gdelt",
-      "source_id": "https://www.thehindu.com/news/national/telangana/hyderabad-schools-propose-camera-monitoring-to-catch-traffic-violators-outside-campuses/article71754659.ece",
-      "title": "Hyderabad schools propose camera monitoring to catch traffic violators outside campuses",
-      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-schools-propose-camera-monitoring-to-catch-traffic-violators-outside-campuses/article71754659.ece",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://th-i.thgim.com/public/news/national/telangana/5140ht/article71754650.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-28%20at%2018.45.56.jpeg",
-      "domain": "thehindu.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.29,
-        "recommended": false,
-        "relevance_confidence": 0.71,
-        "relevance_probabilities": {
-          "0": 0.03,
-          "1": 0.67,
-          "2": 0.28,
-          "3": 0.02,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.68,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.26,
-          "other_technology": 0.74
         }
       }
     },
@@ -1629,46 +739,12 @@
       }
     },
     {
-      "id": "gdelt:https://www.thenews.com.pk/latest/1425544-tesla-stock-hits-major-milestone-amid-spacex-merger-talks",
-      "source": "gdelt",
-      "source_id": "https://www.thenews.com.pk/latest/1425544-tesla-stock-hits-major-milestone-amid-spacex-merger-talks",
-      "title": "Tesla stock hits major milestone amid SpaceX merger talks",
-      "url": "https://www.thenews.com.pk/latest/1425544-tesla-stock-hits-major-milestone-amid-spacex-merger-talks",
-      "published_at": "2026-11-28T15:45:00+00:00",
-      "summary": "https://www.thenews.com.pk/assets/uploads/2026-11-28/1425544_065226_updates.jpg",
-      "domain": "thenews.com.pk",
-      "language": "English",
-      "country": "Pakistan",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.14,
-        "recommended": false,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.14,
-          "1": 0.66,
-          "2": 0.13,
-          "3": 0.07,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.92,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.94,
-          "other_technology": 0.06
-        }
-      }
-    },
-    {
       "id": "github_trending:XiaoYouChR/Ghost-Downloader-3",
       "source": "github_trending",
       "source_id": "XiaoYouChR/Ghost-Downloader-3",
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "published_at": "2026-11-28T16:57:19.353624+00:00",
+      "published_at": "2026-11-29T01:21:42.922782+00:00",
       "summary": "The only downloader you need. 下载器的集大成者。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1696,57 +772,23 @@
       }
     },
     {
-      "id": "gdelt:https://2.boredpanda.com/anti-ai-posts/?cexp_id=165495&_f=homepage_featured&cexp_var=33",
-      "source": "gdelt",
-      "source_id": "https://2.boredpanda.com/anti-ai-posts/?cexp_id=165495&_f=homepage_featured&cexp_var=33",
-      "title": "82 Anti - AI Movement Posts That Just Seem To Make Sense",
-      "url": "https://2.boredpanda.com/anti-ai-posts/?cexp_id=165495&_f=homepage_featured&cexp_var=33",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://static.boredpanda.com/blog/wp-content/uploads/2026/11/anti-ai-posts-fb.jpg",
-      "domain": "2.boredpanda.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.04,
-        "recommended": false,
-        "relevance_confidence": 0.92,
-        "relevance_probabilities": {
-          "0": 0.03,
-          "1": 0.91,
-          "2": 0.06,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.36,
-        "topic_probabilities": {
-          "ai_models_research": 0.15,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.36,
-          "other_technology": 0.49
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+      "id": "the-verge:https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "published_at": "2026-11-28T14:03:00+00:00",
-      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can […]",
+      "source_id": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "published_at": "2026-11-28T19:15:00+00:00",
+      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.02,
+        "relevance_score": 1.03,
         "recommended": false,
-        "relevance_confidence": 0.92,
+        "relevance_confidence": 0.89,
         "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.9,
-          "2": 0.06,
+          "0": 0.05,
+          "1": 0.87,
+          "2": 0.08,
           "3": 0.0,
           "4": 0.0
         },
@@ -1762,189 +804,23 @@
       }
     },
     {
-      "id": "gdelt:http://www.nigeriasun.com/news/279470670/korea-india-trade-council-opens-chennai-office-to-strengthen-bilateral-trade-investment-startup-and-academic-partnerships",
-      "source": "gdelt",
-      "source_id": "http://www.nigeriasun.com/news/279470670/korea-india-trade-council-opens-chennai-office-to-strengthen-bilateral-trade-investment-startup-and-academic-partnerships",
-      "title": "Korea India Trade Council Opens Chennai Office to Strengthen Bilateral Trade , Investment , Startup and Academic Partnerships",
-      "url": "http://www.nigeriasun.com/news/279470670/korea-india-trade-council-opens-chennai-office-to-strengthen-bilateral-trade-investment-startup-and-academic-partnerships",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://chitra-api.kreatio.com/api/v1/wps/653df75/1f31413c-5529-4f01-a2cc-52d56d389192/0/ANI-20261128083754-600x315.jpg",
-      "domain": "nigeriasun.com",
-      "language": "English",
-      "country": "Nigeria",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.0,
-        "recommended": false,
-        "relevance_confidence": 0.69,
-        "relevance_probabilities": {
-          "0": 0.18,
-          "1": 0.64,
-          "2": 0.17,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.91,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.93,
-          "other_technology": 0.07
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1042700/change-these-tv-settings",
+      "id": "the-verge:https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "published_at": "2026-11-28T13:00:00+00:00",
-      "summary": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
+      "source_id": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "published_at": "2026-11-28T18:15:00+00:00",
+      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.99,
+        "relevance_score": 1.03,
         "recommended": false,
-        "relevance_confidence": 0.81,
+        "relevance_confidence": 0.83,
         "relevance_probabilities": {
-          "0": 0.12,
-          "1": 0.77,
+          "0": 0.09,
+          "1": 0.8,
           "2": 0.11,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://bernews.com/2026/11/globalive-plans-paradise-mobile-expansion/",
-      "source": "gdelt",
-      "source_id": "https://bernews.com/2026/11/globalive-plans-paradise-mobile-expansion/",
-      "title": "Globalive Plan Canada Return With Paradise Tech",
-      "url": "https://bernews.com/2026/11/globalive-plans-paradise-mobile-expansion/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://cloudfront.bernews.com/wp-content/uploads/2024/05/Paradise-Mobile-generic-i1gl1gn-xfb.jpg",
-      "domain": "bernews.com",
-      "language": "English",
-      "country": "Bermuda",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.98,
-        "recommended": false,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.27,
-          "1": 0.55,
-          "2": 0.12,
-          "3": 0.06,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.61,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.03,
-          "policy_business": 0.69,
-          "other_technology": 0.28
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.miragenews.com/scientists-create-nonfading-paint-without-1785132/",
-      "source": "gdelt",
-      "source_id": "https://www.miragenews.com/scientists-create-nonfading-paint-without-1785132/",
-      "title": "Scientists Create Nonfading Paint Without Pigments",
-      "url": "https://www.miragenews.com/scientists-create-nonfading-paint-without-1785132/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://cdn1.miragenews.com/tmp_cache?cdn=images.unsplash.com%2Fphoto-1460925895917-afdab827c52f%3Fixid%3DMnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8%26amp%3Bixlib%3Drb-1.2.1%26amp%3Bauto%3Dformat%26amp%3Bfit%3Dcrop%26amp%3Bw%3D702%26amp%3Bq%3D80",
-      "domain": "miragenews.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.88,
-        "recommended": false,
-        "relevance_confidence": 0.54,
-        "relevance_probabilities": {
-          "0": 0.34,
-          "1": 0.49,
-          "2": 0.13,
-          "3": 0.04,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "title": "Kodak’s ultra-cute Charmera keychain camera is on sale for just $30",
-      "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "published_at": "2026-11-28T15:13:51+00:00",
-      "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.86,
-        "recommended": false,
-        "relevance_confidence": 0.86,
-        "relevance_probabilities": {
-          "0": 0.15,
-          "1": 0.83,
-          "2": 0.02,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "title": "The absolute best Black Friday deals you can still get",
-      "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-      "published_at": "2026-11-28T03:28:32+00:00",
-      "summary": "Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new post, and this one will no longer be updated. Black Friday is nearly over, but many of this year’s best deals are still […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.85,
-        "recommended": false,
-        "relevance_confidence": 0.81,
-        "relevance_probabilities": {
-          "0": 0.19,
-          "1": 0.77,
-          "2": 0.04,
           "3": 0.0,
           "4": 0.0
         },
@@ -1953,43 +829,73 @@
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.0,
           "other_technology": 0.99
         }
       }
     },
     {
-      "id": "gdelt:https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/",
-      "source": "gdelt",
-      "source_id": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/",
-      "title": "Apple , Amgen Lead 5 Dow Jones Stocks Near Buy Points",
-      "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.investors.com/wp-content/uploads/2026/10/stock-apple-embroidery-company.jpg",
-      "domain": "investors.com",
-      "language": "English",
-      "country": "United States",
+      "id": "the-verge:https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "published_at": "2026-11-28T21:15:00+00:00",
+      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.8,
+        "relevance_score": 0.92,
         "recommended": false,
-        "relevance_confidence": 0.68,
+        "relevance_confidence": 0.8,
         "relevance_probabilities": {
-          "0": 0.3,
-          "1": 0.62,
-          "2": 0.07,
-          "3": 0.01,
+          "0": 0.16,
+          "1": 0.76,
+          "2": 0.08,
+          "3": 0.0,
           "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.6,
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.68,
-          "other_technology": 0.32
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "published_at": "2026-11-28T16:17:05+00:00",
+      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.91,
+        "recommended": false,
+        "relevance_confidence": 0.86,
+        "relevance_probabilities": {
+          "0": 0.13,
+          "1": 0.83,
+          "2": 0.04,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     },
@@ -1997,9 +903,9 @@
       "id": "the-verge:https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
       "source": "the-verge",
       "source_id": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
+      "title": "Almost every great Black Friday deal is still available",
       "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "published_at": "2026-11-28T15:17:57+00:00",
+      "published_at": "2026-11-29T00:29:18+00:00",
       "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
       "name": "The Verge",
       "jev": {
@@ -2026,1282 +932,22 @@
       }
     },
     {
-      "id": "gdelt:https://www.naturalnews.com/2026-11-28-tracing-from-ais-ipo-to-vaccine-control.html",
-      "source": "gdelt",
-      "source_id": "https://www.naturalnews.com/2026-11-28-tracing-from-ais-ipo-to-vaccine-control.html",
-      "title": "The hidden Gates : Tracing the money from AI trillion - dollar IPO to vaccine control – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-11-28-tracing-from-ais-ipo-to-vaccine-control.html",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/bill-gates.jpg",
-      "domain": "naturalnews.com",
-      "language": "English",
-      "country": "United States",
+      "id": "the-verge:https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "title": "People are pissed about Shrek 5’s new look",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "published_at": "2026-11-28T20:04:57+00:00",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.58,
+        "relevance_score": 0.31,
         "recommended": false,
-        "relevance_confidence": 0.65,
+        "relevance_confidence": 0.75,
         "relevance_probabilities": {
-          "0": 0.42,
-          "1": 0.58,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.91,
-          "other_technology": 0.09
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece",
-      "source": "gdelt",
-      "source_id": "https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece",
-      "title": "Outdated courses could leave graduates jobless , warns CM",
-      "url": "https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://th-i.thgim.com/public/news/national/kerala/jpnxq4/article71754864.ece/alternates/LANDSCAPE_1200/CM%201.jpeg",
-      "domain": "thehindu.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.56,
-        "recommended": false,
-        "relevance_confidence": 0.53,
-        "relevance_probabilities": {
-          "0": 0.5,
-          "1": 0.44,
-          "2": 0.06,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.49,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.41,
-          "other_technology": 0.59
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://economictimes.indiatimes.com/news/international/world-news/taiwans-opposition-holds-taipei-as-nuclear-power-comeback-divides-voters/articleshow/136250038.cms",
-      "source": "gdelt",
-      "source_id": "https://economictimes.indiatimes.com/news/international/world-news/taiwans-opposition-holds-taipei-as-nuclear-power-comeback-divides-voters/articleshow/136250038.cms",
-      "title": "Taiwan voters back nuclear revival in referendum to scrap phaseout policy",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/taiwans-opposition-holds-taipei-as-nuclear-power-comeback-divides-voters/articleshow/136250038.cms",
-      "published_at": "2026-11-28T15:45:00+00:00",
-      "summary": "https://img.etimg.com/thumb/msid-136250185,width-1200,height-900,imgsize-125228,overlay-economictimes/articleshow.jpg",
-      "domain": "economictimes.indiatimes.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.53,
-        "recommended": false,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.58,
-          "1": 0.33,
-          "2": 0.08,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.21,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.29,
-          "policy_business": 0.37,
-          "other_technology": 0.34
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://seekingalpha.com/news/4677106-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-weeks-financials-wrap",
-      "source": "gdelt",
-      "source_id": "https://seekingalpha.com/news/4677106-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-weeks-financials-wrap",
-      "title": "Brazilian stocks , Visa , Mastercard , Chaince Digital among gainers : week financials wrap",
-      "url": "https://seekingalpha.com/news/4677106-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-weeks-financials-wrap",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/640267784/image_640267784.jpg?io=getty-c-og",
-      "domain": "seekingalpha.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.48,
-        "recommended": false,
-        "relevance_confidence": 0.61,
-        "relevance_probabilities": {
-          "0": 0.56,
-          "1": 0.41,
-          "2": 0.03,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.51,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.61,
-          "other_technology": 0.39
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.naturalnews.com/2026-11-28-critics-warn-rights-erosion-new-crises-emerge.html",
-      "source": "gdelt",
-      "source_id": "https://www.naturalnews.com/2026-11-28-critics-warn-rights-erosion-new-crises-emerge.html",
-      "title": "Critics warn of rights erosion as new crises emerge , echoing COVID - era controls – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-11-28-critics-warn-rights-erosion-new-crises-emerge.html",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/Slave-Chained-Concept-Wrists.jpg",
-      "domain": "naturalnews.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.46,
-        "recommended": false,
-        "relevance_confidence": 0.62,
-        "relevance_probabilities": {
-          "0": 0.56,
-          "1": 0.43,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.44,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.45,
-          "other_technology": 0.55
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.union-bulletin.com/opinion/opinion_columns/commentary-medical-breakthroughs-shouldn-t-take-decades/article_ac26eb92-889f-4555-941f-96b8b22060a6.html",
-      "source": "gdelt",
-      "source_id": "https://www.union-bulletin.com/opinion/opinion_columns/commentary-medical-breakthroughs-shouldn-t-take-decades/article_ac26eb92-889f-4555-941f-96b8b22060a6.html",
-      "title": "Commentary : Medical breakthroughs shouldnt take decades | Opinion Columns",
-      "url": "https://www.union-bulletin.com/opinion/opinion_columns/commentary-medical-breakthroughs-shouldn-t-take-decades/article_ac26eb92-889f-4555-941f-96b8b22060a6.html",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://bloximages.newyork1.vip.townnews.com/union-bulletin.com/content/tncms/assets/v3/editorial/b/cf/bcff6125-b050-4f9b-a06f-277cc7d61124/6b06418291f65.image.jpg?crop=1763%2C926%2C0%2C124",
-      "domain": "union-bulletin.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.44,
-        "recommended": false,
-        "relevance_confidence": 0.63,
-        "relevance_probabilities": {
-          "0": 0.58,
-          "1": 0.4,
-          "2": 0.02,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.87,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.1,
-          "other_technology": 0.9
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.businesstoday.in/personal-finance/story/beyond-sips-and-ipos-70-of-groww-customers-now-use-multiple-investment-products-570101-2026-11-28",
-      "source": "gdelt",
-      "source_id": "https://www.businesstoday.in/personal-finance/story/beyond-sips-and-ipos-70-of-groww-customers-now-use-multiple-investment-products-570101-2026-11-28",
-      "title": "Beyond SIPs and IPOs : 70 % of Groww customers now use multiple investment products",
-      "url": "https://www.businesstoday.in/personal-finance/story/beyond-sips-and-ipos-70-of-groww-customers-now-use-multiple-investment-products-570101-2026-11-28",
-      "published_at": "2026-11-28T14:45:00+00:00",
-      "summary": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b0adadb573c2-groww-currently-offers-access-to-more-than-10-000-us-listed-stocks-and-exchange-traded-funds-etfs-284457943-16x9.jpg",
-      "domain": "businesstoday.in",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.43,
-        "recommended": false,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.61,
-          "1": 0.37,
-          "2": 0.02,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.82,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.86,
-          "other_technology": 0.14
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://focustaiwan.tw/politics/202611280030",
-      "source": "gdelt",
-      "source_id": "https://focustaiwan.tw/politics/202611280030",
-      "title": "Nuclear power referendum passes - Focus Taiwan",
-      "url": "https://focustaiwan.tw/politics/202611280030",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261128/1024x538_128638479191.jpg",
-      "domain": "focustaiwan.tw",
-      "language": "English",
-      "country": "Taiwan",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.42,
-        "recommended": false,
-        "relevance_confidence": 0.65,
-        "relevance_probabilities": {
-          "0": 0.65,
-          "1": 0.29,
-          "2": 0.05,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.3,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.23,
-          "policy_business": 0.33,
-          "other_technology": 0.44
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://focustaiwan.tw:443/politics/202611280030",
-      "source": "gdelt",
-      "source_id": "https://focustaiwan.tw:443/politics/202611280030",
-      "title": "Nuclear power referendum passes - Focus Taiwan",
-      "url": "https://focustaiwan.tw:443/politics/202611280030",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261128/1024x538_128638479191.jpg",
-      "domain": "focustaiwan.tw",
-      "language": "English",
-      "country": "Taiwan",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.39,
-        "recommended": false,
-        "relevance_confidence": 0.67,
-        "relevance_probabilities": {
-          "0": 0.67,
-          "1": 0.27,
-          "2": 0.05,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.31,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.21,
-          "policy_business": 0.34,
-          "other_technology": 0.45
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.naturalnews.com/2026-11-28-health-rangers-guide-surviving-global-war-energy-crisis.html",
-      "source": "gdelt",
-      "source_id": "https://www.naturalnews.com/2026-11-28-health-rangers-guide-surviving-global-war-energy-crisis.html",
-      "title": "The Health Ranger Guide to Surviving Global War , Famine , Plandemics and Grid - Down Scenarios on BrightU : The coming energy crisis – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-11-28-health-rangers-guide-surviving-global-war-energy-crisis.html",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/Electricity-Power-Pylon-Energy-Grid-Generation-Line.jpg",
-      "domain": "naturalnews.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.38,
-        "recommended": false,
-        "relevance_confidence": 0.69,
-        "relevance_probabilities": {
-          "0": 0.63,
-          "1": 0.37,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.55,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.64,
-          "policy_business": 0.0,
-          "other_technology": 0.36
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
-      "source": "gdelt",
-      "source_id": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
-      "title": "US tariffs accelerate Indonesia - EU trade deal , Airlangga says",
-      "url": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
-      "published_at": "2026-11-28T15:45:00+00:00",
-      "summary": "https://cdn.antaranews.com/cache/1200x800/2026/11/28/airlangga-harttttt.jpeg",
-      "domain": "en.antaranews.com",
-      "language": "English",
-      "country": "Indonesia",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.22,
-        "recommended": false,
-        "relevance_confidence": 0.82,
-        "relevance_probabilities": {
-          "0": 0.8,
-          "1": 0.19,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.8,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.84,
-          "other_technology": 0.16
-        }
-      }
-    },
-    {
-      "id": "gdelt:http://www.middleeaststar.com/news/279470933/trends-concludes-participation-in-kuwait-international-book-fair",
-      "source": "gdelt",
-      "source_id": "http://www.middleeaststar.com/news/279470933/trends-concludes-participation-in-kuwait-international-book-fair",
-      "title": "TRENDS concludes participation in Kuwait International Book Fair",
-      "url": "http://www.middleeaststar.com/news/279470933/trends-concludes-participation-in-kuwait-international-book-fair",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://chitra-api.kreatio.com/api/v1/wps/84cbef5/c8400629-20eb-46c4-a24b-c70b28dd1e67/0/ZjllMDQ1ODUtMjM-600x315.jpg",
-      "domain": "middleeaststar.com",
-      "language": "English",
-      "country": "Syria",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.18,
-        "recommended": false,
-        "relevance_confidence": 0.86,
-        "relevance_probabilities": {
-          "0": 0.84,
-          "1": 0.15,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.41,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.53,
-          "other_technology": 0.47
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://kfgo.com/2026/11/28/1379443/",
-      "source": "gdelt",
-      "source_id": "https://kfgo.com/2026/11/28/1379443/",
-      "title": "Dakota County obtains Extreme Risk Protection Order against Lakeville man",
-      "url": "https://kfgo.com/2026/11/28/1379443/",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2431/files/2026/11/dakota-county-sheriff-badge-wide.png",
-      "domain": "kfgo.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.15,
-        "recommended": false,
-        "relevance_confidence": 0.89,
-        "relevance_probabilities": {
-          "0": 0.88,
-          "1": 0.11,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.64,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.29,
-          "other_technology": 0.71
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://y94.com/2026/11/28/1379443/",
-      "source": "gdelt",
-      "source_id": "https://y94.com/2026/11/28/1379443/",
-      "title": "Dakota County obtains Extreme Risk Protection Order against Lakeville man",
-      "url": "https://y94.com/2026/11/28/1379443/",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/2431/files/2026/11/dakota-county-sheriff-badge-wide.png",
-      "domain": "y94.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.15,
-        "recommended": false,
-        "relevance_confidence": 0.89,
-        "relevance_probabilities": {
-          "0": 0.88,
-          "1": 0.11,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.71,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.23,
-          "other_technology": 0.77
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.thehindu.com/news/cities/Mangalore/new-centre-to-offer-free-higher-education-in-dakshina-kannada-village/article71754287.ece",
-      "source": "gdelt",
-      "source_id": "https://www.thehindu.com/news/cities/Mangalore/new-centre-to-offer-free-higher-education-in-dakshina-kannada-village/article71754287.ece",
-      "title": "New centre to offer free higher education in Dakshina Kannada village",
-      "url": "https://www.thehindu.com/news/cities/Mangalore/new-centre-to-offer-free-higher-education-in-dakshina-kannada-village/article71754287.ece",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://th-i.thgim.com/public/incoming/ggwu53/article71755054.ece/alternates/LANDSCAPE_1200/IMG_7605.jpeg",
-      "domain": "thehindu.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.14,
-        "recommended": false,
-        "relevance_confidence": 0.88,
-        "relevance_probabilities": {
-          "0": 0.86,
-          "1": 0.13,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.85,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.12,
-          "other_technology": 0.88
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.wdsu.com/article/giving-tuesday-how-to-spot-a-charity-scam-before-you-donate/74469576",
-      "source": "gdelt",
-      "source_id": "https://www.wdsu.com/article/giving-tuesday-how-to-spot-a-charity-scam-before-you-donate/74469576",
-      "title": "Giving this season ? How to spot a charity scam before you donate",
-      "url": "https://www.wdsu.com/article/giving-tuesday-how-to-spot-a-charity-scam-before-you-donate/74469576",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://kubrick.htvapps.com/htv-prod/images/e7d546b6-98db-4f07-b17d-b85247ada52c.png?crop=1.00xw%3A1.00xh%3B0%2C0",
-      "domain": "wdsu.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.12,
-        "recommended": false,
-        "relevance_confidence": 0.91,
-        "relevance_probabilities": {
-          "0": 0.89,
-          "1": 0.11,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.85,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.12,
-          "other_technology": 0.88
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.willmarradio.com/news/dakota-county-obtains-extreme-risk-protection-order-against-lakeville-man/article_de4c3d1a-1fe4-4014-84e5-b668b5bababe.html",
-      "source": "gdelt",
-      "source_id": "https://www.willmarradio.com/news/dakota-county-obtains-extreme-risk-protection-order-against-lakeville-man/article_de4c3d1a-1fe4-4014-84e5-b668b5bababe.html",
-      "title": "Dakota County obtains Extreme Risk Protection Order against Lakeville man",
-      "url": "https://www.willmarradio.com/news/dakota-county-obtains-extreme-risk-protection-order-against-lakeville-man/article_de4c3d1a-1fe4-4014-84e5-b668b5bababe.html",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://bloximages.chicago2.vip.townnews.com/willmarradio.com/content/tncms/assets/v3/editorial/a/61/a610ce98-ee98-11ea-a7d2-7f7730284451/5f5215b0f259d.image.jpg",
-      "domain": "willmarradio.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.11,
-        "recommended": false,
-        "relevance_confidence": 0.91,
-        "relevance_probabilities": {
-          "0": 0.9,
-          "1": 0.09,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.64,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.29,
-          "other_technology": 0.71
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://jcpost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff",
-      "source": "gdelt",
-      "source_id": "https://jcpost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff",
-      "title": "Inflation did not deter Black Friday shoppers from seeking deals",
-      "url": "https://jcpost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff",
-      "published_at": "2026-11-28T14:30:00+00:00",
-      "summary": "https://media.eaglewebservices.com/public/2026/11/1795830181472.png",
-      "domain": "jcpost.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.1,
-        "recommended": false,
-        "relevance_confidence": 0.92,
-        "relevance_probabilities": {
-          "0": 0.91,
-          "1": 0.09,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.47,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.58,
-          "other_technology": 0.42
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://aninews.in/news/business/cag-audit-interventions-lead-to-rs-4251-crore-recoveries-in-fy2620261128201755/",
-      "source": "gdelt",
-      "source_id": "https://aninews.in/news/business/cag-audit-interventions-lead-to-rs-4251-crore-recoveries-in-fy2620261128201755/",
-      "title": "CAG audit interventions lead to Rs 4 , 251 crore recoveries in FY26",
-      "url": "https://aninews.in/news/business/cag-audit-interventions-lead-to-rs-4251-crore-recoveries-in-fy2620261128201755/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "",
-      "domain": "aninews.in",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.09,
-        "recommended": false,
-        "relevance_confidence": 0.93,
-        "relevance_probabilities": {
-          "0": 0.92,
-          "1": 0.08,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.7,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.76,
-          "other_technology": 0.24
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.thehindu.com/news/national/karnataka/1082-students-including-18-phd-scholars-conferred-degrees-at-mahe-convocation-in-bengaluru/article71755088.ece",
-      "source": "gdelt",
-      "source_id": "https://www.thehindu.com/news/national/karnataka/1082-students-including-18-phd-scholars-conferred-degrees-at-mahe-convocation-in-bengaluru/article71755088.ece",
-      "title": "1 , 082 students , including 18 PhD scholars , conferred degrees at MAHE convocation in Bengaluru",
-      "url": "https://www.thehindu.com/news/national/karnataka/1082-students-including-18-phd-scholars-conferred-degrees-at-mahe-convocation-in-bengaluru/article71755088.ece",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://www.thehindu.com/theme/images/og-image.png",
-      "domain": "thehindu.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.08,
-        "recommended": false,
-        "relevance_confidence": 0.93,
-        "relevance_probabilities": {
-          "0": 0.92,
-          "1": 0.08,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.99
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://salinapost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff",
-      "source": "gdelt",
-      "source_id": "https://salinapost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff",
-      "title": "Inflation did not deter Black Friday shoppers from seeking deals",
-      "url": "https://salinapost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://media.eaglewebservices.com/public/2026/11/1795830181472.png",
-      "domain": "salinapost.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.08,
-        "recommended": false,
-        "relevance_confidence": 0.93,
-        "relevance_probabilities": {
-          "0": 0.92,
-          "1": 0.08,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.45,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.56,
-          "other_technology": 0.44
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.ibtimes.co.uk/us-einstein-visa-approval-rate-falls-under-trump-1835378",
-      "source": "gdelt",
-      "source_id": "https://www.ibtimes.co.uk/us-einstein-visa-approval-rate-falls-under-trump-1835378",
-      "title": "Rejections Surge for Melania Trump Einstein Visa Category as 2026 Approval Rate Drops to 32 %",
-      "url": "https://www.ibtimes.co.uk/us-einstein-visa-approval-rate-falls-under-trump-1835378",
-      "published_at": "2026-11-28T14:45:00+00:00",
-      "summary": "https://d.ibtimes.co.uk/en/full/1820997/melania-trump.jpg",
-      "domain": "ibtimes.co.uk",
-      "language": "English",
-      "country": "United Kingdom",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.08,
-        "recommended": false,
-        "relevance_confidence": 0.94,
-        "relevance_probabilities": {
-          "0": 0.93,
-          "1": 0.07,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.5,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.4,
-          "other_technology": 0.6
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://visionmp.com/national/defence-officers-complete/",
-      "source": "gdelt",
-      "source_id": "https://visionmp.com/national/defence-officers-complete/",
-      "title": "Defence Officers Complete 6th Corporate Governance Certification Programme at IICA - visionmp . com vision mp - Vision MP – MP Breaking News , Madhya Pradesh News , Live Updates",
-      "url": "https://visionmp.com/national/defence-officers-complete/",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://visionmp.com/wp-content/uploads/2026/11/3.jpg",
-      "domain": "visionmp.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.06,
-        "recommended": false,
-        "relevance_confidence": 0.95,
-        "relevance_probabilities": {
-          "0": 0.94,
-          "1": 0.06,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.54,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.63,
-          "other_technology": 0.37
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://focustaiwan.tw:443/politics/202611280031",
-      "source": "gdelt",
-      "source_id": "https://focustaiwan.tw:443/politics/202611280031",
-      "title": "DPP Ho claims Taichung mayoral victory , ending KMT 8 - year rule ( update )",
-      "url": "https://focustaiwan.tw:443/politics/202611280031",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261128/923x485_658336317421.jpg",
-      "domain": "focustaiwan.tw",
-      "language": "English",
-      "country": "Taiwan",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.05,
-        "recommended": false,
-        "relevance_confidence": 0.96,
-        "relevance_probabilities": {
-          "0": 0.95,
-          "1": 0.05,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.82,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.14,
-          "other_technology": 0.86
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://focustaiwan.tw:443/politics/202611280023",
-      "source": "gdelt",
-      "source_id": "https://focustaiwan.tw:443/politics/202611280023",
-      "title": "Taipei Mayor Chiang wins 2nd term after weathering O - Shen wave ( update )",
-      "url": "https://focustaiwan.tw:443/politics/202611280023",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261128/1004x527_713829130865.jpg",
-      "domain": "focustaiwan.tw",
-      "language": "English",
-      "country": "Taiwan",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.04,
-        "recommended": false,
-        "relevance_confidence": 0.97,
-        "relevance_probabilities": {
-          "0": 0.96,
-          "1": 0.04,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.86,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.01,
-          "policy_business": 0.1,
-          "other_technology": 0.89
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://focustaiwan.tw/politics/202611280031",
-      "source": "gdelt",
-      "source_id": "https://focustaiwan.tw/politics/202611280031",
-      "title": "DPP Ho claims Taichung mayoral victory , ending KMT 8 - year rule ( update )",
-      "url": "https://focustaiwan.tw/politics/202611280031",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261128/923x485_658336317421.jpg",
-      "domain": "focustaiwan.tw",
-      "language": "English",
-      "country": "Taiwan",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.04,
-        "recommended": false,
-        "relevance_confidence": 0.97,
-        "relevance_probabilities": {
-          "0": 0.96,
-          "1": 0.04,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.91,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.07,
-          "other_technology": 0.93
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.miragenews.com/escwa-reaffirms-support-for-mauritanias-1785122/",
-      "source": "gdelt",
-      "source_id": "https://www.miragenews.com/escwa-reaffirms-support-for-mauritanias-1785122/",
-      "title": "ESCWA Reaffirms Support for Mauritania Development on Independence Day",
-      "url": "https://www.miragenews.com/escwa-reaffirms-support-for-mauritanias-1785122/",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://www.unescwa.org/sites/default/files/styles/meta_tag/public/news/images/whatsapp_image_2026-11-28_at_13.04.56_1.jpeg?itok=vPXtGjx7",
-      "domain": "miragenews.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.04,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.97,
-          "1": 0.03,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.75,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.2,
-          "other_technology": 0.8
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.newcastleherald.com.au/story/9399903/taiwan-opposition-keeps-taipei-mayor-role-in-elections/",
-      "source": "gdelt",
-      "source_id": "https://www.newcastleherald.com.au/story/9399903/taiwan-opposition-keeps-taipei-mayor-role-in-elections/",
-      "title": "Taiwan opposition keeps Taipei mayor role in elections",
-      "url": "https://www.newcastleherald.com.au/story/9399903/taiwan-opposition-keeps-taipei-mayor-role-in-elections/",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://www.newcastleherald.com.au/images/transform/v1/crop/frm/silverstone-feed-data/1e330f8f-0a86-4968-a727-4fb0d2d0621e.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-      "domain": "newcastleherald.com.au",
-      "language": "English",
-      "country": "",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.03,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.98,
-          "1": 0.02,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.74,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.21,
-          "other_technology": 0.79
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://dailypioneer.com/world/taiwans-opposition-retains-taipei-as-china-critical-candidate-concedes-mayoral-race",
-      "source": "gdelt",
-      "source_id": "https://dailypioneer.com/world/taiwans-opposition-retains-taipei-as-china-critical-candidate-concedes-mayoral-race",
-      "title": "Taiwan Opposition Kuomintang Retains Taipei as DPP Candidate Concedes Mayoral Race",
-      "url": "https://dailypioneer.com/world/taiwans-opposition-retains-taipei-as-china-critical-candidate-concedes-mayoral-race",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://media.assettype.com/dailypioneer%2F2026-11-28%2Fnabc56sq%2FTapei-elections.jpg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "domain": "dailypioneer.com",
-      "language": "English",
-      "country": "India",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.03,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.98,
-          "1": 0.02,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.86,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.11,
-          "other_technology": 0.89
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://english.elpais.com/culture/2026-11-28/sheryl-crow-i-tell-my-teenage-sons-does-a-womans-success-or-someone-changing-their-sex-encroach-on-your-freedom.html",
-      "source": "gdelt",
-      "source_id": "https://english.elpais.com/culture/2026-11-28/sheryl-crow-i-tell-my-teenage-sons-does-a-womans-success-or-someone-changing-their-sex-encroach-on-your-freedom.html",
-      "title": "Sheryl Crow : I tell my teenage sons : Does a woman success or someone changing their sex encroach on your freedom ? | Culture",
-      "url": "https://english.elpais.com/culture/2026-11-28/sheryl-crow-i-tell-my-teenage-sons-does-a-womans-success-or-someone-changing-their-sex-encroach-on-your-freedom.html",
-      "published_at": "2026-11-28T14:15:00+00:00",
-      "summary": "https://imagenes.elpais.com/resizer/v2/2JRZB53SCVBBRIY7W2JD52EQKI.jpg?auth=3a83e414ac09798d83785e61bdfafdfd2f8285a3aee42c0cf258806159e82208",
-      "domain": "english.elpais.com",
-      "language": "English",
-      "country": "Spain",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.02,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.98,
-          "1": 0.02,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.94,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.05,
-          "other_technology": 0.95
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://myfox28columbus.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "source": "gdelt",
-      "source_id": "https://myfox28columbus.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "title": "IDF soldiers call military action in Gaza a genocide in documentary",
-      "url": "https://myfox28columbus.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://myfox28columbus.com/resources/media2/16x9/3744/1320/0x195/90/d6656f46-9837-44ca-8c53-f54fb439c0b1-GettyImages2297303413.jpg",
-      "domain": "myfox28columbus.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.84,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.13,
-          "other_technology": 0.87
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://weartv.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "source": "gdelt",
-      "source_id": "https://weartv.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "title": "IDF soldiers call military action in Gaza a genocide in documentary",
-      "url": "https://weartv.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://weartv.com/resources/media2/16x9/3744/1320/0x195/90/d6656f46-9837-44ca-8c53-f54fb439c0b1-GettyImages2297303413.jpg",
-      "domain": "weartv.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.91,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.07,
-          "other_technology": 0.93
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://cbs4local.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "source": "gdelt",
-      "source_id": "https://cbs4local.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "title": "IDF soldiers call military action in Gaza a genocide in documentary",
-      "url": "https://cbs4local.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "published_at": "2026-11-28T16:15:00+00:00",
-      "summary": "https://cbs4local.com/resources/media2/16x9/3744/1320/0x195/90/d6656f46-9837-44ca-8c53-f54fb439c0b1-GettyImages2297303413.jpg",
-      "domain": "cbs4local.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.09,
-          "other_technology": 0.91
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://foxsanantonio.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "source": "gdelt",
-      "source_id": "https://foxsanantonio.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "title": "IDF soldiers call military action in Gaza a genocide in documentary",
-      "url": "https://foxsanantonio.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://foxsanantonio.com/resources/media2/16x9/3744/1320/0x195/90/d6656f46-9837-44ca-8c53-f54fb439c0b1-GettyImages2297303413.jpg",
-      "domain": "foxsanantonio.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.82,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.14,
-          "other_technology": 0.86
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://nbc16.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "source": "gdelt",
-      "source_id": "https://nbc16.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "title": "IDF soldiers call military action in Gaza a genocide in documentary",
-      "url": "https://nbc16.com/news/nation-world/documentary-labeled-a-national-security-threat-by-israeli-government-comes-to-us-theaters-idf-gaza-hamas-genocide-self-defense-rtt",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://nbc16.com/resources/media2/16x9/3744/1320/0x195/90/d6656f46-9837-44ca-8c53-f54fb439c0b1-GettyImages2297303413.jpg",
-      "domain": "nbc16.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.09,
-          "other_technology": 0.91
-        }
-      }
-    },
-    {
-      "id": "gdelt:http://www.heraldglobe.com/news/279470941/denmark-reiterates-support-for-india-permanent-membership-of-reformed-unsc",
-      "source": "gdelt",
-      "source_id": "http://www.heraldglobe.com/news/279470941/denmark-reiterates-support-for-india-permanent-membership-of-reformed-unsc",
-      "title": "Denmark reiterates support for India permanent membership of reformed UNSC",
-      "url": "http://www.heraldglobe.com/news/279470941/denmark-reiterates-support-for-india-permanent-membership-of-reformed-unsc",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://chitra-api.kreatio.com/api/v1/wps/a7fe026/07334dd0-2061-466f-a2fa-ec9b4baec01c/0/ANI-20261128114319-600x315.jpg",
-      "domain": "heraldglobe.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.52,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.38,
-          "other_technology": 0.62
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.fingerlakes1.com/2026/11/28/hochul-urges-holiday-shoppers-to-buy-local-points-businesses-to-state-help/",
-      "source": "gdelt",
-      "source_id": "https://www.fingerlakes1.com/2026/11/28/hochul-urges-holiday-shoppers-to-buy-local-points-businesses-to-state-help/",
-      "title": "Hochul urges holiday shoppers to buy local , points businesses to state help",
-      "url": "https://www.fingerlakes1.com/2026/11/28/hochul-urges-holiday-shoppers-to-buy-local-points-businesses-to-state-help/",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "summary": "https://www.fingerlakes1.com/wp-content/uploads/fl1-social-previews/409032-6c6fcd7867e71598bbdd39c4.jpg",
-      "domain": "fingerlakes1.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.65,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.72,
-          "other_technology": 0.28
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://2.boredpanda.com/funny-fails-memes/?cexp_id=165437&_f=homepage_featured&cexp_var=4",
-      "source": "gdelt",
-      "source_id": "https://2.boredpanda.com/funny-fails-memes/?cexp_id=165437&_f=homepage_featured&cexp_var=4",
-      "title": "67 Hilarious Fails , Relatable Memes And Funny Moments",
-      "url": "https://2.boredpanda.com/funny-fails-memes/?cexp_id=165437&_f=homepage_featured&cexp_var=4",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://static.boredpanda.com/blog/wp-content/uploads/2026/11/funny-fails-memes-fb.jpg",
-      "domain": "2.boredpanda.com",
-      "language": "English",
-      "country": "United States",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.01,
-        "recommended": false,
-        "relevance_confidence": 0.99,
-        "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
+          "0": 0.7,
+          "1": 0.3,
           "2": 0.0,
           "3": 0.0,
           "4": 0.0
@@ -3318,70 +964,34 @@
       }
     },
     {
-      "id": "gdelt:http://www.reflector.com/opinion/editorial_columnists/star-parker-sarah-huckabee-sanders-leads-with-clarity-and-conviction/article_ac2e831f-57d2-5f5d-89ec-0aed687d5a2c.html",
-      "source": "gdelt",
-      "source_id": "http://www.reflector.com/opinion/editorial_columnists/star-parker-sarah-huckabee-sanders-leads-with-clarity-and-conviction/article_ac2e831f-57d2-5f5d-89ec-0aed687d5a2c.html",
-      "title": "Star Parker : Sarah Huckabee Sanders leads with clarity and conviction",
-      "url": "http://www.reflector.com/opinion/editorial_columnists/star-parker-sarah-huckabee-sanders-leads-with-clarity-and-conviction/article_ac2e831f-57d2-5f5d-89ec-0aed687d5a2c.html",
-      "published_at": "2026-11-28T14:45:00+00:00",
-      "summary": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/custom/image/f426e788-8153-11e9-b03d-3b24a7f39457.png",
-      "domain": "reflector.com",
-      "language": "English",
-      "country": "United States",
+      "id": "the-verge:https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "published_at": "2026-11-28T20:15:00+00:00",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.01,
+        "relevance_score": 0.18,
         "recommended": false,
-        "relevance_confidence": 0.99,
+        "relevance_confidence": 0.85,
         "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
+          "0": 0.82,
+          "1": 0.18,
           "2": 0.0,
           "3": 0.0,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.66,
+        "topic_confidence": 1.0,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.27,
-          "other_technology": 0.73
-        }
-      }
-    },
-    {
-      "id": "gdelt:https://www.morningstar.com/news/marketwatch/20261128106/my-husband-secretly-sends-his-ex-wife-1500-a-month-after-she-lost-her-job-we-have-24-million-saved-has-he-lied-by-omission",
-      "source": "gdelt",
-      "source_id": "https://www.morningstar.com/news/marketwatch/20261128106/my-husband-secretly-sends-his-ex-wife-1500-a-month-after-she-lost-her-job-we-have-24-million-saved-has-he-lied-by-omission",
-      "title": "My husband secretly sends his ex - wife $1 , 500 a month after she lost her job . We have $2 . 4 million saved . Has he lied by omission ?",
-      "url": "https://www.morningstar.com/news/marketwatch/20261128106/my-husband-secretly-sends-his-ex-wife-1500-a-month-after-she-lost-her-job-we-have-24-million-saved-has-he-lied-by-omission",
-      "published_at": "2026-11-28T15:15:00+00:00",
-      "summary": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
-      "domain": "morningstar.com",
-      "language": "English",
-      "country": "China",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.0,
-        "recommended": false,
-        "relevance_confidence": 1.0,
-        "relevance_probabilities": {
-          "0": 1.0,
-          "1": 0.0,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.09,
-          "other_technology": 0.91
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     }
