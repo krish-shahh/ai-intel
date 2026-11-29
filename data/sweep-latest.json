@@ -1,63 +1,31 @@
 {
-  "generated_at": "2026-11-29T01:19:54.823325+00:00",
+  "generated_at": "2026-11-29T13:27:29.676352+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
-    "newsapi": "2026-11-29T01:19:54.823325+00:00"
+    "newsapi": "2026-11-29T13:27:29.676352+00:00"
   },
   "counts": {
     "reddit": 0,
     "hackernews": 0,
     "polymarket": 0,
-    "rss": 14,
+    "rss": 3,
     "arxiv": 0,
     "sec_edgar": 0,
     "github": 0,
     "github_trending": 16,
     "gdelt": 0,
-    "newsapi": 97,
+    "newsapi": 99,
     "mediastack": 0
   },
   "items": [
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "published_at": "2026-11-28T17:46:47+00:00",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.9,
-        "recommended": true,
-        "relevance_confidence": 0.79,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.15,
-          "3": 0.76,
-          "4": 0.08
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.98,
-          "other_technology": 0.02
-        }
-      }
-    },
     {
       "id": "github_trending:jingyaogong/minimind",
       "source": "github_trending",
       "source_id": "jingyaogong/minimind",
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -85,44 +53,12 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.63,
-        "recommended": true,
-        "relevance_confidence": 0.69,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.35,
-          "3": 0.64,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.41,
-        "topic_probabilities": {
-          "ai_models_research": 0.53,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.47,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "github_trending:zhouxiaoka/autoclip",
       "source": "github_trending",
       "source_id": "zhouxiaoka/autoclip",
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -155,7 +91,7 @@
       "source_id": "firecrawl/firecrawl",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -188,7 +124,7 @@
       "source_id": "openvinotoolkit/openvino",
       "title": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -221,7 +157,7 @@
       "source_id": "sponsors/mjmirza",
       "title": "sponsors/mjmirza",
       "url": "https://github.com/sponsors/mjmirza",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -249,76 +185,12 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published_at": "2026-11-28T20:45:00+00:00",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.5,
-        "recommended": true,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.03,
-          "2": 0.45,
-          "3": 0.52,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.91,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.08,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "published_at": "2026-11-28T18:54:58+00:00",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.34,
-        "recommended": true,
-        "relevance_confidence": 0.64,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.57,
-          "3": 0.39,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.96,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.02,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.97
-        }
-      }
-    },
-    {
       "id": "github_trending:google-labs-code/stitch-skills",
       "source": "github_trending",
       "source_id": "google-labs-code/stitch-skills",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -351,7 +223,7 @@
       "source_id": "mvanhorn/last30days-skill",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -384,7 +256,7 @@
       "source_id": "cursor/plugins",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "Cursor plugin specification and official plugins",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -417,7 +289,7 @@
       "source_id": "HKUDS/CLI-Anything",
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -450,7 +322,7 @@
       "source_id": "sponsors/obra",
       "title": "sponsors/obra",
       "url": "https://github.com/sponsors/obra",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "An agentic skills framework & software development methodology that works.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -483,7 +355,7 @@
       "source_id": "sponsors/elementalsouls",
       "title": "sponsors/elementalsouls",
       "url": "https://github.com/sponsors/elementalsouls",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -516,7 +388,7 @@
       "source_id": "Tracer-Cloud/opensre",
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "The open-source agent for CI/CD reliability.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -549,7 +421,7 @@
       "source_id": "sponsors/toeverything",
       "title": "sponsors/toeverything",
       "url": "https://github.com/sponsors/toeverything",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -582,7 +454,7 @@
       "source_id": "sponsors/cathrynlavery",
       "title": "sponsors/cathrynlavery",
       "url": "https://github.com/sponsors/cathrynlavery",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -610,66 +482,34 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "id": "the-verge:https://www.theverge.com/column/1042107/ao3-outage-fanfic",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "published_at": "2026-11-28T17:15:00+00:00",
-      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]",
+      "source_id": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.71,
+        "relevance_score": 1.32,
         "recommended": false,
-        "relevance_confidence": 0.61,
+        "relevance_confidence": 0.71,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.38,
-          "2": 0.53,
-          "3": 0.09,
+          "0": 0.02,
+          "1": 0.69,
+          "2": 0.25,
+          "3": 0.04,
           "4": 0.0
         },
         "topic": "other_technology",
         "topic_confidence": 0.99,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.0,
+          "developer_tools": 0.01,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
+          "policy_business": 0.0,
           "other_technology": 0.99
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "published_at": "2026-11-28T16:04:47+00:00",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.62,
-        "recommended": false,
-        "relevance_confidence": 0.52,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.44,
-          "2": 0.45,
-          "3": 0.09,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.42,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.54,
-          "other_technology": 0.46
         }
       }
     },
@@ -679,7 +519,7 @@
       "source_id": "nginx/nginx",
       "title": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "The official NGINX Open Source repository.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -707,44 +547,12 @@
       }
     },
     {
-      "id": "ieee-spectrum-ai:https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "source": "ieee-spectrum-ai",
-      "source_id": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "published_at": "2026-11-28T14:00:01+00:00",
-      "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers twelve sources, three maps, two warnings, and one confident island that has never existed. Odysseus mutters to himself: Oh Muse, yet again the oracle is hallucinating... The oracle continues: Look, I know a special place on Kefalonia, and a few tricks to get you back home. Would you like me to continue? III. So Odysseus asks his final question: If I can know everything, why do I still need to go? What is the worth of knowledge that has never crossed the salt sea? The oracle pauses. A cursor blinks. No answer. Still polytropos , Odysseus sets out to sea and shouts: Who, then, is navigating whom?",
-      "name": "IEEE Spectrum AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.21,
-        "recommended": false,
-        "relevance_confidence": 0.81,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.79,
-          "2": 0.18,
-          "3": 0.02,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.95,
-        "topic_probabilities": {
-          "ai_models_research": 0.96,
-          "developer_tools": 0.02,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.02
-        }
-      }
-    },
-    {
       "id": "github_trending:XiaoYouChR/Ghost-Downloader-3",
       "source": "github_trending",
       "source_id": "XiaoYouChR/Ghost-Downloader-3",
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "published_at": "2026-11-29T01:21:42.922782+00:00",
+      "published_at": "2026-11-29T13:29:10.346288+00:00",
       "summary": "The only downloader you need. 下载器的集大成者。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -772,141 +580,13 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "published_at": "2026-11-28T19:15:00+00:00",
-      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.03,
-        "recommended": false,
-        "relevance_confidence": 0.89,
-        "relevance_probabilities": {
-          "0": 0.05,
-          "1": 0.87,
-          "2": 0.08,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "published_at": "2026-11-28T18:15:00+00:00",
-      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.03,
-        "recommended": false,
-        "relevance_confidence": 0.83,
-        "relevance_probabilities": {
-          "0": 0.09,
-          "1": 0.8,
-          "2": 0.11,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.01,
-          "policy_business": 0.0,
-          "other_technology": 0.99
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "published_at": "2026-11-28T21:15:00+00:00",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.92,
-        "recommended": false,
-        "relevance_confidence": 0.8,
-        "relevance_probabilities": {
-          "0": 0.16,
-          "1": 0.76,
-          "2": 0.08,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "title": "Here’s what other Verge readers bought during Black Friday",
-      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "published_at": "2026-11-28T16:17:05+00:00",
-      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.91,
-        "recommended": false,
-        "relevance_confidence": 0.86,
-        "relevance_probabilities": {
-          "0": 0.13,
-          "1": 0.83,
-          "2": 0.04,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
       "id": "the-verge:https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
       "source": "the-verge",
       "source_id": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
       "title": "Almost every great Black Friday deal is still available",
       "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
       "published_at": "2026-11-29T00:29:18+00:00",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
+      "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
@@ -932,55 +612,23 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "id": "the-verge:https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "published_at": "2026-11-28T20:04:57+00:00",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+      "source_id": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "published_at": "2026-11-29T12:21:28+00:00",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.31,
+        "relevance_score": 0.66,
         "recommended": false,
-        "relevance_confidence": 0.75,
+        "relevance_confidence": 0.69,
         "relevance_probabilities": {
-          "0": 0.7,
-          "1": 0.3,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "published_at": "2026-11-28T20:15:00+00:00",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.18,
-        "recommended": false,
-        "relevance_confidence": 0.85,
-        "relevance_probabilities": {
-          "0": 0.82,
-          "1": 0.18,
-          "2": 0.0,
+          "0": 0.36,
+          "1": 0.63,
+          "2": 0.01,
           "3": 0.0,
           "4": 0.0
         },
