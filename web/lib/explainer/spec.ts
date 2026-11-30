@@ -4,7 +4,6 @@
 
 export type ActorKind = 'people' | 'company' | 'gov' | 'thing' | 'unknown';
 export type SceneType = 'flow' | 'standoff' | 'chain' | 'before_after' | 'timeline';
-export type Tier = 'lead' | 'sketch';
 
 export interface Source {
   label: string;
@@ -41,7 +40,8 @@ export interface Watch {
 
 export interface Story {
   id: string;
-  tier: Tier;
+  // Older specs marked minor stories as 'sketch'; those are no longer drawn.
+  tier?: 'lead' | 'sketch';
   question: string;
   scene: SceneType;
   confidence?: string;
@@ -59,6 +59,7 @@ export interface ExplainerSpec {
   stories: Story[];
 }
 
+const MAX_STORIES = 3;
 const SCENES: SceneType[] = ['flow', 'standoff', 'chain', 'before_after', 'timeline'];
 const KINDS: ActorKind[] = ['people', 'company', 'gov', 'thing', 'unknown'];
 
@@ -67,10 +68,11 @@ const KINDS: ActorKind[] = ['people', 'company', 'gov', 'thing', 'unknown'];
 export function normalizeSpec(raw: unknown): ExplainerSpec | null {
   const spec = raw as Partial<ExplainerSpec> | null;
   if (!spec || spec.version !== 2 || !Array.isArray(spec.stories)) return null;
-  const stories = spec.stories.filter(isUsableStory).map((story) => ({
+  // Only the day's key stories are drawn; everything else stays in the text brief below.
+  const stories = spec.stories.filter(isUsableStory).filter((story) => story.tier !== 'sketch').slice(0, MAX_STORIES).map((story) => ({
     ...story,
     actors: (story.actors || []).filter((actor) => actor && typeof actor.id === 'string' && KINDS.includes(actor.kind)),
-    beats: story.tier === 'sketch' ? story.beats.slice(0, 1) : story.beats.slice(0, 7),
+    beats: story.beats.slice(0, 7),
     watch: Array.isArray(story.watch) ? story.watch.slice(0, 4) : [],
   }));
   if (!stories.length) return null;
@@ -79,7 +81,7 @@ export function normalizeSpec(raw: unknown): ExplainerSpec | null {
     date: String(spec.date || ''),
     session: String(spec.session || ''),
     tldr: String(spec.tldr || ''),
-    stories: [...stories.filter((s) => s.tier === 'lead'), ...stories.filter((s) => s.tier !== 'lead')],
+    stories,
   };
 }
 
@@ -89,8 +91,7 @@ function isUsableStory(story: Story): boolean {
     && typeof story.id === 'string'
     && typeof story.question === 'string'
     && SCENES.includes(story.scene)
-    && (story.tier === 'lead' || story.tier === 'sketch')
-    && Array.isArray(story.beats) && story.beats.length > 0
+        && Array.isArray(story.beats) && story.beats.length > 0
     && story.beats.every((beat) => typeof beat?.say === 'string')
     && Array.isArray(story.sources) && story.sources.some((source) => /^https?:\/\//.test(source?.url || '')),
   );

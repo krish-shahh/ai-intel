@@ -54,9 +54,9 @@ flowchart LR
   Heartbeat[Missed-run heartbeat] -. checks .-> Publish
 
   subgraph Reader[Next.js reader on Vercel]
-    Publish --> Web[Hand-drawn explainers<br/>one canvas · moving camera · beat by beat]
+    Publish --> Web[Top 1-3 stories drawn<br/>one canvas · moving camera · beat by beat]
     Web --> Ask[Select parts of a drawing<br/>Gemini Nano Q&A, laptop Chrome only]
-    Web --> Text[Read as text fallback]
+    Web --> Text[Full text brief below the drawings]
   end
 ```
 
@@ -71,10 +71,10 @@ copies the brief, spec and wiki changes onto `main`, where the reader and notifi
 pick them up. A spec that fails validation is dropped, and that brief falls back to text.
 
 The web reader turns each brief into hand-drawn scenes on one canvas, with the camera
-moving between stories. Lead stories are short lessons you step through one beat at a
-time; the rest are one-frame sketches. On a laptop in Chrome with on-device AI, you can
-click or drag-select parts of a drawing and ask Gemini Nano about them; it answers from
-the brief alone. Phones get the drawings without the AI. Briefs without a
+moving between stories. Only the day's 1-3 key stories are drawn, as short lessons you
+step through one beat at a time; the full text brief follows below them. On a laptop in Chrome with on-device AI, you can
+click or drag-select parts of a drawing to open a small, movable chat and ask Gemini
+Nano about them; it answers from the brief alone. Phones get the drawings without the AI. Briefs without a
 spec render as text.
 
 ## Set up

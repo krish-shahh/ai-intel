@@ -29,7 +29,7 @@ export function Explainer({ spec, briefHtml }: Props) {
 
   const [activeId, setActiveId] = useState<string | null>(spec.stories[0]?.id ?? null);
   const [beat, setBeat] = useState(0);
-  const [isTextView, setIsTextView] = useState(false);
+  const [askAnchor, setAskAnchor] = useState<{ x: number; y: number } | null>(null);
   const [selected, setSelected] = useState<string[]>([]);
   const [marquee, setMarquee] = useState<Box | null>(null);
   const [canSelect, setCanSelect] = useState(false);
@@ -67,11 +67,16 @@ export function Explainer({ spec, briefHtml }: Props) {
     return () => narrow.removeEventListener('change', update);
   }, []);
 
+  const clearSelection = useCallback(() => {
+    setSelected([]);
+    setAskAnchor(null);
+  }, []);
+
   const go = useCallback((storyId: string | null, nextBeat = 0) => {
     setActiveId(storyId);
     setBeat(nextBeat);
-    setSelected([]);
-  }, []);
+    clearSelection();
+  }, [clearSelection]);
 
   const step = useCallback((delta: number) => {
     if (!active) return;
@@ -92,11 +97,13 @@ export function Explainer({ spec, briefHtml }: Props) {
       if ((event.target as HTMLElement).closest('input, textarea, select')) return;
       if (event.key === 'ArrowRight') { event.preventDefault(); step(1); }
       if (event.key === 'ArrowLeft') { event.preventDefault(); step(-1); }
-      if (event.key === 'Escape') setSelected([]);
+      if (event.key === 'Escape') clearSelection();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [step]);
+  }, [step, clearSelection]);
+
+  const canAsk = canSelect && nano.status !== 'unsupported' && nano.status !== 'checking';
 
   const toLocal = useCallback((clientX: number, clientY: number, region: Region) => {
     const svg = svgRef.current!;
@@ -110,7 +117,7 @@ export function Explainer({ spec, briefHtml }: Props) {
   }, [beat]);
 
   const onPointerDown = (event: React.PointerEvent<SVGSVGElement>) => {
-    if (!active || !activeRegion || !canSelect || event.button !== 0) return;
+    if (!active || !activeRegion || !canAsk || event.button !== 0) return;
     const p = toLocal(event.clientX, event.clientY, activeRegion);
     dragRef.current = { ...p, additive: event.shiftKey };
     (event.target as Element).setPointerCapture?.(event.pointerId);
@@ -134,47 +141,44 @@ export function Explainer({ spec, briefHtml }: Props) {
     let hits = hitItems(active, box);
     // A click picks the topmost thing under the pointer; a drag takes everything inside.
     if (!marquee) hits = hits.slice(-1);
-    setSelected((current) => {
-      if (!start.additive) return hits;
-      const next = new Set(current);
-      hits.forEach((id) => (next.has(id) && !marquee ? next.delete(id) : next.add(id)));
-      return [...next];
-    });
+    let next = hits;
+    if (start.additive) {
+      const merged = new Set(selected);
+      hits.forEach((id) => (merged.has(id) && !marquee ? merged.delete(id) : merged.add(id)));
+      next = [...merged];
+    }
+    setSelected(next);
+    // The chat opens only once something is selected, next to where the selection ended.
+    setAskAnchor(next.length ? (askAnchor ?? { x: event.clientX, y: event.clientY }) : null);
   };
 
   const selection = active && selected.length
     ? { storyId: active.story.id, items: selected.map((id) => active.items[id]).filter(Boolean) }
     : null;
 
-  if (isTextView) {
-    return (
-      <div className={`explainer-text ${hand.variable}`}>
-        <button type="button" className="text-control" onClick={() => setIsTextView(false)}>← Back to the drawings</button>
-        <div className="prose" dangerouslySetInnerHTML={{ __html: briefHtml }} />
-      </div>
-    );
-  }
-
   const story = active?.story;
-  const showAsk = canSelect && nano.status !== 'unsupported' && nano.status !== 'checking';
-
   return (
-    <div className={`explainer ${hand.variable} ${showAsk ? 'has-ask' : ''}`}>
+    <>
+    <div className={`explainer ${hand.variable}`}>
       <nav className="explainer-stories" aria-label="Stories in this brief">
         <button type="button" className={activeId === null ? 'is-active' : ''} onClick={() => go(null)}>Overview</button>
         {spec.stories.map((s, i) => (
-          <button type="button" key={s.id} className={`${s.id === activeId ? 'is-active' : ''} tier-${s.tier}`} onClick={() => go(s.id)}>
+          <button type="button" key={s.id} className={s.id === activeId ? 'is-active' : ''} onClick={() => go(s.id)}>
             <span className="num">{i + 1}</span> {shortTitle(s.question)}
           </button>
         ))}
-        <button type="button" className="text-control" onClick={() => setIsTextView(true)}>Read as text</button>
+        <a className="text-control" href="#full-brief">Full brief ↓</a>
       </nav>
 
       <div className="explainer-stage">
         <div className="stage-meta">
           {story ? (
             <>
-              <span>{story.tier === 'lead' ? 'Lead story' : 'Quick sketch'}{story.confidence ? ` · ${story.confidence}` : ''}</span>
+              <span>
+                Story {spec.stories.findIndex((s) => s.id === story.id) + 1} of {spec.stories.length}
+                {story.confidence ? ` · ${story.confidence}` : ''}
+                {canAsk ? ' · select part of the drawing to ask about it' : ''}
+              </span>
               <span className="stage-sources">
                 {story.sources.map((source) => (
                   <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label}</a>
@@ -182,12 +186,12 @@ export function Explainer({ spec, briefHtml }: Props) {
               </span>
             </>
           ) : (
-            <span>{spec.stories.length} stories · pick one to start</span>
+            <span>Today&rsquo;s {spec.stories.length} key {spec.stories.length === 1 ? 'story' : 'stories'} · pick one to start</span>
           )}
         </div>
         <svg
           ref={svgRef}
-          className={`explainer-svg ${canSelect && active ? 'can-select' : ''}`}
+          className={`explainer-svg ${canAsk && active ? 'can-select' : ''}`}
           viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`}
           role="img"
           aria-label={story ? story.question : `All stories: ${spec.tldr}`}
@@ -231,10 +235,17 @@ export function Explainer({ spec, briefHtml }: Props) {
         </div>
       </div>
 
-      {showAsk && (
-        <AskPanel nano={nano} selection={selection} storyQuestion={story?.question ?? null} onClear={() => setSelected([])} />
-      )}
     </div>
+
+    {canAsk && selection && askAnchor && (
+      <AskPanel nano={nano} selection={selection} anchor={askAnchor} onClose={clearSelection} />
+    )}
+
+    <section id="full-brief" className="explainer-rest" aria-label="Full brief">
+      <h2>The full brief</h2>
+      <div className="prose" dangerouslySetInnerHTML={{ __html: briefHtml }} />
+    </section>
+    </>
   );
 }
 

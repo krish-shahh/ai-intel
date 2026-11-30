@@ -137,9 +137,9 @@ jobs:
           # A bad canvas spec must never block the brief: drop it and let the reader
           # fall back to text.
           canvas_filter='.version == 2 and (.tldr | type == "string")
-            and (.stories | type == "array" and length > 0)
+            and (.stories | type == "array" and length > 0 and length <= 3)
             and all(.stories[]; (.id | type == "string" and test("^[a-z0-9-]+$"))
-              and (.question | type == "string") and (.tier == "lead" or .tier == "sketch")
+              and (.question | type == "string")
               and (.beats | type == "array" and length > 0) and all(.beats[]; .say | type == "string")
               and (.sources | type == "array" and length > 0)
               and all(.sources[]; .url | type == "string" and test("^https?://")))'

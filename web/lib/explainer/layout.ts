@@ -45,30 +45,12 @@ export const STAGE_H = 600;
 const ROW_Y = 290;
 const ROW_LEFT = 80;
 const ROW_RIGHT = 920;
-const LEAD_GAP = 140;
-const SKETCH_SCALE = 0.6;
-const SKETCH_GAP = 80;
+const STORY_GAP = 140;
 
-// Lead stories sit side by side; one-frame sketches fill rows underneath at a smaller
-// scale. The camera moves between these regions.
+// Stories sit side by side on one canvas; the camera moves between them.
 export function layoutEdition(spec: ExplainerSpec): { regions: Region[]; width: number; height: number } {
-  const leads = spec.stories.filter((s) => s.tier === 'lead');
-  const sketches = spec.stories.filter((s) => s.tier !== 'lead');
-  const regions: Region[] = [];
-  leads.forEach((story, i) => regions.push({ storyId: story.id, x: i * (STAGE_W + LEAD_GAP), y: 0, scale: 1, w: STAGE_W, h: STAGE_H }));
-  const leadWidth = leads.length ? leads.length * (STAGE_W + LEAD_GAP) - LEAD_GAP : 0;
-  const sw = STAGE_W * SKETCH_SCALE;
-  const sh = STAGE_H * SKETCH_SCALE;
-  const perRow = Math.max(2, Math.floor((Math.max(leadWidth, 2 * sw) + SKETCH_GAP) / (sw + SKETCH_GAP)));
-  const top = leads.length ? STAGE_H + 160 : 0;
-  sketches.forEach((story, i) => {
-    const row = Math.floor(i / perRow);
-    const col = i % perRow;
-    regions.push({ storyId: story.id, x: col * (sw + SKETCH_GAP), y: top + row * (sh + SKETCH_GAP), scale: SKETCH_SCALE, w: sw, h: sh });
-  });
-  const width = Math.max(...regions.map((r) => r.x + r.w), STAGE_W);
-  const height = Math.max(...regions.map((r) => r.y + r.h), STAGE_H);
-  return { regions, width, height };
+  const regions: Region[] = spec.stories.map((story, i) => ({ storyId: story.id, x: i * (STAGE_W + STORY_GAP), y: 0, scale: 1, w: STAGE_W, h: STAGE_H }));
+  return { regions, width: Math.max(regions.length * (STAGE_W + STORY_GAP) - STORY_GAP, STAGE_W), height: STAGE_H };
 }
 
 export function layoutStory(story: Story): StoryLayout {

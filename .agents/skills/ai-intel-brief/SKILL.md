@@ -63,7 +63,7 @@ coordinates and styling.
   "tldr": "One line, under 140 characters.",
   "stories": [
     {
-      "id": "cai-chats", "tier": "lead", "scene": "flow", "confidence": "Reported",
+      "id": "cai-chats", "scene": "flow", "confidence": "Reported",
       "question": "What happens to your AI chats when the company goes bankrupt?",
       "sources": [{ "label": "The Verge", "url": "https://..." }],
       "actors": [
@@ -93,10 +93,9 @@ coordinates and styling.
 }
 ```
 
-Depth:
-- `lead`: the 1-3 stories that matter most today get a full lesson of 4-7 beats.
-- `sketch`: every other brief item gets one beat (one frame, one or two sentences).
-- Order stories as the brief does, leads first. Ids are lowercase-hyphen and unique.
+Depth: draw only the 1-3 stories that matter most today, each as a lesson of 4-7
+beats, in order of importance. Every other brief item stays in the text brief only;
+readers scroll past the drawings to read it. Ids are lowercase-hyphen and unique.
 
 Storytelling rules:
 1. `question` is the reader's question in plain words (under 70 characters), not a headline.
@@ -108,7 +107,7 @@ Storytelling rules:
 6. Credit sources in the caption as a trailing "(The Verge)".
 7. Only reported facts from the record go in `say`, except one optional beat that starts
    "The brief's own read:" and carries a `note` with `"view": true`.
-8. End lead stories on what to watch: the open questions that would change the picture,
+8. End each story on what to watch: the open questions that would change the picture,
    listed in `watch` with `near` set to the actor each one would change. No quizzes.
 9. Write plainly: short sentences, no parentheses mid-sentence, no URLs, no jargon
    without a one-line explanation.
