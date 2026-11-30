@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@vercel/schedules": "0.0.3",
     "markdown-it": "^14.1.0",
     "markdown-it-attrs": "^4.2.0",
     "markdown-it-multimd-table": "^4.2.3",

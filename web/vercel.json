@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app/api/fire-sweep/route.ts": {
+      "experimentalTriggers": [{ "type": "schedule/v1beta" }]
+    }
+  },
+  "schedules": {
+    "sweep-before-briefs": {
+      "schedule": "15 8,19 * * *",
+      "timezone": "America/New_York",
+      "function": "api/fire-sweep"
+    }
+  }
+}
