@@ -10,13 +10,8 @@ on:
       - 'people/**'
       - 'companies/**'
       - 'topics/**'
-  # GitHub cron uses UTC. These paired UTC times preserve 9am and 8pm
-  # America/New_York across standard and daylight time. The job filters by NY hour.
-  schedule:
-    - cron: "15 13 * * *"
-    - cron: "15 14 * * *"
-    - cron: "15 0 * * *"
-    - cron: "15 1 * * *"
+  # The routine runs on its own claude.ai cron. GitHub schedules were dropped because
+  # they started 7-8 hours late. This workflow fires manually and publishes output.
   workflow_dispatch:
     inputs:
       routine:
@@ -37,30 +32,14 @@ permissions:
 
 jobs:
   fire:
-    if: ${{ vars.CLAUDE_ROUTINES_VIA_API == 'true' && github.event_name != 'push' && inputs.source_branch == '' }}
+    if: ${{ vars.CLAUDE_ROUTINES_VIA_API == 'true' && github.event_name == 'workflow_dispatch' && inputs.source_branch == '' }}
     runs-on: ubuntu-latest
     steps:
-      - name: Select routine for this New York time
+      - name: Select routine
         id: target
         env:
           REQUESTED_ROUTINE: ${{ inputs.routine }}
-          EVENT_NAME: ${{ github.event_name }}
-          SCHEDULE_CRON: ${{ github.event.schedule }}
-        run: |
-          set -euo pipefail
-          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
-            echo "routine=$REQUESTED_ROUTINE" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-
-          # GitHub cron is UTC. Select the candidate for the current DST offset,
-          # using the scheduled cron value so GitHub queue delays don't skip it.
-          ny_offset="$(TZ=America/New_York date +%z)"
-          case "${SCHEDULE_CRON}|${ny_offset}" in
-            '15 13 * * *|-0400'|'15 14 * * *|-0500') echo "routine=morning" >> "$GITHUB_OUTPUT" ;;
-            '15 0 * * *|-0400'|'15 1 * * *|-0500') echo "routine=evening" >> "$GITHUB_OUTPUT" ;;
-            *) echo "No routine is due for schedule ${SCHEDULE_CRON} at New York offset ${ny_offset}; skipping." ;;
-          esac
+        run: echo "routine=$REQUESTED_ROUTINE" >> "$GITHUB_OUTPUT"
 
       - name: Fire morning brief
         if: ${{ steps.target.outputs.routine == 'morning' }}

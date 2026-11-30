@@ -12,7 +12,10 @@ from html.parser import HTMLParser
 import json
 import os
 import re
+import shutil
+import subprocess
 import time
+from concurrent.futures import ThreadPoolExecutor
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -182,6 +185,48 @@ def fetch_hn(cutoff_ts, names):
             items.append(record("hackernews", oid, hit.get("title"), hit.get("url") or f"https://news.ycombinator.com/item?id={oid}",
                 hit.get("created_at"), hit.get("story_text", ""), thread_url=f"https://news.ycombinator.com/item?id={oid}",
                 points=points, comments=comments, matched_term=term))
+    return items
+
+
+def tracked_handles():
+    handles = []
+    for path in (ROOT / "people").glob("*.md"):
+        match = re.search(r"^handle:\s*@?([A-Za-z0-9_]+)\s*$", path.read_text(encoding="utf-8"), re.MULTILINE)
+        if match:
+            handles.append(match.group(1))
+    return sorted(set(handles))
+
+
+def read_x_timeline(handle):
+    # rsrc can exit non-zero (e.g. a 404 on one FxTwitter page) yet still return the
+    # posts it already fetched, so parse items regardless of the exit code.
+    try:
+        proc = subprocess.run(["rsrc", "x", "timeline", handle, "--limit", "20", "--max-requests", "2"],
+            capture_output=True, text=True, timeout=60, env={**os.environ, "RSRC_NO_UPDATE_CHECK": "1"})
+        return json.loads(proc.stdout or "{}").get("items") or []
+    except (subprocess.TimeoutExpired, json.JSONDecodeError) as exc:
+        print(f"  x timeline {handle} failed: {exc}")
+        return []
+
+
+def fetch_x(cutoff):
+    if not shutil.which("rsrc"):
+        print("  rsrc not installed; skipping X timelines")
+        return []
+    handles = tracked_handles()
+    items = []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for handle, posts in zip(handles, pool.map(read_x_timeline, handles)):
+            for post in posts:
+                url = post.get("url") or ""
+                published = iso_date(post.get("published_at"))
+                if "/status/" not in url or not published or datetime.fromisoformat(published) < cutoff:
+                    continue
+                text = post.get("text") or ""
+                author = post.get("author") or url.split("/")[3]
+                extra = {} if author.lower() == handle.lower() else {"reposted_by": handle}
+                items.append(record("x", post.get("id"), text[:140], url, published, text,
+                    author=author, engagement=post.get("engagement") or {}, **extra))
     return items
 
 
@@ -539,6 +584,7 @@ def main():
     collectors = {
         "reddit": lambda: fetch_reddit(int(cutoff.timestamp())),
         "hackernews": lambda: fetch_hn(int(cutoff.timestamp()), names),
+        "x": lambda: fetch_x(cutoff),
         "polymarket": fetch_polymarket,
         "rss": lambda: fetch_rss(cutoff),
         "arxiv": fetch_arxiv,

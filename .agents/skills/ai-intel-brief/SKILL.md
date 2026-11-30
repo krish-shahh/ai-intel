@@ -25,6 +25,9 @@ to the people, companies, and topics wiki pages.
   and `topics/` as the current preference and entity lists.
 - Prefer items marked `jev.recommended: true`, then use Jev's relevance score,
   confidence, and topic as ranking signals. A Jev score is not evidence for a claim.
+- Records with `source: x` are posts from tracked people's own timelines (or posts
+  they reposted, marked `reposted_by`). Treat them as first-hand statements by the
+  author, cite the x.com status URL, and say "reposted by" when that field is set.
 - Keep items without Jev scores eligible. Ground each sentence in the collected fields
   and cite the item's own source URL.
 - Connect an item to a tracked person, company, or topic only when the record supports

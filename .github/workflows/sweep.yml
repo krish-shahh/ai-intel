@@ -19,6 +19,11 @@ jobs:
         with:
           ref: main
 
+      - name: Install research-sources
+        uses: astral-sh/setup-uv@v6
+
+      - run: uv tool install research-sources==0.2.0
+
       - name: Run sweep
         env:
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
