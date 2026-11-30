@@ -25,7 +25,7 @@ export function AskPanel({ nano, selection, anchor, onClose }: Props) {
   const [pos, setPos] = useState(() => place(anchor));
   const abortRef = useRef<AbortController | null>(null);
   const dragRef = useRef<{ dx: number; dy: number } | null>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => () => abortRef.current?.abort(), []);
   useEffect(() => inputRef.current?.focus(), [nano.status]);
@@ -37,8 +37,16 @@ export function AskPanel({ nano, selection, anchor, onClose }: Props) {
     setAnswer('');
   }, [selectionKey]);
 
-  const submit = async (event: React.FormEvent) => {
-    event.preventDefault();
+  // Grow with the text instead of scrolling inside a one-line box.
+  useEffect(() => {
+    const box = inputRef.current;
+    if (!box) return;
+    box.style.height = 'auto';
+    box.style.height = `${box.scrollHeight}px`;
+  }, [question]);
+
+  const submit = async (event?: React.FormEvent) => {
+    event?.preventDefault();
     const q = question.trim();
     if (!q || isBusy) return;
     abortRef.current?.abort();
@@ -94,11 +102,18 @@ export function AskPanel({ nano, selection, anchor, onClose }: Props) {
         )}
         {nano.status === 'ready' && (
           <form className="ask-row" onSubmit={submit}>
-            <input
+            <textarea
               ref={inputRef}
+              rows={1}
               aria-label="Your question"
               value={question}
               onChange={(e) => setQuestion(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+                  e.preventDefault();
+                  submit();
+                }
+              }}
               placeholder="Ask about what you selected"
             />
             <button type="submit" disabled={isBusy || !question.trim()}>{isBusy ? '…' : 'Ask'}</button>

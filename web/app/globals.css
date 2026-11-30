@@ -223,7 +223,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .stage-controls button:last-of-type { color: var(--paper); background: var(--ink); }
 .stage-controls button:disabled { opacity: .4; cursor: default; }
 .beat-count { min-width: 3.5em; color: var(--muted); font-variant-numeric: tabular-nums; }
-.explainer button:focus-visible, .explainer a:focus-visible, .ask-popup button:focus-visible, .ask-popup input:focus-visible { outline: 2px solid var(--c-company); outline-offset: 2px; }
+.explainer button:focus-visible, .explainer a:focus-visible, .ask-popup button:focus-visible, .ask-popup textarea:focus-visible { outline: 2px solid var(--c-company); outline-offset: 2px; }
 .ask-popup { position: fixed; z-index: 60; display: flex; flex-direction: column; max-height: min(70vh, 560px); border: 1px solid var(--ink); background: var(--paper); box-shadow: 0 10px 30px rgb(43 41 36 / .18); font: 14px/1.55 var(--sans); }
 .ask-popup-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 4px 4px 14px; border-bottom: 1px solid var(--line); color: var(--muted); cursor: grab; font: 600 12px/1.4 var(--sans); letter-spacing: .045em; text-transform: uppercase; touch-action: none; user-select: none; }
 .ask-popup-head:active { cursor: grabbing; }
@@ -235,7 +235,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .sel-chip { padding: 2px 10px; border: 1.5px dashed var(--c-company); color: var(--c-company); font: 16px var(--hand), cursive; }
 .ask-enable { min-height: 44px; border: 1px solid var(--ink); color: var(--ink); background: transparent; cursor: pointer; font: 14px var(--sans); }
 .ask-row { display: flex; gap: 8px; }
-.ask-row input { flex: 1; min-width: 0; min-height: 44px; border: 1px solid var(--line); padding: 0 10px; color: var(--ink); background: var(--paper-raised); font-size: 14px; }
+.ask-row { align-items: flex-end; }
+.ask-row textarea { flex: 1; min-width: 0; min-height: 44px; max-height: 160px; overflow-y: auto; resize: none; border: 1px solid var(--line); padding: 11px 10px; color: var(--ink); background: var(--paper-raised); font: 14px/1.45 var(--sans); overflow-wrap: anywhere; }
 .ask-row button { min-width: 64px; min-height: 44px; border: 1px solid var(--ink); color: var(--paper); background: var(--ink); cursor: pointer; font-size: 14px; }
 .ask-row button:disabled { opacity: .45; cursor: default; }
 .ask-answer { padding: 10px 12px; background: var(--note); color: var(--ink); font: 15px/1.55 var(--serif); }
