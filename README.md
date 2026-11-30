@@ -63,19 +63,20 @@ flowchart LR
 The Claude routine runs on its own cron at 9 AM and 8 PM New York time. (GitHub
 Actions schedules were dropped because they started 7–8 hours late.) The cron is in UTC
 (`0 1,14 * * *` for EST), so move it an hour earlier when daylight saving time starts
-and back when it ends. Each run collects fresh records first, then writes the brief
-and a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and
-beats). Its task prompt and Claude skill live in the repo, and collected records are its only way to discover stories.
-The routine writes to its `claude/*` branch, and a narrowly scoped publisher action
-copies the brief, spec and wiki changes onto `main`, where the reader and notifications
-pick them up. A spec that fails validation is dropped, and that brief falls back to text.
+and back when it ends. Each run collects fresh records first, then writes the brief and
+a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and beats). Its
+task prompt and Claude skill live in the repo, and collected records are its only way to
+discover stories. The routine writes to its `claude/*` branch, and a narrowly scoped
+publisher action copies the brief, spec and wiki changes onto `main`, where the reader
+and notifications pick them up. A spec that fails validation is dropped, and that brief
+falls back to text.
 
-The web reader turns each brief into hand-drawn scenes on one canvas, with the camera
-moving between stories. Only the day's 1-3 key stories are drawn, as short lessons you
-step through one beat at a time; the full text brief follows below them. On a laptop in Chrome with on-device AI, you can
-click or drag-select parts of a drawing to open a small, movable chat and ask Gemini
-Nano about them; it answers from the brief alone. Phones get the drawings without the AI. Briefs without a
-spec render as text.
+The web reader draws the day's 1-3 key stories as hand-drawn lessons on one canvas. You
+step through each one beat at a time while the camera moves between stories, and the
+full text brief follows below the drawings. On a laptop in Chrome with on-device AI, you
+can click or drag-select parts of a drawing to open a small, movable chat and ask Gemini
+Nano about them; it answers from the brief alone. Phones get the drawings without the
+AI. Briefs without a spec render as text.
 
 ## Set up
 
