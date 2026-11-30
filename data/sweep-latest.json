@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:32:07.455977+00:00",
+  "generated_at": "2026-11-30T19:26:11.944764+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -7,47 +7,479 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 0,
+    "hackernews": 1,
+    "x": 12,
     "polymarket": 0,
-    "rss": 9,
+    "rss": 24,
     "arxiv": 0,
     "sec_edgar": 0,
     "github": 0,
     "github_trending": 16,
     "gdelt": 0,
-    "newsapi": 99,
+    "newsapi": 0,
     "mediastack": 0
   },
   "items": [
     {
-      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "published_at": "2026-11-29T21:43:48+00:00",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-      "name": "The Verge",
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "published_at": "2026-11-30T13:47:50+00:00",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "name": "TechCrunch AI",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.97,
+        "relevance_score": 3.42,
         "recommended": true,
-        "relevance_confidence": 0.73,
+        "relevance_confidence": 0.65,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.58,
+          "4": 0.42
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.82,
+        "topic_probabilities": {
+          "ai_models_research": 0.86,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.12,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "mit-tech-review-ai",
+      "source_id": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "published_at": "2026-11-30T16:40:30+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+      "name": "MIT Technology Review AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.33,
+        "recommended": true,
+        "relevance_confidence": 0.61,
         "relevance_probabilities": {
           "0": 0.0,
           "1": 0.01,
-          "2": 0.15,
-          "3": 0.69,
-          "4": 0.15
+          "2": 0.05,
+          "3": 0.54,
+          "4": 0.4
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.74,
+        "topic_probabilities": {
+          "ai_models_research": 0.21,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.79
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published_at": "2026-11-30T15:59:45+00:00",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.25,
+        "recommended": true,
+        "relevance_confidence": 0.78,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.74,
+          "4": 0.26
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.06,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.94,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "nvidia-developer-blog:https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/feed/",
+      "source": "nvidia-developer-blog",
+      "source_id": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/feed/",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/feed/",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+      "name": "NVIDIA Developer Blog",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.23,
+        "recommended": true,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.7,
+          "4": 0.27
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2127395811915145423",
+      "source": "x",
+      "source_id": "2127395811915145423",
+      "title": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second",
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "published_at": "2026-11-30T13:34:21+00:00",
+      "summary": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development. I also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment. https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "author": "DarioAmodei",
+      "engagement": {
+        "likes": 11775,
+        "reposts": 1541,
+        "replies": 3186,
+        "quotes": 2034,
+        "views": 2611691
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.22,
+        "recommended": true,
+        "relevance_confidence": 0.78,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.02,
+          "3": 0.74,
+          "4": 0.24
         },
         "topic": "policy_business",
         "topic_confidence": 0.99,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
+          "ai_models_research": 0.01,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.01,
+          "hardware_datacenters": 0.0,
           "policy_business": 0.99,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "published_at": "2026-11-30T15:05:53+00:00",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.21,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.01,
+          "3": 0.77,
+          "4": 0.22
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.05,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.95,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "published_at": "2026-11-30T19:14:07+00:00",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.14,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.04,
+          "3": 0.77,
+          "4": 0.19
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.95,
+          "other_technology": 0.04
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.1,
+        "recommended": true,
+        "relevance_confidence": 0.85,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.04,
+          "3": 0.82,
+          "4": 0.14
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.86,
+        "topic_probabilities": {
+          "ai_models_research": 0.89,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.11
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "published_at": "2026-11-30T16:44:41+00:00",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.09,
+        "recommended": true,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.85,
+          "4": 0.12
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.99,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "published_at": "2026-11-30T16:15:45+00:00",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.09,
+        "recommended": true,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.06,
+          "3": 0.79,
+          "4": 0.15
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.22,
+          "policy_business": 0.78,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "mit-tech-review-ai",
+      "source_id": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "published_at": "2026-11-30T18:19:07+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+      "name": "MIT Technology Review AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.05,
+        "recommended": true,
+        "relevance_confidence": 0.71,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.13,
+          "3": 0.66,
+          "4": 0.2
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.87,
+        "topic_probabilities": {
+          "ai_models_research": 0.9,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.1
+        }
+      }
+    },
+    {
+      "id": "mit-tech-review-ai:https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "mit-tech-review-ai",
+      "source_id": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "published_at": "2026-11-30T13:00:00+00:00",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "name": "MIT Technology Review AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.98,
+        "recommended": true,
+        "relevance_confidence": 0.91,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.07,
+          "3": 0.89,
+          "4": 0.04
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.57,
+        "topic_probabilities": {
+          "ai_models_research": 0.28,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.66,
+          "other_technology": 0.06
+        }
+      }
+    },
+    {
+      "id": "x:2127425821895700536",
+      "source": "x",
+      "source_id": "2127425821895700536",
+      "title": "It's been fascinating watching how established companies adapt to the AI era. @swyx has been tweeting about how certain SaaS companies are \"",
+      "url": "https://x.com/ricmac/status/2127425821895700536",
+      "published_at": "2026-11-30T15:33:36+00:00",
+      "summary": "It's been fascinating watching how established companies adapt to the AI era. @swyx has been tweeting about how certain SaaS companies are \"refounding\" (e.g. Zapier, HubSpot), but @canva had the resources to build their own models — not so much a refounding as a recentering perhaps. It'll be interesting to see if that helps Canva gain momentum again. As I note in this piece, I'm one of many former Canva users who now relies on tools like Claude Design for most of my graphics work. But I like this direction for Canva; even tho they're middling at the moment in image model benchmarks, they have the user data and evals to quickly become a leader. Check out my post, incl interview with Canva's head of AI research. https://latent.space/p/canva/",
+      "author": "ricmac",
+      "engagement": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 0,
+        "quotes": 0,
+        "views": 1485
+      },
+      "reposted_by": "swyx",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.88,
+        "recommended": true,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.13,
+          "3": 0.85,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.64,
+        "topic_probabilities": {
+          "ai_models_research": 0.71,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.29,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "published_at": "2026-11-30T14:23:06+00:00",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.84,
+        "recommended": true,
+        "relevance_confidence": 0.87,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.16,
+          "3": 0.84,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.87,
+        "topic_probabilities": {
+          "ai_models_research": 0.9,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.03,
+          "other_technology": 0.07
         }
       }
     },
@@ -57,7 +489,7 @@
       "source_id": "jingyaogong/minimind",
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -85,12 +517,76 @@
       }
     },
     {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "published_at": "2026-11-30T15:45:19+00:00",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.83,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.18,
+          "3": 0.78,
+          "4": 0.03
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.71,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.77,
+          "policy_business": 0.22,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "published_at": "2026-11-30T14:11:43+00:00",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.79,
+        "recommended": true,
+        "relevance_confidence": 0.74,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.2,
+          "3": 0.72,
+          "4": 0.05
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.41,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.53,
+          "policy_business": 0.47,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:zhouxiaoka/autoclip",
       "source": "github_trending",
       "source_id": "zhouxiaoka/autoclip",
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -123,7 +619,7 @@
       "source_id": "firecrawl/firecrawl",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -156,7 +652,7 @@
       "source_id": "openvinotoolkit/openvino",
       "title": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -184,12 +680,52 @@
       }
     },
     {
+      "id": "x:2127441848339988867",
+      "source": "x",
+      "source_id": "2127441848339988867",
+      "title": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "published_at": "2026-11-30T16:37:17+00:00",
+      "summary": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/google/gemini-4-neon",
+      "author": "OpenRouter",
+      "engagement": {
+        "likes": 2411,
+        "reposts": 249,
+        "replies": 134,
+        "quotes": 172,
+        "views": 167473
+      },
+      "reposted_by": "demishassabis",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.54,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.43,
+          "3": 0.56,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.55,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.45,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:sponsors/mjmirza",
       "source": "github_trending",
       "source_id": "sponsors/mjmirza",
       "title": "sponsors/mjmirza",
       "url": "https://github.com/sponsors/mjmirza",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -217,44 +753,12 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published_at": "2026-11-29T21:54:57+00:00",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.38,
-        "recommended": true,
-        "relevance_confidence": 0.63,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.03,
-          "2": 0.56,
-          "3": 0.41,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.99
-        }
-      }
-    },
-    {
       "id": "github_trending:google-labs-code/stitch-skills",
       "source": "github_trending",
       "source_id": "google-labs-code/stitch-skills",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -282,12 +786,44 @@
       }
     },
     {
+      "id": "mit-tech-review-ai:https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "mit-tech-review-ai",
+      "source_id": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "name": "MIT Technology Review AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.31,
+        "recommended": true,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.06,
+          "2": 0.59,
+          "3": 0.33,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.55,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.44
+        }
+      }
+    },
+    {
       "id": "github_trending:mvanhorn/last30days-skill",
       "source": "github_trending",
       "source_id": "mvanhorn/last30days-skill",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -320,7 +856,7 @@
       "source_id": "cursor/plugins",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "Cursor plugin specification and official plugins",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -353,7 +889,7 @@
       "source_id": "HKUDS/CLI-Anything",
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -381,44 +917,12 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1045947/runescape-breach",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "published_at": "2026-11-29T20:02:26+00:00",
-      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.09,
-        "recommended": true,
-        "relevance_confidence": 0.54,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.22,
-          "2": 0.46,
-          "3": 0.31,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/obra",
       "source": "github_trending",
       "source_id": "sponsors/obra",
       "title": "sponsors/obra",
       "url": "https://github.com/sponsors/obra",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "An agentic skills framework & software development methodology that works.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -446,12 +950,90 @@
       }
     },
     {
+      "id": "x:2127442104536518670",
+      "source": "x",
+      "source_id": "2127442104536518670",
+      "title": "An underreported point is how much alignment progress can be made on current generations of models by solving the long tail of data & traini",
+      "url": "https://x.com/natolambert/status/2127442104536518670",
+      "published_at": "2026-11-30T16:38:18+00:00",
+      "summary": "An underreported point is how much alignment progress can be made on current generations of models by solving the long tail of data & training problems. These are downstream of the fact that it's relatively \"easy\" to make progress on capabilities that messy work works.",
+      "author": "natolambert",
+      "engagement": {
+        "likes": 57,
+        "reposts": 2,
+        "replies": 13,
+        "quotes": 0,
+        "views": 4986
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.0,
+        "recommended": true,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.14,
+          "2": 0.73,
+          "3": 0.13,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2127377335082955196",
+      "source": "x",
+      "source_id": "2127377335082955196",
+      "title": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize t",
+      "url": "https://x.com/natolambert/status/2127377335082955196",
+      "published_at": "2026-11-30T12:20:56+00:00",
+      "summary": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs. Building a model takes capital and talent, which many companies have. The hardest part seems to be sustaining culture and organizational excellence over years (which Anthropic has been the best at). The same logic says you should never count OpenAI out -- I bet they catch up soon.",
+      "author": "natolambert",
+      "engagement": {
+        "likes": 1303,
+        "reposts": 73,
+        "replies": 20,
+        "quotes": 22,
+        "views": 63411
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.0,
+        "recommended": true,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.23,
+          "2": 0.54,
+          "3": 0.22,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.93,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.07,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:sponsors/elementalsouls",
       "source": "github_trending",
       "source_id": "sponsors/elementalsouls",
       "title": "sponsors/elementalsouls",
       "url": "https://github.com/sponsors/elementalsouls",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -484,7 +1066,7 @@
       "source_id": "Tracer-Cloud/opensre",
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "The open-source agent for CI/CD reliability.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -517,7 +1099,7 @@
       "source_id": "sponsors/toeverything",
       "title": "sponsors/toeverything",
       "url": "https://github.com/sponsors/toeverything",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -550,7 +1132,7 @@
       "source_id": "sponsors/cathrynlavery",
       "title": "sponsors/cathrynlavery",
       "url": "https://github.com/sponsors/cathrynlavery",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -578,12 +1160,186 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+      "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+      "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+      "published_at": "2026-11-30T16:42:41+00:00",
+      "summary": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year required special tools and a battle […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.83,
+        "recommended": false,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.29,
+          "2": 0.57,
+          "3": 0.13,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.0,
+          "other_technology": 0.99
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
+      "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
+      "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
+      "published_at": "2026-11-30T16:02:48+00:00",
+      "summary": "Apple Music is back with its recap of all the songs you've listened to this year. This time, Apple Music Replay is launching with a new \"All Time\" dashboard that looks back at your entire listening history, including your first stream. The dashboard will remain available year-round, and also shows your total time spent listening, […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.79,
+        "recommended": false,
+        "relevance_confidence": 0.65,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.31,
+          "2": 0.58,
+          "3": 0.11,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "x:2127453677564633090",
+      "source": "x",
+      "source_id": "2127453677564633090",
+      "title": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesti",
+      "url": "https://x.com/emollick/status/2127453677564633090",
+      "published_at": "2026-11-30T17:24:17+00:00",
+      "summary": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting Unclear how long this period lasts",
+      "author": "emollick",
+      "engagement": {
+        "likes": 629,
+        "reposts": 51,
+        "replies": 129,
+        "quotes": 19,
+        "views": 25629
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.73,
+        "recommended": false,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.32,
+          "2": 0.62,
+          "3": 0.05,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "title": "These Cyber Monday deals make current laptop prices suck a bit less",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, Cyber Monday deals can offer a […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.5,
+        "recommended": false,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.53,
+          "2": 0.41,
+          "3": 0.05,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.01,
+          "other_technology": 0.98
+        }
+      }
+    },
+    {
+      "id": "x:2127341296146698642",
+      "source": "x",
+      "source_id": "2127341296146698642",
+      "title": "Gemini Neon has been out 12 days",
+      "url": "https://x.com/osanseviero/status/2127341296146698642",
+      "published_at": "2026-11-30T09:57:43+00:00",
+      "summary": "Gemini Neon has been out 12 days",
+      "author": "osanseviero",
+      "engagement": {
+        "likes": 2141,
+        "reposts": 30,
+        "replies": 214,
+        "quotes": 36,
+        "views": 92347
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.36,
+        "recommended": false,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.04,
+          "1": 0.61,
+          "2": 0.3,
+          "3": 0.05,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.87,
+        "topic_probabilities": {
+          "ai_models_research": 0.9,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.06,
+          "policy_business": 0.01,
+          "other_technology": 0.03
+        }
+      }
+    },
+    {
       "id": "github_trending:nginx/nginx",
       "source": "github_trending",
       "source_id": "nginx/nginx",
       "title": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "The official NGINX Open Source repository.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -611,34 +1367,66 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "published_at": "2026-11-29T21:29:31+00:00",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "name": "TechCrunch AI",
+      "id": "the-verge:https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+      "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
+      "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+      "published_at": "2026-11-30T17:21:28+00:00",
+      "summary": "If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.28,
+        "relevance_score": 1.21,
         "recommended": false,
-        "relevance_confidence": 0.75,
+        "relevance_confidence": 0.77,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.73,
-          "2": 0.23,
-          "3": 0.03,
+          "0": 0.03,
+          "1": 0.74,
+          "2": 0.22,
+          "3": 0.01,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.86,
+        "topic_confidence": 0.99,
         "topic_probabilities": {
-          "ai_models_research": 0.04,
+          "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.07,
-          "other_technology": 0.89
+          "policy_business": 0.01,
+          "other_technology": 0.99
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling back the […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.14,
+        "recommended": false,
+        "relevance_confidence": 0.78,
+        "relevance_probabilities": {
+          "0": 0.07,
+          "1": 0.75,
+          "2": 0.17,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.03,
+          "other_technology": 0.97
         }
       }
     },
@@ -648,7 +1436,7 @@
       "source_id": "XiaoYouChR/Ghost-Downloader-3",
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "published_at": "2026-11-30T08:33:41.754803+00:00",
+      "published_at": "2026-11-30T19:28:04.712452+00:00",
       "summary": "The only downloader you need. 下载器的集大成者。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -676,23 +1464,23 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "id": "the-verge:https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "published_at": "2026-11-29T20:00:00+00:00",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+      "source_id": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+      "title": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
+      "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+      "published_at": "2026-11-30T17:01:53+00:00",
+      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Cyber Monday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.91,
+        "relevance_score": 1.06,
         "recommended": false,
-        "relevance_confidence": 0.82,
+        "relevance_confidence": 0.88,
         "relevance_probabilities": {
-          "0": 0.16,
-          "1": 0.78,
-          "2": 0.06,
+          "0": 0.04,
+          "1": 0.86,
+          "2": 0.1,
           "3": 0.0,
           "4": 0.0
         },
@@ -708,23 +1496,90 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "id": "the-verge:https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "published_at": "2026-11-29T20:30:00+00:00",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
+      "source_id": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "published_at": "2026-11-30T18:50:02+00:00",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.9,
+        "relevance_score": 1.04,
+        "recommended": false,
+        "relevance_confidence": 0.86,
+        "relevance_probabilities": {
+          "0": 0.07,
+          "1": 0.83,
+          "2": 0.1,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "hackernews:50700582",
+      "source": "hackernews",
+      "source_id": "50700582",
+      "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+      "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+      "published_at": "2026-11-30T14:53:22+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50700582",
+      "points": 275,
+      "comments": 359,
+      "matched_term": "Jensen Huang",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.97,
         "recommended": false,
         "relevance_confidence": 0.83,
         "relevance_probabilities": {
-          "0": 0.15,
-          "1": 0.8,
+          "0": 0.11,
+          "1": 0.82,
           "2": 0.05,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.19,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.31,
+          "policy_business": 0.32,
+          "other_technology": 0.35
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "published_at": "2026-11-30T18:32:14+00:00",
+      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.73,
+        "recommended": false,
+        "relevance_confidence": 0.73,
+        "relevance_probabilities": {
+          "0": 0.3,
+          "1": 0.68,
+          "2": 0.02,
           "3": 0.0,
           "4": 0.0
         },
@@ -740,86 +1595,140 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "title": "The best Cyber Monday deals you can already shop",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "published_at": "2026-11-29T22:21:43+00:00",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
-      "name": "The Verge",
+      "id": "x:2127373921414451325",
+      "source": "x",
+      "source_id": "2127373921414451325",
+      "title": "Before Nick Kristoff's reporting for The New York Times on the impact of Elon Musk putting USAID in the wood chipper, a peer reviewed study",
+      "url": "https://x.com/LarryBoorstein/status/2127373921414451325",
+      "published_at": "2026-11-30T12:07:22+00:00",
+      "summary": "Before Nick Kristoff's reporting for The New York Times on the impact of Elon Musk putting USAID in the wood chipper, a peer reviewed study in The Lancet found “forecasting models predicted that the current steep funding cuts could result in more than 14,051,750 additional all-age deaths, including 4,537,157 in children younger than age 5 years, by 2030.\" That represents 2.34 times the 6,000,000 deaths in the Holocaust. ___________________________________ * Evaluating the impact of two decades of USAID interventions and projecting the effects of defunding on mortality up to 2030: a retrospective impact evaluation and forecasting analysis Daniella Medeiros Cavalcanti, Lucas de Oliveira Ferreira de Sales, Andrea Ferreira da Silva, Elisa Landin Basterra, Daiana Pena, Caterina Monti, Gonzalo Barreix, Natanael J Silva, Paula Vaz, Francisco Saute, Gonzalo Fanjul, Quique Bassat, Denise Naniche, James Macinko, Davide Rasella. Lancet, June 30, 2025 This is Google AI overview of the landmark paper in The Lancet: \"Key Study Findings \"Historical Impact (2001–2021): Across 133 countries, USAID funding was associated with preventing an estimated 91,839,663 all-age deaths, including 30,391,980 deaths among children under five. \"Disease & Mortality Reductions: High USAID funding was linked to a 15% reduction in all-cause age-standardized mortality rates, a 32% reduction in under-five mortality, and steep drops in specific causes—including 65% for HIV/AIDS, 51% for malaria, and 50% for neglected tropical diseases. \"Projected Defunding Impact (2025–2030): Steep budget cuts and potential defunding were projected to result in 14,051,750 excess all-age deaths, including 4,537,157 excess deaths among children under five, threatening progress toward 2030 Sustainable Development Goals.\" Source of quoted text: Google AI",
+      "author": "LarryBoorstein",
+      "engagement": {
+        "likes": 23,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "views": 9445
+      },
+      "reposted_by": "ylecun",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.66,
+        "relevance_score": 0.7,
         "recommended": false,
-        "relevance_confidence": 0.69,
+        "relevance_confidence": 0.42,
         "relevance_probabilities": {
-          "0": 0.36,
-          "1": 0.63,
-          "2": 0.01,
-          "3": 0.0,
+          "0": 0.46,
+          "1": 0.42,
+          "2": 0.08,
+          "3": 0.04,
           "4": 0.0
         },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
+        "topic": "policy_business",
+        "topic_confidence": 0.6,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
+          "ai_models_research": 0.01,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
+          "policy_business": 0.68,
+          "other_technology": 0.31
         }
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "title": "These are some of our favorite Cyber Monday deals under $100",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "published_at": "2026-11-29T19:48:46+00:00",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]",
-      "name": "The Verge",
+      "id": "x:2127311966389800999",
+      "source": "x",
+      "source_id": "2127311966389800999",
+      "title": "Week 1 of sabbatical: ✅learnt some German and got my language certificate ✅21k in the italian region of Switzerland (finally some sun) ✅to",
+      "url": "https://x.com/osanseviero/status/2127311966389800999",
+      "published_at": "2026-11-30T08:01:10+00:00",
+      "summary": "Week 1 of sabbatical: ✅learnt some German and got my language certificate ✅21k in the italian region of Switzerland (finally some sun) ✅topped token leaderboard 🙈 ✅lots of admin stuff (taxes and more 😢)",
+      "author": "osanseviero",
+      "engagement": {
+        "likes": 182,
+        "reposts": 2,
+        "replies": 27,
+        "quotes": 0,
+        "views": 14071
+      },
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.65,
+        "relevance_score": 0.56,
         "recommended": false,
-        "relevance_confidence": 0.69,
+        "relevance_confidence": 0.6,
         "relevance_probabilities": {
-          "0": 0.36,
-          "1": 0.63,
-          "2": 0.01,
+          "0": 0.46,
+          "1": 0.52,
+          "2": 0.02,
           "3": 0.0,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 1.0,
+        "topic_confidence": 0.49,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
+          "ai_models_research": 0.32,
+          "developer_tools": 0.07,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
+          "policy_business": 0.02,
+          "other_technology": 0.59
         }
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "id": "x:2127281826184265814",
+      "source": "x",
+      "source_id": "2127281826184265814",
+      "title": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past pred",
+      "url": "https://x.com/swyx/status/2127281826184265814",
+      "published_at": "2026-11-30T06:01:25+00:00",
+      "summary": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish, ignorant and you can do/deserve better https://en.wikipedia.org/wiki/Minsky_moment talk to a finance guy for 2 seconds",
+      "author": "swyx",
+      "engagement": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 8,
+        "quotes": 3,
+        "views": 4057
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.32,
+        "recommended": false,
+        "relevance_confidence": 0.74,
+        "relevance_probabilities": {
+          "0": 0.69,
+          "1": 0.31,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.09,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.84,
+          "other_technology": 0.07
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "published_at": "2026-11-29T21:01:01+00:00",
-      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "source_id": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+      "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+      "published_at": "2026-11-30T17:19:12+00:00",
+      "summary": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned spaceship action. Perhaps […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.01,
+        "relevance_score": 0.07,
         "recommended": false,
-        "relevance_confidence": 0.99,
+        "relevance_confidence": 0.95,
         "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
+          "0": 0.94,
+          "1": 0.06,
           "2": 0.0,
           "3": 0.0,
           "4": 0.0
@@ -834,9 +1743,84 @@
           "other_technology": 1.0
         }
       }
+    },
+    {
+      "id": "x:2127453860646330555",
+      "source": "x",
+      "source_id": "2127453860646330555",
+      "title": "Really fun time for now, however.",
+      "url": "https://x.com/emollick/status/2127453860646330555",
+      "published_at": "2026-11-30T17:25:01+00:00",
+      "summary": "Really fun time for now, however.",
+      "author": "emollick",
+      "engagement": {
+        "likes": 59,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "views": 5430
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.01,
+        "recommended": false,
+        "relevance_confidence": 0.99,
+        "relevance_probabilities": {
+          "0": 0.99,
+          "1": 0.01,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.97
+        }
+      }
     }
   ],
   "reddit": [],
-  "hn": [],
+  "hn": [
+    {
+      "id": "hackernews:50700582",
+      "source": "hackernews",
+      "source_id": "50700582",
+      "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+      "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+      "published_at": "2026-11-30T14:53:22+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50700582",
+      "points": 275,
+      "comments": 359,
+      "matched_term": "Jensen Huang",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.97,
+        "recommended": false,
+        "relevance_confidence": 0.83,
+        "relevance_probabilities": {
+          "0": 0.11,
+          "1": 0.82,
+          "2": 0.05,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.19,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.31,
+          "policy_business": 0.32,
+          "other_technology": 0.35
+        }
+      }
+    }
+  ],
   "polymarket": []
 }
