@@ -37,30 +37,46 @@ flowchart LR
   X --> Script
   Paid --> Script
 
-  subgraph Briefs[Scheduled brief runs]
+  subgraph Briefs[Claude routine on claude.ai: scheduled brief runs]
     Clock[Routine cron<br/>9 AM and 8 PM New York time] --> Claude[Claude Code routine<br/>runs the collector first]
     Prompt[Versioned prompt and skill<br/>no discovery search] --> Claude
     Records --> Claude
-    Claude --> Output[Briefs and linked wiki pages<br/>people · companies · topics]
+    Claude --> Output[Text brief · drawn-explainer spec · wiki updates<br/>people · companies · topics]
     Output --> Branch[Routine commits to claude/* branch]
-    Branch --> Publish[GitHub Action validates generated files and copies them to main]
   end
 
-  Publish --> Notify[ntfy notifications]
-  Publish --> Linkcheck[Source link checks]
+  subgraph PublishJob[GitHub Actions: publisher]
+    Branch --> Publish[Validate paths and spec<br/>copy to main]
+    Publish --> Linkcheck[Source link checks]
+    Publish --> Notify[ntfy notifications]
+  end
+
   Heartbeat[Missed-run heartbeat] -. checks .-> Publish
-  Publish --> Web[Next.js reader<br/>Vercel deployment]
-  Publish --> Desktop[Electron reader<br/>auto-pulls from GitHub]
+
+  subgraph Reader[Next.js reader on Vercel]
+    Publish --> Web[Top 1-3 stories drawn<br/>one canvas · moving camera · beat by beat]
+    Web --> Ask[Select parts of a drawing<br/>Gemini Nano Q&A, laptop Chrome only]
+    Web --> Text[Full text brief below the drawings]
+  end
 ```
 
 The Claude routine runs on its own cron at 9 AM and 8 PM New York time. (GitHub
 Actions schedules were dropped because they started 7–8 hours late.) The cron is in UTC
 (`0 1,14 * * *` for EST), so move it an hour earlier when daylight saving time starts
-and back when it ends. Each run collects fresh records first. Its task prompt and Claude
-skill live in the repo, and collected records are its only way to discover stories.
-The routine writes to its `claude/*` branch, and a narrowly scoped publisher action
-copies the brief and wiki changes onto `main`, where the readers and notifications pick
-them up. The graph comes from links among briefs, people, companies, and topics.
+and back when it ends. Each run collects fresh records first, then writes the brief and
+a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and beats). Its
+task prompt and Claude skill live in the repo, and collected records are its only way to
+discover stories. The routine writes to its `claude/*` branch, and a narrowly scoped
+publisher action copies the brief, spec and wiki changes onto `main`, where the reader
+and notifications pick them up. A spec that fails validation is dropped, and that brief
+falls back to text.
+
+The web reader draws the day's 1-3 key stories as hand-drawn lessons on one canvas. You
+step through each one beat at a time while the camera moves between stories, and the
+full text brief follows below the drawings. On a laptop in Chrome with on-device AI, you
+can click or drag-select parts of a drawing to open a small, movable chat and ask Gemini
+Nano about them; it answers from the brief alone. Phones get the drawings without the
+AI. Briefs without a spec render as text.
 
 ## Set up
 
@@ -86,10 +102,9 @@ scores items when `TYPESAFE_API_KEY` is set; scores affect ranking, not story fa
 GitHub Trending is read from its public HTML page, so GitHub markup changes may require
 parser updates.
 
-## Readers
+## Reader
 
-- Desktop: `cd app && npm install && npm start`
-- Web: `cd web && npm install && npm run dev`
+`cd web && npm install && npm run dev`
 
 MIT license. Collector and agent settings: `config/`, `.github/scripts/`, and
 `.agents/skills/ai-intel-brief/`.

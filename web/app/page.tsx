@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { briefLabel, cap, fmtDate } from '../lib/format';
-import { getBriefNeighbors, getCollectionList, getLatestBrief, getRecentBriefs } from '../lib/vault';
+import { Explainer } from '../components/explainer/Explainer';
+import { getBriefExplainer, getBriefNeighbors, getCollectionList, getLatestBrief, getRecentBriefs } from '../lib/vault';
 
 function readingMinutes(text: string): number {
   const words = text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').split(/\s+/).filter(Boolean).length;
@@ -24,6 +25,19 @@ export default function HomePage() {
   }
 
   const neighbors = getBriefNeighbors(brief.slug);
+  const explainer = getBriefExplainer(brief.slug);
+  if (explainer) {
+    return (
+      <>
+        <h1 className="visually-hidden">Today: {briefLabel(brief)}</h1>
+        <Explainer spec={explainer} briefHtml={brief.html} />
+        <nav className="canvas-nav" aria-label="Brief navigation">
+          {neighbors.older ? <Link href={`/briefs/${neighbors.older.slug}`}>← Previous edition</Link> : <span />}
+          <Link href="/briefs">All editions</Link>
+        </nav>
+      </>
+    );
+  }
   const peopleInBrief = (brief.data.people as string[]) || [];
   const companiesInBrief = (brief.data.companies as string[]) || [];
   const topicsInBrief = (brief.data.topics as string[]) || [];

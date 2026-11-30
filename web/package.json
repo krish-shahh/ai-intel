@@ -14,7 +14,8 @@
     "markdown-it-multimd-table": "^4.2.3",
     "next": "^15.1.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "roughjs": "4.6.6"
   },
   "devDependencies": {
     "@types/node": "^26.2.0",
