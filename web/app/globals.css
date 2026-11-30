@@ -181,3 +181,72 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
+
+/* Drawn explainer: breaks out of the 760px reading column to use the full window. */
+:root {
+  --note: #fff3b0; --panel-width: 340px; --header-height: 49px;
+  --c-people: #2f7d5b; --c-company: #2f5f9e; --c-gov: #b0522f; --c-data: #7a4fa3; --c-unknown: #8b867b;
+  --ease-camera: cubic-bezier(.65, 0, .35, 1); --dur-draw: .6s;
+}
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.explainer { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); width: 100vw; height: calc(100svh - var(--header-height) - 44px); margin: -35px 0 0 calc(50% - 50vw); border-bottom: 1px solid var(--line); }
+.explainer.has-ask { grid-template-columns: minmax(0, 1fr) var(--panel-width); }
+.explainer-stories { grid-column: 1 / -1; display: flex; gap: 4px; overflow-x: auto; padding: 8px 16px; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.explainer-stories button { flex: 0 0 auto; min-height: 36px; border: 1px solid transparent; padding: 4px 10px; color: var(--muted); background: transparent; cursor: pointer; font: 13px/1.3 var(--sans); }
+.explainer-stories button.is-active { border-color: var(--ink); color: var(--ink); }
+.explainer-stories button:hover { color: var(--ink); }
+.explainer-stories .num { font-variant-numeric: tabular-nums; }
+.explainer-stories .tier-sketch { font-size: 12px; }
+.explainer-stories .text-control { margin-left: auto; }
+.explainer-stage { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-width: 0; min-height: 0; background: var(--paper-raised); }
+.stage-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 8px 16px 0; color: var(--muted); font: 12px/1.4 var(--sans); }
+.stage-sources { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.stage-sources a { color: var(--muted); }
+.stage-sources a:hover { color: var(--ink); }
+.explainer-svg { display: block; width: 100%; height: 100%; min-height: 0; touch-action: pan-y; user-select: none; }
+.explainer-svg text { font-family: var(--hand), "Comic Sans MS", cursive; fill: currentColor; }
+.explainer-svg.can-select { cursor: crosshair; }
+.story-region .region-hit { fill: transparent; cursor: pointer; }
+.story-region.is-away { opacity: .35; transition: opacity .3s; }
+.story-region.is-away:hover { opacity: .6; }
+.beat { transition: opacity .35s; }
+.beat.is-past { opacity: .4; }
+.beat.is-new { animation: draw-in var(--dur-draw) ease both; }
+@keyframes draw-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.tone-people { color: var(--c-people); } .tone-company { color: var(--c-company); } .tone-gov { color: var(--c-gov); }
+.tone-data { color: var(--c-data); } .tone-unknown { color: var(--c-unknown); } .tone-thing { color: var(--c-data); }
+.tone-ink { color: var(--ink); } .tone-muted { color: var(--muted); }
+.sel-box { fill: none; stroke: var(--c-company); stroke-width: 2; stroke-dasharray: 6 5; pointer-events: none; }
+.marquee { fill: var(--c-company); fill-opacity: .07; stroke: var(--c-company); stroke-width: 1.2; stroke-dasharray: 4 4; pointer-events: none; }
+.stage-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; padding: 12px 16px; border-top: 1px solid var(--line); background: var(--paper); }
+.stage-caption { flex: 1 1 420px; margin: 0; max-width: 68ch; color: var(--ink); font: 18px/1.5 var(--serif); text-wrap: pretty; }
+.stage-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 13px var(--sans); }
+.stage-controls button { min-width: 64px; min-height: 44px; border: 1px solid var(--ink); padding: 0 14px; color: var(--ink); background: transparent; cursor: pointer; font: 14px var(--sans); }
+.stage-controls button:first-of-type { color: var(--paper); background: var(--ink); }
+.stage-controls button:disabled { opacity: .4; cursor: default; }
+.beat-count { min-width: 3.5em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stage-controls .auto { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--muted); }
+.explainer button:focus-visible, .explainer a:focus-visible, .explainer input:focus-visible { outline: 2px solid var(--c-company); outline-offset: 2px; }
+.ask-panel { display: flex; flex-direction: column; gap: 12px; overflow-y: auto; padding: 18px; border-left: 1px solid var(--line); background: var(--paper); font: 14px/1.55 var(--sans); }
+.ask-panel h2 { margin: 0; color: var(--muted); font: 600 12px/1.4 var(--sans); letter-spacing: .045em; text-transform: uppercase; }
+.ask-hint, .ask-note { margin: 0; color: var(--muted); font-size: 13px; }
+.ask-note { margin-top: auto; font-size: 11px; }
+.sel-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.sel-chip { padding: 2px 10px; border: 1.5px dashed var(--c-company); color: var(--c-company); font: 16px var(--hand), cursive; }
+.ask-enable { min-height: 44px; border: 1px solid var(--ink); color: var(--ink); background: transparent; cursor: pointer; font: 14px var(--sans); }
+.ask-row { display: flex; gap: 8px; }
+.ask-row input { flex: 1; min-width: 0; min-height: 44px; border: 1px solid var(--line); padding: 0 10px; color: var(--ink); background: var(--paper-raised); font-size: 14px; }
+.ask-row button { min-width: 64px; min-height: 44px; border: 1px solid var(--ink); color: var(--paper); background: var(--ink); cursor: pointer; font-size: 14px; }
+.ask-row button:disabled { opacity: .45; cursor: default; }
+.ask-answer { margin: 0; padding: 10px 12px; background: var(--note); color: var(--ink); font: 15px/1.55 var(--serif); }
+.explainer-text { display: grid; gap: 16px; }
+.canvas-nav { display: flex; justify-content: space-between; gap: 16px; padding-top: 10px; font: 13px/1.4 var(--sans); }
+@media (max-width: 760px) {
+  .explainer { height: auto; min-height: calc(100svh - var(--header-height) - 44px); }
+  .explainer-svg { height: 62svh; }
+  .stage-caption { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .beat, .story-region.is-away { transition: none; }
+  .beat.is-new { animation: none; }
+}

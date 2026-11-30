@@ -22,8 +22,8 @@ export interface GraphData {
 }
 
 // A flat graph (briefs <-> the people/companies/topics they mention) rather than
-// the desktop app's month/week cluster hierarchy — that drill-down was designed
-// for a big canvas and a precise mouse pointer; on a phone screen a single flat
+// a month/week cluster hierarchy — that drill-down suits a big canvas and a
+// precise mouse pointer; on a phone screen a single flat
 // layout plus a date-range filter reads better and needs no expand/collapse.
 export function buildGraphData(notes: Note[]): GraphData {
   const nodes: GraphNode[] = [];

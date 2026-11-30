@@ -6,11 +6,11 @@ product
 
 ## Users
 
-The primary user is an engineer who follows the fast-moving AI ecosystem. They open the desktop app in the morning and evening to absorb new developments quickly, then occasionally use the graph to explore relationships among briefs, people, and topics.
+The primary user is an engineer who follows the fast-moving AI ecosystem. They open the web reader in the morning and evening, scan each brief as a hand-drawn canvas, click into the stories that matter, and ask follow-up questions (in desktop Chrome, answered on-device by Gemini Nano). They occasionally use the graph to explore relationships among briefs, people, and topics.
 
 ## Product Purpose
 
-AI Intel is a personal intelligence reader that turns a continuously updated Markdown knowledge base into an easy-to-scan desktop experience. Success means the user can understand what changed, why it matters, and what deserves deeper attention without feeling buried by the pace of the AI race.
+AI Intel is a personal intelligence reader that turns a continuously updated Markdown knowledge base into an easy-to-scan visual canvas. Success means the user can understand what changed, why it matters, and what deserves deeper attention without feeling buried by the pace of the AI race.
 
 ## Brand Personality
 

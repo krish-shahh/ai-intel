@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getBrief, getAllBriefSlugs, getBriefNeighbors } from '../../../lib/vault';
+import { Explainer } from '../../../components/explainer/Explainer';
+import { getBrief, getAllBriefSlugs, getBriefExplainer, getBriefNeighbors } from '../../../lib/vault';
 import { briefLabel, cap, fmtDate } from '../../../lib/format';
 
 export function generateStaticParams() {
@@ -21,6 +22,19 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
   if (!brief) notFound();
 
   const { older, newer } = getBriefNeighbors(slug);
+  const explainer = getBriefExplainer(slug);
+  if (explainer) {
+    return (
+      <>
+        <h1 className="visually-hidden">{briefLabel(brief)}</h1>
+        <Explainer spec={explainer.spec} narration={explainer.narration} briefHtml={brief.html} />
+        <nav className="canvas-nav" aria-label="Brief navigation">
+          {older ? <Link href={`/briefs/${older.slug}`}>← {briefLabel(older)}</Link> : <span />}
+          {newer ? <Link href={`/briefs/${newer.slug}`}>{briefLabel(newer)} →</Link> : <span />}
+        </nav>
+      </>
+    );
+  }
   const people = (brief.data.people as string[]) || [];
   const companies = (brief.data.companies as string[]) || [];
   const topics = (brief.data.topics as string[]) || [];

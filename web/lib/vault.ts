@@ -5,6 +5,10 @@ import MarkdownIt from 'markdown-it';
 import multimdTable from 'markdown-it-multimd-table';
 import markdownItAttrs from 'markdown-it-attrs';
 
+import { normalizeSpec } from './explainer/spec';
+
+import type { ExplainerSpec } from './explainer/spec';
+
 export type CollectionName = 'briefs' | 'people' | 'companies' | 'topics';
 
 export interface NoteData {
@@ -21,9 +25,8 @@ export interface Note {
 
 const COLLECTIONS: CollectionName[] = ['briefs', 'people', 'companies', 'topics'];
 
-// Frontmatter here isn't always valid YAML (e.g. unquoted @handles), so this
-// mirrors the desktop app's lightweight regex parser (app/main.js) rather than
-// a strict YAML library — same behavior across both readers.
+// Frontmatter here isn't always valid YAML (e.g. unquoted @handles), so this uses
+// a lightweight regex parser rather than a strict YAML library.
 function parseFrontmatter(raw: string): { data: NoteData; body: string } {
   const m = raw.match(/^---\n([\s\S]*?)\n---\s*([\s\S]*)$/);
   if (!m) return { data: {}, body: raw };
@@ -167,6 +170,45 @@ export function getBriefNeighbors(slug: string): { older: Note | null; newer: No
 export function getAllNotes(): Note[] {
   const all = loadAll().byCollection;
   return [...all.briefs, ...all.people, ...all.companies, ...all.topics];
+}
+
+// Briefs written before the drawn format have no spec (or an old v1 spec); callers
+// fall back to the text brief.
+export function getBriefExplainer(slug: string): { spec: ExplainerSpec; narration: Record<string, (string | null)[]> } | null {
+  let spec: ExplainerSpec | null;
+  try {
+    spec = normalizeSpec(JSON.parse(fs.readFileSync(path.join(VAULT_ROOT, 'briefs', `${slug}.canvas.json`), 'utf8')));
+  } catch {
+    return null;
+  }
+  if (!spec) return null;
+  const clips = new Set(listNarration(slug));
+  const narration: Record<string, (string | null)[]> = {};
+  for (const story of spec.stories) {
+    narration[story.id] = story.beats.map((_, i) => {
+      const file = `${story.id}-${i}.m4a`;
+      return clips.has(file) ? `/narration/${slug}/${file}` : null;
+    });
+  }
+  return { spec, narration };
+}
+
+// Narration clips are rendered by the publish workflow into briefs/audio/<slug>/.
+export function listNarration(slug: string): string[] {
+  try {
+    return fs.readdirSync(path.join(VAULT_ROOT, 'briefs', 'audio', slug)).filter((f) => /^[\w-]+-\d+\.m4a$/.test(f));
+  } catch {
+    return [];
+  }
+}
+
+export function readNarration(slug: string, file: string): Buffer | null {
+  if (!/^[\w-]+$/.test(slug) || !/^[\w-]+-\d+\.m4a$/.test(file)) return null;
+  try {
+    return fs.readFileSync(path.join(VAULT_ROOT, 'briefs', 'audio', slug, file));
+  } catch {
+    return null;
+  }
 }
 
 export { COLLECTIONS };
