@@ -5,7 +5,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { isLaptop, useNano } from '../../hooks/use-nano';
 import { bboxOf, layoutEdition, layoutStory } from '../../lib/explainer/layout';
-import { displayText } from '../../lib/explainer/spec';
 import { AskPanel } from './AskPanel';
 import { Sketch } from './Sketch';
 
@@ -15,25 +14,21 @@ import type { ExplainerSpec } from '../../lib/explainer/spec';
 const hand = Kalam({ weight: ['400', '700'], subsets: ['latin'], variable: '--hand', display: 'swap' });
 
 const CAMERA_MS = 700;
-const AUTO_GAP_MS = 650;
 
 type Box = { x: number; y: number; w: number; h: number };
 
 interface Props {
   spec: ExplainerSpec;
-  narration: Record<string, (string | null)[]>;
   briefHtml: string;
 }
 
-export function Explainer({ spec, narration, briefHtml }: Props) {
+export function Explainer({ spec, briefHtml }: Props) {
   const edition = useMemo(() => layoutEdition(spec), [spec]);
   const layouts = useMemo(() => new Map(spec.stories.map((story) => [story.id, layoutStory(story)])), [spec]);
   const regions = useMemo(() => new Map(edition.regions.map((region) => [region.storyId, region])), [edition]);
 
   const [activeId, setActiveId] = useState<string | null>(spec.stories[0]?.id ?? null);
   const [beat, setBeat] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isAuto, setIsAuto] = useState(true);
   const [isTextView, setIsTextView] = useState(false);
   const [selected, setSelected] = useState<string[]>([]);
   const [marquee, setMarquee] = useState<Box | null>(null);
@@ -42,8 +37,6 @@ export function Explainer({ spec, narration, briefHtml }: Props) {
 
   const nano = useNano(spec);
   const svgRef = useRef<SVGSVGElement>(null);
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const timerRef = useRef<number>(0);
   const dragRef = useRef<{ x: number; y: number; additive: boolean } | null>(null);
 
   const active = activeId ? layouts.get(activeId) ?? null : null;
@@ -74,58 +67,25 @@ export function Explainer({ spec, narration, briefHtml }: Props) {
     return () => narrow.removeEventListener('change', update);
   }, []);
 
-  const stopAudio = useCallback(() => {
-    window.clearTimeout(timerRef.current);
-    audioRef.current?.pause();
-  }, []);
-
   const go = useCallback((storyId: string | null, nextBeat = 0) => {
-    stopAudio();
     setActiveId(storyId);
     setBeat(nextBeat);
     setSelected([]);
-  }, [stopAudio]);
+  }, []);
 
   const step = useCallback((delta: number) => {
     if (!active) return;
     const next = beat + delta;
     if (next >= 0 && next <= lastBeat) {
-      stopAudio();
       setBeat(next);
       return;
     }
     // Stepping past either end moves to the neighbouring story.
     const index = spec.stories.findIndex((s) => s.id === activeId);
     const neighbour = spec.stories[index + Math.sign(delta)];
-    if (!neighbour) {
-      setIsPlaying(false);
-      return;
-    }
+    if (!neighbour) return;
     go(neighbour.id, delta > 0 ? 0 : neighbour.beats.length - 1);
-  }, [active, activeId, beat, go, lastBeat, spec.stories, stopAudio]);
-
-  // Narration: play this beat's clip; in auto mode, move on when it ends. Beats without a
-  // clip (audio still rendering, or failed) wait for roughly the time it takes to read them.
-  useEffect(() => {
-    if (!isPlaying || !active) return;
-    const say = displayText(active.story.beats[beat].say);
-    const url = narration[active.story.id]?.[beat];
-    const isEndOfBrief = beat === lastBeat && active.story.id === spec.stories[spec.stories.length - 1].id;
-    const advance = () => {
-      if (!isAuto) { setIsPlaying(false); return; }
-      if (isEndOfBrief) { setIsPlaying(false); return; }
-      timerRef.current = window.setTimeout(() => step(1), AUTO_GAP_MS);
-    };
-    if (url) {
-      const audio = (audioRef.current ??= new Audio());
-      audio.src = url;
-      audio.onended = advance;
-      audio.play().catch(() => setIsPlaying(false));
-    } else {
-      timerRef.current = window.setTimeout(advance, Math.max(2500, say.split(/\s+/).length * 330));
-    }
-    return stopAudio;
-  }, [isPlaying, active, beat, lastBeat, isAuto, narration, spec.stories, step, stopAudio]);
+  }, [active, activeId, beat, go, lastBeat, spec.stories]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -207,7 +167,7 @@ export function Explainer({ spec, narration, briefHtml }: Props) {
             <span className="num">{i + 1}</span> {shortTitle(s.question)}
           </button>
         ))}
-        <button type="button" className="text-control" onClick={() => { stopAudio(); setIsPlaying(false); setIsTextView(true); }}>Read as text</button>
+        <button type="button" className="text-control" onClick={() => setIsTextView(true)}>Read as text</button>
       </nav>
 
       <div className="explainer-stage">
@@ -255,16 +215,14 @@ export function Explainer({ spec, narration, briefHtml }: Props) {
 
         <div className="stage-bar">
           <p className="stage-caption" aria-live="polite">
-            {story ? displayText(story.beats[beat].say) : spec.tldr}
+            {story ? story.beats[beat].say : spec.tldr}
           </p>
           <div className="stage-controls">
             {story ? (
               <>
                 <span className="beat-count">{beat + 1} / {story.beats.length}</span>
-                <button type="button" onClick={() => setIsPlaying((p) => !p)}>{isPlaying ? 'Pause' : 'Play'}</button>
                 <button type="button" onClick={() => step(-1)} disabled={beat === 0 && story.id === spec.stories[0].id}>Back</button>
                 <button type="button" onClick={() => step(1)}>Next</button>
-                <label className="auto"><input type="checkbox" checked={isAuto} onChange={(e) => setIsAuto(e.target.checked)} /> Auto-advance</label>
               </>
             ) : (
               <button type="button" onClick={() => go(spec.stories[0].id)}>Start</button>

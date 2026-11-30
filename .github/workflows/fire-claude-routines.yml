@@ -144,7 +144,6 @@ jobs:
               and (.sources | type == "array" and length > 0)
               and all(.sources[]; .url | type == "string" and test("^https?://")))'
           publish_files=()
-          canvas_path=""
 
           for path in "${changed_files[@]}"; do
             if [[ "$path" == *.canvas.json ]] &&
@@ -153,7 +152,6 @@ jobs:
               continue
             fi
             publish_files+=("$path")
-            if [[ "$path" == *.canvas.json ]]; then canvas_path="$path"; fi
           done
 
           git switch --force-create publish-routine-output origin/main
@@ -182,61 +180,8 @@ jobs:
           done
 
           echo "brief_path=$brief_path" >> "$GITHUB_OUTPUT"
-          echo "canvas_path=$canvas_path" >> "$GITHUB_OUTPUT"
           echo "brief_base=$(basename "$brief_path" .md)" >> "$GITHUB_OUTPUT"
           echo "brief_summary=$(printf '%s' "$body" | sed -n '/[^[:space:]]/{p;q;}')" >> "$GITHUB_OUTPUT"
-
-      # Narration is rendered here rather than in the routine so the voice stays the same
-      # every run. A failure only costs the audio; the reader shows timed captions instead.
-      - name: Set up narration
-        id: narration-setup
-        if: ${{ steps.publish.outputs.canvas_path != '' }}
-        continue-on-error: true
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Cache the narration voice model
-        if: ${{ steps.narration-setup.outcome == 'success' }}
-        continue-on-error: true
-        uses: actions/cache@v4
-        with:
-          path: ~/kokoro-model
-          key: kokoro-v1.0
-
-      - name: Render narration
-        if: ${{ steps.narration-setup.outcome == 'success' }}
-        continue-on-error: true
-        env:
-          CANVAS: ${{ steps.publish.outputs.canvas_path }}
-        run: |
-          set -euo pipefail
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          pip install -q kokoro-onnx==0.6.1 soundfile==0.13.1
-          mkdir -p ~/kokoro-model
-          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
-          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
-            [ -s ~/kokoro-model/$f ] || curl -sSLf -o ~/kokoro-model/$f "$base/$f"
-          done
-          git fetch origin main
-          git switch --force-create publish-narration origin/main
-          python .github/scripts/narrate.py "$CANVAS" ~/kokoro-model
-          slug="$(basename "$CANVAS" .canvas.json)"
-          git add "briefs/audio/$slug"
-          if git diff --cached --quiet; then
-            echo "No narration clips rendered."
-            exit 0
-          fi
-          git commit -m "narration: $slug"
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-          done
-          echo "::warning::Could not push narration after three attempts."
 
       - name: Check source links
         if: ${{ steps.publish.outputs.brief_path != '' }}

@@ -30,7 +30,7 @@ export default function HomePage() {
     return (
       <>
         <h1 className="visually-hidden">Today: {briefLabel(brief)}</h1>
-        <Explainer spec={explainer.spec} narration={explainer.narration} briefHtml={brief.html} />
+        <Explainer spec={explainer} briefHtml={brief.html} />
         <nav className="canvas-nav" aria-label="Brief navigation">
           {neighbors.older ? <Link href={`/briefs/${neighbors.older.slug}`}>← Previous edition</Link> : <span />}
           <Link href="/briefs">All editions</Link>

@@ -27,7 +27,7 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
     return (
       <>
         <h1 className="visually-hidden">{briefLabel(brief)}</h1>
-        <Explainer spec={explainer.spec} narration={explainer.narration} briefHtml={brief.html} />
+        <Explainer spec={explainer} briefHtml={brief.html} />
         <nav className="canvas-nav" aria-label="Brief navigation">
           {older ? <Link href={`/briefs/${older.slug}`}>← {briefLabel(older)}</Link> : <span />}
           {newer ? <Link href={`/briefs/${newer.slug}`}>{briefLabel(newer)} →</Link> : <span />}

@@ -37,41 +37,44 @@ flowchart LR
   X --> Script
   Paid --> Script
 
-  subgraph Briefs[GitHub Actions: scheduled brief runs]
+  subgraph Briefs[Claude routine on claude.ai: scheduled brief runs]
     Clock[Routine cron<br/>9 AM and 8 PM New York time] --> Claude[Claude Code routine<br/>runs the collector first]
     Prompt[Versioned prompt and skill<br/>no discovery search] --> Claude
     Records --> Claude
-    Claude --> Output[Briefs, drawn-explainer specs, and linked wiki pages<br/>people · companies · topics]
+    Claude --> Output[Text brief · drawn-explainer spec · wiki updates<br/>people · companies · topics]
     Output --> Branch[Routine commits to claude/* branch]
-    Branch --> Publish[GitHub Action validates generated files and copies them to main]
   end
 
-  Publish --> Notify[ntfy notifications]
-  Publish --> Linkcheck[Source link checks]
-  Publish --> Voice[Kokoro narration<br/>rendered into briefs/audio]
+  subgraph PublishJob[GitHub Actions: publisher]
+    Branch --> Publish[Validate paths and spec<br/>copy to main]
+    Publish --> Linkcheck[Source link checks]
+    Publish --> Notify[ntfy notifications]
+  end
+
   Heartbeat[Missed-run heartbeat] -. checks .-> Publish
-  Publish --> Web[Next.js reader<br/>narrated hand-drawn explainers · Gemini Nano Q&A<br/>Vercel deployment]
+
+  subgraph Reader[Next.js reader on Vercel]
+    Publish --> Web[Hand-drawn explainers<br/>one canvas · moving camera · beat by beat]
+    Web --> Ask[Select parts of a drawing<br/>Gemini Nano Q&A, laptop Chrome only]
+    Web --> Text[Read as text fallback]
+  end
 ```
 
 The Claude routine runs on its own cron at 9 AM and 8 PM New York time. (GitHub
 Actions schedules were dropped because they started 7–8 hours late.) The cron is in UTC
 (`0 1,14 * * *` for EST), so move it an hour earlier when daylight saving time starts
 and back when it ends. Each run collects fresh records first, then writes the brief
-and a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and narrated beats). Its task prompt and Claude
-skill live in the repo, and collected records are its only way to discover stories.
+and a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and
+beats). Its task prompt and Claude skill live in the repo, and collected records are its only way to discover stories.
 The routine writes to its `claude/*` branch, and a narrowly scoped publisher action
 copies the brief, spec and wiki changes onto `main`, where the reader and notifications
 pick them up. A spec that fails validation is dropped, and that brief falls back to text.
 
-The publisher then renders each beat's narration with Kokoro (voice `af_heart`) into
-`briefs/audio/<slug>/` and commits it to `main`. If that step fails, the reader shows
-timed captions instead.
-
 The web reader turns each brief into hand-drawn scenes on one canvas, with the camera
-moving between stories. Lead stories play as short narrated lessons, one beat at a
+moving between stories. Lead stories are short lessons you step through one beat at a
 time; the rest are one-frame sketches. On a laptop in Chrome with on-device AI, you can
 click or drag-select parts of a drawing and ask Gemini Nano about them; it answers from
-the brief alone. Phones get the drawings and narration without the AI. Briefs without a
+the brief alone. Phones get the drawings without the AI. Briefs without a
 spec render as text.
 
 ## Set up

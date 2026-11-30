@@ -61,12 +61,6 @@ export interface ExplainerSpec {
 
 const SCENES: SceneType[] = ['flow', 'standoff', 'chain', 'before_after', 'timeline'];
 const KINDS: ActorKind[] = ['people', 'company', 'gov', 'thing', 'unknown'];
-const PRONUNCIATION = /\[([^\]]+)\]\(\/[^/]+\/\)/g;
-
-// Narration may carry pronunciation marks like [lives](/lˈɪvz/); readers see the word only.
-export function displayText(say: string): string {
-  return say.replace(PRONUNCIATION, '$1');
-}
 
 // Drop anything malformed rather than failing the page: a bad story disappears, the
 // rest of the brief still draws, and the text brief is always one click away.

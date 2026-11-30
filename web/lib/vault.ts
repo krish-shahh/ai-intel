@@ -174,38 +174,9 @@ export function getAllNotes(): Note[] {
 
 // Briefs written before the drawn format have no spec (or an old v1 spec); callers
 // fall back to the text brief.
-export function getBriefExplainer(slug: string): { spec: ExplainerSpec; narration: Record<string, (string | null)[]> } | null {
-  let spec: ExplainerSpec | null;
+export function getBriefExplainer(slug: string): ExplainerSpec | null {
   try {
-    spec = normalizeSpec(JSON.parse(fs.readFileSync(path.join(VAULT_ROOT, 'briefs', `${slug}.canvas.json`), 'utf8')));
-  } catch {
-    return null;
-  }
-  if (!spec) return null;
-  const clips = new Set(listNarration(slug));
-  const narration: Record<string, (string | null)[]> = {};
-  for (const story of spec.stories) {
-    narration[story.id] = story.beats.map((_, i) => {
-      const file = `${story.id}-${i}.m4a`;
-      return clips.has(file) ? `/narration/${slug}/${file}` : null;
-    });
-  }
-  return { spec, narration };
-}
-
-// Narration clips are rendered by the publish workflow into briefs/audio/<slug>/.
-export function listNarration(slug: string): string[] {
-  try {
-    return fs.readdirSync(path.join(VAULT_ROOT, 'briefs', 'audio', slug)).filter((f) => /^[\w-]+-\d+\.m4a$/.test(f));
-  } catch {
-    return [];
-  }
-}
-
-export function readNarration(slug: string, file: string): Buffer | null {
-  if (!/^[\w-]+$/.test(slug) || !/^[\w-]+-\d+\.m4a$/.test(file)) return null;
-  try {
-    return fs.readFileSync(path.join(VAULT_ROOT, 'briefs', 'audio', slug, file));
+    return normalizeSpec(JSON.parse(fs.readFileSync(path.join(VAULT_ROOT, 'briefs', `${slug}.canvas.json`), 'utf8')));
   } catch {
     return null;
   }

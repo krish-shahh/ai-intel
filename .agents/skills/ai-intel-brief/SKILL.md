@@ -42,9 +42,9 @@ to the people, companies, and topics wiki pages.
 - Append dated notes to relevant entity pages under their existing recent-notes section.
 - Preserve source attribution and distinguish reported facts from interpretation.
 - Do not claim independent verification unless the collection record contains it.
-- Next to the brief, write `briefs/<date>-<mode>.canvas.json`: the drawn, narrated
-  version of the brief. See "Drawn explainer" below. Write it after the `.md` and commit
-  both together. Do not write audio; the publisher renders the narration.
+- Next to the brief, write `briefs/<date>-<mode>.canvas.json`: the drawn version of
+  the brief. See "Drawn explainer" below. Write it after the `.md` and commit both
+  together.
 - For scheduled brief runs, commit and push the brief and wiki updates to the
   routine's `claude/*` branch. The publisher workflow validates those generated
   files and copies them to `main`. For other tasks, commit/push only when the
@@ -53,7 +53,7 @@ to the people, companies, and topics wiki pages.
 ## Drawn explainer
 
 The reader learns visually. The web app turns this spec into hand-drawn scenes that
-build up one beat at a time while a voice reads each beat's `say` line, in the style of
+build up one beat at a time, with each beat's `say` line as the caption, in the style of
 3Blue1Brown and Crash Course. You choose the story, actors and words; the app owns all
 coordinates and styling.
 
@@ -75,7 +75,7 @@ coordinates and styling.
       ],
       "beats": [
         { "say": "If the company that holds your private chats goes bankrupt, what happens to them?" },
-        { "say": "Start with one person. Everything they've typed to a companion bot [lives](/lˈɪvz/) on Character.AI's servers.",
+        { "say": "Start with one person. Everything they've typed to a companion bot is stored on Character.AI's servers.",
           "draw": [{ "actor": "user" }, { "actor": "cai" }, { "flow": ["user", "cai"], "label": "chats" }] },
         { "say": "Now multiply: more than 21 million U.S. accounts, and one in ten belongs to a minor (TechCrunch).",
           "draw": [{ "scale": { "total": 21000000, "part": 2100000, "unit": "U.S. accounts", "partLabel": "minors", "of": "cai", "source": "TechCrunch" } }] },
@@ -100,25 +100,18 @@ Depth:
 
 Storytelling rules:
 1. `question` is the reader's question in plain words (under 70 characters), not a headline.
-2. Beat 1 is the hook: it asks the question aloud and draws nothing.
+2. Beat 1 is the hook: it asks the question and draws nothing.
 3. Concrete first: show one person, one product or one dollar before the big numbers.
 4. One new idea per beat: at most 3 draw items and about 30 words of `say`.
 5. Say what it means, never what it looks like. Never mention boxes, arrows, colors,
    dashes, positions or "the drawing"; the reader can see it.
-6. Credit sources in the caption as a trailing "(The Verge)". The voice skips these.
+6. Credit sources in the caption as a trailing "(The Verge)".
 7. Only reported facts from the record go in `say`, except one optional beat that starts
    "The brief's own read:" and carries a `note` with `"view": true`.
 8. End lead stories on what to watch: the open questions that would change the picture,
    listed in `watch` with `near` set to the actor each one would change. No quizzes.
-9. Write for the ear: short sentences, no parentheses mid-sentence, no URLs, no
-   abbreviations a voice would stumble on.
-
-Pronunciation: the voice guesses words whose sound depends on meaning, and guesses
-wrong. Mark them inline with IPA, as in `[lives](/lˈɪvz/)` (verb) or `[read](/ɹˈɛd/)`
-(past tense), or reword. Unmarked, these skip the clip: lives, live, read, lead, close,
-record, present, content, minute, wind, tear, wound, object, project, produce, refuse,
-permit, conduct, contract, increase, decrease, row, bow, desert, polish, use, excuse,
-estimate, separate, invalid. "The brief's own read" is allowed as is.
+9. Write plainly: short sentences, no parentheses mid-sentence, no URLs, no jargon
+   without a one-line explanation.
 
 Scenes and draw items (only use items that fit the scene):
 - `flow`: something moves between actors (data, money, models). Items: `actor`, `flow`

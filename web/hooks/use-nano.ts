@@ -2,8 +2,6 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { displayText } from '../lib/explainer/spec';
-
 import type { ItemInfo } from '../lib/explainer/layout';
 import type { ExplainerSpec, Story } from '../lib/explainer/spec';
 
@@ -127,7 +125,7 @@ function describeStory(story: Story): string {
   const views: string[] = [];
   for (const beat of story.beats) {
     const isView = (beat.draw || []).some((item) => 'note' in item && item.view);
-    (isView ? views : reported).push(displayText(beat.say));
+    (isView ? views : reported).push(beat.say);
   }
   const lines = [`STORY: ${story.question}`, `Reported: ${reported.join(' ')}`];
   if (views.length) lines.push(`The brief's interpretation (not from any source): ${views.join(' ')}`);
