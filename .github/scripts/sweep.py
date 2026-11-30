@@ -25,6 +25,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 FRESHNESS_HOURS = 14
+# NewsAPI's free plan only returns articles at least 24 hours old, so a plain 14-hour
+# window drops every one of them. Its window starts that much earlier instead.
+SOURCE_DELAY_HOURS = {"newsapi": 24}
 UA = "ai-intel-sweep/2.0 (https://github.com/krish-shahh/ai-intel)"
 SUBREDDITS = [
     "LocalLLaMA", "LocalLLM", "ollama", "SillyTavern", "StableDiffusion", "comfyui",
@@ -535,7 +538,7 @@ def fetch_newsapi():
     query = '"artificial intelligence" OR semiconductor OR "data center" OR robotics'
     params = urllib.parse.urlencode({"q": query, "language": "en", "sortBy": "publishedAt", "pageSize": 100, "apiKey": key})
     data = fetch_json(f"https://newsapi.org/v2/everything?{params}") or {}
-    return [record("newsapi", a.get("url"), a.get("title"), a.get("url"), a.get("publishedAt"), a.get("description", ""), publisher=(a.get("source") or {}).get("name")) for a in data.get("articles", [])]
+    return [record("newsapi", a.get("url"), a.get("title"), a.get("url"), a.get("publishedAt"), a.get("description", ""), publisher=(a.get("source") or {}).get("name"), delayed_hours=SOURCE_DELAY_HOURS["newsapi"]) for a in data.get("articles", [])]
 
 
 def fetch_mediastack():
@@ -558,7 +561,7 @@ def normalize(items, cutoff):
         date = item.get("published_at")
         if date:
             try:
-                if datetime.fromisoformat(date) < cutoff:
+                if datetime.fromisoformat(date) < cutoff - timedelta(hours=SOURCE_DELAY_HOURS.get(item.get("source"), 0)):
                     continue
             except ValueError:
                 pass

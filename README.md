@@ -20,7 +20,7 @@ flowchart LR
   end
 
   subgraph Collect[GitHub Actions: deterministic collection]
-    SweepClock[sweep.yml<br/>every 4 hours] --> Script[sweep.py]
+    SweepClock[Vercel schedule<br/>8:15 AM and 7:15 PM New York<br/>+ GitHub cron backup] --> Script[sweep.py]
     Script --> Fresh[Normalize · filter · deduplicate]
     Fresh --> Jev[Jev / TypeSafe<br/>optional relevance and topic scores]
     Fresh --> Records[data/sweep-latest.json]
@@ -38,7 +38,7 @@ flowchart LR
   Paid --> Script
 
   subgraph Briefs[Claude routine on claude.ai: scheduled brief runs]
-    Clock[Routine cron<br/>9 AM and 8 PM New York time] --> Claude[Claude Code routine<br/>runs the collector first]
+    Clock[Routine cron<br/>9 AM and 8 PM New York time] --> Claude[Claude Code routine<br/>reads the latest sweep]
     Prompt[Versioned prompt and skill<br/>no discovery search] --> Claude
     Records --> Claude
     Claude --> Output[Text brief · drawn-explainer spec · wiki updates<br/>people · companies · topics]
@@ -60,11 +60,18 @@ flowchart LR
   end
 ```
 
+Collection happens only in GitHub Actions, where the API keys live. A Vercel schedule
+(`web/vercel.json`) starts the sweep at 8:15 AM and 7:15 PM New York time, about 45
+minutes before each brief, because GitHub's own cron often runs hours late; that cron
+stays as a twice-daily backup. The routine's cloud sandbox has no keys and can't reach
+most sources, so it never collects. NewsAPI's plan only returns day-old articles, so
+its records get a 24-hour-earlier window and are marked `delayed_hours`.
+
 The Claude routine runs on its own cron at 9 AM and 8 PM New York time. (GitHub
 Actions schedules were dropped because they started 7–8 hours late.) The cron is in UTC
 (`0 1,14 * * *` for EST), so move it an hour earlier when daylight saving time starts
-and back when it ends. Each run collects fresh records first, then writes the brief and
-a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and beats). Its
+and back when it ends. Each run reads the latest committed sweep, then writes the brief
+and a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and beats). Its
 task prompt and Claude skill live in the repo, and collected records are its only way to
 discover stories. The routine writes to its `claude/*` branch, and a narrowly scoped
 publisher action copies the brief, spec and wiki changes onto `main`, where the reader
@@ -88,6 +95,10 @@ AI. Briefs without a spec render as text.
 3. Optional manual fires: add `CLAUDE_AI_INTEL_ROUTINE_FIRE_TOKEN` as a repository
    secret and set `CLAUDE_ROUTINES_VIA_API=true` as a repository variable, then run the
    workflow from the Actions tab.
+4. For the pre-brief sweep, create a fine-grained GitHub token with **Actions:
+   Read and write** on this repository only, and add it to the Vercel project as
+   `GITHUB_DISPATCH_TOKEN` (Production). The schedule appears under the project's
+   **Schedules** tab after the next production deploy.
 
 For a fork, create a Claude routine with a cron schedule and replace the routine ID in
 `.github/workflows/fire-claude-routines.yml` with yours.

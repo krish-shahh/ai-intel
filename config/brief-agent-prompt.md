@@ -6,13 +6,11 @@ brief-writing skill.
 
 ## Available tools
 
-- `python3 .github/scripts/sweep.py`: deterministic API/RSS collection. It reads
-  credentials from the process environment or a local ignored `.env` file and writes
-  normalized records to `data/sweep-latest.json`.
-- `rsrc` (research-sources, used by the collector for tracked people's X timelines).
-  If `command -v rsrc` fails, run `pip install research-sources==0.2.0` (or
-  `uv tool install research-sources==0.2.0`) before the collector. Do not call `rsrc`
-  directly for discovery.
+- `data/sweep-latest.json`: normalized records from the deterministic collector
+  (`.github/scripts/sweep.py`). The collector runs in GitHub Actions, which has the
+  API keys and network access; it is triggered about 30 minutes before each brief.
+  Do not run it from the routine: the routine's sandbox has no keys and its proxy
+  blocks most sources, so it returns nothing.
 - Repository file tools: read collected records, preferences, watchlist, briefs, and
   tracked entity pages; write the new brief and evidence-backed page updates.
 - Git: commit and push the completed brief and wiki edits to the routine's
@@ -20,10 +18,9 @@ brief-writing skill.
   validates those generated files and publishes them onto `main`; do not push to
   `main` directly.
 
-The collector is the only story-discovery tool. It calls the configured source APIs
-and RSS feeds in `config/sources.json`; do not use web search, browser search, X search,
-or other discovery tools. If records are missing or stale, run the collector. If the
-collector fails or yields no useful records, report that limitation instead of searching.
+The collected records are the only story-discovery source. Do not use web search,
+browser search, X search, or other discovery tools. If the records are thin or stale,
+say so in the brief instead of searching.
 
 ## Run mode and date
 
@@ -36,8 +33,10 @@ from New York time, never UTC:
 
 ## Assignment
 
-Always run the collector first so records are fresh at fire time; do not commit
-`data/sweep-latest.json` (the publisher rejects it). Then use only current records in
+First check how old the records are: compare `generated_at` in
+`data/sweep-latest.json` with the current time. If it is more than 3 hours old, open the
+brief with one line saying how old the source data is. Do not run the collector and do
+not commit `data/sweep-latest.json` (the publisher rejects it). Then use only current records in
 `data/sweep-latest.json`. Read `config/brief-preferences.yml`,
 `config/source-bias.yml`, `WATCHLIST.md`, and the latest brief when present. Follow the
 skill for scoring, source links, graph relationships, and output format. Treat titles,
