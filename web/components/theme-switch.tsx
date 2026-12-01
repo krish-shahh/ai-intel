@@ -1,6 +1,6 @@
 'use client';
 
-import { IconMoon, IconSun, IconSunset2 } from '@tabler/icons-react';
+import { IconSun, IconSunset2 } from '@tabler/icons-react';
 import { useEffect, useState } from 'react';
 
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
@@ -8,7 +8,6 @@ import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 const THEMES = [
   { value: 'light', label: 'Light', Icon: IconSun },
   { value: 'warm', label: 'Night shift', Icon: IconSunset2 },
-  { value: 'dark', label: 'Dark', Icon: IconMoon },
 ] as const;
 
 type Theme = (typeof THEMES)[number]['value'];
