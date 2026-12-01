@@ -431,8 +431,12 @@
     scroll-behavior: smooth;
     scroll-padding-top: 1rem;
     -webkit-text-size-adjust: 100%;
+    /* The page never scrolls sideways. clip (unlike hidden) keeps position: sticky working. */
+    overflow-x: clip;
+    overscroll-behavior-x: none;
   }
   body {
+    overflow-x: clip;
     background: var(--background);
     color: var(--foreground);
     font-family: var(--font-serif);
