@@ -7,8 +7,10 @@ import { isLaptop, useNano } from '../../hooks/use-nano';
 import { bboxOf, layoutEdition, layoutStory } from '../../lib/explainer/layout';
 import { AskPanel } from './AskPanel';
 import { Sketch } from './Sketch';
+import { StoryPlayer } from './StoryPlayer';
 
 import type { Region, StoryLayout } from '../../lib/explainer/layout';
+import type { Chapter } from './StoryPlayer';
 import type { ExplainerSpec } from '../../lib/explainer/spec';
 
 const hand = Kalam({ weight: ['400', '700'], subsets: ['latin'], variable: '--hand', display: 'swap' });
@@ -34,6 +36,8 @@ export function Explainer({ spec, briefHtml }: Props) {
   const [marquee, setMarquee] = useState<Box | null>(null);
   const [canSelect, setCanSelect] = useState(false);
   const [isNarrow, setIsNarrow] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [speed, setSpeed] = useState(1);
 
   const nano = useNano(spec);
   const svgRef = useRef<SVGSVGElement>(null);
@@ -92,6 +96,45 @@ export function Explainer({ spec, briefHtml }: Props) {
     go(neighbour.id, delta > 0 ? 0 : neighbour.beats.length - 1);
   }, [active, activeId, beat, go, lastBeat, spec.stories]);
 
+  // The player's timeline is every beat of every story in order; each story is a chapter.
+  const chapters = useMemo<Chapter[]>(() => {
+    let start = 0;
+    return spec.stories.map((s) => {
+      const chapter = { id: s.id, title: shortTitle(s.question), start, length: s.beats.length };
+      start += s.beats.length;
+      return chapter;
+    });
+  }, [spec]);
+  const total = chapters.reduce((sum, c) => sum + c.length, 0);
+  const chapter = chapters.find((c) => c.id === activeId);
+  const position = chapter ? chapter.start + beat : 0;
+
+  const seek = useCallback((index: number) => {
+    const target = chapters.find((c) => index >= c.start && index < c.start + c.length);
+    if (target) go(target.id, index - target.start);
+  }, [chapters, go]);
+
+  const togglePlay = useCallback(() => {
+    if (isPlaying) {
+      setIsPlaying(false);
+      return;
+    }
+    // Playing from the overview, or after the last beat, starts at the beginning.
+    if (!chapter || position === total - 1) seek(0);
+    setIsPlaying(true);
+  }, [chapter, isPlaying, position, seek, total]);
+
+  // Auto-advance at reading speed: about a third of a second per word, at least 2.5 s.
+  useEffect(() => {
+    if (!isPlaying || !active) return;
+    const words = active.story.beats[beat].say.split(/\s+/).length;
+    const timer = window.setTimeout(() => {
+      if (position === total - 1) setIsPlaying(false);
+      else step(1);
+    }, Math.max(2500, words * 330) / speed);
+    return () => window.clearTimeout(timer);
+  }, [isPlaying, active, beat, position, total, speed, step]);
+
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if ((event.target as HTMLElement).closest('input, textarea, select')) return;
@@ -148,6 +191,7 @@ export function Explainer({ spec, briefHtml }: Props) {
       next = [...merged];
     }
     setSelected(next);
+    if (next.length) setIsPlaying(false);
     // The chat opens only once something is selected, next to where the selection ended.
     setAskAnchor(next.length ? (askAnchor ?? { x: event.clientX, y: event.clientY }) : null);
   };
@@ -170,25 +214,41 @@ export function Explainer({ spec, briefHtml }: Props) {
         <a className="text-control" href="#full-brief">Full brief ↓</a>
       </nav>
 
-      <div className="explainer-stage">
-        <div className="stage-meta">
-          {story ? (
+      <StoryPlayer
+        header={
+          story ? (
             <>
               <span>
                 Story {spec.stories.findIndex((s) => s.id === story.id) + 1} of {spec.stories.length}
                 {story.confidence ? ` · ${story.confidence}` : ''}
                 {canAsk ? ' · select part of the drawing to ask about it' : ''}
               </span>
-              <span className="stage-sources">
+              <span className="flex flex-wrap gap-x-3">
                 {story.sources.map((source) => (
-                  <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label}</a>
+                  <a key={source.url} href={source.url} target="_blank" rel="noreferrer" className="text-muted-foreground underline-offset-2 hover:text-foreground">{source.label}</a>
                 ))}
               </span>
             </>
           ) : (
-            <span>Today&rsquo;s {spec.stories.length} key {spec.stories.length === 1 ? 'story' : 'stories'} · pick one to start</span>
-          )}
-        </div>
+            <span>Today&rsquo;s {spec.stories.length} key {spec.stories.length === 1 ? 'story' : 'stories'} · press play or pick one</span>
+          )
+        }
+        overlay={canAsk && selection && askAnchor ? (
+          <AskPanel nano={nano} selection={selection} anchor={askAnchor} onClose={clearSelection} />
+        ) : null}
+        caption={story ? story.beats[beat].say : spec.tldr}
+        position={position}
+        total={total}
+        chapters={chapters}
+        label={story ? `${spec.stories.findIndex((s) => s.id === story.id) + 1} · ${beat + 1}/${story.beats.length}` : 'All'}
+        isPlaying={isPlaying}
+        speed={speed}
+        onSeek={seek}
+        onStep={step}
+        onTogglePlay={togglePlay}
+        onSpeedChange={setSpeed}
+        onOverview={() => go(null)}
+      >
         <svg
           ref={svgRef}
           className={`explainer-svg ${canAsk && active ? 'can-select' : ''}`}
@@ -216,30 +276,8 @@ export function Explainer({ spec, briefHtml }: Props) {
             );
           })}
         </svg>
-
-        <div className="stage-bar">
-          <p className="stage-caption" aria-live="polite">
-            {story ? story.beats[beat].say : spec.tldr}
-          </p>
-          <div className="stage-controls">
-            {story ? (
-              <>
-                <span className="beat-count">{beat + 1} / {story.beats.length}</span>
-                <button type="button" onClick={() => step(-1)} disabled={beat === 0 && story.id === spec.stories[0].id}>Back</button>
-                <button type="button" onClick={() => step(1)}>Next</button>
-              </>
-            ) : (
-              <button type="button" onClick={() => go(spec.stories[0].id)}>Start</button>
-            )}
-          </div>
-        </div>
-      </div>
-
+      </StoryPlayer>
     </div>
-
-    {canAsk && selection && askAnchor && (
-      <AskPanel nano={nano} selection={selection} anchor={askAnchor} onClose={clearSelection} />
-    )}
 
     <section id="full-brief" className="explainer-rest" aria-label="Full brief">
       <h2>The full brief</h2>

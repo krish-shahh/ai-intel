@@ -81,11 +81,10 @@ function readCollection(name: CollectionName): Note[] {
   });
 }
 
-// Wrapped in React's cache() so repeated calls within one render pass share a
-// single fs read, but nothing persists across requests/revalidations — a
-// deployment's filesystem is a frozen snapshot, so cross-request memoization
-// would just mean revalidate never actually picks up anything.
-const loadAll = cache(function loadAll() {
+// Reads and renders the whole vault. Building a page needs only one note, but wikilinks
+// need every slug, so this is expensive: calling it per page made a build re-render all
+// ~400 notes for each of ~400 pages.
+function buildAll() {
   const byCollection = {} as Record<CollectionName, Note[]>;
   for (const name of COLLECTIONS) byCollection[name] = readCollection(name);
 
@@ -118,7 +117,19 @@ const loadAll = cache(function loadAll() {
   } catch { /* optional */ }
 
   return { byCollection, slugIndex, watchlistHtml };
-});
+}
+
+const buildAllPerRender = cache(buildAll);
+let frozenVault: ReturnType<typeof buildAll> | null = null;
+
+// A deployment's files never change after it is built (new content means a new
+// deployment), so production loads the vault once per process. In development it is
+// re-read on each render, with React's cache() sharing one read within that render, so
+// edits to the markdown show up on refresh.
+function loadAll() {
+  if (process.env.NODE_ENV !== 'production') return buildAllPerRender();
+  return (frozenVault ??= buildAll());
+}
 
 export function getLatestBrief(): Note | null {
   return loadAll().byCollection.briefs[0] || null;
