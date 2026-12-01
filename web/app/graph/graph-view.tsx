@@ -1,10 +1,7 @@
 'use client';
 
-import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
-
-import type { ReactNode } from 'react';
+import { useMemo, useRef, useState } from 'react';
 
 import { Button, buttonVariants } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -14,14 +11,7 @@ import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 
 import type { GraphData, GraphNode, GraphNodeType } from '../../lib/graph-data';
 import type { LinkPreview } from '../../lib/vault';
-import type { Related } from './excalidraw-map';
-
-// Excalidraw is large and browser-only, so it loads on demand and never during the build.
-// Phones skip the map (its labels would be unreadably small); the lists below say the same.
-const ExcalidrawMap = dynamic(() => import('./excalidraw-map'), {
-  ssr: false,
-  loading: () => <div className="h-[26rem] animate-pulse rounded-xl bg-muted/50 md:h-[34rem]" />,
-});
+import { ConnectionMap } from './connection-map';
 
 const TYPE_LABEL: Record<GraphNodeType, string> = { brief: 'Briefs', person: 'People', company: 'Companies', topic: 'Topics' };
 const SINGULAR: Record<GraphNodeType, string> = { brief: 'Brief', person: 'Person', company: 'Company', topic: 'Topic' };
@@ -40,6 +30,7 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
   const [focusId, setFocusId] = useState('');
   const [typeFilter, setTypeFilter] = useState<GraphNodeType | 'all'>('all');
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const detailRef = useRef<HTMLDivElement>(null);
 
   const model = useMemo(() => {
     const cutoff = range === 'all' ? null : new Date(Date.now() - Number(range) * 86400000).toISOString().slice(0, 10);
@@ -94,6 +85,15 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
     setTypeFilter('all');
   }
 
+  const shown = (selectedId && (selectedId === focus?.id ? focus : related.find((item) => item.node.id === selectedId)?.node)) || focus;
+  const sharedWithShown = related.find((item) => item.node.id === shown?.id)?.briefs ?? [];
+
+  // Phones stack the detail panel under the map, so bring it into view after a tap.
+  function selectNode(node: GraphNode) {
+    setSelectedId(node.id);
+    if (matchMedia('(max-width: 1023px)').matches) requestAnimationFrame(() => detailRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+  }
+
   if (model.ranked.length === 0) return <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing to connect yet.</p>;
 
   return (
@@ -138,18 +138,32 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
 
       {focus && (
         <>
-          <ConnectionMap
-            focus={focus}
-            related={related}
-            selectedId={selectedId}
-            onSelect={(node) => setSelectedId(node.id === selectedId ? null : node.id)}
-            detail={(() => {
-              const node = selectedId === focus.id ? focus : related.find((item) => item.node.id === selectedId)?.node;
-              if (!node) return null;
-              const shared = related.find((item) => item.node.id === node.id)?.briefs ?? [];
-              return <NodeDetail node={node} shared={shared} focus={focus} preview={previews[node.href]} onCenter={() => chooseEntity(node)} />;
-            })()}
-          />
+          {/* Phones get the lists below instead: a map is too small to read or tap there. */}
+          <div className="hidden items-start gap-4 md:grid lg:grid-cols-[minmax(0,1fr)_22rem]">
+            <figure className="rounded-xl bg-muted/50 p-2">
+              <ConnectionMap
+                focus={focus}
+                related={related}
+                selectedId={shown.id}
+                onSelect={selectNode}
+                onCenter={chooseEntity}
+              />
+              <figcaption className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1 px-2 pb-1 text-xs text-muted-foreground">
+                <span>Bigger nodes and thicker lines mean more shared briefs. Click a node for details, double-click to center on it.</span>
+                <span className="flex items-center gap-4 sm:ml-auto">
+                  {LEGEND.map(({ label, className }) => (
+                    <span key={label} className="flex items-center gap-1.5">
+                      <span className={`size-3 rounded-full border-2 ${className}`} aria-hidden />
+                      {label}
+                    </span>
+                  ))}
+                </span>
+              </figcaption>
+            </figure>
+            <div ref={detailRef} className="scroll-mt-4 lg:sticky lg:top-6">
+              <NodeDetail node={shown} shared={sharedWithShown} focus={focus} preview={previews[shown.href]} onCenter={() => chooseEntity(shown)} />
+            </div>
+          </div>
 
           <section aria-label="Connections">
             <ToggleGroup
@@ -207,31 +221,10 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
   );
 }
 
-function ConnectionMap({ focus, related, selectedId, onSelect, detail }: { focus: GraphNode; related: Related[]; selectedId: string | null; onSelect: (node: GraphNode) => void; detail: ReactNode }) {
-  if (!related.length) return null;
-  return (
-    <figure className="hidden rounded-xl bg-muted/50 p-2 md:block">
-      <ExcalidrawMap focus={focus} related={related} selectedId={selectedId} onSelect={onSelect} />
-      {detail}
-      <figcaption className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1 px-2 pb-1 text-xs text-muted-foreground">
-        <span>Bigger nodes and thicker lines mean more shared briefs. Click a node for details; drag to pan, scroll to zoom.</span>
-        <span className="flex items-center gap-4 sm:ml-auto">
-          {LEGEND.map(({ label, className }) => (
-            <span key={label} className="flex items-center gap-1.5">
-              <span className={`size-3 rounded-full border-2 ${className}`} aria-hidden />
-              {label}
-            </span>
-          ))}
-        </span>
-      </figcaption>
-    </figure>
-  );
-}
-
 const LEGEND = [
-  { label: 'People', className: 'border-foreground bg-muted' },
-  { label: 'Companies', className: 'border-[#e03131] bg-[#ffc9c9]' },
-  { label: 'Topics', className: 'border-foreground bg-background' },
+  { label: 'People', className: 'border-[var(--tone-person)] bg-[color-mix(in_oklch,var(--tone-person)_16%,var(--background))]' },
+  { label: 'Companies', className: 'border-[var(--ink-accent)] bg-[color-mix(in_oklch,var(--ink-accent)_16%,var(--background))]' },
+  { label: 'Topics', className: 'border-[var(--tone-topic)] bg-[color-mix(in_oklch,var(--tone-topic)_16%,var(--background))]' },
 ];
 
 // What a click on the map opens: a preview of the page, the briefs that connect it to the
@@ -240,7 +233,7 @@ function NodeDetail({ node, shared, focus, preview, onCenter }: { node: GraphNod
   const isFocus = node.id === focus.id;
   const briefs = [...shared].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
   return (
-    <div className="mx-2 mb-2 grid gap-3 rounded-lg bg-background p-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-x-8" aria-live="polite">
+    <div className="grid gap-3 rounded-xl bg-muted/50 p-4" aria-live="polite">
       <div className="grid min-w-0 gap-2">
         <div className="flex items-baseline gap-2">
           <Badge variant="secondary">{SINGULAR[node.type]}</Badge>
@@ -248,7 +241,7 @@ function NodeDetail({ node, shared, focus, preview, onCenter }: { node: GraphNod
         </div>
         <Link href={node.href} className="w-fit font-serif text-2xl leading-tight font-bold underline-offset-4 hover:underline">{node.label}</Link>
         {preview?.excerpt && <p className="font-serif text-sm leading-snug text-muted-foreground">{preview.excerpt}</p>}
-        {preview?.latest && <p className="rounded-md bg-muted px-2.5 py-1.5 text-xs leading-snug"><span className="font-semibold">Latest · </span>{preview.latest}</p>}
+        {preview?.latest && <p className="rounded-md bg-background px-2.5 py-1.5 text-xs leading-snug"><span className="font-semibold">Latest · </span>{preview.latest}</p>}
         {!isFocus && briefs.length > 0 && (
           <div className="text-xs text-muted-foreground">
             <p className="mb-1">{briefs.length} shared {briefs.length === 1 ? 'brief' : 'briefs'} with {focus.label}</p>
@@ -261,7 +254,7 @@ function NodeDetail({ node, shared, focus, preview, onCenter }: { node: GraphNod
           </div>
         )}
       </div>
-      <div className="flex flex-wrap content-start gap-2 sm:flex-col">
+      <div className="flex flex-wrap gap-2">
         <Link href={node.href} className={buttonVariants({ variant: 'default', size: 'sm' })}>Open page →</Link>
         {!isFocus && <Button variant="outline" size="sm" onClick={onCenter}>Center the map here</Button>}
       </div>

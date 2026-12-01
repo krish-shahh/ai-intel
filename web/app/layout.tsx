@@ -36,10 +36,16 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
 };
 
+// Runs before first paint so there is no flash: a saved choice wins, otherwise follow the system.
+const THEME_SCRIPT = `try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const latest = getLatestBrief();
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className={`${serif.variable} ${sans.variable} min-h-svh font-serif antialiased`}>
         <SiteHeader edition={latest ? { kicker: `${cap(latest.data.session as string)} edition`, date: fmtDate(latest.data.date as string, true) } : null} />
         <main id="main-content" className="mx-auto w-full max-w-6xl px-6 pt-10 pb-24">{children}</main>

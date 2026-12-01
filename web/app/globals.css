@@ -7,7 +7,7 @@
 @import "shadcn/tailwind.css";
 @plugin "@tailwindcss/typography";
 
-@custom-variant dark (@media (prefers-color-scheme: dark));
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 @theme inline {
     --color-destructive-foreground: var(--destructive-foreground);
@@ -382,30 +382,50 @@
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
   --radius: 0.375rem;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.205 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.205 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.922 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
-    --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 14%);
-    --input: oklch(1 0 0 / 18%);
-    --ring: oklch(0.556 0 0);
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 14%);
+  --input: oklch(1 0 0 / 18%);
+  --ring: oklch(0.556 0 0);
+}
+
+/* Night shift: the light theme with the blue taken out and the brightness lowered. */
+:root[data-theme="warm"] {
+  --background: oklch(0.955 0.03 82);
+  --foreground: oklch(0.26 0.03 60);
+  --card: oklch(0.935 0.035 80);
+  --card-foreground: oklch(0.26 0.03 60);
+  --popover: oklch(0.95 0.03 82);
+  --popover-foreground: oklch(0.26 0.03 60);
+  --primary: oklch(0.3 0.03 60);
+  --primary-foreground: oklch(0.955 0.03 82);
+  --secondary: oklch(0.925 0.035 80);
+  --secondary-foreground: oklch(0.3 0.03 60);
+  --muted: oklch(0.925 0.035 80);
+  --muted-foreground: oklch(0.46 0.04 62);
+  --accent: oklch(0.925 0.035 80);
+  --accent-foreground: oklch(0.3 0.03 60);
+  --border: oklch(0.86 0.04 78);
+  --input: oklch(0.86 0.04 78);
+  --ring: oklch(0.65 0.05 70);
 }
 
 @theme inline {
@@ -479,6 +499,8 @@
    red accent for government and barriers, gray for data and unknowns. */
 :root {
   --ink-accent: oklch(0.5 0.19 27);
+  --tone-person: oklch(0.5 0.15 255);
+  --tone-topic: oklch(0.5 0.12 155);
   --c-people: var(--foreground);
   --c-company: var(--foreground);
   --c-gov: var(--ink-accent);
@@ -487,9 +509,8 @@
   --note: oklch(0.97 0.05 95);
   --dur-draw: .6s;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --ink-accent: oklch(0.72 0.17 27); --note: oklch(0.3 0.04 95); }
-}
+:root[data-theme="dark"] { --ink-accent: oklch(0.72 0.17 27); --tone-person: oklch(0.75 0.13 255); --tone-topic: oklch(0.75 0.12 155); --note: oklch(0.3 0.04 95); }
+:root[data-theme="warm"] { --note: oklch(0.92 0.06 90); }
 .story-region .region-hit { fill: transparent; cursor: pointer; }
 .story-region.is-away { opacity: .35; transition: opacity .3s; }
 .story-region.is-away:hover { opacity: .6; }

@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { cn } from 'cn';
 
 import { buttonVariants } from '@/components/ui/button';
+import { ThemeSwitch } from '@/components/theme-switch';
 
 const ITEMS = [
   { href: '/', label: 'Today', match: (path: string) => path === '/' },
@@ -21,7 +22,7 @@ export function SiteHeader({ edition }: { edition: { kicker: string; date: strin
   const pathname = usePathname();
 
   return (
-    <header className="border-b-4 border-double border-foreground">
+    <header className="relative border-b-4 border-double border-foreground">
       <a
         className="fixed top-2 left-2 z-50 -translate-y-20 rounded-md bg-foreground px-3 py-2 font-sans text-sm text-background focus:translate-y-0"
         href="#main-content"
@@ -29,7 +30,8 @@ export function SiteHeader({ edition }: { edition: { kicker: string; date: strin
         Skip to content
       </a>
       <div className="mx-auto max-w-6xl px-6">
-        <Link href="/" className="grid justify-items-center gap-1 pt-5 pb-4 text-center" aria-label={edition ? `${edition.kicker}, ${edition.date}` : 'Today'}>
+        <div className="flex justify-end pt-3 sm:absolute sm:top-4 sm:right-6 sm:pt-0"><ThemeSwitch /></div>
+        <Link href="/" className="grid justify-items-center gap-1 pt-2 pb-4 text-center sm:pt-5" aria-label={edition ? `${edition.kicker}, ${edition.date}` : 'Today'}>
           <span className="font-sans text-[0.6875rem] font-semibold tracking-[0.14em] text-muted-foreground uppercase">{edition?.kicker ?? 'The AI brief'}</span>
           <span className="font-serif text-3xl leading-none font-black tracking-tight text-balance sm:text-5xl">{edition?.date ?? 'Today'}</span>
         </Link>
