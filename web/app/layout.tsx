@@ -3,6 +3,7 @@ import { Inter, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
 import { cap, fmtDate } from '../lib/format';
 import { getLatestBrief } from '../lib/vault';
+import { ThemeSwitch } from '../components/theme-switch';
 import { SiteHeader } from './site-header';
 
 const serif = Source_Serif_4({ subsets: ['latin'], variable: '--font-source-serif', display: 'swap' });
@@ -46,6 +47,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${serif.variable} ${sans.variable} min-h-svh font-serif antialiased`}>
         <SiteHeader edition={latest ? { kicker: `${cap(latest.data.session as string)} edition`, date: fmtDate(latest.data.date as string, true) } : null} />
         <main id="main-content" className="mx-auto w-full max-w-6xl px-6 pt-10 pb-24">{children}</main>
+        <footer className="mx-auto flex max-w-6xl items-center justify-between border-t border-border px-6 py-4 font-sans text-xs text-muted-foreground sm:hidden">
+          <span>Appearance</span>
+          <ThemeSwitch />
+        </footer>
       </body>
     </html>
   );

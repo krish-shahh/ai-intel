@@ -30,11 +30,11 @@ export function SiteHeader({ edition }: { edition: { kicker: string; date: strin
         Skip to content
       </a>
       <div className="mx-auto max-w-6xl px-6">
-        <div className="flex justify-end pt-3 sm:absolute sm:top-4 sm:right-6 sm:pt-0"><ThemeSwitch /></div>
-        <Link href="/" className="grid justify-items-center gap-1 pt-2 pb-4 text-center sm:pt-5" aria-label={edition ? `${edition.kicker}, ${edition.date}` : 'Today'}>
+        <Link href="/" className="grid justify-items-center gap-1 pt-5 pb-4 text-center" aria-label={edition ? `${edition.kicker}, ${edition.date}` : 'Today'}>
           <span className="font-sans text-[0.6875rem] font-semibold tracking-[0.14em] text-muted-foreground uppercase">{edition?.kicker ?? 'The AI brief'}</span>
           <span className="font-serif text-3xl leading-none font-black tracking-tight text-balance sm:text-5xl">{edition?.date ?? 'Today'}</span>
         </Link>
+        <div className="relative">
         <nav aria-label="Main navigation" className="-mx-6 flex justify-center gap-0 px-2 sm:overflow-x-auto sm:gap-1 sm:px-6">
           {ITEMS.map(({ href, label, match }) => {
             const active = match(pathname);
@@ -54,6 +54,8 @@ export function SiteHeader({ edition }: { edition: { kicker: string; date: strin
             );
           })}
         </nav>
+        <div className="absolute inset-y-0 right-0 hidden items-center sm:flex"><ThemeSwitch /></div>
+        </div>
       </div>
     </header>
   );
