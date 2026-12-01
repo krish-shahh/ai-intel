@@ -105,7 +105,9 @@ function buildAll() {
     }
   }
 
-  byCollection.briefs.sort((a, b) => (b.data.date as string || '').localeCompare(a.data.date as string || '') || b.slug.localeCompare(a.slug));
+  // Newest first. Alphabetically "morning" sorts after "evening", so rank the session explicitly.
+  const sessionRank = (slug: string) => (slug.endsWith('-evening') ? 1 : 0);
+  byCollection.briefs.sort((a, b) => (b.data.date as string || '').localeCompare(a.data.date as string || '') || sessionRank(b.slug) - sessionRank(a.slug) || b.slug.localeCompare(a.slug));
   byCollection.people.sort((a, b) => ((a.data.name as string) || a.slug).localeCompare((b.data.name as string) || b.slug));
   byCollection.companies.sort((a, b) => ((a.data.name as string) || a.slug).localeCompare((b.data.name as string) || b.slug));
   byCollection.topics.sort((a, b) => ((a.data.title as string) || a.slug).localeCompare((b.data.title as string) || b.slug));
