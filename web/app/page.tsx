@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import { briefLabel, cap, fmtDate } from '../lib/format';
 import { Explainer } from '../components/explainer/Explainer';
+import { PageHeader } from '../components/page-header';
+import { Prose } from '../components/prose';
+import { Separator } from '@/components/ui/separator';
 import { getBriefExplainer, getBriefNeighbors, getCollectionList, getLatestBrief, getRecentBriefs } from '../lib/vault';
 
 function readingMinutes(text: string): number {
@@ -17,9 +20,9 @@ export default function HomePage() {
 
   if (!brief) {
     return (
-      <section className="empty-state">
-        <h1>No brief yet</h1>
-        <p>Your next AI and tech digest will appear here.</p>
+      <section className="grid min-h-[42vh] content-center gap-2">
+        <h1 className="font-serif text-3xl font-bold">No brief yet</h1>
+        <p className="font-sans text-muted-foreground">Your next AI and tech digest will appear here.</p>
       </section>
     );
   }
@@ -29,11 +32,11 @@ export default function HomePage() {
   if (explainer) {
     return (
       <>
-        <h1 className="visually-hidden">Today: {briefLabel(brief)}</h1>
+        <h1 className="sr-only">Today: {briefLabel(brief)}</h1>
         <Explainer spec={explainer} briefHtml={brief.html} />
-        <nav className="canvas-nav" aria-label="Brief navigation">
-          {neighbors.older ? <Link href={`/briefs/${neighbors.older.slug}`}>← Previous edition</Link> : <span />}
-          <Link href="/briefs">All editions</Link>
+        <nav aria-label="Brief navigation" className="mt-8 flex justify-between gap-4 border-t pt-4 font-sans text-sm">
+          {neighbors.older ? <Link className="underline underline-offset-4" href={`/briefs/${neighbors.older.slug}`}>← Previous edition</Link> : <span />}
+          <Link className="underline underline-offset-4" href="/briefs">All editions</Link>
         </nav>
       </>
     );
@@ -44,43 +47,45 @@ export default function HomePage() {
   const session = cap(brief.data.session as string) || 'Daily';
 
   return (
-    <div className="reader-home">
-      <header className="page-intro">
-        <p className="edition-kicker">{session} brief · {fmtDate(brief.data.date as string, true)}</p>
-        <h1>Today</h1>
-        <p className="edition-meta">About {readingMinutes(brief.rawBody)} minutes to read</p>
-      </header>
-
-      <article className="edition-reading">
-        <div className="prose edition-prose" dangerouslySetInnerHTML={{ __html: brief.html }} />
-        <nav className="edition-pagination" aria-label="Brief navigation">
-          {neighbors.older ? <Link href={`/briefs/${neighbors.older.slug}`}>Previous edition</Link> : <span />}
-          <Link href="/briefs">All editions</Link>
+    <div>
+      <PageHeader
+        eyebrow={`${session} brief · ${fmtDate(brief.data.date as string, true)}`}
+        title="Today"
+        subtitle={`About ${readingMinutes(brief.rawBody)} minutes to read`}
+      />
+      <article>
+        <Prose html={brief.html} />
+        <nav aria-label="Brief navigation" className="mt-8 flex justify-between gap-4 border-t pt-4 font-sans text-sm">
+          {neighbors.older ? <Link className="underline underline-offset-4" href={`/briefs/${neighbors.older.slug}`}>Previous edition</Link> : <span />}
+          <Link className="underline underline-offset-4" href="/briefs">All editions</Link>
         </nav>
       </article>
 
-      <section className="reading-index" aria-label="In this edition">
-        <h2>In this edition</h2>
-        <p>
-          <Link href="/people">{peopleInBrief.length} people</Link>
-          <span> · </span>
-          <Link href="/companies">{companiesInBrief.length} companies</Link>
-          <span> · </span>
-          <Link href="/topics">{topicsInBrief.length} topics</Link>
+      <Separator className="mt-10" />
+      <section aria-label="In this edition" className="mt-4 font-sans text-sm">
+        <h2 className="mb-2 text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">In this edition</h2>
+        <p className="text-muted-foreground">
+          <Link className="underline underline-offset-4" href="/people">{peopleInBrief.length} people</Link>
+          {' · '}
+          <Link className="underline underline-offset-4" href="/companies">{companiesInBrief.length} companies</Link>
+          {' · '}
+          <Link className="underline underline-offset-4" href="/topics">{topicsInBrief.length} topics</Link>
         </p>
-        <div className="reading-index-counts">
-          <Link href="/topics">Browse {topics.length} topics</Link>
-          <Link href="/companies">Browse {companies.length} companies</Link>
-          <Link href="/people">Browse {people.length} people</Link>
+        <div className="mt-3 grid gap-1.5">
+          <Link className="w-fit underline underline-offset-4" href="/topics">Browse {topics.length} topics</Link>
+          <Link className="w-fit underline underline-offset-4" href="/companies">Browse {companies.length} companies</Link>
+          <Link className="w-fit underline underline-offset-4" href="/people">Browse {people.length} people</Link>
         </div>
       </section>
 
       {recent.length > 1 && (
-        <nav className="recent-editions" aria-label="Recent editions">
-          <h2>Recent editions</h2>
-          {recent.filter((item) => item.slug !== brief.slug).map((item) => (
-            <Link href={`/briefs/${item.slug}`} key={item.slug}>{briefLabel(item)}</Link>
-          ))}
+        <nav aria-label="Recent editions" className="mt-10 border-t pt-4 font-sans text-sm">
+          <h2 className="mb-2 text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">Recent editions</h2>
+          <div className="grid gap-1.5">
+            {recent.filter((item) => item.slug !== brief.slug).map((item) => (
+              <Link className="w-fit underline underline-offset-4" href={`/briefs/${item.slug}`} key={item.slug}>{briefLabel(item)}</Link>
+            ))}
+          </div>
         </nav>
       )}
     </div>

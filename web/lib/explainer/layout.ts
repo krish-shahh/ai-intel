@@ -81,7 +81,13 @@ export function layoutStory(story: Story): StoryLayout {
 
   const usesRow = story.scene === 'flow' || story.scene === 'chain' || story.scene === 'standoff';
   const rowIds = usesRow ? [...firstBeat.keys()].sort((a, b) => firstBeat.get(a)! - firstBeat.get(b)!) : [];
-  const blockedPairs = new Set(story.beats.flatMap((beat) => (beat.draw || []).flatMap((item) => ('block' in item ? [[...item.on].sort().join('|')] : []))));
+  // A barrier stands in one gap. If the actors it separates aren't neighbours, it goes in the
+  // gap just before the farther one, so it never lands on top of an actor in between.
+  const barrierPair = (on: [string, string]): [string, string] => {
+    const [lo, hi] = on.map((id) => rowIds.indexOf(id)).sort((x, y) => x - y);
+    return lo >= 0 && hi - lo > 1 ? [rowIds[hi - 1], rowIds[hi]] : on;
+  };
+  const blockedPairs = new Set(story.beats.flatMap((beat) => (beat.draw || []).flatMap((item) => ('block' in item ? [[...barrierPair(item.on)].sort().join('|')] : []))));
   // A gap that will hold a barrier gets extra room so the arrow's label fits beside it.
   const gapAfter = rowIds.map((id, i) => (i < rowIds.length - 1 && blockedPairs.has([id, rowIds[i + 1]].sort().join('|')) ? 1.6 : 0));
   const slot = (ROW_RIGHT - ROW_LEFT) / Math.max(rowIds.length + gapAfter.reduce((a, b) => a + b, 0), 1);
@@ -141,8 +147,9 @@ export function layoutStory(story: Story): StoryLayout {
     }
     if ('block' in item && usesRow) {
       const blocker = actors.get(item.block);
-      const a = boxes.get(item.on[0]);
-      const c = boxes.get(item.on[1]);
+      const [first, second] = barrierPair(item.on);
+      const a = boxes.get(first);
+      const c = boxes.get(second);
       if (!blocker || !a || !c) return;
       const x = (Math.min(a.right, c.right) + Math.max(a.left, c.left)) / 2;
       const labels = wrap(blocker.label, 18);

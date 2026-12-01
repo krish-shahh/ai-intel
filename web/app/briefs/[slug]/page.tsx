@@ -2,6 +2,8 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Explainer } from '../../../components/explainer/Explainer';
+import { PageHeader } from '../../../components/page-header';
+import { Prose } from '../../../components/prose';
 import { getBrief, getAllBriefSlugs, getBriefExplainer, getBriefNeighbors } from '../../../lib/vault';
 import { briefLabel, cap, fmtDate } from '../../../lib/format';
 
@@ -26,11 +28,11 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
   if (explainer) {
     return (
       <>
-        <h1 className="visually-hidden">{briefLabel(brief)}</h1>
+        <h1 className="sr-only">{briefLabel(brief)}</h1>
         <Explainer spec={explainer} briefHtml={brief.html} />
-        <nav className="canvas-nav" aria-label="Brief navigation">
-          {older ? <Link href={`/briefs/${older.slug}`}>← {briefLabel(older)}</Link> : <span />}
-          {newer ? <Link href={`/briefs/${newer.slug}`}>{briefLabel(newer)} →</Link> : <span />}
+        <nav aria-label="Brief navigation" className="mt-8 flex justify-between gap-4 border-t pt-4 font-sans text-sm">
+          {older ? <Link className="underline underline-offset-4" href={`/briefs/${older.slug}`}>← {briefLabel(older)}</Link> : <span />}
+          {newer ? <Link className="underline underline-offset-4" href={`/briefs/${newer.slug}`}>{briefLabel(newer)} →</Link> : <span />}
         </nav>
       </>
     );
@@ -41,23 +43,23 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
 
   return (
     <article>
-      <div className="eyebrow">{cap(brief.data.session as string)} brief</div>
-      <h1 className="pagetitle">{fmtDate(brief.data.date as string, true)}</h1>
-      <div className="subtitle">
-        {people.length} people · {companies.length} companies · {topics.length} topics
-      </div>
-      <div className="prose" dangerouslySetInnerHTML={{ __html: brief.html }} />
-      <nav className="brief-nav" aria-label="Brief navigation">
+      <PageHeader
+        eyebrow={`${cap(brief.data.session as string)} brief`}
+        title={fmtDate(brief.data.date as string, true)}
+        subtitle={`${people.length} people · ${companies.length} companies · ${topics.length} topics`}
+      />
+      <Prose html={brief.html} />
+      <nav aria-label="Brief navigation" className="mt-8 flex justify-between gap-4 border-t pt-4 font-sans text-sm">
         {older ? (
-          <Link href={`/briefs/${older.slug}`}>
-            <small>Older brief</small>
-            <span>{briefLabel(older)}</span>
+          <Link href={`/briefs/${older.slug}`} className="grid gap-0.5">
+            <small className="text-xs text-muted-foreground">Older brief</small>
+            <span className="underline underline-offset-4">{briefLabel(older)}</span>
           </Link>
         ) : <span />}
         {newer ? (
-          <Link href={`/briefs/${newer.slug}`} className="next">
-            <small>Newer brief</small>
-            <span>{briefLabel(newer)}</span>
+          <Link href={`/briefs/${newer.slug}`} className="ml-auto grid gap-0.5 text-right">
+            <small className="text-xs text-muted-foreground">Newer brief</small>
+            <span className="underline underline-offset-4">{briefLabel(newer)}</span>
           </Link>
         ) : <span />}
       </nav>

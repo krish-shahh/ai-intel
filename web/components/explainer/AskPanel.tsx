@@ -3,6 +3,10 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { MiniMarkdown } from './MiniMarkdown';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card } from '@/components/ui/card';
+import { Textarea } from '@/components/ui/textarea';
 
 import type { Selection, useNano } from '../../hooks/use-nano';
 
@@ -79,30 +83,35 @@ export function AskPanel({ nano, selection, anchor, onClose }: Props) {
   };
 
   return (
-    <div
-      className="ask-popup"
+    <Card
+      className="fixed z-60 max-h-[min(70vh,560px)] gap-0 overflow-hidden py-0 font-sans text-sm shadow-xl"
       role="dialog"
       aria-label="Ask about your selection"
       style={{ left: pos.x, top: pos.y, width: WIDTH }}
       onKeyDown={(event) => event.key === 'Escape' && onClose()}
     >
-      <div className="ask-popup-head" onPointerDown={onHeaderDown} onPointerMove={onHeaderMove} onPointerUp={() => (dragRef.current = null)}>
+      <div
+        className="flex cursor-grab touch-none items-center justify-between gap-2 border-b py-1 pr-1 pl-4 text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase select-none active:cursor-grabbing"
+        onPointerDown={onHeaderDown}
+        onPointerMove={onHeaderMove}
+        onPointerUp={() => (dragRef.current = null)}
+      >
         <span>Ask about this</span>
-        <button type="button" aria-label="Close" onClick={onClose}>×</button>
+        <Button variant="ghost" size="icon" aria-label="Close" onClick={onClose}>×</Button>
       </div>
-      <div className="ask-popup-body">
-        <div className="sel-chips">
-          {selection.items.map((item) => <span key={item.label} className="sel-chip">{item.label}</span>)}
+      <div className="flex flex-col gap-2.5 overflow-y-auto px-4 pt-3 pb-4">
+        <div className="flex flex-wrap items-center gap-1.5">
+          {selection.items.map((item) => (
+            <Badge key={item.label} variant="outline" className="border-dashed font-hand text-base">{item.label}</Badge>
+          ))}
         </div>
-        {nano.status === 'downloadable' && (
-          <button type="button" className="ask-enable" onClick={nano.enable}>Turn on on-device AI</button>
-        )}
+        {nano.status === 'downloadable' && <Button variant="outline" size="lg" onClick={nano.enable}>Turn on on-device AI</Button>}
         {nano.status === 'downloading' && (
-          <p className="ask-hint">Downloading Gemini Nano… {Math.round(nano.downloadProgress * 100)}%</p>
+          <p className="text-muted-foreground">Downloading Gemini Nano… {Math.round(nano.downloadProgress * 100)}%</p>
         )}
         {nano.status === 'ready' && (
-          <form className="ask-row" onSubmit={submit}>
-            <textarea
+          <form className="flex items-end gap-2" onSubmit={submit}>
+            <Textarea
               ref={inputRef}
               rows={1}
               aria-label="Your question"
@@ -115,14 +124,19 @@ export function AskPanel({ nano, selection, anchor, onClose }: Props) {
                 }
               }}
               placeholder="Ask about what you selected"
+              className="max-h-40 min-h-11 flex-1 resize-none [field-sizing:content]"
             />
-            <button type="submit" disabled={isBusy || !question.trim()}>{isBusy ? '…' : 'Ask'}</button>
+            <Button type="submit" size="lg" disabled={isBusy || !question.trim()}>{isBusy ? '…' : 'Ask'}</Button>
           </form>
         )}
-        {answer && <div className="ask-answer" aria-live="polite"><MiniMarkdown text={answer} /></div>}
-        <p className="ask-note">Gemini Nano, on this laptop, from this brief only.</p>
+        {answer && (
+          <div className="rounded-md bg-muted px-3 py-2.5 font-serif text-[0.9375rem] leading-relaxed" aria-live="polite">
+            <MiniMarkdown text={answer} />
+          </div>
+        )}
+        <p className="text-[0.6875rem] text-muted-foreground">Gemini Nano, on this laptop, from this brief only.</p>
       </div>
-    </div>
+    </Card>
   );
 }
 

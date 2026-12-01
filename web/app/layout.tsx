@@ -1,7 +1,10 @@
 import type { Metadata, Viewport } from 'next';
-import './tailwind.css';
+import { Inter, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
-import { DockNav } from './dock-nav';
+import { SiteHeader } from './site-header';
+
+const serif = Source_Serif_4({ subsets: ['latin'], variable: '--font-source-serif', display: 'swap' });
+const sans = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ai-krish.vercel.app'),
@@ -22,7 +25,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#f6f3e9',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#0a0a0a' },
+  ],
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
@@ -31,9 +37,9 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>
-        <DockNav />
-        <main id="main-content" className="app-main">{children}</main>
+      <body className={`${serif.variable} ${sans.variable} min-h-svh font-serif antialiased`}>
+        <SiteHeader />
+        <main id="main-content" className="mx-auto w-full max-w-[44rem] px-5 pt-8 pb-20">{children}</main>
       </body>
     </html>
   );

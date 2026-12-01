@@ -105,7 +105,7 @@ export function StoryPlayer({
       ref={rootRef}
       data-slot="story-player"
       data-fullscreen={isFullscreen ? '' : undefined}
-      className="story-player group/player relative isolate grid w-full grid-cols-[minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)_auto_auto] overflow-hidden rounded-xl bg-card text-foreground ring-(length:--hairline) ring-foreground/15 data-fullscreen:h-dvh data-fullscreen:rounded-none data-fullscreen:ring-0"
+      className="group/player relative isolate font-sans grid w-full grid-cols-[minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)_auto_auto] overflow-hidden rounded-xl bg-card text-foreground ring-(length:--hairline) ring-foreground/15 data-fullscreen:h-dvh data-fullscreen:rounded-none data-fullscreen:ring-0"
     >
       <div className="flex min-h-7 flex-wrap items-baseline justify-between gap-x-4 px-4 pt-2.5 text-xs text-muted-foreground">
         {header}
@@ -115,7 +115,7 @@ export function StoryPlayer({
 
       <p
         aria-live="polite"
-        className="min-h-[4.5em] border-t border-border px-4 py-3 font-(family-name:--serif) text-[17px]/[1.5] text-pretty group-data-fullscreen/player:text-2xl/[1.45]"
+        className="min-h-[4.5em] border-t border-border px-4 py-3 font-serif text-[17px]/[1.5] text-pretty group-data-fullscreen/player:text-2xl/[1.45]"
       >
         {caption}
       </p>

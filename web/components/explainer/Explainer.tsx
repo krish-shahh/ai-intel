@@ -8,6 +8,8 @@ import { bboxOf, layoutEdition, layoutStory } from '../../lib/explainer/layout';
 import { AskPanel } from './AskPanel';
 import { Sketch } from './Sketch';
 import { StoryPlayer } from './StoryPlayer';
+import { Prose } from '../prose';
+import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 import type { Region, StoryLayout } from '../../lib/explainer/layout';
 import type { Chapter } from './StoryPlayer';
@@ -202,17 +204,20 @@ export function Explainer({ spec, briefHtml }: Props) {
 
   const story = active?.story;
   return (
-    <>
-    <div className={`explainer ${hand.variable}`}>
-      <nav className="explainer-stories" aria-label="Stories in this brief">
-        <button type="button" className={activeId === null ? 'is-active' : ''} onClick={() => go(null)}>Overview</button>
-        {spec.stories.map((s, i) => (
-          <button type="button" key={s.id} className={s.id === activeId ? 'is-active' : ''} onClick={() => go(s.id)}>
-            <span className="num">{i + 1}</span> {shortTitle(s.question)}
-          </button>
-        ))}
-        <a className="text-control" href="#full-brief">Full brief ↓</a>
-      </nav>
+    <div className={hand.variable}>
+      <div className="mb-3 flex items-center gap-3 font-sans">
+        <Tabs value={activeId ?? 'overview'} onValueChange={(value) => go(value === 'overview' ? null : value)} className="min-w-0 flex-1">
+          <TabsList variant="line" aria-label="Stories in this brief" className="w-full justify-start overflow-x-auto [scrollbar-width:none]">
+            <TabsTrigger value="overview" className="flex-none">Overview</TabsTrigger>
+            {spec.stories.map((s, i) => (
+              <TabsTrigger key={s.id} value={s.id} className="flex-none">
+                <span className="tabular-nums">{i + 1}</span> {shortTitle(s.question)}
+              </TabsTrigger>
+            ))}
+          </TabsList>
+        </Tabs>
+        <a className="text-sm whitespace-nowrap text-muted-foreground underline underline-offset-4 hover:text-foreground" href="#full-brief">Full brief ↓</a>
+      </div>
 
       <StoryPlayer
         header={
@@ -251,7 +256,7 @@ export function Explainer({ spec, briefHtml }: Props) {
       >
         <svg
           ref={svgRef}
-          className={`explainer-svg ${canAsk && active ? 'can-select' : ''}`}
+          className={`block aspect-[25/16] w-full touch-pan-y select-none max-sm:aspect-[4/5] group-data-fullscreen/player:aspect-auto group-data-fullscreen/player:h-full [&_text]:fill-current [&_text]:font-hand [&_text]:stroke-background [&_text]:stroke-[6px] [&_text]:[paint-order:stroke] [&_text]:[stroke-linejoin:round] ${canAsk && active ? 'cursor-crosshair' : ''}`}
           viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`}
           role="img"
           aria-label={story ? story.question : `All stories: ${spec.tldr}`}
@@ -277,13 +282,12 @@ export function Explainer({ spec, briefHtml }: Props) {
           })}
         </svg>
       </StoryPlayer>
-    </div>
 
-    <section id="full-brief" className="explainer-rest" aria-label="Full brief">
-      <h2>The full brief</h2>
-      <div className="prose" dangerouslySetInnerHTML={{ __html: briefHtml }} />
-    </section>
-    </>
+      <section id="full-brief" aria-label="Full brief" className="scroll-mt-4 pt-10">
+        <h2 className="mb-3 border-b pb-2 font-sans text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">The full brief</h2>
+        <Prose html={briefHtml} />
+      </section>
+    </div>
   );
 }
 

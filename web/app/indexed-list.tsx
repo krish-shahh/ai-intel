@@ -1,7 +1,10 @@
 'use client';
 
 import Link from 'next/link';
+import { cn } from 'cn';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+
+import { Input } from '@/components/ui/input';
 
 export interface IndexedItem {
   slug: string;
@@ -113,27 +116,31 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
   }, []);
 
   return (
-    <div className="indexed-list">
-      <div className="search-row">
-        <input
+    <div className="relative">
+      <div className="sticky top-0 z-5 bg-background pt-2 pb-4">
+        <Input
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={placeholder}
-          className="search-input"
           aria-label={placeholder}
+          className="max-w-md font-sans"
         />
       </div>
 
-      <div className="indexed-list-body" ref={listRef}>
-        {filtered.length === 0 && <div className="empty">No matches.</div>}
+      <div className="columns-[13.5rem] gap-8 pr-5 max-[350px]:columns-1" ref={listRef}>
+        {filtered.length === 0 && <p className="py-8 text-center font-sans text-sm text-muted-foreground">No matches.</p>}
         {filtered.map(({ group, items: groupItems }) => (
-          <section key={group} data-group={group} className={groupItems.length > 8 ? 'directory-group directory-group-long' : 'directory-group'}>
-            <div className="group-label">{group}</div>
+          <section
+            key={group}
+            data-group={group}
+            className={cn('mb-5 inline-block w-full align-top', groupItems.length > 8 ? 'block [break-inside:auto]' : '[break-inside:avoid]')}
+          >
+            <h2 className="mb-1.5 border-b pb-1.5 font-sans text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase">{group}</h2>
             {groupItems.map((item) => (
-              <Link key={item.slug} href={item.href} className="list-row">
-                <div className="title">{item.title}</div>
-                {item.subtitle && <div className="meta">{item.subtitle}</div>}
+              <Link key={item.slug} href={item.href} className="group block py-1 [break-inside:avoid]">
+                <div className="font-serif text-base leading-snug group-hover:underline group-hover:underline-offset-4">{item.title}</div>
+                {item.subtitle && <div className="font-sans text-[0.6875rem] text-muted-foreground">{item.subtitle}</div>}
               </Link>
             ))}
           </section>
@@ -144,7 +151,7 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
         <>
           <div
             ref={scrubberRef}
-            className="scrubber"
+            className="fixed top-1/2 right-1 z-15 flex -translate-y-1/2 touch-none flex-col items-center justify-between bg-background px-0.5 py-1 select-none"
             onPointerDown={handlePointerDown}
             onPointerMove={handlePointerMove}
             onPointerUp={endScrub}
@@ -154,7 +161,10 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
               <button
                 key={group}
                 type="button"
-                className={activeIndex === i ? 'scrubber-letter scrubber-letter-active' : 'scrubber-letter'}
+                className={cn(
+                  'cursor-pointer px-1 py-0.5 font-sans text-[0.625rem] leading-none text-muted-foreground hover:text-foreground hover:underline',
+                  activeIndex === i && 'text-foreground underline',
+                )}
                 onClick={() => jumpTo(group)}
                 tabIndex={-1}
               >
@@ -164,7 +174,10 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
           </div>
 
           {activeIndex !== null && (
-            <div className="scrubber-bubble" style={{ top: pointerY, left: barLeft }}>
+            <div
+              className="pointer-events-none fixed z-30 grid size-11 -translate-x-full -translate-y-1/2 place-items-center rounded-md border bg-popover font-serif text-xl text-popover-foreground shadow-md"
+              style={{ top: pointerY, left: barLeft - 12 }}
+            >
               {groups[activeIndex].short}
             </div>
           )}

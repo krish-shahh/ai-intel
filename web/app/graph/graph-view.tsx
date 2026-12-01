@@ -1,6 +1,12 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+
+import { Badge } from '@/components/ui/badge';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
+import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from '@/components/ui/select';
+import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
+
 import type { GraphData, GraphNode, GraphNodeType } from '../../lib/graph-data';
 
 const TYPE_LABEL: Record<GraphNodeType, string> = { brief: 'Briefs', person: 'People', company: 'Companies', topic: 'Topics' };
@@ -71,78 +77,96 @@ export function GraphView({ data }: { data: GraphData }) {
     setTypeFilter('all');
   }
 
-  if (model.ranked.length === 0) return <div className="empty">Nothing to connect yet.</div>;
+  if (model.ranked.length === 0) return <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing to connect yet.</p>;
 
   return (
-    <div className="graph-page">
-      <div className="graph-explore-bar">
-        <label className="graph-search-label" htmlFor="graph-entity-select">Explore from</label>
-        <select
-          id="graph-entity-select"
-          className="graph-select"
+    <div className="flex flex-col gap-4 font-sans">
+      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-3">
+        <label className="text-xs whitespace-nowrap text-muted-foreground" htmlFor="graph-entity-select">Explore from</label>
+        <Select
           value={focus?.id ?? ''}
-          onChange={(event) => {
-            const node = model.ranked.find((entity) => entity.id === event.target.value);
+          onValueChange={(id) => {
+            const node = model.ranked.find((entity) => entity.id === id);
             if (node) chooseEntity(node);
           }}
         >
-          {ENTITY_TYPES.map((type) => (
-            <optgroup key={type} label={TYPE_LABEL[type]}>
-              {model.ranked.filter((node) => node.type === type).map((node) => (
-                <option key={node.id} value={node.id}>{node.label}</option>
-              ))}
-            </optgroup>
-          ))}
-        </select>
+          <SelectTrigger id="graph-entity-select" className="w-full sm:max-w-sm">
+            <SelectValue />
+          </SelectTrigger>
+          <SelectContent>
+            {ENTITY_TYPES.map((type) => (
+              <SelectGroup key={type}>
+                <SelectLabel>{TYPE_LABEL[type]}</SelectLabel>
+                {model.ranked.filter((node) => node.type === type).map((node) => (
+                  <SelectItem key={node.id} value={node.id}>{node.label}</SelectItem>
+                ))}
+              </SelectGroup>
+            ))}
+          </SelectContent>
+        </Select>
       </div>
 
-      <div className="graph-toolbar">
-        <div className="range-switch" aria-label="Connection time range">
-          {RANGES.map((item) => (
-            <button key={item.key} type="button" className={range === item.key ? 'text-control is-active' : 'text-control'} onClick={() => setRange(item.key)}>
-              {item.label}
-            </button>
-          ))}
-        </div>
-        {focus && <span className="graph-count">{model.degree.get(focus.id) ?? 0} briefs mention this</span>}
+      <div className="flex items-center justify-between gap-3">
+        <ToggleGroup
+          type="single"
+          variant="outline"
+          size="sm"
+          value={range}
+          onValueChange={(value) => value && setRange(value as typeof range)}
+          aria-label="Connection time range"
+        >
+          {RANGES.map((item) => <ToggleGroupItem key={item.key} value={item.key}>{item.label}</ToggleGroupItem>)}
+        </ToggleGroup>
+        {focus && <span className="text-xs text-muted-foreground tabular-nums">{model.degree.get(focus.id) ?? 0} briefs mention this</span>}
       </div>
 
       {focus && (
-        <div className="relation-map">
-          <div className="relation-root">
-            <span className={`relation-type ${focus.type}`}>{TYPE_LABEL[focus.type].replace(/s$/, '')}</span>
-            <a href={focus.href} className="relation-root-link">{focus.label}</a>
-            <span className="relation-root-note">Shared coverage connects this to</span>
+        <div>
+          <div className="grid justify-items-center gap-1 rounded-lg border px-3 py-4 text-center">
+            <Badge variant="secondary">{TYPE_LABEL[focus.type].replace(/s$/, '')}</Badge>
+            <a href={focus.href} className="font-serif text-2xl leading-tight font-bold text-balance underline-offset-4 hover:underline">{focus.label}</a>
+            <span className="text-xs text-muted-foreground">Shared coverage connects this to</span>
           </div>
 
-          <div className="relation-filter" aria-label="Filter connected entities">
+          <ToggleGroup
+            type="single"
+            size="sm"
+            value={typeFilter}
+            onValueChange={(value) => value && setTypeFilter(value as typeof typeFilter)}
+            aria-label="Filter connected entities"
+            className="mt-3 flex-wrap justify-start"
+          >
             {(['all', ...ENTITY_TYPES] as const).map((type) => (
-              <button key={type} type="button" className={typeFilter === type ? 'relation-filter-button is-active' : 'relation-filter-button'} onClick={() => setTypeFilter(type)}>
-                {type === 'all' ? 'All connections' : TYPE_LABEL[type]}
-              </button>
+              <ToggleGroupItem key={type} value={type}>{type === 'all' ? 'All connections' : TYPE_LABEL[type]}</ToggleGroupItem>
             ))}
-          </div>
+          </ToggleGroup>
 
           {groups.length ? (
-            <div className="relation-groups">
+            <div className="mt-4 grid gap-6">
               {groups.map(({ type, items }) => (
-                <section className="relation-group" key={type}>
-                  <h2><span className={`graph-kind-dot ${type}`} />{TYPE_LABEL[type]} <small>{items.length}</small></h2>
-                  <ol className="relation-list">
+                <section key={type}>
+                  <h2 className="mb-1 flex items-center gap-2 border-b pb-1.5 text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase">
+                    {TYPE_LABEL[type]} <span className="tabular-nums">{items.length}</span>
+                  </h2>
+                  <ol>
                     {items.map(({ node, briefs }) => (
-                      <li className="relation-item" key={node.id}>
-                        <button type="button" className="relation-node" onClick={() => chooseEntity(node)}>
+                      <li className="border-b py-2" key={node.id}>
+                        <button type="button" className="flex w-full cursor-pointer items-baseline justify-between gap-3 text-left font-serif text-base hover:underline hover:underline-offset-4" onClick={() => chooseEntity(node)}>
                           <span>{node.label}</span>
-                          <small>{briefs.length} {briefs.length === 1 ? 'shared brief' : 'shared briefs'}<span aria-hidden="true"> ↗</span></small>
+                          <small className="shrink-0 font-sans text-[0.6875rem] text-muted-foreground">{briefs.length} {briefs.length === 1 ? 'shared brief' : 'shared briefs'} ↗</small>
                         </button>
-                        <details className="relation-evidence">
-                          <summary>See {briefs.length === 1 ? 'brief' : 'briefs'} behind this link</summary>
-                          <ul>
-                            {[...briefs].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).map((brief) => (
-                              <li key={brief.id}><a href={brief.href}>{shortDate(brief.date)} · {brief.label}</a></li>
-                            ))}
-                          </ul>
-                        </details>
+                        <Collapsible>
+                          <CollapsibleTrigger className="mt-1 cursor-pointer text-xs text-muted-foreground hover:text-foreground">
+                            See {briefs.length === 1 ? 'brief' : 'briefs'} behind this link
+                          </CollapsibleTrigger>
+                          <CollapsibleContent>
+                            <ul className="mt-1.5 grid gap-0.5 pl-3 text-xs">
+                              {[...briefs].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).map((brief) => (
+                                <li key={brief.id}><a className="underline underline-offset-4" href={brief.href}>{shortDate(brief.date)} · {brief.label}</a></li>
+                              ))}
+                            </ul>
+                          </CollapsibleContent>
+                        </Collapsible>
                       </li>
                     ))}
                   </ol>
@@ -150,7 +174,7 @@ export function GraphView({ data }: { data: GraphData }) {
               ))}
             </div>
           ) : (
-            <p className="relation-empty">No shared briefs connect this entity in the selected range.</p>
+            <p className="my-4 font-serif text-sm text-muted-foreground">No shared briefs connect this entity in the selected range.</p>
           )}
         </div>
       )}

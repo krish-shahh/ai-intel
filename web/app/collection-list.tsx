@@ -1,4 +1,5 @@
 import { getCollectionList, type CollectionName, type NoteData } from '../lib/vault';
+import { PageHeader } from '../components/page-header';
 import { IndexedList, type IndexedItem } from './indexed-list';
 
 const TITLE_FIELD: Record<CollectionName, string> = { briefs: 'date', people: 'name', companies: 'name', topics: 'title' };
@@ -37,15 +38,9 @@ export function CollectionList({ name, heading }: { name: CollectionName; headin
 
   return (
     <>
-      <div className="collection-heading">
-        <div>
-          <div className="eyebrow">Library</div>
-          <h1 className="pagetitle">{heading}</h1>
-        </div>
-        <span className="collection-count">{items.length} entries</span>
-      </div>
+      <PageHeader eyebrow="Library" title={heading} aside={`${items.length} entries`} />
       {items.length === 0 ? (
-        <div className="empty">Nothing tracked yet.</div>
+        <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing tracked yet.</p>
       ) : (
         <IndexedList items={indexed} placeholder={PLACEHOLDER[name]} />
       )}

@@ -11,13 +11,13 @@ export function MiniMarkdown({ text }: { text: string }) {
   let paragraph: string[] = [];
 
   const flushParagraph = () => {
-    if (paragraph.length) blocks.push(<p key={blocks.length}>{inline(paragraph.join(' '))}</p>);
+    if (paragraph.length) blocks.push(<p key={blocks.length} className="mb-2 last:mb-0">{inline(paragraph.join(' '))}</p>);
     paragraph = [];
   };
   const flushList = () => {
     if (!list) return;
     const items = list.items.map((item, i) => <li key={i}>{inline(item)}</li>);
-    blocks.push(list.ordered ? <ol key={blocks.length}>{items}</ol> : <ul key={blocks.length}>{items}</ul>);
+    blocks.push(list.ordered ? <ol key={blocks.length} className="mb-2 list-decimal pl-5 last:mb-0">{items}</ol> : <ul key={blocks.length} className="mb-2 list-disc pl-5 last:mb-0">{items}</ul>);
     list = null;
   };
 
@@ -49,7 +49,7 @@ function inline(text: string): ReactNode[] {
   return parts.map((part, i) => {
     if (/^(\*\*|__).+\1$/.test(part)) return <strong key={i}>{part.slice(2, -2)}</strong>;
     if (/^([*_]).+\1$/.test(part)) return <em key={i}>{part.slice(1, -1)}</em>;
-    if (/^`.+`$/.test(part)) return <code key={i}>{part.slice(1, -1)}</code>;
+    if (/^`.+`$/.test(part)) return <code key={i} className="rounded bg-background px-1 font-mono text-[0.85em]">{part.slice(1, -1)}</code>;
     return <Fragment key={i}>{part}</Fragment>;
   });
 }

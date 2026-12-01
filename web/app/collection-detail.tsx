@@ -1,4 +1,7 @@
 import { notFound } from 'next/navigation';
+import { PageHeader } from '../components/page-header';
+import { Prose } from '../components/prose';
+import { Badge } from '@/components/ui/badge';
 import { getCollectionItem, type CollectionName } from '../lib/vault';
 
 const TITLE_FIELD: Record<CollectionName, string> = { briefs: 'date', people: 'name', companies: 'name', topics: 'title' };
@@ -16,22 +19,22 @@ export function CollectionDetail({ name, slug }: { name: CollectionName; slug: s
 
   return (
     <>
-      <div className="eyebrow">{KIND_LABEL[name]}</div>
-      <h1 className="pagetitle">{title}</h1>
-      {handle && (
-        <div className="subtitle">
-          <a href={`https://x.com/${handle.replace(/^@/, '')}`} target="_blank" rel="noreferrer">
+      <PageHeader
+        eyebrow={KIND_LABEL[name]}
+        title={title}
+        subtitle={handle && (
+          <a className="underline underline-offset-4" href={`https://x.com/${handle.replace(/^@/, '')}`} target="_blank" rel="noreferrer">
             {handle}
           </a>
-        </div>
-      )}
+        )}
+      />
       {(ticker || layer) && (
-        <div className="chips" style={{ marginBottom: 18 }}>
-          {ticker && <span className="chip">{ticker}</span>}
-          {layer && <span className="chip">{layer}</span>}
+        <div className="-mt-3 mb-6 flex flex-wrap gap-2">
+          {ticker && <Badge variant="outline">{ticker}</Badge>}
+          {layer && <Badge variant="outline">{layer}</Badge>}
         </div>
       )}
-      <article className="prose" dangerouslySetInnerHTML={{ __html: item.html }} />
+      <Prose html={item.html} />
     </>
   );
 }
