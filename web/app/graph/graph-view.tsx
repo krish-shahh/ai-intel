@@ -10,6 +10,7 @@ import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import type { GraphData, GraphNode, GraphNodeType } from '../../lib/graph-data';
 
 const TYPE_LABEL: Record<GraphNodeType, string> = { brief: 'Briefs', person: 'People', company: 'Companies', topic: 'Topics' };
+const SINGULAR: Record<GraphNodeType, string> = { brief: 'Brief', person: 'Person', company: 'Company', topic: 'Topic' };
 const ENTITY_TYPES: GraphNodeType[] = ['person', 'company', 'topic'];
 const RANGES = [
   { key: '30', label: '30 days' },
@@ -80,8 +81,9 @@ export function GraphView({ data }: { data: GraphData }) {
   if (model.ranked.length === 0) return <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing to connect yet.</p>;
 
   return (
-    <div className="flex flex-col gap-4 font-sans">
-      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-3">
+    <div className="grid gap-x-12 gap-y-8 font-sans lg:grid-cols-[18rem_minmax(0,1fr)]">
+      <aside className="grid content-start gap-4 lg:sticky lg:top-6 lg:self-start">
+      <div className="grid gap-1.5">
         <label className="text-xs whitespace-nowrap text-muted-foreground" htmlFor="graph-entity-select">Explore from</label>
         <Select
           value={focus?.id ?? ''}
@@ -90,7 +92,7 @@ export function GraphView({ data }: { data: GraphData }) {
             if (node) chooseEntity(node);
           }}
         >
-          <SelectTrigger id="graph-entity-select" className="w-full sm:max-w-sm">
+          <SelectTrigger id="graph-entity-select" className="w-full">
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
@@ -121,12 +123,16 @@ export function GraphView({ data }: { data: GraphData }) {
       </div>
 
       {focus && (
-        <div>
-          <div className="grid justify-items-center gap-1 rounded-lg border px-3 py-4 text-center">
-            <Badge variant="secondary">{TYPE_LABEL[focus.type].replace(/s$/, '')}</Badge>
+        <div className="grid justify-items-center gap-1 rounded-lg bg-muted/60 px-4 py-6 text-center">
+            <Badge variant="secondary">{SINGULAR[focus.type]}</Badge>
             <a href={focus.href} className="font-serif text-2xl leading-tight font-bold text-balance underline-offset-4 hover:underline">{focus.label}</a>
             <span className="text-xs text-muted-foreground">Shared coverage connects this to</span>
-          </div>
+        </div>
+      )}
+      </aside>
+
+      {focus && (
+        <div className="min-w-0">
 
           <ToggleGroup
             type="single"
@@ -134,7 +140,7 @@ export function GraphView({ data }: { data: GraphData }) {
             value={typeFilter}
             onValueChange={(value) => value && setTypeFilter(value as typeof typeFilter)}
             aria-label="Filter connected entities"
-            className="mt-3 flex-wrap justify-start"
+            className="flex-wrap justify-start"
           >
             {(['all', ...ENTITY_TYPES] as const).map((type) => (
               <ToggleGroupItem key={type} value={type}>{type === 'all' ? 'All connections' : TYPE_LABEL[type]}</ToggleGroupItem>
@@ -142,15 +148,15 @@ export function GraphView({ data }: { data: GraphData }) {
           </ToggleGroup>
 
           {groups.length ? (
-            <div className="mt-4 grid gap-6">
+            <div className="mt-6 grid gap-8 md:grid-cols-2">
               {groups.map(({ type, items }) => (
                 <section key={type}>
-                  <h2 className="mb-1 flex items-center gap-2 border-b pb-1.5 text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase">
+                  <h2 className="mb-2 flex items-center gap-2 text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase">
                     {TYPE_LABEL[type]} <span className="tabular-nums">{items.length}</span>
                   </h2>
                   <ol>
                     {items.map(({ node, briefs }) => (
-                      <li className="border-b py-2" key={node.id}>
+                      <li className="py-2" key={node.id}>
                         <button type="button" className="flex w-full cursor-pointer items-baseline justify-between gap-3 text-left font-serif text-base hover:underline hover:underline-offset-4" onClick={() => chooseEntity(node)}>
                           <span>{node.label}</span>
                           <small className="shrink-0 font-sans text-[0.6875rem] text-muted-foreground">{briefs.length} {briefs.length === 1 ? 'shared brief' : 'shared briefs'} ↗</small>

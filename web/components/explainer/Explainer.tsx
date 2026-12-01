@@ -284,7 +284,7 @@ export function Explainer({ spec, briefHtml }: Props) {
       </StoryPlayer>
 
       <section id="full-brief" aria-label="Full brief" className="scroll-mt-4 pt-10">
-        <h2 className="mb-3 border-b pb-2 font-sans text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">The full brief</h2>
+        <h2 className="mb-4 font-sans text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">The full brief</h2>
         <Prose html={briefHtml} />
       </section>
     </div>

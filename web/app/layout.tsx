@@ -39,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className={`${serif.variable} ${sans.variable} min-h-svh font-serif antialiased`}>
         <SiteHeader />
-        <main id="main-content" className="mx-auto w-full max-w-[44rem] px-5 pt-8 pb-20">{children}</main>
+        <main id="main-content" className="mx-auto w-full max-w-6xl px-6 pt-10 pb-24">{children}</main>
       </body>
     </html>
   );

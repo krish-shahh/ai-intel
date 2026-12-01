@@ -1,4 +1,5 @@
-import { getCollectionList, type CollectionName, type NoteData } from '../lib/vault';
+import { LinkPreviews } from '../components/link-previews';
+import { getCollectionList, getLinkPreviews, type CollectionName, type NoteData } from '../lib/vault';
 import { PageHeader } from '../components/page-header';
 import { IndexedList, type IndexedItem } from './indexed-list';
 
@@ -42,7 +43,9 @@ export function CollectionList({ name, heading }: { name: CollectionName; headin
       {items.length === 0 ? (
         <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing tracked yet.</p>
       ) : (
-        <IndexedList items={indexed} placeholder={PLACEHOLDER[name]} />
+        <LinkPreviews previews={getLinkPreviews(indexed.map((item) => item.href))}>
+          <IndexedList items={indexed} placeholder={PLACEHOLDER[name]} />
+        </LinkPreviews>
       )}
     </>
   );

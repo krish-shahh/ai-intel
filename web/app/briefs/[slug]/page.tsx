@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { ArticleLayout } from '../../../components/article-layout';
+import { BriefRail } from '../../../components/brief-rail';
 import { Explainer } from '../../../components/explainer/Explainer';
 import { PageHeader } from '../../../components/page-header';
 import { Prose } from '../../../components/prose';
-import { getBrief, getAllBriefSlugs, getBriefExplainer, getBriefNeighbors } from '../../../lib/vault';
+import { getBrief, getAllBriefSlugs, getBriefExplainer, getBriefNeighbors, getInternalHrefs, getLinkPreviews } from '../../../lib/vault';
 import { briefLabel, cap, fmtDate } from '../../../lib/format';
 
 export function generateStaticParams() {
@@ -25,31 +27,25 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
 
   const { older, newer } = getBriefNeighbors(slug);
   const explainer = getBriefExplainer(slug);
-  if (explainer) {
-    return (
-      <>
-        <h1 className="sr-only">{briefLabel(brief)}</h1>
-        <Explainer spec={explainer} briefHtml={brief.html} />
-        <nav aria-label="Brief navigation" className="mt-8 flex justify-between gap-4 border-t pt-4 font-sans text-sm">
-          {older ? <Link className="underline underline-offset-4" href={`/briefs/${older.slug}`}>← {briefLabel(older)}</Link> : <span />}
-          {newer ? <Link className="underline underline-offset-4" href={`/briefs/${newer.slug}`}>{briefLabel(newer)} →</Link> : <span />}
-        </nav>
-      </>
-    );
-  }
-  const people = (brief.data.people as string[]) || [];
-  const companies = (brief.data.companies as string[]) || [];
-  const topics = (brief.data.topics as string[]) || [];
+  const entities = {
+    people: (brief.data.people as string[]) || [],
+    companies: (brief.data.companies as string[]) || [],
+    topics: (brief.data.topics as string[]) || [],
+  };
+  const hrefs = [
+    ...getInternalHrefs(brief.html),
+    ...Object.entries(entities).flatMap(([collection, slugs]) => slugs.map((entity) => `/${collection}/${entity}`)),
+  ];
 
   return (
-    <article>
+    <ArticleLayout previews={getLinkPreviews(hrefs)} rail={<BriefRail entities={entities} />}>
       <PageHeader
-        eyebrow={`${cap(brief.data.session as string)} brief`}
+        eyebrow={`${cap(brief.data.session as string)} edition`}
         title={fmtDate(brief.data.date as string, true)}
-        subtitle={`${people.length} people · ${companies.length} companies · ${topics.length} topics`}
+        subtitle={`${entities.people.length} people · ${entities.companies.length} companies · ${entities.topics.length} topics`}
       />
-      <Prose html={brief.html} />
-      <nav aria-label="Brief navigation" className="mt-8 flex justify-between gap-4 border-t pt-4 font-sans text-sm">
+      {explainer ? <Explainer spec={explainer} briefHtml={brief.html} /> : <Prose html={brief.html} />}
+      <nav aria-label="Brief navigation" className="mt-12 flex justify-between gap-4 font-sans text-sm">
         {older ? (
           <Link href={`/briefs/${older.slug}`} className="grid gap-0.5">
             <small className="text-xs text-muted-foreground">Older brief</small>
@@ -63,7 +59,7 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
           </Link>
         ) : <span />}
       </nav>
-    </article>
+    </ArticleLayout>
   );
 }
 

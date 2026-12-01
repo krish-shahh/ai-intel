@@ -28,11 +28,11 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="mx-auto max-w-[44rem] px-5">
+      <div className="mx-auto max-w-6xl px-6">
         <Link href="/" className="block py-5 text-center font-serif text-4xl font-black tracking-tight sm:text-5xl">
           Today
         </Link>
-        <nav aria-label="Main navigation" className="-mx-5 flex justify-start gap-1 overflow-x-auto border-t border-foreground px-5 [scrollbar-width:none] sm:justify-center">
+        <nav aria-label="Main navigation" className="-mx-6 flex justify-start gap-1 overflow-x-auto px-6 [scrollbar-width:none] sm:justify-center">
           {ITEMS.map(({ href, label, match }) => {
             const active = match(pathname);
             return (

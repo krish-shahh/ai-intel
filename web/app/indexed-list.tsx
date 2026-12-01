@@ -128,21 +128,19 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
         />
       </div>
 
-      <div className="columns-[13.5rem] gap-8 pr-5 max-[350px]:columns-1" ref={listRef}>
+      <div className="grid gap-10 pr-6" ref={listRef}>
         {filtered.length === 0 && <p className="py-8 text-center font-sans text-sm text-muted-foreground">No matches.</p>}
         {filtered.map(({ group, items: groupItems }) => (
-          <section
-            key={group}
-            data-group={group}
-            className={cn('mb-5 inline-block w-full align-top', groupItems.length > 8 ? 'block [break-inside:auto]' : '[break-inside:avoid]')}
-          >
-            <h2 className="mb-1.5 border-b pb-1.5 font-sans text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase">{group}</h2>
-            {groupItems.map((item) => (
-              <Link key={item.slug} href={item.href} className="group block py-1 [break-inside:avoid]">
-                <div className="font-serif text-base leading-snug group-hover:underline group-hover:underline-offset-4">{item.title}</div>
-                {item.subtitle && <div className="font-sans text-[0.6875rem] text-muted-foreground">{item.subtitle}</div>}
-              </Link>
-            ))}
+          <section key={group} data-group={group} className="grid gap-4 sm:grid-cols-[5.5rem_minmax(0,1fr)]">
+            <h2 className="font-serif text-3xl leading-none font-bold text-muted-foreground/50 sm:pt-2">{group}</h2>
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-2.5">
+              {groupItems.map((item) => (
+                <Link key={item.slug} href={item.href} className="grid content-start gap-0.5 rounded-lg bg-muted/60 px-4 py-3 transition-colors hover:bg-muted">
+                  <span className="font-serif text-lg leading-snug font-semibold">{item.title}</span>
+                  {item.subtitle && <span className="font-sans text-xs text-muted-foreground">{item.subtitle}</span>}
+                </Link>
+              ))}
+            </div>
           </section>
         ))}
       </div>
