@@ -183,6 +183,16 @@ jobs:
           echo "brief_base=$(basename "$brief_path" .md)" >> "$GITHUB_OUTPUT"
           echo "brief_summary=$(printf '%s' "$body" | sed -n '/[^[:space:]]/{p;q;}')" >> "$GITHUB_OUTPUT"
 
+      # The routine can only push to a fresh claude/* branch each run. Once its output is on
+      # main the branch is dead weight, so remove it. A failed publish keeps the branch.
+      - name: Delete published routine branch
+        env:
+          SOURCE_BRANCH: ${{ inputs.source_branch || github.ref_name }}
+        run: |
+          if [[ "$SOURCE_BRANCH" == claude/* ]]; then
+            git push origin --delete "$SOURCE_BRANCH"
+          fi
+
       - name: Check source links
         if: ${{ steps.publish.outputs.brief_path != '' }}
         env:
