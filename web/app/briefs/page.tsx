@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getRecentBriefs } from '../../lib/vault';
-import { briefLabel } from '../../lib/format';
+import { briefLabel, plural } from '../../lib/format';
+import { PageHeader } from '../../components/page-header';
 import { IndexedList, type IndexedItem } from '../indexed-list';
 
 export const metadata: Metadata = { title: 'Briefs' };
@@ -30,7 +31,7 @@ export default function BriefsPage() {
       slug: b.slug,
       href: `/briefs/${b.slug}`,
       title: briefLabel(b),
-      subtitle: `${people.length} people · ${companies.length} companies · ${topics.length} topics`,
+      subtitle: `${plural(people.length, 'person', 'people')} · ${plural(companies.length, 'company', 'companies')} · ${plural(topics.length, 'topic', 'topics')}`,
       group: monthLabel(b.data.date as string),
       groupShort: monthShort(b.data.date as string),
     };
@@ -38,11 +39,9 @@ export default function BriefsPage() {
 
   return (
     <div>
-      <div className="eyebrow">Archive</div>
-      <h1 className="pagetitle">Briefs</h1>
-      <div className="subtitle">{briefs.length} briefs, newest first</div>
+      <PageHeader eyebrow="Archive" title="Briefs" subtitle={`${briefs.length} briefs, newest first`} />
       {briefs.length === 0 ? (
-        <div className="empty">No briefs yet.</div>
+        <p className="py-8 text-center font-sans text-sm text-muted-foreground">No briefs yet.</p>
       ) : (
         <IndexedList items={indexed} placeholder="Search briefs" />
       )}

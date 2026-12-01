@@ -156,6 +156,15 @@ jobs:
 
           git switch --force-create publish-routine-output origin/main
           git checkout "$source_sha" -- "${publish_files[@]}"
+
+          # A free-form drawing with overlaps or off-stage shapes is published as text only
+          # rather than as a broken picture. The script comes from main, not the routine branch.
+          for path in "${publish_files[@]}"; do
+            if [[ "$path" == *.canvas.json ]]; then
+              python3 .github/scripts/check_canvas.py --fix "$path"
+              git add "$path"
+            fi
+          done
           if git diff --cached --quiet; then
             echo "Routine output is already present on main; nothing to publish."
             exit 0

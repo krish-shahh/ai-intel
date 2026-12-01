@@ -59,11 +59,11 @@ const md = new MarkdownIt({ html: false, linkify: true, typographer: true, break
   .use(multimdTable, { multiline: false, rowspan: false, headerless: false, multibody: true })
   .use(markdownItAttrs);
 
-function wikilinksToHref(body: string, slugIndex: Record<string, CollectionName>): string {
+function wikilinksToHref(body: string, slugIndex: Record<string, CollectionName>, names: Record<string, string>): string {
   return body.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_match, slug, label) => {
     const s = slug.trim();
     const target = slugIndex[s];
-    const text = (label || s).trim();
+    const text = (label || names[s] || s).trim();
     if (!target) return text;
     return `[${text}](/${target}/${s})`;
   });
@@ -95,12 +95,21 @@ function buildAll() {
     }
   }
 
+  // A bare [[slug]] reads as the entity's name ("Dario Amodei"), not the slug.
+  const names: Record<string, string> = {};
+  for (const name of ['people', 'companies', 'topics'] as const) {
+    for (const note of byCollection[name]) {
+      const title = note.data[name === 'topics' ? 'title' : 'name'];
+      if (typeof title === 'string' && title) names[note.slug] = title;
+    }
+  }
+
   for (const name of COLLECTIONS) {
     for (const note of byCollection[name]) {
       const body = name === 'briefs'
         ? note.rawBody.replace(/^(\s*)(What happened|Why it matters|Confidence|Sources):/gm, '$1**$2:**')
         : note.rawBody;
-      const withLinks = wikilinksToHref(body, slugIndex);
+      const withLinks = wikilinksToHref(body, slugIndex, names);
       note.html = md.render(withLinks);
     }
   }
@@ -115,7 +124,7 @@ function buildAll() {
   let watchlistHtml = '';
   try {
     const raw = fs.readFileSync(path.join(VAULT_ROOT, 'WATCHLIST.md'), 'utf8');
-    watchlistHtml = md.render(wikilinksToHref(raw, slugIndex));
+    watchlistHtml = md.render(wikilinksToHref(raw, slugIndex, names));
   } catch { /* optional */ }
 
   return { byCollection, slugIndex, watchlistHtml };
@@ -193,6 +202,70 @@ export function getBriefExplainer(slug: string): ExplainerSpec | null {
   } catch {
     return null;
   }
+}
+
+export interface LinkPreview {
+  kind: 'Person' | 'Company' | 'Topic';
+  title: string;
+  subtitle?: string;
+  excerpt: string;
+  latest?: string;
+}
+
+const PREVIEW_KIND = { people: 'Person', companies: 'Company', topics: 'Topic' } as const;
+const PREVIEW_TITLE = { people: 'name', companies: 'name', topics: 'title' } as const;
+
+function plain(markdown: string): string {
+  return markdown
+    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_m, slug, label) => label || slug)
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function clip(text: string, max: number): string {
+  return text.length <= max ? text : `${text.slice(0, max).replace(/\s+\S*$/, '')}…`;
+}
+
+function toPreview(note: Note): LinkPreview | null {
+  const name = note.collection as keyof typeof PREVIEW_KIND;
+  if (!(name in PREVIEW_KIND)) return null;
+  const paragraphs = note.rawBody.split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean);
+  // The first prose paragraph, skipping headings, bullet lists and the bare @handle link.
+  const intro = paragraphs.find((block) => !/^(#|[-*]\s|\[@)/.test(block)) || '';
+  const recent = note.rawBody.match(/^##\s+Recent\s*\n+[-*]\s+(.+)$/m);
+  const subtitle = [note.data.handle, note.data.ticker, note.data.layer].filter(Boolean).join(' · ');
+  return {
+    kind: PREVIEW_KIND[name],
+    title: (note.data[PREVIEW_TITLE[name as keyof typeof PREVIEW_TITLE]] as string) || note.slug,
+    subtitle: subtitle || undefined,
+    excerpt: clip(plain(intro), 220),
+    latest: recent ? clip(plain(recent[1]).replace(/^(\d{4}-\d{2}-\d{2})\s*/, '$1 · '), 170) : undefined,
+  };
+}
+
+// Hover-card content for the in-vault links on a page, keyed by href.
+export function getLinkPreviews(hrefs: Iterable<string>): Record<string, LinkPreview> {
+  const out: Record<string, LinkPreview> = {};
+  for (const href of hrefs) {
+    const [, collection, slug] = href.split('/');
+    if (!['people', 'companies', 'topics'].includes(collection)) continue;
+    const note = getCollectionItem(collection as CollectionName, slug);
+    const preview = note && toPreview(note);
+    if (preview) out[href] = preview;
+  }
+  return out;
+}
+
+export function getInternalHrefs(html: string): string[] {
+  return [...new Set([...html.matchAll(/href="(\/(?:people|companies|topics)\/[^"#?]+)"/g)].map((m) => m[1]))];
+}
+
+export function getBriefsMentioning(collection: 'people' | 'companies' | 'topics', slug: string, limit = 8): Note[] {
+  return loadAll().byCollection.briefs
+    .filter((brief) => ((brief.data[collection] as string[] | undefined) || []).includes(slug))
+    .slice(0, limit);
 }
 
 export { COLLECTIONS };

@@ -57,8 +57,8 @@ to the people, companies, and topics wiki pages.
 
 The reader learns visually. The web app turns this spec into hand-drawn scenes that
 build up one beat at a time, with each beat's `say` line as the caption, in the style of
-3Blue1Brown and Crash Course. You choose the story, actors and words; the app owns all
-coordinates and styling.
+3Blue1Brown and Crash Course. You choose the story, the kind of picture and the words;
+the app owns styling, and for the template scenes also every coordinate.
 
 ```json
 {
@@ -115,6 +115,88 @@ Storytelling rules:
 9. Write plainly: short sentences, no parentheses mid-sentence, no URLs, no jargon
    without a one-line explanation.
 
+### Choose the picture for each story
+
+How a story should look is a judgment call, so you make it, story by story. Ask what the
+reader needs to see:
+
+- The story is exactly a flow, chain, standoff, before/after or timeline: use that
+  template `scene` (below). The app places everything.
+- The story has its own shape (who pulls on whom, a comparison of two numbers, a
+  triangle of moves, a before-and-after map): use `scene: "freeform"` and compose the
+  picture yourself (see "Free-form drawings").
+- No picture adds meaning (a statement, a ruling, a quote): use `scene: "text"`. The
+  story plays as large captions with no drawing. A forced diagram is worse than none.
+  Do not use a template scene just because it is available.
+
+Treat each drawn story as a very short film, not a slide:
+1. One idea per story. Extra detail goes into the words, not more shapes.
+2. Every story has a turn: a beat where something is revealed, changes, or the picture
+   zooms out to show a larger whole. Enter, add, hold is not finished. In a free-form
+   drawing the camera starts close on the first shapes and pulls back as more appear,
+   so put the turn's shapes farther out and let the zoom-out do the reveal.
+3. Each beat is a subject, an action, and what it reveals or becomes. Draw the
+   subject first, then what happens to it.
+4. Plain defaults. No decorative boxes, no "the brief's view" labels, no open-question
+   captions drawn on the picture; the caption and `watch` list carry those.
+   Colors and fonts are not yours to choose.
+5. Ground it in real things: name the real company, person or product, not a generic
+   box. Facts go in `fact`, one sourced sentence each.
+
+### Free-form drawings
+
+`scene: "freeform"` stories skip `actors`. Each beat's `draw` lists shapes at explicit
+coordinates on a 1000 x 600 stage (x right, y down). The question title owns the top
+band: keep everything between y 120 and y 584, and x 16 to 984.
+
+- `{ "box": { id?, x, y, w, h, label?, kind?, fill?: "hatch", dashed?, view?, fact?, size? } }`
+  and `{ "ellipse": {...same} }`. `(x, y)` is the top-left corner. `label` wraps inside
+  the shape at `size` (default 20), so give it room: about `0.5 x size` pixels per
+  character and `1.15 x size` per line.
+- `{ "person": { id?, x, y, label?, kind?, fact? } }`: `x` is the figure's center,
+  `y` its head. It occupies 44 wide, from `y - 15` to `y + 94`, with the label under it.
+- `{ "arrow": { from, to, label?, dashed?, weight? } }`: `from` and `to` are shape ids
+  (the arrow is trimmed to the shape edges) or `[x, y]` points. Labels are 1-3 words
+  and sit beside the arrow.
+- `{ "text": { x, y, text, size?, anchor? } }` for a free label or a number.
+- `{ "bars": { x, y, w, h, items: [{ label, value }], unit?, fact? } }`: up to 6
+  horizontal bars for comparing numbers.
+- `kind` is `people`, `company`, `gov`, `thing` or `unknown` and sets the ink.
+  `view: true` marks the brief's own interpretation (use it at most once).
+- At most 14 draw items per story. Nothing may overlap, and arrows must not run
+  through other shapes. Leave about 30 px between shapes and 120 px between boxes that an
+  arrow joins.
+
+Always check your drawings before committing:
+
+```bash
+python3 .github/scripts/check_canvas.py briefs/<date>-<mode>.canvas.json
+```
+
+It lists overlaps, off-stage shapes, labels that do not fit and arrows through shapes.
+Fix the coordinates and rerun until it prints `ok`. The publisher runs the same check; a
+story that still fails is published as `text` with no drawing.
+
+Example (beats abridged):
+
+```json
+{ "id": "anthropic-pacing", "scene": "freeform",
+  "question": "Why would an AI lab slow down its own next model?",
+  "beats": [
+    { "say": "Why would an AI company hold back its own next model?" },
+    { "say": "Dario Amodei runs Anthropic. He says it delayed pretraining its next model by at least six weeks.",
+      "draw": [
+        { "person": { "id": "dario", "x": 500, "y": 420, "label": "Dario Amodei" } },
+        { "box": { "id": "model", "x": 130, "y": 170, "w": 270, "h": 100, "label": "Anthropic's next model", "kind": "thing", "fact": "..." } },
+        { "arrow": { "from": "dario", "to": "model", "label": "delayed 6+ weeks" } } ] },
+    { "say": "He also wants it written into law: five principles, including a speed limit on AI improving itself (X).",
+      "draw": [
+        { "box": { "id": "law", "x": 600, "y": 170, "w": 270, "h": 100, "label": "AI legislation", "kind": "gov", "fact": "..." } },
+        { "arrow": { "from": "dario", "to": "law", "label": "speed limit" } } ] } ] }
+```
+
+### Template scenes
+
 Scenes and draw items (only use items that fit the scene):
 - `flow`: something moves between actors (data, money, models). Items: `actor`, `flow`
   `[from, to]` with a 1-3 word `label`, `stamp` (a status on an actor, such as
@@ -127,7 +209,7 @@ Scenes and draw items (only use items that fit the scene):
 - `timeline`: dates matter. Up to 6 `point` items `{ "label", "date", "future" }`;
   `future: true` for things that haven't happened yet.
 
-Actors: at most 4 in a row, introduced in the beat where they first matter. Kinds:
+Template scenes only. Actors: at most 4 in a row, introduced in the beat where they first matter. Kinds:
 `people` (users, individuals), `company`, `gov` (governments, regulators, courts,
 attorneys general), `thing` (data, a model, money, a product), `unknown` (something not
 yet known, like an unnamed buyer). Labels are 1-3 words. Set `entity` to the wiki slug

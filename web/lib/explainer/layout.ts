@@ -1,4 +1,4 @@
-import type { Actor, ActorKind, DrawItem, ExplainerSpec, Story } from './spec';
+import type { Actor, ActorKind, DrawItem, ExplainerSpec, PointRef, Shape, Story } from './spec';
 
 export type Tone = ActorKind | 'ink' | 'muted' | 'data';
 
@@ -54,6 +54,7 @@ export function layoutEdition(spec: ExplainerSpec): { regions: Region[]; width: 
 }
 
 export function layoutStory(story: Story): StoryLayout {
+  if (story.scene === 'freeform') return layoutFreeform(story);
   const drawn: Drawn[] = [];
   const items: Record<string, ItemInfo> = {};
   const actors = new Map((story.actors || []).map((a) => [a.id, a]));
@@ -81,9 +82,16 @@ export function layoutStory(story: Story): StoryLayout {
 
   const usesRow = story.scene === 'flow' || story.scene === 'chain' || story.scene === 'standoff';
   const rowIds = usesRow ? [...firstBeat.keys()].sort((a, b) => firstBeat.get(a)! - firstBeat.get(b)!) : [];
-  const blockedPairs = new Set(story.beats.flatMap((beat) => (beat.draw || []).flatMap((item) => ('block' in item ? [[...item.on].sort().join('|')] : []))));
+  // A barrier stands in one gap. If the actors it separates aren't neighbours, it goes in the
+  // gap just before the farther one, so it never lands on top of an actor in between.
+  const barrierPair = (on: [string, string]): [string, string] => {
+    const [lo, hi] = on.map((id) => rowIds.indexOf(id)).sort((x, y) => x - y);
+    return lo >= 0 && hi - lo > 1 ? [rowIds[hi - 1], rowIds[hi]] : on;
+  };
+  const blockedPairs = new Set(story.beats.flatMap((beat) => (beat.draw || []).flatMap((item) => ('block' in item ? [[...barrierPair(item.on)].sort().join('|')] : []))));
   // A gap that will hold a barrier gets extra room so the arrow's label fits beside it.
   const gapAfter = rowIds.map((id, i) => (i < rowIds.length - 1 && blockedPairs.has([id, rowIds[i + 1]].sort().join('|')) ? 1.6 : 0));
+  const hasFlowLabels = story.beats.some((beat) => (beat.draw || []).some((item) => 'flow' in item && item.label));
   const slot = (ROW_RIGHT - ROW_LEFT) / Math.max(rowIds.length + gapAfter.reduce((a, b) => a + b, 0), 1);
   const boxes = new Map<string, { cx: number; top: number; bottom: number; left: number; right: number; labelBottom: number }>();
 
@@ -92,7 +100,8 @@ export function layoutStory(story: Story): StoryLayout {
     const actor = actors.get(id)!;
     const cx = cursor + slot / 2;
     cursor += slot * (1 + gapAfter[i]);
-    const { prims, box } = drawActor(actor, cx, Math.min(190, slot - 40));
+    // Labeled arrows need room between boxes, so boxes shrink before the gap does.
+    const { prims, box } = drawActor(actor, cx, Math.min(190, slot - (hasFlowLabels ? 95 : 40)));
     boxes.set(id, box);
     items[id] = { label: actor.label, fact: actor.fact };
     drawn.push({ key: `actor:${id}`, item: id, beat: firstBeat.get(id)!, tone: actor.kind, prims });
@@ -141,8 +150,9 @@ export function layoutStory(story: Story): StoryLayout {
     }
     if ('block' in item && usesRow) {
       const blocker = actors.get(item.block);
-      const a = boxes.get(item.on[0]);
-      const c = boxes.get(item.on[1]);
+      const [first, second] = barrierPair(item.on);
+      const a = boxes.get(first);
+      const c = boxes.get(second);
       if (!blocker || !a || !c) return;
       const x = (Math.min(a.right, c.right) + Math.max(a.left, c.left)) / 2;
       const labels = wrap(blocker.label, 18);
@@ -279,6 +289,135 @@ function drawActor(actor: Actor, cx: number, width: number) {
     ...label.map((line, i) => ({ type: 'text' as const, x: cx, y: ROW_Y + 8 - ((label.length - 1) * size * 1.15) / 2 + i * size * 1.15, text: line, size, anchor: 'middle' as const, bold: actor.kind !== 'thing' })),
   ];
   return { prims, box: { cx, top: y, bottom: y + h, left: x, right: x + w, labelBottom: y + h } };
+}
+
+type Rect = { x: number; y: number; w: number; h: number };
+
+// The author places every shape; this only draws what it was told, wrapping labels inside
+// their shapes and clipping arrows to shape edges. The same constants live in
+// .github/scripts/check_canvas.py, which the routine runs to catch overlaps before publishing.
+function layoutFreeform(story: Story): StoryLayout {
+  const drawn: Drawn[] = [];
+  const items: Record<string, ItemInfo> = {};
+  const rects = new Map<string, Rect>();
+
+  drawn.push({
+    key: 'question', beat: 0, tone: 'ink',
+    prims: wrap(story.question, 46).map((line, i) => ({ type: 'text' as const, x: 500, y: 52 + i * 36, text: line, size: 30, anchor: 'middle' as const, bold: true })),
+  });
+
+  const labelIn = (shape: Rect, text: string, size: number, bold: boolean): Prim[] => {
+    const lines = wrap(text, Math.max(6, Math.floor((shape.w - 16) / (size * 0.5))));
+    const top = shape.y + shape.h / 2 - ((lines.length - 1) * size * 1.15) / 2 + size * 0.3;
+    return lines.map((line, i) => ({ type: 'text' as const, x: shape.x + shape.w / 2, y: top + i * size * 1.15, text: line, size, anchor: 'middle' as const, bold }));
+  };
+
+  story.beats.forEach((beat, b) => (beat.draw || []).forEach((item, n) => {
+    const key = `${b}-${n}`;
+    if ('box' in item || 'ellipse' in item) {
+      const isBox = 'box' in item;
+      const shape = isBox ? item.box : (item as Extract<DrawItem, { ellipse: Shape }>).ellipse;
+      const id = shape.id || `shape:${key}`;
+      const size = shape.size ?? 20;
+      const kind = shape.kind ?? 'unknown';
+      rects.set(id, shape);
+      items[id] = { label: shape.label || id, fact: shape.fact ? (shape.view ? `The brief's interpretation, not a source: ${shape.fact}` : shape.fact) : undefined };
+      drawn.push({
+        key: `shape:${key}`, item: id, beat: b, tone: shape.view ? 'company' : kind,
+        prims: [
+          isBox
+            ? { type: 'rect', x: shape.x, y: shape.y, w: shape.w, h: shape.h, dashed: shape.dashed || shape.view, fill: shape.fill === 'hatch' ? 'hachure' : undefined, weight: kind === 'gov' ? 2.6 : 2 }
+            : { type: 'ellipse', cx: shape.x + shape.w / 2, cy: shape.y + shape.h / 2, w: shape.w, h: shape.h, dashed: shape.dashed || shape.view },
+          ...(shape.label ? labelIn(shape, shape.label, size, kind !== 'thing') : []),
+        ],
+      });
+    }
+    if ('person' in item) {
+      const { x, y, label, kind, fact } = item.person;
+      const id = item.person.id || `person:${key}`;
+      rects.set(id, { x: x - 22, y: y - 15, w: 44, h: 109 });
+      items[id] = { label: label || 'person', fact };
+      drawn.push({
+        key: `person:${key}`, item: id, beat: b, tone: kind ?? 'people',
+        prims: [
+          { type: 'person', x, y },
+          ...(label ? [{ type: 'text' as const, x, y: y + 116, text: label, size: 19, anchor: 'middle' as const }] : []),
+        ],
+      });
+    }
+    if ('arrow' in item) {
+      const { from, to, label, dashed, weight } = item.arrow;
+      const center = (ref: PointRef): [number, number] | null => {
+        if (Array.isArray(ref)) return ref;
+        const r = rects.get(ref);
+        return r ? [r.x + r.w / 2, r.y + r.h / 2] : null;
+      };
+      const a = center(from);
+      const c = center(to);
+      if (!a || !c) return;
+      const start = typeof from === 'string' ? clipToRect(rects.get(from)!, c, 8) : a;
+      const end = typeof to === 'string' ? clipToRect(rects.get(to)!, a, 8) : c;
+      const [labelX, labelY] = label ? arrowLabelAt(start, end, label) : [0, 0];
+      drawn.push({
+        key: `arrow:${key}`, beat: b, tone: 'data',
+        prims: [
+          { type: 'arrow', points: [start, end], dashed, weight: weight ?? 2.2 },
+          ...(label ? [{ type: 'text' as const, x: labelX, y: labelY, text: label, size: 18, anchor: 'middle' as const }] : []),
+        ],
+      });
+    }
+    if ('text' in item) {
+      const { x, y, text, size, anchor } = item.text;
+      drawn.push({ key: `text:${key}`, beat: b, tone: 'ink', prims: [{ type: 'text', x, y, text, size: size ?? 18, anchor: anchor ?? 'middle' }] });
+    }
+    if ('bars' in item) {
+      const { x, y, w, h, items: rows, unit, fact } = item.bars;
+      const id = `bars:${key}`;
+      const rowH = h / rows.length;
+      const labelW = Math.min(170, w * 0.35);
+      const room = w - labelW - 90;
+      const most = Math.max(...rows.map((row) => row.value), 1);
+      items[id] = { label: rows.map((row) => row.label).join(' vs '), fact: fact || rows.map((row) => `${row.label}: ${fmt(row.value)}${unit ? ` ${unit}` : ''}`).join('; ') };
+      drawn.push({
+        key: `bars:${key}`, item: id, beat: b, tone: 'data',
+        prims: rows.flatMap((row, i): Prim[] => {
+          const barH = Math.min(36, rowH * 0.6);
+          const top = y + i * rowH + (rowH - barH) / 2;
+          return [
+            { type: 'text', x: x + labelW - 12, y: top + barH * 0.7, text: row.label, size: 19, anchor: 'end' },
+            { type: 'rect', x: x + labelW, y: top, w: Math.max(6, (row.value / most) * room), h: barH, fill: 'hachure', weight: 1.8 },
+            { type: 'text', x: x + labelW + Math.max(6, (row.value / most) * room) + 10, y: top + barH * 0.7, text: `${fmt(row.value)}${unit ? ` ${unit}` : ''}`, size: 17, anchor: 'start' },
+          ];
+        }),
+      });
+    }
+  }));
+
+  return { story, drawn, items, bounds: { x: 0, y: 0, w: STAGE_W, h: STAGE_H } };
+}
+
+// A label sits beside the middle of its arrow, on the upper side, pushed out far enough
+// that the line never runs through the text. Returns the text's x and baseline y.
+export function arrowLabelAt(start: [number, number], end: [number, number], label: string, size = 18): [number, number] {
+  const dx = end[0] - start[0];
+  const dy = end[1] - start[1];
+  const length = Math.hypot(dx, dy) || 1;
+  let nx = -dy / length;
+  let ny = dx / length;
+  if (ny > 0 || (ny === 0 && nx < 0)) { nx = -nx; ny = -ny; }
+  const distance = 10 + (Math.abs(nx) * label.length * size * 0.5) / 2 + (Math.abs(ny) * size) / 2;
+  return [(start[0] + end[0]) / 2 + nx * distance, (start[1] + end[1]) / 2 + ny * distance + size * 0.35];
+}
+
+// Where the line from a shape's center toward `target` leaves the shape, plus a gap.
+function clipToRect(r: Rect, target: [number, number], gap: number): [number, number] {
+  const cx = r.x + r.w / 2;
+  const cy = r.y + r.h / 2;
+  const dx = target[0] - cx;
+  const dy = target[1] - cy;
+  if (dx === 0 && dy === 0) return [cx, cy];
+  const t = Math.min(dx ? (r.w / 2 + gap) / Math.abs(dx) : Infinity, dy ? (r.h / 2 + gap) / Math.abs(dy) : Infinity);
+  return [cx + dx * t, cy + dy * t];
 }
 
 export function wrap(text: string, width: number): string[] {

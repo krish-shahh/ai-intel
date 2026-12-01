@@ -1,5 +1,9 @@
 import type { Note } from './vault';
 
+export function plural(n: number, one: string, many: string): string {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
 export function cap(s?: string): string {
   return s ? s[0].toUpperCase() + s.slice(1) : '';
 }

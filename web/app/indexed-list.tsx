@@ -1,7 +1,10 @@
 'use client';
 
 import Link from 'next/link';
+import { cn } from 'cn';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+
+import { Input } from '@/components/ui/input';
 
 export interface IndexedItem {
   slug: string;
@@ -113,29 +116,32 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
   }, []);
 
   return (
-    <div className="indexed-list">
-      <div className="search-row">
-        <input
+    <div className="relative">
+      <div className="sticky top-0 z-5 bg-background pt-2 pb-4">
+        <Input
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={placeholder}
-          className="search-input"
           aria-label={placeholder}
+          className="max-w-md font-sans"
         />
       </div>
 
-      <div className="indexed-list-body" ref={listRef}>
-        {filtered.length === 0 && <div className="empty">No matches.</div>}
+      <div className="grid gap-10 pr-6" ref={listRef}>
+        {filtered.length === 0 && <p className="py-8 text-center font-sans text-sm text-muted-foreground">No matches.</p>}
         {filtered.map(({ group, items: groupItems }) => (
-          <section key={group} data-group={group} className={groupItems.length > 8 ? 'directory-group directory-group-long' : 'directory-group'}>
-            <div className="group-label">{group}</div>
-            {groupItems.map((item) => (
-              <Link key={item.slug} href={item.href} className="list-row">
-                <div className="title">{item.title}</div>
-                {item.subtitle && <div className="meta">{item.subtitle}</div>}
-              </Link>
-            ))}
+          <section key={group} data-group={group} className={cn('grid gap-4', group.length <= 3 && 'sm:grid-cols-[5.5rem_minmax(0,1fr)]')}>
+            {/* A single letter sits beside its cards; a longer label such as a month sits above them. */}
+            <h2 className={cn('font-serif leading-none font-bold text-muted-foreground/50', group.length <= 3 ? 'text-3xl sm:pt-2' : 'text-xl')}>{group}</h2>
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-2.5">
+              {groupItems.map((item) => (
+                <Link key={item.slug} href={item.href} className="grid content-start gap-0.5 rounded-lg bg-muted/60 px-4 py-3 transition-colors hover:bg-muted">
+                  <span className="font-serif text-lg leading-snug font-semibold">{item.title}</span>
+                  {item.subtitle && <span className="font-sans text-xs text-muted-foreground">{item.subtitle}</span>}
+                </Link>
+              ))}
+            </div>
           </section>
         ))}
       </div>
@@ -144,7 +150,7 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
         <>
           <div
             ref={scrubberRef}
-            className="scrubber"
+            className="fixed top-1/2 right-1 z-15 flex -translate-y-1/2 touch-none flex-col items-center justify-between bg-background px-0.5 py-1 select-none"
             onPointerDown={handlePointerDown}
             onPointerMove={handlePointerMove}
             onPointerUp={endScrub}
@@ -154,7 +160,10 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
               <button
                 key={group}
                 type="button"
-                className={activeIndex === i ? 'scrubber-letter scrubber-letter-active' : 'scrubber-letter'}
+                className={cn(
+                  'cursor-pointer px-1 py-0.5 font-sans text-[0.625rem] leading-none text-muted-foreground hover:text-foreground hover:underline',
+                  activeIndex === i && 'text-foreground underline',
+                )}
                 onClick={() => jumpTo(group)}
                 tabIndex={-1}
               >
@@ -164,7 +173,10 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
           </div>
 
           {activeIndex !== null && (
-            <div className="scrubber-bubble" style={{ top: pointerY, left: barLeft }}>
+            <div
+              className="pointer-events-none fixed z-30 grid size-11 -translate-x-full -translate-y-1/2 place-items-center rounded-md border bg-popover font-serif text-xl text-popover-foreground shadow-md"
+              style={{ top: pointerY, left: barLeft - 12 }}
+            >
               {groups[activeIndex].short}
             </div>
           )}
