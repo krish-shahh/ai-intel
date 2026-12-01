@@ -1,5 +1,6 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import { useMemo, useState } from 'react';
 
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
@@ -7,6 +8,14 @@ import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrig
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 
 import type { GraphData, GraphNode, GraphNodeType } from '../../lib/graph-data';
+import type { Related } from './excalidraw-map';
+
+// Excalidraw is large and browser-only, so it loads on demand and never during the build.
+// Phones skip the map (its labels would be unreadably small); the lists below say the same.
+const ExcalidrawMap = dynamic(() => import('./excalidraw-map'), {
+  ssr: false,
+  loading: () => <div className="h-[26rem] animate-pulse rounded-xl bg-muted/50 md:h-[34rem]" />,
+});
 
 const TYPE_LABEL: Record<GraphNodeType, string> = { brief: 'Briefs', person: 'People', company: 'Companies', topic: 'Topics' };
 const SINGULAR: Record<GraphNodeType, string> = { brief: 'Brief', person: 'Person', company: 'Company', topic: 'Topic' };
@@ -179,100 +188,18 @@ export function GraphView({ data }: { data: GraphData }) {
   );
 }
 
-interface Related { node: GraphNode; briefs: GraphNode[] }
-
-const MAP_W = 960;
-const MAP_H = 560;
-const MAP_LIMIT = 12;
-const CX = MAP_W / 2;
-const CY = MAP_H / 2;
-const RX = 270;
-const RY = 190;
-
-// The focused entity in the middle and its strongest connections around it. A node's size
-// and its line's weight show how many briefs they share; click a node to re-center on it.
-// Phones skip the map: the lists below carry the same information.
 function ConnectionMap({ focus, related, onSelect }: { focus: GraphNode; related: Related[]; onSelect: (node: GraphNode) => void }) {
-  const top = related.slice(0, MAP_LIMIT);
-  const order = ENTITY_TYPES.flatMap((type) => top.filter((item) => item.node.type === type));
-  const most = Math.max(...order.map((item) => item.briefs.length), 1);
-  const [hovered, setHovered] = useState<string | null>(null);
-
-  if (!order.length) return null;
+  if (!related.length) return null;
   return (
-    <figure className="hidden rounded-xl bg-muted/50 p-4 md:block">
-      <svg viewBox={`0 0 ${MAP_W} ${MAP_H}`} role="group" aria-label={`Strongest connections of ${focus.label}`} className="block w-full">
-        {order.map((item, i) => {
-          const angle = -Math.PI / 2 + ((i + 0.5) / order.length) * 2 * Math.PI;
-          const x = CX + RX * Math.cos(angle);
-          const y = CY + RY * Math.sin(angle);
-          const isActive = hovered === item.node.id;
-          return (
-            <line
-              key={item.node.id}
-              x1={CX} y1={CY} x2={x} y2={y}
-              stroke="currentColor"
-              strokeWidth={1 + (item.briefs.length / most) * 5}
-              className={isActive ? 'text-foreground' : 'text-foreground/20'}
-            />
-          );
-        })}
-
-        <g>
-          <rect x={CX - 100} y={CY - 24} width={200} height={48} rx={24} className="fill-foreground" />
-          <text x={CX} y={CY + 5} textAnchor="middle" className="fill-background font-serif text-[17px] font-bold">{clip(focus.label, 20)}</text>
-        </g>
-
-        {order.map((item, i) => {
-          const angle = -Math.PI / 2 + ((i + 0.5) / order.length) * 2 * Math.PI;
-          const cos = Math.cos(angle);
-          const x = CX + RX * cos;
-          const y = CY + RY * Math.sin(angle);
-          const radius = 7 + (item.briefs.length / most) * 11;
-          const side = cos > 0.2 ? 1 : cos < -0.2 ? -1 : 0;
-          const labelY = side === 0 ? y + (Math.sin(angle) < 0 ? -(radius + 10) : radius + 20) : y + 5;
-          return (
-            <g
-              key={item.node.id}
-              role="button"
-              tabIndex={0}
-              aria-label={`${item.node.label}, ${item.briefs.length} shared ${item.briefs.length === 1 ? 'brief' : 'briefs'}. Center the map on it.`}
-              className="cursor-pointer outline-none [&:focus-visible_circle]:stroke-ring [&:focus-visible_circle]:stroke-[3px]"
-              onClick={() => onSelect(item.node)}
-              onKeyDown={(event) => (event.key === 'Enter' || event.key === ' ') && (event.preventDefault(), onSelect(item.node))}
-              onPointerEnter={() => setHovered(item.node.id)}
-              onPointerLeave={() => setHovered(null)}
-              onFocus={() => setHovered(item.node.id)}
-              onBlur={() => setHovered(null)}
-            >
-              <circle cx={x} cy={y} r={radius} className={NODE_STYLE[item.node.type]} strokeWidth={2} />
-              <text
-                x={x + side * (radius + 10)}
-                y={labelY}
-                textAnchor={side === 1 ? 'start' : side === -1 ? 'end' : 'middle'}
-                className="fill-foreground stroke-background font-serif text-[15px] [paint-order:stroke] [stroke-linejoin:round] [stroke-width:5px]"
-              >
-                {clip(item.node.label, 18)}
-              </text>
-              <text
-                x={x + side * (radius + 10)}
-                y={labelY + 15}
-                textAnchor={side === 1 ? 'start' : side === -1 ? 'end' : 'middle'}
-                className="fill-muted-foreground stroke-background font-sans text-[11px] [paint-order:stroke] [stroke-linejoin:round] [stroke-width:4px]"
-              >
-                {item.briefs.length} shared {item.briefs.length === 1 ? 'brief' : 'briefs'}
-              </text>
-            </g>
-          );
-        })}
-      </svg>
-      <figcaption className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-muted-foreground">
-        <span>Bigger dots and thicker lines mean more shared briefs. Click a dot to re-center.</span>
+    <figure className="hidden rounded-xl bg-muted/50 p-2 md:block">
+      <ExcalidrawMap focus={focus} related={related} onSelect={onSelect} />
+      <figcaption className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1 px-2 pb-1 text-xs text-muted-foreground">
+        <span>Bigger nodes and thicker lines mean more shared briefs. Click a node to re-center; drag to pan, scroll to zoom.</span>
         <span className="flex items-center gap-4 sm:ml-auto">
-          {ENTITY_TYPES.map((type) => (
-            <span key={type} className="flex items-center gap-1.5">
-              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden><circle cx="6" cy="6" r="4.5" className={NODE_STYLE[type]} strokeWidth="1.5" /></svg>
-              {TYPE_LABEL[type]}
+          {LEGEND.map(({ label, className }) => (
+            <span key={label} className="flex items-center gap-1.5">
+              <span className={`size-3 rounded-full border-2 ${className}`} aria-hidden />
+              {label}
             </span>
           ))}
         </span>
@@ -281,14 +208,8 @@ function ConnectionMap({ focus, related, onSelect }: { focus: GraphNode; related
   );
 }
 
-// People filled in ink, companies in the red accent, topics hollow.
-const NODE_STYLE: Record<GraphNodeType, string> = {
-  brief: 'fill-muted stroke-foreground',
-  person: 'fill-foreground stroke-foreground',
-  company: 'fill-[var(--ink-accent)] stroke-[var(--ink-accent)]',
-  topic: 'fill-background stroke-foreground',
-};
-
-function clip(text: string, max: number): string {
-  return text.length <= max ? text : `${text.slice(0, max - 1).trimEnd()}…`;
-}
+const LEGEND = [
+  { label: 'People', className: 'border-foreground bg-muted' },
+  { label: 'Companies', className: 'border-[#e03131] bg-[#ffc9c9]' },
+  { label: 'Topics', className: 'border-foreground bg-background' },
+];
