@@ -35,7 +35,7 @@ export function SiteHeader({ edition }: { edition: { kicker: string; date: strin
           <span className="font-sans text-[0.6875rem] font-semibold tracking-[0.14em] text-muted-foreground uppercase">{edition?.kicker ?? 'The AI brief'}</span>
           <span className="font-serif text-3xl leading-none font-black tracking-tight text-balance sm:text-5xl">{edition?.date ?? 'Today'}</span>
         </Link>
-        <nav aria-label="Main navigation" className="-mx-6 flex justify-center gap-0 overflow-x-auto px-3 [scrollbar-width:none] sm:gap-1 sm:px-6">
+        <nav aria-label="Main navigation" className="-mx-6 flex justify-center gap-0 px-2 sm:overflow-x-auto sm:gap-1 sm:px-6">
           {ITEMS.map(({ href, label, match }) => {
             const active = match(pathname);
             return (
@@ -45,7 +45,7 @@ export function SiteHeader({ edition }: { edition: { kicker: string; date: strin
                 aria-current={active ? 'page' : undefined}
                 className={cn(
                   buttonVariants({ variant: 'link', size: 'default' }),
-                  'rounded-none px-2 font-sans text-[0.625rem] font-semibold tracking-[0.08em] uppercase no-underline hover:no-underline sm:px-2.5 sm:text-[0.6875rem] sm:tracking-[0.12em]',
+                  'rounded-none px-1.5 max-[340px]:px-1 max-[340px]:text-[0.5625rem] font-sans text-[0.625rem] font-semibold tracking-[0.05em] uppercase no-underline hover:no-underline sm:px-2.5 sm:text-[0.6875rem] sm:tracking-[0.12em]',
                   active ? 'text-foreground shadow-[inset_0_-2px_0_var(--foreground)]' : 'text-muted-foreground hover:text-foreground',
                 )}
               >
