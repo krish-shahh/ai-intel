@@ -10,4 +10,6 @@ Omar Sanseviero is an AI engineer and developer-relations leader who spent sever
 
 ## Recent
 
+- **2026-11-30** Noted that Gemini Neon has been out 12 days, the same day OpenRouter said Google passed Anthropic in spend on its platform. [X](https://x.com/osanseviero/status/2127341296146698642)
+
 - **2026-08-11** Confirmed at Google DeepMind as Developer Experience Lead, covering AI Studio, the Gemini API, and Gemma. Previously held the "Chief Llama Officer" role at HuggingFace. [X/@osanseviero](https://x.com/osanseviero/status/2086107547535122767)

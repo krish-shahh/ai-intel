@@ -7,6 +7,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Notes
 
+- **2026-11-30** Eight-month-old CPU startup Nuvacore raised a $200 million Series A led by Coatue at a $2.2B valuation; the summary doesn't describe the chip. [TechCrunch](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
+
 - **2026-11-29** CNBC reports the AI datacenter boom is straining the supply of construction workers in Texas (headline only in the collected record, no figures). In the UK, Delia Smith is calling for the brakes on a proposed Keswick datacenter (EDP24, headline only). [CNBC](https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html) (independent) · [EDP24](https://www.edp24.co.uk/news/26771337.delia-smith-calls-brakes-building-keswick-data-centre/) (independent)
 
 - **2026-11-26** The FCC authorized SpaceX's "Starmind" plan for up to 1 million AI chip-equipped satellites, its first approval for a space datacenter (The Verge). On the ground, TechCrunch's podcast says [[nvidia]] won't backstop an AI datacenter until it's nearly ready to run, as neoclouds report construction delays and more expensive debt; land, power, and finished buildings are what developers want. [The Verge](https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers) (independent) · [TechCrunch podcast](https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/) (independent)

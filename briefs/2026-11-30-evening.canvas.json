@@ -1,0 +1,343 @@
+{
+  "version": 2,
+  "date": "2026-11-30",
+  "session": "evening",
+  "tldr": "Anthropic delays its next model and asks for a legal speed limit; Nvidia tightens chip tracking; Google tops OpenRouter spend.",
+  "stories": [
+    {
+      "id": "anthropic-pacing",
+      "scene": "chain",
+      "confidence": "Reported",
+      "question": "Why would an AI lab slow down its own next model?",
+      "sources": [
+        {
+          "label": "X @DarioAmodei",
+          "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "dario",
+          "kind": "people",
+          "label": "Dario Amodei",
+          "entity": "darioamodei",
+          "fact": "Anthropic's CEO, who posted the second part of his essay We Must Pace the Frontier on X."
+        },
+        {
+          "id": "model",
+          "kind": "thing",
+          "label": "next model",
+          "fact": "Amodei says Anthropic delayed pretraining its next model by at least six weeks."
+        },
+        {
+          "id": "law",
+          "kind": "gov",
+          "label": "AI legislation",
+          "fact": "Amodei lays out five principles for AI laws, including a speed limit on recursive self-improvement."
+        },
+        {
+          "id": "critics",
+          "kind": "unknown",
+          "label": "critics",
+          "fact": "TechCrunch says critics think Anthropic's lobbying and a leaked draft bill tell a different story."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Why would an AI company hold back its own next model?"
+        },
+        {
+          "say": "Dario Amodei runs Anthropic. He says the company has delayed pretraining its next model by at least six weeks.",
+          "draw": [
+            {
+              "actor": "dario"
+            },
+            {
+              "actor": "model"
+            },
+            {
+              "stamp": "Delayed 6+ weeks",
+              "on": "model"
+            }
+          ]
+        },
+        {
+          "say": "He also wants it written into law: five principles, including a speed limit on AI improving itself, so humans stay in the loop (X).",
+          "draw": [
+            {
+              "actor": "law"
+            },
+            {
+              "flow": [
+                "dario",
+                "law"
+              ],
+              "label": "five principles"
+            }
+          ]
+        },
+        {
+          "say": "Critics say Anthropic's lobbying and a leaked draft bill tell a different story (TechCrunch).",
+          "draw": [
+            {
+              "actor": "critics"
+            },
+            {
+              "block": "critics",
+              "on": [
+                "dario",
+                "law"
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: slowing yourself first makes the ask stronger, but the bill text decides who the rules really bind.",
+          "draw": [
+            {
+              "note": "who would the speed limit bind hardest?",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Watch for the draft bill itself, whether other labs answer, and when pretraining resumes."
+        }
+      ],
+      "watch": [
+        {
+          "label": "draft bill text",
+          "near": "law"
+        },
+        {
+          "label": "pretraining restart",
+          "near": "model"
+        },
+        {
+          "label": "who the critics are",
+          "near": "critics"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-servers-malaysia",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How do Nvidia servers end up in China?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "gigabyte",
+          "kind": "company",
+          "label": "Gigabyte",
+          "fact": "Taiwanese server maker that says the servers were originally shipped to a Malaysian customer."
+        },
+        {
+          "id": "malaysia",
+          "kind": "unknown",
+          "label": "Malaysian customer",
+          "fact": "Not named in the collected summary."
+        },
+        {
+          "id": "china",
+          "kind": "thing",
+          "label": "servers in China",
+          "fact": "Nvidia AI servers reportedly found in China, per TechCrunch."
+        },
+        {
+          "id": "nvidia",
+          "kind": "company",
+          "label": "Nvidia",
+          "entity": "nvidia",
+          "fact": "Adding new hires and tracking requirements to its chip controls, per TechCrunch."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How do Nvidia's AI servers end up in China?"
+        },
+        {
+          "say": "Start with one batch. Taiwan's Gigabyte built servers with Nvidia chips inside.",
+          "draw": [
+            {
+              "actor": "gigabyte"
+            }
+          ]
+        },
+        {
+          "say": "Gigabyte says those servers first went to a customer in Malaysia. The customer isn't named.",
+          "draw": [
+            {
+              "actor": "malaysia"
+            },
+            {
+              "flow": [
+                "gigabyte",
+                "malaysia"
+              ],
+              "label": "shipped"
+            }
+          ]
+        },
+        {
+          "say": "Servers like them were later reportedly found in China. The record doesn't say how they got there (TechCrunch).",
+          "draw": [
+            {
+              "actor": "china"
+            },
+            {
+              "flow": [
+                "malaysia",
+                "china"
+              ],
+              "label": "reportedly"
+            }
+          ]
+        },
+        {
+          "say": "Nvidia's answer: new hires and tracking requirements to fight smuggling and diversion (TechCrunch).",
+          "draw": [
+            {
+              "actor": "nvidia"
+            },
+            {
+              "block": "nvidia",
+              "on": [
+                "malaysia",
+                "china"
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Watch who the Malaysian customer is, what the tracking actually checks, and what Congress asks Huang this week."
+        }
+      ],
+      "watch": [
+        {
+          "label": "customer's name",
+          "near": "malaysia"
+        },
+        {
+          "label": "tracking details",
+          "near": "nvidia"
+        }
+      ]
+    },
+    {
+      "id": "google-openrouter-spend",
+      "scene": "standoff",
+      "confidence": "Reported",
+      "question": "Is Google catching up to Anthropic?",
+      "sources": [
+        {
+          "label": "X @OpenRouter",
+          "url": "https://x.com/OpenRouter/status/2127441848339988867"
+        },
+        {
+          "label": "X @natolambert",
+          "url": "https://x.com/natolambert/status/2127377335082955196"
+        },
+        {
+          "label": "X @osanseviero",
+          "url": "https://x.com/osanseviero/status/2127341296146698642"
+        }
+      ],
+      "actors": [
+        {
+          "id": "google",
+          "kind": "company",
+          "label": "Google",
+          "fact": "OpenRouter says users spent more on Google's models than Anthropic's on Sunday, a first in 2026."
+        },
+        {
+          "id": "anthropic",
+          "kind": "company",
+          "label": "Anthropic",
+          "fact": "Maker of Claude Opus 5.5, which Nathan Lambert says Gemini Neon has caught up to."
+        },
+        {
+          "id": "router",
+          "kind": "thing",
+          "label": "OpenRouter spend",
+          "fact": "OpenRouter lets developers pay for many companies' models through one service."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Is Google finally catching up to Anthropic?"
+        },
+        {
+          "say": "OpenRouter lets developers pay for many companies' models in one place, so its spending data shows what people actually pay for.",
+          "draw": [
+            {
+              "actor": "router"
+            }
+          ]
+        },
+        {
+          "say": "On Sunday, its users spent more on Google's models than on Anthropic's for the first time this year (OpenRouter).",
+          "draw": [
+            {
+              "actor": "google"
+            },
+            {
+              "actor": "anthropic"
+            },
+            {
+              "flow": [
+                "router",
+                "google"
+              ],
+              "label": "top spend"
+            }
+          ]
+        },
+        {
+          "say": "Nathan Lambert says Gemini Neon catching up to Claude Opus 5.5 shows building models isn't magic, and no lead is unassailable (X).",
+          "draw": [
+            {
+              "stamp": "Gemini Neon, 12 days old",
+              "on": "google"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: one day on one router is a signal, not market share.",
+          "draw": [
+            {
+              "note": "one day, one platform",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Watch whether Google holds the top spot next week and how Anthropic answers with its next model delayed."
+        }
+      ],
+      "watch": [
+        {
+          "label": "does it hold",
+          "near": "google"
+        },
+        {
+          "label": "Anthropic's response",
+          "near": "anthropic"
+        }
+      ]
+    }
+  ]
+}

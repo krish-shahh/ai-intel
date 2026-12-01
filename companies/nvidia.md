@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-11-30** Nvidia is adding new hires and tracking requirements to its chip controls, per TechCrunch, which quotes the company: "We look forward to working with Congress and the Administration to combat smuggling and diversion." Headcount and tracking details not in the summary. Separately, Gigabyte says Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer (customer not named). [TechCrunch](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/) · [TechCrunch](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
+
 - **2026-11-30** [[jensenhuang]] is scheduled to testify before both houses of Congress this week, and general counsel Tim Teter will be questioned by select House committees in a closed-door session on Wednesday, per The Verge. Members of three House committees, including intelligence and foreign affairs, question Huang on Tuesday. The summary doesn't give topics or the Senate date. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) (independent)
 
 - **2026-11-27** Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the US tightens its push to keep AI chips out of China, per TechCrunch. The summary doesn't give the pause's duration or which products it covers. [TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/) (independent)

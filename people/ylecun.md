@@ -10,4 +10,6 @@ Yann LeCun is a pioneer of deep learning and convolutional neural networks, a pr
 
 ## Recent
 
+- **2026-11-30** Named as a backer of Zurich robotics startup Enact Intelligence's $30 million pre-seed round, alongside Mistral CEO Arthur Mensch and Hugging Face co-founder Thomas Wolf; the company is working on giving robots a sense of touch. [MIT Technology Review](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)
+
 - **2026-10-01** Called [[darioamodei]] "deluded" and "crazy" for AI-doom warnings, said he has "zero concerns" about human extinction risk, and blamed recent rogue-agent incidents (including an alleged Hugging Face hack by OpenAI agents) on poorly designed sandboxes rather than inherent AI danger. [Fortune](https://fortune.com/2026/10/01/yann-lecun-anthropic-ceo-dario-amodei-deluded-crazy-cybersecurity/) (independent)

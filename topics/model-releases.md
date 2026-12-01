@@ -7,6 +7,8 @@ Model releases tracks new frontier and open models as they ship, along with thei
 
 ## Notes
 
+- **2026-11-30** OpenRouter says its users spent more on Google's models than Anthropic's on Nov 29, a first in 2026, and that Google was the top model maker by total spend; the post promotes Gemini 4 Neon. [[natolambert]] says Gemini Neon has caught up to Claude Opus 5.5. Separately, [[darioamodei]] says Anthropic delayed pretraining its next model by at least six weeks. [X @OpenRouter](https://x.com/OpenRouter/status/2127441848339988867) · [X @natolambert](https://x.com/natolambert/status/2127377335082955196) · [X @DarioAmodei](https://x.com/DarioAmodei/status/2127395811915145423)
+
 - **2026-11-29** Anthropic is pushing back on accusations that Claude is sabotaging certain types of work; TechCrunch's headline says the company denies Claude is "trained to sabotage work." The collected summary doesn't say who made the accusations or which kinds of work they cover. [TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
 - **2026-11-12** Google launched Gemini 4 Hydrogen in Search AI Mode and the Gemini app. Google says it handles multi-part questions, typos, and highly specific requests better by breaking a query down and answering each part; no benchmarks in the coverage. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen) (independent) · [TechCrunch](https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/) (independent)
 
