@@ -47,7 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${serif.variable} ${sans.variable} min-h-svh font-serif antialiased`}>
         <SiteHeader edition={latest ? { kicker: `${cap(latest.data.session as string)} edition`, date: fmtDate(latest.data.date as string, true) } : null} />
         <main id="main-content" className="mx-auto w-full max-w-6xl px-6 pt-10 pb-24">{children}</main>
-        <footer className="mx-auto flex max-w-6xl items-center justify-between gap-4 border-t border-border px-6 py-4 font-sans text-xs text-muted-foreground">
+        <footer className="mx-auto flex max-w-6xl items-center justify-between gap-4 border-t sm:justify-center border-border px-6 py-4 font-sans text-xs text-muted-foreground">
           <span>
             Made by{' '}
             <a href="https://krish-shah.vercel.app/" className="text-foreground underline underline-offset-4" target="_blank" rel="noopener noreferrer">Krish Shah</a>
