@@ -3,7 +3,6 @@ import { cap, fmtDate } from '../lib/format';
 import { Explainer } from '../components/explainer/Explainer';
 import { ArticleLayout } from '../components/article-layout';
 import { BriefRail } from '../components/brief-rail';
-import { PageHeader } from '../components/page-header';
 import { Prose } from '../components/prose';
 import { getBriefExplainer, getBriefNeighbors, getInternalHrefs, getLatestBrief, getLinkPreviews, getRecentBriefs } from '../lib/vault';
 
@@ -42,11 +41,8 @@ export default function HomePage() {
       previews={getLinkPreviews(hrefs)}
       rail={<BriefRail entities={entities} briefs={recent.filter((item) => item.slug !== brief.slug).slice(0, 5)} />}
     >
-      <PageHeader
-        eyebrow={`${cap(brief.data.session as string) || 'Daily'} edition`}
-        title={fmtDate(brief.data.date as string, true)}
-        subtitle={`About ${readingMinutes(brief.rawBody)} minutes to read`}
-      />
+      <h1 className="sr-only">{fmtDate(brief.data.date as string, true)}, {cap(brief.data.session as string) || 'daily'} edition</h1>
+      <p className="mb-6 font-sans text-sm text-muted-foreground">About {readingMinutes(brief.rawBody)} minutes to read</p>
       {explainer ? <Explainer spec={explainer} briefHtml={brief.html} /> : <Prose html={brief.html} />}
       <nav aria-label="Brief navigation" className="mt-12 flex justify-between gap-4 font-sans text-sm">
         {neighbors.older ? <Link className="underline underline-offset-4" href={`/briefs/${neighbors.older.slug}`}>← Previous edition</Link> : <span />}

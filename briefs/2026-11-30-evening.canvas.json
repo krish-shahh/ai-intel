@@ -6,7 +6,7 @@
   "stories": [
     {
       "id": "anthropic-pacing",
-      "scene": "chain",
+      "scene": "freeform",
       "confidence": "Reported",
       "question": "Why would an AI lab slow down its own next model?",
       "sources": [
@@ -19,33 +19,6 @@
           "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
         }
       ],
-      "actors": [
-        {
-          "id": "dario",
-          "kind": "people",
-          "label": "Dario Amodei",
-          "entity": "darioamodei",
-          "fact": "Anthropic's CEO, who posted the second part of his essay We Must Pace the Frontier on X."
-        },
-        {
-          "id": "model",
-          "kind": "thing",
-          "label": "next model",
-          "fact": "Amodei says Anthropic delayed pretraining its next model by at least six weeks."
-        },
-        {
-          "id": "law",
-          "kind": "gov",
-          "label": "AI legislation",
-          "fact": "Amodei lays out five principles for AI laws, including a speed limit on recursive self-improvement."
-        },
-        {
-          "id": "critics",
-          "kind": "unknown",
-          "label": "critics",
-          "fact": "TechCrunch says critics think Anthropic's lobbying and a leaked draft bill tell a different story."
-        }
-      ],
       "beats": [
         {
           "say": "Why would an AI company hold back its own next model?"
@@ -54,14 +27,32 @@
           "say": "Dario Amodei runs Anthropic. He says the company has delayed pretraining its next model by at least six weeks.",
           "draw": [
             {
-              "actor": "dario"
+              "person": {
+                "id": "dario",
+                "x": 500,
+                "y": 420,
+                "label": "Dario Amodei",
+                "fact": "Anthropic's CEO, who posted the second part of his essay We Must Pace the Frontier on X."
+              }
             },
             {
-              "actor": "model"
+              "box": {
+                "id": "model",
+                "x": 130,
+                "y": 170,
+                "w": 270,
+                "h": 100,
+                "label": "Anthropic's next model",
+                "kind": "thing",
+                "fact": "Amodei says Anthropic delayed pretraining its next model by at least six weeks."
+              }
             },
             {
-              "stamp": "Delayed 6+ weeks",
-              "on": "model"
+              "arrow": {
+                "from": "dario",
+                "to": "model",
+                "label": "delayed 6+ weeks"
+              }
             }
           ]
         },
@@ -69,14 +60,23 @@
           "say": "He also wants it written into law: five principles, including a speed limit on AI improving itself, so humans stay in the loop (X).",
           "draw": [
             {
-              "actor": "law"
+              "box": {
+                "id": "law",
+                "x": 600,
+                "y": 170,
+                "w": 270,
+                "h": 100,
+                "label": "AI legislation",
+                "kind": "gov",
+                "fact": "Amodei lays out five principles for AI laws, including a speed limit on recursive self-improvement."
+              }
             },
             {
-              "flow": [
-                "dario",
-                "law"
-              ],
-              "label": "five principles"
+              "arrow": {
+                "from": "dario",
+                "to": "law",
+                "label": "speed limit"
+              }
             }
           ]
         },
@@ -84,14 +84,25 @@
           "say": "Critics say Anthropic's lobbying and a leaked draft bill tell a different story (TechCrunch).",
           "draw": [
             {
-              "actor": "critics"
+              "ellipse": {
+                "id": "critics",
+                "x": 720,
+                "y": 400,
+                "w": 190,
+                "h": 80,
+                "label": "critics",
+                "kind": "unknown",
+                "dashed": true,
+                "fact": "TechCrunch says critics think Anthropic's lobbying and a leaked draft bill tell a different story."
+              }
             },
             {
-              "block": "critics",
-              "on": [
-                "dario",
-                "law"
-              ]
+              "arrow": {
+                "from": "critics",
+                "to": "law",
+                "label": "doubt it",
+                "dashed": true
+              }
             }
           ]
         },
@@ -99,8 +110,16 @@
           "say": "The brief's own read: slowing yourself first makes the ask stronger, but the bill text decides who the rules really bind.",
           "draw": [
             {
-              "note": "who would the speed limit bind hardest?",
-              "view": true
+              "box": {
+                "id": "view",
+                "x": 130,
+                "y": 400,
+                "w": 250,
+                "h": 100,
+                "label": "slowing first strengthens the ask",
+                "view": true,
+                "fact": "Slowing yourself first makes the ask stronger, but the bill text decides who the rules really bind."
+              }
             }
           ]
         },

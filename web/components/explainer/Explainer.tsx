@@ -50,8 +50,19 @@ export function Explainer({ spec, briefHtml }: Props) {
   const lastBeat = active ? active.story.beats.length - 1 : 0;
 
   const target = useMemo<Box>(() => {
+    // A free-form drawing starts close on its first shapes and pulls back as it grows, so
+    // the camera itself reveals the larger picture.
+    if (activeRegion && active && active.story.scene === 'freeform') {
+      const shown = active.drawn.filter((d) => d.beat <= beat);
+      const content = shown.filter((d) => d.key !== 'question');
+      const raw = union((content.length ? content : shown).map((d) => bboxOf(d.prims)));
+      const minW = isNarrow ? 440 : 520;
+      const fit = raw.w >= minW ? raw : { ...raw, x: raw.x - (minW - raw.w) / 2, w: minW };
+      return pad({ x: activeRegion.x + fit.x * activeRegion.scale, y: activeRegion.y + fit.y * activeRegion.scale, w: fit.w * activeRegion.scale, h: fit.h * activeRegion.scale }, 28);
+    }
     // Phones can't fit a whole 1000-unit frame legibly, so the camera follows what's drawn so far.
-    if (activeRegion && active && isNarrow) {
+    // On the last beat the whole story shows, so the recap is never cropped.
+    if (activeRegion && active && isNarrow && beat < lastBeat) {
       // Follow the newest beat, like a camera cutting to what's being explained right now.
       const fresh = active.drawn.filter((d) => d.beat === beat && d.key !== 'question');
       const raw = union((fresh.length ? fresh : active.drawn.filter((d) => d.beat <= beat)).map((d) => bboxOf(d.prims)));
@@ -249,6 +260,7 @@ export function Explainer({ spec, briefHtml }: Props) {
           <AskPanel nano={nano} selection={selection} anchor={askAnchor} onClose={clearSelection} />
         ) : null}
         caption={story ? story.beats[beat].say : spec.tldr}
+        hideCaption={story?.scene === 'text'}
         position={position}
         total={total}
         chapters={chapters}
@@ -261,9 +273,14 @@ export function Explainer({ spec, briefHtml }: Props) {
         onSpeedChange={setSpeed}
         onOverview={() => go(null)}
       >
+        {story?.scene === 'text' ? (
+          <div className="grid aspect-[25/16] place-items-center px-8 py-6 max-sm:aspect-square group-data-fullscreen/player:aspect-auto group-data-fullscreen/player:h-full">
+            <p className="max-w-[34ch] text-center font-serif text-2xl leading-snug text-balance sm:text-3xl">{story.beats[beat].say}</p>
+          </div>
+        ) : (
         <svg
           ref={svgRef}
-          className={`block aspect-[25/16] w-full touch-pan-y select-none max-sm:aspect-[4/5] group-data-fullscreen/player:aspect-auto group-data-fullscreen/player:h-full [&_text]:fill-current [&_text]:font-hand [&_text]:stroke-background [&_text]:stroke-[9px] [&_text]:[paint-order:stroke] [&_text]:[stroke-linejoin:round] ${canAsk && active ? 'cursor-crosshair' : ''}`}
+          className={`block aspect-[25/16] w-full touch-pan-y select-none max-sm:aspect-square group-data-fullscreen/player:aspect-auto group-data-fullscreen/player:h-full [&_text]:fill-current [&_text]:font-hand [&_text]:stroke-background [&_text]:stroke-[9px] [&_text]:[paint-order:stroke] [&_text]:[stroke-linejoin:round] ${canAsk && active ? 'cursor-crosshair' : ''}`}
           viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`}
           role="img"
           aria-label={story ? story.question : `All stories: ${spec.tldr}`}
@@ -288,6 +305,7 @@ export function Explainer({ spec, briefHtml }: Props) {
             );
           })}
         </svg>
+        )}
       </StoryPlayer>
 
       <section id="full-brief" aria-label="Full brief" className="scroll-mt-4 pt-10">

@@ -17,7 +17,7 @@ const ITEMS = [
 ];
 
 // A newspaper masthead: centered wordmark over a thin rule, section links under a double rule.
-export function SiteHeader() {
+export function SiteHeader({ edition }: { edition: { kicker: string; date: string } | null }) {
   const pathname = usePathname();
 
   return (
@@ -29,10 +29,11 @@ export function SiteHeader() {
         Skip to content
       </a>
       <div className="mx-auto max-w-6xl px-6">
-        <Link href="/" className="block py-5 text-center font-serif text-4xl font-black tracking-tight sm:text-5xl">
-          Today
+        <Link href="/" className="grid justify-items-center gap-1 pt-5 pb-4 text-center" aria-label={edition ? `${edition.kicker}, ${edition.date}` : 'Today'}>
+          <span className="font-sans text-[0.6875rem] font-semibold tracking-[0.14em] text-muted-foreground uppercase">{edition?.kicker ?? 'The AI brief'}</span>
+          <span className="font-serif text-3xl leading-none font-black tracking-tight text-balance sm:text-5xl">{edition?.date ?? 'Today'}</span>
         </Link>
-        <nav aria-label="Main navigation" className="-mx-6 flex justify-start gap-1 overflow-x-auto px-6 [scrollbar-width:none] sm:justify-center">
+        <nav aria-label="Main navigation" className="-mx-6 flex justify-center gap-0 overflow-x-auto px-3 [scrollbar-width:none] sm:gap-1 sm:px-6">
           {ITEMS.map(({ href, label, match }) => {
             const active = match(pathname);
             return (
@@ -42,7 +43,7 @@ export function SiteHeader() {
                 aria-current={active ? 'page' : undefined}
                 className={cn(
                   buttonVariants({ variant: 'link', size: 'default' }),
-                  'rounded-none font-sans text-[0.6875rem] font-semibold tracking-[0.12em] uppercase no-underline hover:no-underline',
+                  'rounded-none px-2 font-sans text-[0.625rem] font-semibold tracking-[0.08em] uppercase no-underline hover:no-underline sm:px-2.5 sm:text-[0.6875rem] sm:tracking-[0.12em]',
                   active ? 'text-foreground shadow-[inset_0_-2px_0_var(--foreground)]' : 'text-muted-foreground hover:text-foreground',
                 )}
               >

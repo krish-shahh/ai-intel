@@ -39,6 +39,8 @@ interface Props {
   // Rendered inside the player so it stays visible in fullscreen.
   overlay?: ReactNode;
   caption: string;
+  // Stories without a drawing show their text in the stage, so the caption row would repeat it.
+  hideCaption?: boolean;
   position: number;
   total: number;
   chapters: Chapter[];
@@ -57,7 +59,7 @@ const SPEEDS = [0.5, 1, 1.5, 2];
 // A video-player shell (seek bar, play, speed, fullscreen) for the step-through drawings.
 // The "timeline" is every beat of the day's stories in order; each story is a chapter.
 export function StoryPlayer({
-  header, children, overlay, caption, position, total, chapters, label, isPlaying, speed,
+  header, children, overlay, caption, hideCaption, position, total, chapters, label, isPlaying, speed,
   onSeek, onStep, onTogglePlay, onSpeedChange, onOverview,
 }: Props) {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -115,13 +117,14 @@ export function StoryPlayer({
 
       <p
         aria-live="polite"
+        hidden={hideCaption}
         className="min-h-[4.5em] border-t border-border px-4 py-3 font-serif text-[17px]/[1.5] text-pretty group-data-fullscreen/player:text-2xl/[1.45]"
       >
         {caption}
       </p>
 
       <TooltipGroup side="top" sideOffset={8} portalProps={{ container: rootRef }}>
-        <div className="flex items-center gap-1 border-t border-border px-2 py-1.5">
+        <div className="flex flex-wrap items-center gap-1 border-t border-border px-2 py-1.5">
           <ControlButton label={isPlaying ? 'Pause' : 'Play'} shortcut="k" onClick={onTogglePlay}>
             {isPlaying ? <IconPlayerPauseFilled /> : <IconPlayerPlayFilled />}
           </ControlButton>
@@ -129,7 +132,7 @@ export function StoryPlayer({
           <ControlButton label="Next" onClick={() => onStep(1)}><IconChevronRight /></ControlButton>
 
           <SliderPrimitive.Root
-            className="mx-2 min-w-0 flex-1"
+            className="mx-2 min-w-0 flex-1 max-sm:order-first max-sm:mx-1 max-sm:basis-full"
             aria-label="Position in today's stories"
             min={0}
             max={Math.max(total - 1, 1)}
@@ -157,7 +160,7 @@ export function StoryPlayer({
             </SliderPrimitive.Control>
           </SliderPrimitive.Root>
 
-          <span className="min-w-14 px-1 text-end text-xs tabular-nums text-muted-foreground">{label}</span>
+          <span className="min-w-14 px-1 text-end text-xs tabular-nums text-muted-foreground max-sm:ml-auto">{label}</span>
 
           <ControlButton label="Overview of all stories" onClick={onOverview}><IconLayoutGrid /></ControlButton>
 

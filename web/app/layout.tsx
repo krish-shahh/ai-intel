@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Source_Serif_4 } from 'next/font/google';
 import './globals.css';
+import { cap, fmtDate } from '../lib/format';
+import { getLatestBrief } from '../lib/vault';
 import { SiteHeader } from './site-header';
 
 const serif = Source_Serif_4({ subsets: ['latin'], variable: '--font-source-serif', display: 'swap' });
@@ -35,10 +37,11 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const latest = getLatestBrief();
   return (
     <html lang="en">
       <body className={`${serif.variable} ${sans.variable} min-h-svh font-serif antialiased`}>
-        <SiteHeader />
+        <SiteHeader edition={latest ? { kicker: `${cap(latest.data.session as string)} edition`, date: fmtDate(latest.data.date as string, true) } : null} />
         <main id="main-content" className="mx-auto w-full max-w-6xl px-6 pt-10 pb-24">{children}</main>
       </body>
     </html>

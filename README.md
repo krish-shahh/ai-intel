@@ -71,7 +71,12 @@ The Claude routine runs on its own cron at 9 AM and 8 PM New York time. (GitHub
 Actions schedules were dropped because they started 7–8 hours late.) The cron is in UTC
 (`0 1,14 * * *` for EST), so move it an hour earlier when daylight saving time starts
 and back when it ends. Each run reads the latest committed sweep, then writes the brief
-and a `briefs/<date>-<session>.canvas.json` explainer spec (stories, actors and beats). Its
+and a `briefs/<date>-<session>.canvas.json` explainer spec. For each drawn story the
+routine decides the picture: a template scene (flow, chain, standoff, before/after,
+timeline), a free-form drawing it composes itself from shapes at explicit coordinates,
+or text only when nothing visual helps. It checks free-form coordinates with
+`.github/scripts/check_canvas.py`, and the publisher runs the same check, turning a
+drawing that still overlaps into a text-only story. Its
 task prompt and Claude skill live in the repo, and collected records are its only way to
 discover stories. The routine writes to its `claude/*` branch, and a narrowly scoped
 publisher action copies the brief, spec and wiki changes onto `main`, where the reader

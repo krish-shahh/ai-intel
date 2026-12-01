@@ -32,7 +32,7 @@ function clip(text: string, max: number): string {
 // The focused entity in the middle with its strongest connections around it, drawn on an
 // Excalidraw canvas (pan, zoom, hand-drawn style). Node size and line weight show how many
 // briefs two things share; clicking a node re-centers the map on it.
-export default function ExcalidrawMap({ focus, related, onSelect }: { focus: GraphNode; related: Related[]; onSelect: (node: GraphNode) => void }) {
+export default function ExcalidrawMap({ focus, related, selectedId, onSelect }: { focus: GraphNode; related: Related[]; selectedId: string | null; onSelect: (node: GraphNode) => void }) {
   const [api, setApi] = useState<ExcalidrawImperativeAPI | null>(null);
   const [isDark, setIsDark] = useState(false);
   const downRef = useRef<{ x: number; y: number } | null>(null);
@@ -42,7 +42,7 @@ export default function ExcalidrawMap({ focus, related, onSelect }: { focus: Gra
     const top = related.slice(0, MAP_LIMIT);
     const order = ENTITY_TYPES.flatMap((type) => top.filter((item) => item.node.type === type));
     const most = Math.max(...order.map((item) => item.briefs.length), 1);
-    const nodes = new Map(order.map((item) => [item.node.id, item.node]));
+    const nodes = new Map<string, GraphNode>([[focus.id, focus], ...order.map((item): [string, GraphNode] => [item.node.id, item.node])]);
 
     const centerW = 300;
     const centerH = 84;
@@ -78,7 +78,7 @@ export default function ExcalidrawMap({ focus, related, onSelect }: { focus: Gra
           strokeColor: colors.stroke,
           fillStyle: 'solid',
           roughness: 1,
-          strokeWidth: 2,
+          strokeWidth: item.node.id === selectedId ? 5 : 2,
           customData: { nodeId: item.node.id },
           label: {
             text: `${clip(item.node.label, 17)}\n${item.briefs.length} ${item.briefs.length === 1 ? 'brief' : 'briefs'}`,
@@ -103,11 +103,12 @@ export default function ExcalidrawMap({ focus, related, onSelect }: { focus: Gra
       fillStyle: 'solid',
       roughness: 1,
       strokeWidth: 2,
+      customData: { nodeId: focus.id },
       label: { text: clip(focus.label, 24), fontSize: 30, fontFamily: EXCALIFONT, strokeColor: '#ffffff' },
     });
 
     return { elements: convertToExcalidrawElements(skeletons), nodes };
-  }, [focus, related]);
+  }, [focus, related, selectedId]);
 
   useEffect(() => {
     const query = matchMedia('(prefers-color-scheme: dark)');
@@ -117,26 +118,33 @@ export default function ExcalidrawMap({ focus, related, onSelect }: { focus: Gra
     return () => query.removeEventListener('change', update);
   }, []);
 
+  // Re-fit the view only when the map's contents change, not when a node is just selected,
+  // so a reader's pan and zoom survive clicking around.
+  const fittedFor = useRef('');
+  const contentKey = `${focus.id}:${related.map((item) => item.node.id).join(',')}`;
   useEffect(() => {
     if (!api) return;
     let isStale = false;
     api.updateScene({ elements });
+    if (fittedFor.current === contentKey) return;
+    fittedFor.current = contentKey;
     // Measure after the hand-drawn font has loaded, or the fit uses fallback text widths.
     document.fonts.ready.then(() => {
       if (!isStale) api.scrollToContent(elements, { fitToViewport: true, viewportZoomFactor: 0.92, animate: false });
     });
     return () => { isStale = true; };
-  }, [api, elements]);
+  }, [api, elements, contentKey]);
 
   const nodeAt = (clientX: number, clientY: number): GraphNode | null => {
     if (!api) return null;
     const { x, y } = viewportCoordsToSceneCoords({ clientX, clientY }, api.getAppState());
     for (const element of api.getSceneElements()) {
       const id = (element.customData as { nodeId?: string } | undefined)?.nodeId;
-      if (!id || element.type !== 'ellipse') continue;
+      if (!id || (element.type !== 'ellipse' && element.type !== 'rectangle')) continue;
       const dx = (x - (element.x + element.width / 2)) / (element.width / 2);
       const dy = (y - (element.y + element.height / 2)) / (element.height / 2);
-      if (dx * dx + dy * dy <= 1) return nodes.get(id) ?? null;
+      const isInside = element.type === 'ellipse' ? dx * dx + dy * dy <= 1 : Math.abs(dx) <= 1 && Math.abs(dy) <= 1;
+      if (isInside) return nodes.get(id) ?? null;
     }
     return null;
   };
