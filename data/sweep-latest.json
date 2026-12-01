@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:09:29.804756+00:00",
+  "generated_at": "2026-12-01T01:28:06.602633+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -8,7 +8,7 @@
   "counts": {
     "reddit": 0,
     "hackernews": 2,
-    "x": 42,
+    "x": 44,
     "polymarket": 0,
     "rss": 27,
     "arxiv": 0,
@@ -20,6 +20,39 @@
     "mediastack": 0
   },
   "items": [
+    {
+      "id": "newsapi:https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "source": "newsapi",
+      "source_id": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "published_at": "2026-11-29T23:03:44+00:00",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "publisher": "CNBC",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.45,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.55,
+          "4": 0.45
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.75,
+        "topic_probabilities": {
+          "ai_models_research": 0.07,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.13,
+          "policy_business": 0.8,
+          "other_technology": 0.0
+        }
+      }
+    },
     {
       "id": "newsapi:https://biztoc.com/x/b25040f884a36c13",
       "source": "newsapi",
@@ -86,6 +119,39 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/35564c2a511ab96a",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/35564c2a511ab96a",
+      "title": "Huang to testify before Congress amid mounting scrutiny",
+      "url": "https://biztoc.com/x/35564c2a511ab96a",
+      "published_at": "2026-11-29T22:55:03+00:00",
+      "summary": "Nvidia’s powerful, export-controlled Blackwell chips were traced to a data center in Shanghai, Bloomberg reported, intensifying scrutiny of the US chipmaker ahead of CEO Jensen Huang’s testimony to Congress this week. The Blackwells — until recently the chipm…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.42,
+        "recommended": true,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.57,
+          "4": 0.43
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.61,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.31,
+          "policy_business": 0.69,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2127505335799910801",
       "source": "x",
       "source_id": "2127505335799910801",
@@ -99,7 +165,7 @@
         "reposts": 1,
         "replies": 3,
         "quotes": 1,
-        "views": 2613
+        "views": 2655
       },
       "reposted_by": "swyx",
       "jev": {
@@ -122,6 +188,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.06
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
+      "source": "newsapi",
+      "source_id": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
+      "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
+      "published_at": "2026-11-29T22:18:29+00:00",
+      "summary": "OpenAI has reportedly countersued Apple, accusing the iPhone maker of stealing trade secrets. This new legal action also accuses Apple of blocking OpenAI’s access to hardware suppliers to “compete unfairly by any means available,” the Financial Times (FT) rep…",
+      "publisher": "pymnts.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.38,
+        "recommended": true,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.02,
+          "3": 0.57,
+          "4": 0.41
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.95,
+          "other_technology": 0.04
         }
       }
     },
@@ -191,6 +290,39 @@
       }
     },
     {
+      "id": "newsapi:https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+      "source": "newsapi",
+      "source_id": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+      "title": "Trump says China should not get access to Nvidia’s Blackwell AI chips",
+      "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
+      "published_at": "2026-11-29T21:42:58+00:00",
+      "summary": "Restricting Nvidia's Blackwell AI chips to the US could intensify tech competition, impacting global AI development and geopolitical dynamics. The post Trump says China should not get access to Nvidia’s Blackwell AI chips appeared first on Crypto Briefing.",
+      "publisher": "Crypto Briefing",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.28,
+        "recommended": true,
+        "relevance_confidence": 0.73,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.02,
+          "3": 0.68,
+          "4": 0.3
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.68,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.26,
+          "policy_business": 0.74,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2127475954708557835",
       "source": "x",
       "source_id": "2127475954708557835",
@@ -200,11 +332,11 @@
       "summary": "In his latest essay, Dario claims his massive new regulatory regime is only for frontier models and won’t hamper smaller companies: “This has never been our intent; the AI regulation that we have supported applies entirely or disproportionately to frontier companies, and our current advocacy is no exception.” Is Dario unaware of what his own lobbyists have been pushing for? In sample legislation circulated by Anthropic on the Hill, “frontier models” are defined as those trained on 10^25 FLOPs. That sounds huge. It isn’t. Today’s actual frontier models are trained on ~10^27 FLOPs. That’s not a 2× gap. It’s a 100× gap. Even California (SB 53) and New York (RAISE Act) set the line at 10^26. The 10^25 threshold is a stale definition the EU invented three years ago. Defining the frontier at 1% of actual compute has the practical effect of sweeping in as many smaller models and companies as possible. Here’s where it gets even sneakier: Anthropic’s definition is cumulative and includes post-training. So a startup or enterprise that fine-tunes an open-weight 10^25 model presumably inherits the full weight of the regime: mandatory risk assessments, safety frameworks and system cards, independent audits, embedded evaluators with employee-level access, incident reporting, whistleblower rules, and the risk of court-ordered pauses. These are fixed costs that big labs can absorb, especially when their product is a single model family. It does not work at all for the long tail of small custom models proliferating in the enterprise. The regulatory capture could not be more obvious, as is the gap between Dario’s high-minded words and his political operatives’ mercenary deeds.",
       "author": "DavidSacks",
       "engagement": {
-        "likes": 4179,
-        "reposts": 732,
-        "replies": 295,
-        "quotes": 94,
-        "views": 255568
+        "likes": 4360,
+        "reposts": 762,
+        "replies": 307,
+        "quotes": 104,
+        "views": 269890
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -303,11 +435,11 @@
       "summary": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development. I also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment. https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "author": "DarioAmodei",
       "engagement": {
-        "likes": 14381,
-        "reposts": 1936,
-        "replies": 4142,
-        "quotes": 2538,
-        "views": 4188951
+        "likes": 14460,
+        "reposts": 1957,
+        "replies": 4187,
+        "quotes": 2559,
+        "views": 4263864
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -439,8 +571,8 @@
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
       "thread_url": "https://news.ycombinator.com/item?id=50698903",
-      "points": 793,
-      "comments": 394,
+      "points": 797,
+      "comments": 398,
       "matched_term": "NVIDIA",
       "jev": {
         "model": "jev-1.14.0",
@@ -726,6 +858,72 @@
       }
     },
     {
+      "id": "newsapi:https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "source": "newsapi",
+      "source_id": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "published_at": "2026-11-29T23:10:47+00:00",
+      "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+      "publisher": "Cointelegraph",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.0,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.1,
+          "3": 0.78,
+          "4": 0.11
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.84,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.03,
+          "other_technology": 0.13
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
+      "source": "newsapi",
+      "source_id": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
+      "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+      "url": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
+      "published_at": "2026-11-29T23:34:41+00:00",
+      "summary": "Gaja Capital leads the Series B round in the Indian physical AI company, whose vision agents are used by six of the world's ten largest steel companies",
+      "publisher": "Business Standard",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.99,
+        "recommended": true,
+        "relevance_confidence": 0.92,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.05,
+          "3": 0.91,
+          "4": 0.04
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.05,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.95,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "mit-tech-review-ai:https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
       "source": "mit-tech-review-ai",
       "source_id": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
@@ -864,11 +1062,11 @@
       "summary": "Today, Cursor becomes Grok Build. We also rewrote it from scratch. It’s 3-10x faster and uses less memory.",
       "author": "build",
       "engagement": {
-        "likes": 24557,
-        "reposts": 2219,
-        "replies": 1691,
-        "quotes": 2149,
-        "views": 2681726
+        "likes": 25030,
+        "reposts": 2270,
+        "replies": 1722,
+        "quotes": 2192,
+        "views": 2782060
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -908,7 +1106,7 @@
         "reposts": 1,
         "replies": 0,
         "quotes": 0,
-        "views": 1997
+        "views": 2008
       },
       "reposted_by": "swyx",
       "jev": {
@@ -972,7 +1170,7 @@
       "source_id": "jingyaogong/minimind",
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1065,6 +1263,39 @@
       }
     },
     {
+      "id": "newsapi:https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
+      "title": "Sarvam AI's tn-parameter model may cost up to $200 million",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
+      "published_at": "2026-11-29T22:10:05+00:00",
+      "summary": "BENGALURU: Homegrown artificial intelligence (AI) startup Sarvam expects its upcoming trillion-parameter model to cost between $150 million and $200",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.8,
+        "recommended": true,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.22,
+          "3": 0.74,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.77,
+        "topic_probabilities": {
+          "ai_models_research": 0.82,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.18,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "techcrunch-ai:https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
       "source": "techcrunch-ai",
       "source_id": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
@@ -1139,11 +1370,11 @@
       "summary": "BREAKING: Jason Calacanis announced a new conference powered entirely by Grok Bot, with a $10 MILLION revenue goal. • Built the conference website simply by describing what he wanted, with multiple designs to choose from. • Had Grok Bot check that the signup form worked, researched venues for 3,000 people, including costs and floor plans. • Turned research tasks that normally took his team a week into minutes. • Flagged a potential $1 million food bill and suggested another venue with food trucks. • Is creating an event planner bot to email venues and negotiate. • Plans an invitation bot to bring builders to the conference. • Used Grok Bot to brainstorm potential sponsors and organize sponsorship tracking. • Says Grok Bot made him willing to attempt the conference himself, a project he would otherwise need to hire three people to organize.",
       "author": "cb_doge",
       "engagement": {
-        "likes": 738,
-        "reposts": 102,
-        "replies": 57,
+        "likes": 832,
+        "reposts": 111,
+        "replies": 58,
         "quotes": 7,
-        "views": 141350
+        "views": 167286
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -1166,6 +1397,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.03,
           "other_technology": 0.02
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/e425e6b2bd6ac666",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/e425e6b2bd6ac666",
+      "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guidance for December 2026 Quarter",
+      "url": "https://biztoc.com/x/e425e6b2bd6ac666",
+      "published_at": "2026-11-29T22:26:21+00:00",
+      "summary": "CHANDLER, Ariz., Nov. 29, 2026 (GLOBE NEWSWIRE) -- (NASDAQ: MCHP) - Microchip Technology Incorporated, a leading provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Business …",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.75,
+        "recommended": true,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.04,
+          "2": 0.24,
+          "3": 0.64,
+          "4": 0.08
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.58,
+          "policy_business": 0.42,
+          "other_technology": 0.0
         }
       }
     },
@@ -1231,6 +1495,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.newsday.com/news/nation/nvidia-trump-affair-congress-jensen-huang-s82142",
+      "source": "newsapi",
+      "source_id": "https://www.newsday.com/news/nation/nvidia-trump-affair-congress-jensen-huang-s82142",
+      "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill - Newsday",
+      "url": "https://www.newsday.com/news/nation/nvidia-trump-affair-congress-jensen-huang-s82142",
+      "published_at": "2026-11-29T21:21:56+00:00",
+      "summary": "President Donald Trump's top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands.",
+      "publisher": "Newsday",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.73,
+        "recommended": true,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.09,
+          "2": 0.16,
+          "3": 0.64,
+          "4": 0.1
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.61,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.3,
+          "policy_business": 0.69,
+          "other_technology": 0.01
         }
       }
     },
@@ -1366,6 +1663,39 @@
       }
     },
     {
+      "id": "newsapi:https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
+      "source": "newsapi",
+      "source_id": "https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
+      "title": "Firms must assign executives to manage AI risks – Institute",
+      "url": "https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
+      "published_at": "2026-11-29T21:05:09+00:00",
+      "summary": "The Chartered Institute of Loan and Risk Management says firms must assign an executive to own AI risks and keep humans in the loop on AI-generated decisio Read More: https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
+      "publisher": "The Punch",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.69,
+        "recommended": true,
+        "relevance_confidence": 0.74,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.27,
+          "3": 0.71,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2127475421830852976",
       "source": "x",
       "source_id": "2127475421830852976",
@@ -1375,11 +1705,11 @@
       "summary": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow. We need this because we must ensure that people remain in control of the future. AI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question. This is a high-level idea, and the details will matter a lot, but it seems quite important. It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more. https://openai.com/index/people-must-remain-in-control-of-the-future/",
       "author": "sama",
       "engagement": {
-        "likes": 8740,
-        "reposts": 849,
-        "replies": 2464,
-        "quotes": 854,
-        "views": 1214830
+        "likes": 8855,
+        "reposts": 857,
+        "replies": 2501,
+        "quotes": 867,
+        "views": 1240783
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -1401,6 +1731,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.98,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665",
+      "source": "newsapi",
+      "source_id": "https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665",
+      "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+      "url": "https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665",
+      "published_at": "2026-11-29T21:23:39+00:00",
+      "summary": "President Donald Trump’s top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands",
+      "publisher": "Abcnews.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.66,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.12,
+          "2": 0.16,
+          "3": 0.62,
+          "4": 0.09
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.44,
+          "policy_business": 0.55,
+          "other_technology": 0.01
         }
       }
     },
@@ -1443,7 +1806,7 @@
       "source_id": "zhouxiaoka/autoclip",
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1476,7 +1839,7 @@
       "source_id": "firecrawl/firecrawl",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1504,12 +1867,45 @@
       }
     },
     {
+      "id": "newsapi:https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "source": "newsapi",
+      "source_id": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
+      "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "published_at": "2026-11-29T22:55:18+00:00",
+      "summary": "Coinbase says it has uncovered no proof that artificial intelligence advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the science u…",
+      "publisher": "pymnts.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.58,
+        "recommended": true,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.04,
+          "2": 0.35,
+          "3": 0.61,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.3,
+        "topic_probabilities": {
+          "ai_models_research": 0.44,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.19,
+          "other_technology": 0.36
+        }
+      }
+    },
+    {
       "id": "github_trending:openvinotoolkit/openvino",
       "source": "github_trending",
       "source_id": "openvinotoolkit/openvino",
       "title": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1537,6 +1933,72 @@
       }
     },
     {
+      "id": "newsapi:https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "source": "newsapi",
+      "source_id": "https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
+      "url": "https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
+      "published_at": "2026-11-29T22:55:18+00:00",
+      "summary": "Coinbase says it has uncovered no proof that artificial intelligence (AI) advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the sc…",
+      "publisher": "pymnts.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.55,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.39,
+          "3": 0.58,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.27,
+        "topic_probabilities": {
+          "ai_models_research": 0.42,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.16,
+          "other_technology": 0.41
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
+      "source": "newsapi",
+      "source_id": "https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
+      "title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO",
+      "url": "https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
+      "published_at": "2026-11-29T21:37:15+00:00",
+      "summary": "Microchip's spin-off strategy could enhance operational agility and market focus, potentially driving growth while maintaining control. The post Microchip to spin off data center unit as PMC Solutions, eyes IPO appeared first on Crypto Briefing.",
+      "publisher": "Crypto Briefing",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.55,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.32,
+          "3": 0.57,
+          "4": 0.03
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.39,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.51,
+          "policy_business": 0.49,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2127441848339988867",
       "source": "x",
       "source_id": "2127441848339988867",
@@ -1546,11 +2008,11 @@
       "summary": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/google/gemini-4-neon",
       "author": "OpenRouter",
       "engagement": {
-        "likes": 3983,
-        "reposts": 414,
-        "replies": 206,
-        "quotes": 287,
-        "views": 402219
+        "likes": 4047,
+        "reposts": 424,
+        "replies": 208,
+        "quotes": 294,
+        "views": 410127
       },
       "reposted_by": "demishassabis",
       "jev": {
@@ -1615,7 +2077,7 @@
       "source_id": "sponsors/mjmirza",
       "title": "sponsors/mjmirza",
       "url": "https://github.com/sponsors/mjmirza",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1643,6 +2105,39 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/9acf44228c855912",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/9acf44228c855912",
+      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
+      "url": "https://biztoc.com/x/9acf44228c855912",
+      "published_at": "2026-11-29T23:10:01+00:00",
+      "summary": "Coinbase says it has uncovered no proof that artificial intelligence (AI) advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the scie…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.51,
+        "recommended": true,
+        "relevance_confidence": 0.58,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.04,
+          "2": 0.42,
+          "3": 0.54,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.34,
+        "topic_probabilities": {
+          "ai_models_research": 0.47,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.14,
+          "other_technology": 0.39
+        }
+      }
+    },
+    {
       "id": "x:2127528579454107995",
       "source": "x",
       "source_id": "2127528579454107995",
@@ -1652,11 +2147,11 @@
       "summary": "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros & cons. https://www.oneusefulthing.org/p/the-organizational-ai-gap",
       "author": "emollick",
       "engagement": {
-        "likes": 407,
+        "likes": 435,
         "reposts": 45,
-        "replies": 74,
+        "replies": 79,
         "quotes": 13,
-        "views": 23070
+        "views": 24855
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -1678,6 +2173,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.86,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/395430a98371baf4",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/395430a98371baf4",
+      "title": "3 US Software Stocks Built for Rising Compliance Demand",
+      "url": "https://biztoc.com/x/395430a98371baf4",
+      "published_at": "2026-11-29T22:26:07+00:00",
+      "summary": "Regulators are suddenly asking hard questions about Nvidia, export controls and who really keeps corporate risk in check, and that spotlight does not stop at one semiconductor giant. Heightened scrutiny can mean higher costs and headline swings for some busin…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.47,
+        "recommended": true,
+        "relevance_confidence": 0.56,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.09,
+          "2": 0.34,
+          "3": 0.56,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.02,
+          "policy_business": 0.98,
+          "other_technology": 0.0
         }
       }
     },
@@ -1748,6 +2276,39 @@
       }
     },
     {
+      "id": "newsapi:https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
+      "source": "newsapi",
+      "source_id": "https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
+      "title": "Trump says Nvidia’s Blackwell chip is ‘probably 10 years ahead’ of rivals",
+      "url": "https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
+      "published_at": "2026-11-29T22:31:24+00:00",
+      "summary": "The geopolitical implications of AI chip dominance highlight the strategic importance of semiconductor policy in global power dynamics. The post Trump says Nvidia’s Blackwell chip is ‘probably 10 years ahead’ of rivals appeared first on Crypto Briefing.",
+      "publisher": "Crypto Briefing",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.44,
+        "recommended": true,
+        "relevance_confidence": 0.48,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.1,
+          "2": 0.38,
+          "3": 0.48,
+          "4": 0.04
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.88,
+          "policy_business": 0.12,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://m.economictimes.com/news/international/world-news/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/articleshow/136278557.cms",
       "source": "newsapi",
       "source_id": "https://m.economictimes.com/news/international/world-news/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/articleshow/136278557.cms",
@@ -1777,6 +2338,72 @@
           "hardware_datacenters": 0.19,
           "policy_business": 0.8,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/b7d6a7535c12977f",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/b7d6a7535c12977f",
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "url": "https://biztoc.com/x/b7d6a7535c12977f",
+      "published_at": "2026-11-29T21:23:50+00:00",
+      "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.39,
+        "recommended": true,
+        "relevance_confidence": 0.48,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.09,
+          "2": 0.43,
+          "3": 0.47,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.95,
+          "other_technology": 0.05
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c173b21-f451-45be-86cb-278c268a97ee",
+      "source": "newsapi",
+      "source_id": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c173b21-f451-45be-86cb-278c268a97ee",
+      "title": "White House downplays security risk of Nvidia CEO's affair as he heads to Capitol Hill",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c173b21-f451-45be-86cb-278c268a97ee",
+      "published_at": "2026-11-29T20:58:17+00:00",
+      "summary": "WASHINGTON (AP) — President Donald Trump’s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands, but stopped short of confirming …",
+      "publisher": "Yahoo Entertainment",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.39,
+        "recommended": true,
+        "relevance_confidence": 0.42,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.19,
+          "2": 0.23,
+          "3": 0.52,
+          "4": 0.05
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.4,
+          "policy_business": 0.58,
+          "other_technology": 0.02
         }
       }
     },
@@ -1819,7 +2446,7 @@
       "source_id": "google-labs-code/stitch-skills",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1885,7 +2512,7 @@
       "source_id": "mvanhorn/last30days-skill",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1951,7 +2578,7 @@
       "source_id": "cursor/plugins",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "Cursor plugin specification and official plugins",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2025,7 +2652,7 @@
         "reposts": 5,
         "replies": 6,
         "quotes": 1,
-        "views": 5959
+        "views": 6095
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -2085,12 +2712,45 @@
       }
     },
     {
+      "id": "newsapi:https://www.huffpost.com/entry/kevin-hassett-defends-trump-nvidia-scandal_n_6b0c89bbe4b0944088251fe6",
+      "source": "newsapi",
+      "source_id": "https://www.huffpost.com/entry/kevin-hassett-defends-trump-nvidia-scandal_n_6b0c89bbe4b0944088251fe6",
+      "title": "Trump Met With Nvidia Board To ‘Clear The Air’ Before Huang Was Reinstated, Aide Says",
+      "url": "https://www.huffpost.com/entry/kevin-hassett-defends-trump-nvidia-scandal_n_6b0c89bbe4b0944088251fe6",
+      "published_at": "2026-11-29T22:51:25+00:00",
+      "summary": "The host also pressed him on whether Trump’s involvement in Nvidia rehiring Huang is an example of “state-run capitalism.”",
+      "publisher": "HuffPost",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.18,
+        "recommended": true,
+        "relevance_confidence": 0.23,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.28,
+          "2": 0.28,
+          "3": 0.38,
+          "4": 0.05
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.84,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.11,
+          "policy_business": 0.87,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
       "id": "github_trending:HKUDS/CLI-Anything",
       "source": "github_trending",
       "source_id": "HKUDS/CLI-Anything",
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2155,7 +2815,7 @@
       "source_id": "sponsors/obra",
       "title": "sponsors/obra",
       "url": "https://github.com/sponsors/obra",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "An agentic skills framework & software development methodology that works.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2229,7 +2889,7 @@
         "reposts": 3,
         "replies": 19,
         "quotes": 1,
-        "views": 6703
+        "views": 6751
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2264,11 +2924,11 @@
       "summary": "DeepMind \"coming out of no where\" with Gemini Neon and recent models to catch up to Anthropic's Claude Opus 5.5 should make people realize that building models is not magic. It should reduce the groupthink that Anthropic has an unassailable lead. We're so early in the story of LLMs. Building a model takes capital and talent, which many companies have. The hardest part seems to be sustaining culture and organizational excellence over years (which Anthropic has been the best at). The same logic says you should never count OpenAI out -- I bet they catch up soon.",
       "author": "natolambert",
       "engagement": {
-        "likes": 1736,
+        "likes": 1762,
         "reposts": 103,
         "replies": 22,
         "quotes": 27,
-        "views": 90808
+        "views": 92090
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2299,7 +2959,7 @@
       "source_id": "sponsors/elementalsouls",
       "title": "sponsors/elementalsouls",
       "url": "https://github.com/sponsors/elementalsouls",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2332,7 +2992,7 @@
       "source_id": "Tracer-Cloud/opensre",
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "The open-source agent for CI/CD reliability.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2406,7 +3066,7 @@
         "reposts": 1,
         "replies": 2,
         "quotes": 0,
-        "views": 1495
+        "views": 1528
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -2438,7 +3098,7 @@
       "source_id": "sponsors/toeverything",
       "title": "sponsors/toeverything",
       "url": "https://github.com/sponsors/toeverything",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2475,11 +3135,11 @@
       "summary": "Codex composer predictions have had a bigger gap between expectation and reality than any feature I can remember. I assumed they would be ~fine, in reality I accept over 40% of predictions and typically wait for them to appear before doing anything.",
       "author": "charliermarsh",
       "engagement": {
-        "likes": 288,
+        "likes": 290,
         "reposts": 6,
-        "replies": 42,
+        "replies": 43,
         "quotes": 2,
-        "views": 32665
+        "views": 33010
       },
       "reposted_by": "steipete",
       "jev": {
@@ -2506,6 +3166,39 @@
       }
     },
     {
+      "id": "newsapi:https://vedder.io/misc/end_of_robot_learning.html",
+      "source": "newsapi",
+      "source_id": "https://vedder.io/misc/end_of_robot_learning.html",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "published_at": "2026-11-29T21:48:10+00:00",
+      "summary": "The End of Robot Learning and The Last Research Agenda",
+      "publisher": "Vedder.io",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.87,
+        "recommended": false,
+        "relevance_confidence": 0.47,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.36,
+          "2": 0.38,
+          "3": 0.24,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.96,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.04
+        }
+      }
+    },
+    {
       "id": "x:2127565936609882275",
       "source": "x",
       "source_id": "2127565936609882275",
@@ -2515,11 +3208,11 @@
       "summary": "Correct. And since the definition never updates as the frontier actually moves, eventually all models will be “frontier” models and regulated as such. Dario is too smart not to understand this.",
       "author": "DavidSacks",
       "engagement": {
-        "likes": 116,
-        "reposts": 9,
-        "replies": 3,
+        "likes": 188,
+        "reposts": 18,
+        "replies": 5,
         "quotes": 0,
-        "views": 10516
+        "views": 15031
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2550,7 +3243,7 @@
       "source_id": "sponsors/cathrynlavery",
       "title": "sponsors/cathrynlavery",
       "url": "https://github.com/sponsors/cathrynlavery",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2574,6 +3267,72 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/5bf37cd7c235b2e1",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/5bf37cd7c235b2e1",
+      "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "url": "https://biztoc.com/x/5bf37cd7c235b2e1",
+      "published_at": "2026-11-29T20:55:25+00:00",
+      "summary": "As artificial intelligence reshapes the global economy, investors are weighing hardware providers against software innovators. Choosing between Cerebras Systems (NASDAQ:CBRS) and SoundHound AI (NASDAQ:SOUN) involves deciding which part of the AI stack offers …",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.85,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.36,
+          "2": 0.43,
+          "3": 0.21,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.87,
+        "topic_probabilities": {
+          "ai_models_research": 0.04,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.05,
+          "policy_business": 0.9,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.boredpanda.com/resident-laura-mack-evicted-landlord-ai-chatbot-mishap-raleigh/",
+      "source": "newsapi",
+      "source_id": "https://www.boredpanda.com/resident-laura-mack-evicted-landlord-ai-chatbot-mishap-raleigh/",
+      "title": "Woman Gets Evicted Despite Having Written Confirmation Of Rent Extension, Discovers Her Landlord’s AI Chatbot Was Behind It",
+      "url": "https://www.boredpanda.com/resident-laura-mack-evicted-landlord-ai-chatbot-mishap-raleigh/",
+      "published_at": "2026-11-29T23:29:46+00:00",
+      "summary": "A North Carolina woman says she lost her apartment despite receiving an email seemingly approving an extension for nearly $4,000 in overdue rent.",
+      "publisher": "Boredpanda.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.84,
+        "recommended": false,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.28,
+          "2": 0.6,
+          "3": 0.12,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.54,
+        "topic_probabilities": {
+          "ai_models_research": 0.31,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.06,
+          "other_technology": 0.63
         }
       }
     },
@@ -2653,11 +3412,11 @@
       "summary": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting Unclear how long this period lasts",
       "author": "emollick",
       "engagement": {
-        "likes": 1126,
-        "reposts": 88,
-        "replies": 202,
-        "quotes": 40,
-        "views": 52381
+        "likes": 1140,
+        "reposts": 91,
+        "replies": 203,
+        "quotes": 41,
+        "views": 53107
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2748,6 +3507,39 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/a8babe0b0283de7c",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/a8babe0b0283de7c",
+      "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+      "url": "https://biztoc.com/x/a8babe0b0283de7c",
+      "published_at": "2026-11-29T22:26:17+00:00",
+      "summary": "The recent artificial intelligence sell-off has affected many of the largest tech businesses, including Alphabet (NASDAQ:GOOG)(NASDAQ:GOOGL), which is down 29% over the last six months (through Nov. 25). Although downturns are never fun, they can create attra…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.69,
+        "recommended": false,
+        "relevance_confidence": 0.55,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.42,
+          "2": 0.46,
+          "3": 0.12,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.97,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
       "id": "newsapi:https://niyikiza.com/posts/eves-revenge/",
       "source": "newsapi",
       "source_id": "https://niyikiza.com/posts/eves-revenge/",
@@ -2781,6 +3573,39 @@
       }
     },
     {
+      "id": "newsapi:https://m.economictimes.com/industry/banking/finance/banking/hsbcs-major-restructuring-in-india-hundreds-of-jobs-at-risk-as-ai-takes-over-finance-roles/articleshow/136206975.cms",
+      "source": "newsapi",
+      "source_id": "https://m.economictimes.com/industry/banking/finance/banking/hsbcs-major-restructuring-in-india-hundreds-of-jobs-at-risk-as-ai-takes-over-finance-roles/articleshow/136206975.cms",
+      "title": "HSBC reshuffles India operations, hundreds of roles may be hit",
+      "url": "https://m.economictimes.com/industry/banking/finance/banking/hsbcs-major-restructuring-in-india-hundreds-of-jobs-at-risk-as-ai-takes-over-finance-roles/articleshow/136206975.cms",
+      "published_at": "2026-11-29T20:28:45+00:00",
+      "summary": "HSBC Holdings Plc is reorganising its operations in India, affecting several hundred finance roles across various locations. The bank aims to streamline costs and increase the adoption of artificial intelligence technologies. Employees impacted by the changes…",
+      "publisher": "Economictimes.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.63,
+        "recommended": false,
+        "relevance_confidence": 0.59,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.43,
+          "2": 0.51,
+          "3": 0.06,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.99,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
       "id": "x:2127518604203864384",
       "source": "x",
       "source_id": "2127518604203864384",
@@ -2790,11 +3615,11 @@
       "summary": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
       "author": "steipete",
       "engagement": {
-        "likes": 3332,
-        "reposts": 60,
-        "replies": 444,
-        "quotes": 60,
-        "views": 220891
+        "likes": 3482,
+        "reposts": 64,
+        "replies": 459,
+        "quotes": 63,
+        "views": 232298
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2861,11 +3686,11 @@
       "summary": "CapCut plugin in ChatGPT for creating great videos:",
       "author": "gdb",
       "engagement": {
-        "likes": 1422,
-        "reposts": 74,
-        "replies": 79,
+        "likes": 1483,
+        "reposts": 77,
+        "replies": 81,
         "quotes": 8,
-        "views": 102258
+        "views": 107845
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3064,11 +3889,11 @@
       "summary": "The human mind is an infosec nightmare. Over decades, propaganda techniques have perfected the exploitation of the exact same bugs. They never get patched. Now AI will take over that optimization work.",
       "author": "fchollet",
       "engagement": {
-        "likes": 407,
-        "reposts": 46,
-        "replies": 52,
+        "likes": 427,
+        "reposts": 47,
+        "replies": 54,
         "quotes": 5,
-        "views": 22234
+        "views": 23016
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3099,7 +3924,7 @@
       "source_id": "nginx/nginx",
       "title": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "The official NGINX Open Source repository.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3168,11 +3993,11 @@
       "summary": "ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great. I'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
       "author": "sama",
       "engagement": {
-        "likes": 14646,
-        "reposts": 1166,
-        "replies": 1177,
-        "quotes": 411,
-        "views": 693989
+        "likes": 14955,
+        "reposts": 1195,
+        "replies": 1192,
+        "quotes": 421,
+        "views": 710993
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3273,11 +4098,11 @@
       "summary": "Side effect of AI progress: it's pulling black swans into the daily forecast. The long tail is fattening.",
       "author": "fchollet",
       "engagement": {
-        "likes": 133,
-        "reposts": 7,
-        "replies": 21,
+        "likes": 140,
+        "reposts": 8,
+        "replies": 22,
         "quotes": 2,
-        "views": 13272
+        "views": 14294
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3312,11 +4137,11 @@
       "summary": "The right answers are Douglas Adams and Stanislaw Lem. Adams predicted: ✅ Machines that work best when emotionally manipulated ✅Very long “thinking” times for very hard questions ✅Machines that guilt you ✅Everything being super weird Lem's Golem XIV (from 1981) is a pretty accurate view of a super intelligent machine that gives vaguely condescending lectures. It also has an illustration of the jagged frontier as explained by an AI, Golem (GENERAL OPERATOR, LONG-RANGE, ETHICALLY STABILIZED, MULTIMODELING) points out how it and an even smarter AI (Honest Annie) compare to people. And the Poetry Robot from the Cyberiad is also pretty on target.",
       "author": "emollick",
       "engagement": {
-        "likes": 118,
-        "reposts": 11,
-        "replies": 25,
+        "likes": 151,
+        "reposts": 16,
+        "replies": 33,
         "quotes": 0,
-        "views": 8685
+        "views": 10453
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3374,12 +4199,84 @@
       }
     },
     {
+      "id": "newsapi:https://legalinsurrection.com/2026/11/ro-khanna-mocked-over-ai-altered-family-photo/",
+      "source": "newsapi",
+      "source_id": "https://legalinsurrection.com/2026/11/ro-khanna-mocked-over-ai-altered-family-photo/",
+      "title": "Ro Khanna Mocked Over AI-Altered Family Photo",
+      "url": "https://legalinsurrection.com/2026/11/ro-khanna-mocked-over-ai-altered-family-photo/",
+      "published_at": "2026-11-29T21:00:19+00:00",
+      "summary": "Rep. Ro Khanna admits using AI to alter a family football photo after online ridicule, while CNN’s Jake Tapper comes to his defense. The post Ro Khanna Mocked Over AI-Altered Family Photo first appeared on Le·gal In·sur·rec·tion.",
+      "publisher": "Legalinsurrection.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.14,
+        "recommended": false,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.85,
+          "2": 0.14,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.06,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.93
+        }
+      }
+    },
+    {
+      "id": "x:2127573781384163487",
+      "source": "x",
+      "source_id": "2127573781384163487",
+      "title": "Less than four years from GPT-3.5 to the Riemann hypothesis.",
+      "url": "https://x.com/emollick/status/2127573781384163487",
+      "published_at": "2026-12-01T01:21:32+00:00",
+      "summary": "Less than four years from GPT-3.5 to the Riemann hypothesis.",
+      "author": "emollick",
+      "engagement": {
+        "likes": 19,
+        "reposts": 1,
+        "replies": 6,
+        "quotes": 0,
+        "views": 1250
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.12,
+        "recommended": false,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.05,
+          "1": 0.84,
+          "2": 0.06,
+          "3": 0.04,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.94,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.06
+        }
+      }
+    },
+    {
       "id": "github_trending:XiaoYouChR/Ghost-Downloader-3",
       "source": "github_trending",
       "source_id": "XiaoYouChR/Ghost-Downloader-3",
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "published_at": "2026-12-01T01:11:54.916802+00:00",
+      "published_at": "2026-12-01T01:30:01.721305+00:00",
       "summary": "The only downloader you need. 下载器的集大成者。",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3440,6 +4337,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+      "source": "newsapi",
+      "source_id": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+      "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
+      "url": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+      "published_at": "2026-11-29T23:13:30+00:00",
+      "summary": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday sales event. We're constantly updating this list with the best deals across all of the big retailers.",
+      "publisher": "Tom's Hardware UK",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.07,
+        "recommended": false,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.07,
+          "1": 0.79,
+          "2": 0.13,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.05,
+          "policy_business": 0.0,
+          "other_technology": 0.95
+        }
+      }
+    },
+    {
       "id": "x:2127401253772951800",
       "source": "x",
       "source_id": "2127401253772951800",
@@ -3449,11 +4379,11 @@
       "summary": "Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸 Spain's best-selling EVs from January 1 through November 26, including their starting prices: • #1 Tesla Model 3 — 11,664 | €36,990 • #2 Tesla Model Y — 6,073 | €40,990 • #3 BYD Dolphin Surf — 5,181 | ~€20,000 Year-over-year registration growth: • Tesla Model 3 — +32.9% • Tesla Model Y — +18.4% Despite costing nearly twice as much as the BYD Dolphin Surf, the Tesla Model 3 has recorded more than twice as many registrations Tesla is also Spain's #1 EV brand for November so far, with 2,822 registrations, while the Model 3 leads the monthly model rankings with 2,038 registrations The Model 3 and Model Y alone account for over 13% of all fully electric passenger-car registrations in Spain in 2026",
       "author": "XFreeze",
       "engagement": {
-        "likes": 1619,
-        "reposts": 192,
+        "likes": 1631,
+        "reposts": 194,
         "replies": 87,
         "quotes": 14,
-        "views": 326899
+        "views": 329777
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -3522,11 +4452,11 @@
       "summary": "Hot take: models aren't nearly smart enough",
       "author": "AdamHoltererer",
       "engagement": {
-        "likes": 1509,
-        "reposts": 89,
-        "replies": 88,
+        "likes": 1550,
+        "reposts": 92,
+        "replies": 90,
         "quotes": 18,
-        "views": 57362
+        "views": 59096
       },
       "reposted_by": "steipete",
       "jev": {
@@ -3553,6 +4483,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.huffpost.com/entry/fox-news-shannon-bream-trump-super-intelligence_n_6b0c5560e4b01f494a04525b",
+      "source": "newsapi",
+      "source_id": "https://www.huffpost.com/entry/fox-news-shannon-bream-trump-super-intelligence_n_6b0c5560e4b01f494a04525b",
+      "title": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name",
+      "url": "https://www.huffpost.com/entry/fox-news-shannon-bream-trump-super-intelligence_n_6b0c5560e4b01f494a04525b",
+      "published_at": "2026-11-29T20:24:34+00:00",
+      "summary": "“Whether you want to call it AI, super intelligence, whatever it is, the questions are still the same,” Shannon Bream said on “Fox News Sunday.”",
+      "publisher": "HuffPost",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.99,
+        "recommended": false,
+        "relevance_confidence": 0.92,
+        "relevance_probabilities": {
+          "0": 0.06,
+          "1": 0.9,
+          "2": 0.04,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.45,
+        "topic_probabilities": {
+          "ai_models_research": 0.17,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.27,
+          "other_technology": 0.56
+        }
+      }
+    },
+    {
       "id": "hackernews:50700582",
       "source": "hackernews",
       "source_id": "50700582",
@@ -3561,8 +4524,8 @@
       "published_at": "2026-11-30T14:53:22+00:00",
       "summary": "",
       "thread_url": "https://news.ycombinator.com/item?id=50700582",
-      "points": 304,
-      "comments": 421,
+      "points": 305,
+      "comments": 425,
       "matched_term": "Jensen Huang",
       "jev": {
         "model": "jev-1.14.0",
@@ -3620,6 +4583,46 @@
       }
     },
     {
+      "id": "x:2127549228465435079",
+      "source": "x",
+      "source_id": "2127549228465435079",
+      "title": "This is blowing up on Threads, even the anti-AI people are struggling to hate it, despite their programming",
+      "url": "https://x.com/LLMJunky/status/2127549228465435079",
+      "published_at": "2026-11-30T23:43:58+00:00",
+      "summary": "This is blowing up on Threads, even the anti-AI people are struggling to hate it, despite their programming",
+      "author": "LLMJunky",
+      "engagement": {
+        "likes": 830,
+        "reposts": 30,
+        "replies": 82,
+        "quotes": 30,
+        "views": 69192
+      },
+      "reposted_by": "steipete",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.91,
+        "recommended": false,
+        "relevance_confidence": 0.91,
+        "relevance_probabilities": {
+          "0": 0.1,
+          "1": 0.89,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.55,
+        "topic_probabilities": {
+          "ai_models_research": 0.64,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.02,
+          "other_technology": 0.34
+        }
+      }
+    },
+    {
       "id": "x:2127478499531477005",
       "source": "x",
       "source_id": "2127478499531477005",
@@ -3629,11 +4632,11 @@
       "summary": "happy 4th birthday, chatgpt!",
       "author": "gdb",
       "engagement": {
-        "likes": 1491,
-        "reposts": 80,
-        "replies": 74,
+        "likes": 1534,
+        "reposts": 82,
+        "replies": 75,
         "quotes": 5,
-        "views": 52206
+        "views": 53439
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3668,11 +4671,11 @@
       "summary": "It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
       "author": "arunv30",
       "engagement": {
-        "likes": 254,
+        "likes": 257,
         "reposts": 18,
-        "replies": 9,
+        "replies": 10,
         "quotes": 3,
-        "views": 68836
+        "views": 70112
       },
       "reposted_by": "sama",
       "jev": {
@@ -3765,6 +4768,72 @@
       }
     },
     {
+      "id": "newsapi:https://www.newser.com/story/400789/trumps-ai-criticism-doesnt-budge-fox-host.html",
+      "source": "newsapi",
+      "source_id": "https://www.newser.com/story/400789/trumps-ai-criticism-doesnt-budge-fox-host.html",
+      "title": "Trump's 'AI' Criticism Doesn't Budge Fox Host",
+      "url": "https://www.newser.com/story/400789/trumps-ai-criticism-doesnt-budge-fox-host.html",
+      "published_at": "2026-11-29T21:30:00+00:00",
+      "summary": "Shannon Bream stuck with \"AI\" on Sunday—despite President Trump's public criticism of the Fox News host the day before. The president had called Bream out in a Truth Social post for not using his preferred term for the technology, imploring, \"Can someone plea…",
+      "publisher": "Newser",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.83,
+        "recommended": false,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.19,
+          "1": 0.79,
+          "2": 0.02,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.06,
+          "other_technology": 0.93
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.dailymail.com/media/article-16330999/Fox-News-Shannon-Bream-uses-artificial-instead-super-intelligence-Trump-criticism.html",
+      "source": "newsapi",
+      "source_id": "https://www.dailymail.com/media/article-16330999/Fox-News-Shannon-Bream-uses-artificial-instead-super-intelligence-Trump-criticism.html",
+      "title": "Trump's Fox News enemy defiantly uses 'artificial' instead of 'super' intelligence again... despite being singled out for blunder by president",
+      "url": "https://www.dailymail.com/media/article-16330999/Fox-News-Shannon-Bream-uses-artificial-instead-super-intelligence-Trump-criticism.html",
+      "published_at": "2026-11-29T20:46:06+00:00",
+      "summary": "The Fox News host used the term 'AI,' rather than Trump's preferred 'SI,' five times in just the first minute-and-a-half-long introduction sequence of her show.",
+      "publisher": "Dailymail.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.82,
+        "recommended": false,
+        "relevance_confidence": 0.84,
+        "relevance_probabilities": {
+          "0": 0.18,
+          "1": 0.81,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.02,
+          "other_technology": 0.95
+        }
+      }
+    },
+    {
       "id": "x:2127428344585114036",
       "source": "x",
       "source_id": "2127428344585114036",
@@ -3774,11 +4843,11 @@
       "summary": "Starlink saves lives",
       "author": "elonmusk",
       "engagement": {
-        "likes": 8027,
-        "reposts": 1129,
-        "replies": 1180,
-        "quotes": 105,
-        "views": 1239369
+        "likes": 8114,
+        "reposts": 1138,
+        "replies": 1186,
+        "quotes": 107,
+        "views": 1248697
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3881,7 +4950,7 @@
         "reposts": 6,
         "replies": 2,
         "quotes": 0,
-        "views": 10586
+        "views": 10632
       },
       "reposted_by": "ylecun",
       "jev": {
@@ -3917,11 +4986,11 @@
       "summary": "Elon Musk is spreading lies about his work destroying the U.S. Agency for International Development in an obvious attempt to avoid culpability for the numerous deaths and suffering his cuts directly caused. https://mrf.lu/29wPn",
       "author": "newrepublic",
       "engagement": {
-        "likes": 303,
-        "reposts": 104,
-        "replies": 24,
-        "quotes": 7,
-        "views": 7718
+        "likes": 326,
+        "reposts": 113,
+        "replies": 28,
+        "quotes": 8,
+        "views": 8614
       },
       "reposted_by": "ylecun",
       "jev": {
@@ -3944,6 +5013,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.63,
           "other_technology": 0.37
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/",
+      "source": "newsapi",
+      "source_id": "https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/",
+      "title": "Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030",
+      "url": "https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/",
+      "published_at": "2026-11-29T22:09:16+00:00",
+      "summary": "Armstrong's Bitcoin forecast could influence investor sentiment, potentially driving market dynamics and impacting crypto investment strategies. The post Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030 appeared first on Cryp…",
+      "publisher": "Crypto Briefing",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.65,
+        "recommended": false,
+        "relevance_confidence": 0.65,
+        "relevance_probabilities": {
+          "0": 0.39,
+          "1": 0.58,
+          "2": 0.03,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.59,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.67,
+          "other_technology": 0.33
         }
       }
     },
@@ -3998,6 +5100,72 @@
           "0": 0.41,
           "1": 0.58,
           "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.rawstory.com/trump-2678565827/",
+      "source": "newsapi",
+      "source_id": "https://www.rawstory.com/trump-2678565827/",
+      "title": "'Brace yourselves': Veteran reporter warns Trump just ushered in 'the apocalypse'",
+      "url": "https://www.rawstory.com/trump-2678565827/",
+      "published_at": "2026-11-29T20:58:28+00:00",
+      "summary": "Veteran reporter Alisa Valdes-Rodriguez issued a dire warning Sunday that President Donald Trump’s sweeping deregulation campaign has opened the door to “the apocalypse” as warning signs pile up at an alarming pace.\"All I can say is brace yourselves,\" Valdes-…",
+      "publisher": "Raw Story",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.55,
+        "recommended": false,
+        "relevance_confidence": 0.56,
+        "relevance_probabilities": {
+          "0": 0.53,
+          "1": 0.42,
+          "2": 0.04,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.78,
+          "other_technology": 0.22
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "source": "newsapi",
+      "source_id": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "title": "Best Cyber Monday gaming chair deals 2026",
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "published_at": "2026-11-29T22:28:05+00:00",
+      "summary": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality.",
+      "publisher": "Tom's Hardware UK",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.54,
+        "recommended": false,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.47,
+          "1": 0.53,
+          "2": 0.0,
           "3": 0.0,
           "4": 0.0
         },
@@ -4079,6 +5247,39 @@
       }
     },
     {
+      "id": "newsapi:https://skepticalscience.com/baaja-permitting-reform.html",
+      "source": "newsapi",
+      "source_id": "https://skepticalscience.com/baaja-permitting-reform.html",
+      "title": "Why US permitting reform is critical for the climate",
+      "url": "https://skepticalscience.com/baaja-permitting-reform.html",
+      "published_at": "2026-11-29T23:24:25+00:00",
+      "summary": "Dana Nuccitelli is Research Manager for the nonprofit Citizens' Climate Lobby, which has advocated for permitting reform in the U.S. since 2022, and for the Bipartisan American Affordability and Jobs Act in 2026. This post is a data-based assessment of the im…",
+      "publisher": "Skepticalscience.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.44,
+        "recommended": false,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.61,
+          "1": 0.34,
+          "2": 0.04,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.62,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.7,
+          "other_technology": 0.29
+        }
+      }
+    },
+    {
       "id": "x:2127530969746055596",
       "source": "x",
       "source_id": "2127530969746055596",
@@ -4088,11 +5289,11 @@
       "summary": "🚨 KIMBAL MUSK: “It is an interesting life having Elon as my brother. He is my best friend. He is honestly the funniest person I know. His humour is thoughtful, it is almost kind in the way he is funny and laughs with people. I think if you follow him on X, you will see a lot of that in his post, but that is not what people talk about. They will talk about his approach to business or whatever. I think the most, just laughing with him is one of my favourite parts of my life. When we are together, we do not talk about business because we have enough of that. We spend time with our kids and we just laugh.”",
       "author": "cb_doge",
       "engagement": {
-        "likes": 5386,
-        "reposts": 634,
-        "replies": 223,
-        "quotes": 43,
-        "views": 219367
+        "likes": 6233,
+        "reposts": 706,
+        "replies": 244,
+        "quotes": 46,
+        "views": 268164
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -4161,11 +5362,11 @@
       "summary": "USAID wasted money on some stupid stuff USAID saved lives funding essential programmes USAID was used to extend US influence through \"soft power\" All these things are true None of them justify decimating it the way Elon Musk did",
       "author": "DrNeilStone",
       "engagement": {
-        "likes": 1670,
-        "reposts": 239,
-        "replies": 187,
-        "quotes": 13,
-        "views": 30965
+        "likes": 1716,
+        "reposts": 243,
+        "replies": 191,
+        "quotes": 14,
+        "views": 32129
       },
       "reposted_by": "ylecun",
       "jev": {
@@ -4201,11 +5402,11 @@
       "summary": "USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet In its own May 6, 2021 letter, USAID admitted $1.1 million of your money flowed through EcoHealth Alliance straight into the Wuhan lab between 2009 and 2019 A federal investigation then exposed massive oversight failures around EcoHealth Alliance Today, the FBI, the Department of Energy, and the CIA all assess a lab-related origin for COVID-19, a pandemic that has killed over 7.1 million people worldwide American taxpayers were forced to bankroll coronavirus research at a Chinese lab with broken oversight, millions died, and anyone who asked questions was smeared as a conspiracy theorist USAID hid behind \"humanitarian aid\" while funding this. Shutting it down was the bare minimum",
       "author": "XFreeze",
       "engagement": {
-        "likes": 2718,
+        "likes": 2732,
         "reposts": 777,
-        "replies": 173,
+        "replies": 172,
         "quotes": 41,
-        "views": 307498
+        "views": 309771
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -4228,6 +5429,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.21,
           "other_technology": 0.79
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://onefootball.com/en/news/amazon-turns-prime-spot-on-galos-shirt-into-a-call-to-read-43867206",
+      "source": "newsapi",
+      "source_id": "https://onefootball.com/en/news/amazon-turns-prime-spot-on-galos-shirt-into-a-call-to-read-43867206",
+      "title": "Amazon turns prime spot on Galo's shirt into a call to read",
+      "url": "https://onefootball.com/en/news/amazon-turns-prime-spot-on-galos-shirt-into-a-call-to-read-43867206",
+      "published_at": "2026-11-29T22:32:00+00:00",
+      "summary": "In the match against Vasco this Sunday (29) at Arena MRV, Atlético’s players will take the field with an unprecedented detail on their jerseys: book titles will replace the main sponsor’s logo. G...",
+      "publisher": "Onefootball.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.2,
+        "recommended": false,
+        "relevance_confidence": 0.83,
+        "relevance_probabilities": {
+          "0": 0.81,
+          "1": 0.18,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.42,
+          "other_technology": 0.58
         }
       }
     },
@@ -4274,11 +5508,11 @@
       "summary": "As grievous as the Trump admin’s policies have been in Iran and Ukraine, it likely does not compare to the death toll that has resulted from the thoughtless cuts to USAID. Please read this powerful piece by @NickKristof if you want to see the terrible damage that has been done to tens of thousands of people around the world. For pennies a day, money from American foreign aid kept children alive in the poorest places on the planet. https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html?unlocked_article_code=1.UVE.v7VR.Sfr8MNJt1_Km&smid=tw-share",
       "author": "stengel",
       "engagement": {
-        "likes": 501,
-        "reposts": 248,
-        "replies": 173,
+        "likes": 506,
+        "reposts": 252,
+        "replies": 178,
         "quotes": 25,
-        "views": 25243
+        "views": 25666
       },
       "reposted_by": "ylecun",
       "jev": {
@@ -4338,6 +5572,72 @@
       }
     },
     {
+      "id": "newsapi:https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
+      "source": "newsapi",
+      "source_id": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
+      "title": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
+      "url": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
+      "published_at": "2026-11-29T22:47:54+00:00",
+      "summary": "JPMorganChase is reportedly developing a new perk for its wealthiest clients: a private club. As The Wall Street Journal (WSJ) reported Friday (Nov. 27), the banking giant has for more than a year been renovating a three-story brick building on New York City’…",
+      "publisher": "pymnts.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.11,
+        "recommended": false,
+        "relevance_confidence": 0.91,
+        "relevance_probabilities": {
+          "0": 0.89,
+          "1": 0.11,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.74,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.79,
+          "other_technology": 0.21
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+      "source": "newsapi",
+      "source_id": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+      "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+      "published_at": "2026-11-29T22:00:00+00:00",
+      "summary": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coa…",
+      "publisher": "OilPrice.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.11,
+        "recommended": false,
+        "relevance_confidence": 0.91,
+        "relevance_probabilities": {
+          "0": 0.9,
+          "1": 0.09,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.49,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.02,
+          "policy_business": 0.39,
+          "other_technology": 0.59
+        }
+      }
+    },
+    {
       "id": "x:2127539040295792864",
       "source": "x",
       "source_id": "2127539040295792864",
@@ -4347,11 +5647,11 @@
       "summary": "Follow the USAID money and you’ll see why so many people never wanted the aid industry to end.",
       "author": "magattew",
       "engagement": {
-        "likes": 1962,
-        "reposts": 570,
-        "replies": 95,
-        "quotes": 33,
-        "views": 117028
+        "likes": 2797,
+        "reposts": 773,
+        "replies": 124,
+        "quotes": 58,
+        "views": 167171
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -4387,11 +5687,11 @@
       "summary": "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell",
       "author": "elonmusk",
       "engagement": {
-        "likes": 60424,
-        "reposts": 5040,
-        "replies": 2191,
-        "quotes": 293,
-        "views": 4277212
+        "likes": 61629,
+        "reposts": 5130,
+        "replies": 2220,
+        "quotes": 296,
+        "views": 4389252
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4459,11 +5759,11 @@
       "summary": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
       "author": "sama",
       "engagement": {
-        "likes": 11942,
-        "reposts": 525,
-        "replies": 668,
-        "quotes": 121,
-        "views": 1475324
+        "likes": 12177,
+        "reposts": 541,
+        "replies": 679,
+        "quotes": 125,
+        "views": 1510322
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4498,11 +5798,11 @@
       "summary": "USAID wasn't just lighting your tax dollars on fire. Its own watchdog just revealed how rotten its \"humanitarian aid\" pipeline really was Under a USAID-funded agreement in Colombia, the nonprofit FUVADIS was run by founder Luis Meneses, who USAID's own Inspector General says allegedly traded sexual favors with vulnerable aid recipients in exchange for benefits He also stole free donated HIV medications meant for sick patients and sold them to line his own pockets At least six organizations had already cut ties with FUVADIS because of the flood of complaints, and USAID still kept the pipeline open until September 22, 2026, when it finally hit FUVADIS, Luis Meneses, and his brother Leonardo with five-year federal bans They screamed \"you're killing people\" when DOGE shut USAID down. Meanwhile USAID's own watchdog was documenting sexual exploitation and stolen HIV drugs inside a USAID-funded operation",
       "author": "XFreeze",
       "engagement": {
-        "likes": 930,
-        "reposts": 284,
-        "replies": 53,
+        "likes": 1056,
+        "reposts": 310,
+        "replies": 59,
         "quotes": 12,
-        "views": 112485
+        "views": 134717
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -4538,11 +5838,11 @@
       "summary": "USAID sent $2.5B of your money to the Taliban",
       "author": "elonmusk",
       "engagement": {
-        "likes": 57937,
-        "reposts": 14725,
-        "replies": 3529,
-        "quotes": 958,
-        "views": 1539556
+        "likes": 59175,
+        "reposts": 15064,
+        "replies": 3570,
+        "quotes": 977,
+        "views": 1567691
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4568,6 +5868,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.dailymail.com/tvshowbiz/article-16331527/ROLAND-WHITE-reviews-David-Attenboroughs-Blue-Planet-III.html",
+      "source": "newsapi",
+      "source_id": "https://www.dailymail.com/tvshowbiz/article-16331527/ROLAND-WHITE-reviews-David-Attenboroughs-Blue-Planet-III.html",
+      "title": "Spaghetti Monsters, Death Stars... no, this isn't sci-fi but Earth's final frontier: ROLAND WHITE reviews David Attenborough's Blue Planet III",
+      "url": "https://www.dailymail.com/tvshowbiz/article-16331527/ROLAND-WHITE-reviews-David-Attenboroughs-Blue-Planet-III.html",
+      "published_at": "2026-11-29T22:57:57+00:00",
+      "summary": "Whoever designed the creatures who live in the murky depths of the ocean clearly had a sense of humour.",
+      "publisher": "Dailymail.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.02,
+        "recommended": false,
+        "relevance_confidence": 0.98,
+        "relevance_probabilities": {
+          "0": 0.98,
+          "1": 0.02,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
       "id": "x:2127541454490730841",
       "source": "x",
       "source_id": "2127541454490730841",
@@ -4577,11 +5910,11 @@
       "summary": "Banger 😂",
       "author": "elonmusk",
       "engagement": {
-        "likes": 20206,
-        "reposts": 1350,
-        "replies": 989,
-        "quotes": 111,
-        "views": 1347898
+        "likes": 22160,
+        "reposts": 1460,
+        "replies": 1039,
+        "quotes": 118,
+        "views": 1456986
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4616,11 +5949,11 @@
       "summary": "Really fun time for now, however.",
       "author": "emollick",
       "engagement": {
-        "likes": 89,
+        "likes": 90,
         "reposts": 2,
         "replies": 5,
         "quotes": 0,
-        "views": 8798
+        "views": 8884
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4655,11 +5988,11 @@
       "summary": "USAID caused great harm in Africa",
       "author": "elonmusk",
       "engagement": {
-        "likes": 83467,
-        "reposts": 13544,
-        "replies": 2317,
-        "quotes": 460,
-        "views": 4344731
+        "likes": 85142,
+        "reposts": 13805,
+        "replies": 2350,
+        "quotes": 465,
+        "views": 4453839
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4693,6 +6026,72 @@
       "published_at": "2026-11-30T00:00:18+00:00",
       "summary": "With their original series paving the way, Cartoon Network has aired several unforgettable anime spin-offs that became undeniable hits.",
       "publisher": "Screen Rant",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.01,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
+      "source": "newsapi",
+      "source_id": "https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
+      "title": "New Hampshire’s Kitchen-Table Issues Carry the Weight of the World",
+      "url": "https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
+      "published_at": "2026-11-29T22:30:55+00:00",
+      "summary": "Rising household costs, property taxes, underfunded schools, and global threats are putting pressure on New Hampshire families and demanding action from lawmakers. The post New Hampshire’s Kitchen-Table Issues Carry the Weight of the World appeared first on T…",
+      "publisher": "The Good Men Project",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.01,
+        "recommended": false,
+        "relevance_confidence": 0.99,
+        "relevance_probabilities": {
+          "0": 0.99,
+          "1": 0.01,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.4,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.52,
+          "other_technology": 0.48
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://onefootball.com/en/news/sao-paulo-face-fluminense-in-the-third-round-of-copinha-f-43866779",
+      "source": "newsapi",
+      "source_id": "https://onefootball.com/en/news/sao-paulo-face-fluminense-in-the-third-round-of-copinha-f-43866779",
+      "title": "São Paulo face Fluminense in the third round of Copinha F",
+      "url": "https://onefootball.com/en/news/sao-paulo-face-fluminense-in-the-third-round-of-copinha-f-43866779",
+      "published_at": "2026-11-29T21:05:00+00:00",
+      "summary": "This Monday (30), São Paulo faces Fluminense in the third and final round of the Copinha F group stage. The match kicks off at 3 p.m. at Ibrachina Arena in São Paulo (SP) and will be streamed on Pau...",
+      "publisher": "Onefootball.com",
       "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
@@ -4850,237 +6249,6 @@
       }
     },
     {
-      "id": "newsapi:https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
-      "source": "newsapi",
-      "source_id": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
-      "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
-      "url": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html",
-      "published_at": "2026-11-29T23:34:41+00:00",
-      "summary": "Gaja Capital leads the Series B round in the Indian physical AI company, whose vision agents are used by six of the world's ten largest steel companies",
-      "publisher": "Business Standard",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.boredpanda.com/resident-laura-mack-evicted-landlord-ai-chatbot-mishap-raleigh/",
-      "source": "newsapi",
-      "source_id": "https://www.boredpanda.com/resident-laura-mack-evicted-landlord-ai-chatbot-mishap-raleigh/",
-      "title": "Woman Gets Evicted Despite Having Written Confirmation Of Rent Extension, Discovers Her Landlord’s AI Chatbot Was Behind It",
-      "url": "https://www.boredpanda.com/resident-laura-mack-evicted-landlord-ai-chatbot-mishap-raleigh/",
-      "published_at": "2026-11-29T23:29:46+00:00",
-      "summary": "A North Carolina woman says she lost her apartment despite receiving an email seemingly approving an extension for nearly $4,000 in overdue rent.",
-      "publisher": "Boredpanda.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://skepticalscience.com/baaja-permitting-reform.html",
-      "source": "newsapi",
-      "source_id": "https://skepticalscience.com/baaja-permitting-reform.html",
-      "title": "Why US permitting reform is critical for the climate",
-      "url": "https://skepticalscience.com/baaja-permitting-reform.html",
-      "published_at": "2026-11-29T23:24:25+00:00",
-      "summary": "Dana Nuccitelli is Research Manager for the nonprofit Citizens' Climate Lobby, which has advocated for permitting reform in the U.S. since 2022, and for the Bipartisan American Affordability and Jobs Act in 2026. This post is a data-based assessment of the im…",
-      "publisher": "Skepticalscience.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
-      "source": "newsapi",
-      "source_id": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
-      "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
-      "url": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
-      "published_at": "2026-11-29T23:13:30+00:00",
-      "summary": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday sales event. We're constantly updating this list with the best deals across all of the big retailers.",
-      "publisher": "Tom's Hardware UK",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
-      "source": "newsapi",
-      "source_id": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
-      "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
-      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
-      "published_at": "2026-11-29T23:10:47+00:00",
-      "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
-      "publisher": "Cointelegraph",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/9acf44228c855912",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/9acf44228c855912",
-      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
-      "url": "https://biztoc.com/x/9acf44228c855912",
-      "published_at": "2026-11-29T23:10:01+00:00",
-      "summary": "Coinbase says it has uncovered no proof that artificial intelligence (AI) advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the scie…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "source": "newsapi",
-      "source_id": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "published_at": "2026-11-29T23:03:44+00:00",
-      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-      "publisher": "CNBC",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.dailymail.com/tvshowbiz/article-16331527/ROLAND-WHITE-reviews-David-Attenboroughs-Blue-Planet-III.html",
-      "source": "newsapi",
-      "source_id": "https://www.dailymail.com/tvshowbiz/article-16331527/ROLAND-WHITE-reviews-David-Attenboroughs-Blue-Planet-III.html",
-      "title": "Spaghetti Monsters, Death Stars... no, this isn't sci-fi but Earth's final frontier: ROLAND WHITE reviews David Attenborough's Blue Planet III",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16331527/ROLAND-WHITE-reviews-David-Attenboroughs-Blue-Planet-III.html",
-      "published_at": "2026-11-29T22:57:57+00:00",
-      "summary": "Whoever designed the creatures who live in the murky depths of the ocean clearly had a sense of humour.",
-      "publisher": "Dailymail.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
-      "source": "newsapi",
-      "source_id": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
-      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
-      "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
-      "published_at": "2026-11-29T22:55:18+00:00",
-      "summary": "Coinbase says it has uncovered no proof that artificial intelligence advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the science u…",
-      "publisher": "pymnts.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
-      "source": "newsapi",
-      "source_id": "https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
-      "title": "Coinbase Says AI Has Not Yet Defeated Encryption",
-      "url": "https://www.pymnts.com/news/2026/coinbase-says-ai-has-not-yet-defeated-encryption/",
-      "published_at": "2026-11-29T22:55:18+00:00",
-      "summary": "Coinbase says it has uncovered no proof that artificial intelligence (AI) advances threaten the security of its customers’ assets. The cryptocurrency exchange issued this statement Saturday (Nov. 28) in response to rumors that researchers had cracked the sc…",
-      "publisher": "pymnts.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/35564c2a511ab96a",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/35564c2a511ab96a",
-      "title": "Huang to testify before Congress amid mounting scrutiny",
-      "url": "https://biztoc.com/x/35564c2a511ab96a",
-      "published_at": "2026-11-29T22:55:03+00:00",
-      "summary": "Nvidia’s powerful, export-controlled Blackwell chips were traced to a data center in Shanghai, Bloomberg reported, intensifying scrutiny of the US chipmaker ahead of CEO Jensen Huang’s testimony to Congress this week. The Blackwells — until recently the chipm…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.huffpost.com/entry/kevin-hassett-defends-trump-nvidia-scandal_n_6b0c89bbe4b0944088251fe6",
-      "source": "newsapi",
-      "source_id": "https://www.huffpost.com/entry/kevin-hassett-defends-trump-nvidia-scandal_n_6b0c89bbe4b0944088251fe6",
-      "title": "Trump Met With Nvidia Board To ‘Clear The Air’ Before Huang Was Reinstated, Aide Says",
-      "url": "https://www.huffpost.com/entry/kevin-hassett-defends-trump-nvidia-scandal_n_6b0c89bbe4b0944088251fe6",
-      "published_at": "2026-11-29T22:51:25+00:00",
-      "summary": "The host also pressed him on whether Trump’s involvement in Nvidia rehiring Huang is an example of “state-run capitalism.”",
-      "publisher": "HuffPost",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
-      "source": "newsapi",
-      "source_id": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
-      "title": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
-      "url": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
-      "published_at": "2026-11-29T22:47:54+00:00",
-      "summary": "JPMorganChase is reportedly developing a new perk for its wealthiest clients: a private club. As The Wall Street Journal (WSJ) reported Friday (Nov. 27), the banking giant has for more than a year been renovating a three-story brick building on New York City’…",
-      "publisher": "pymnts.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://onefootball.com/en/news/amazon-turns-prime-spot-on-galos-shirt-into-a-call-to-read-43867206",
-      "source": "newsapi",
-      "source_id": "https://onefootball.com/en/news/amazon-turns-prime-spot-on-galos-shirt-into-a-call-to-read-43867206",
-      "title": "Amazon turns prime spot on Galo's shirt into a call to read",
-      "url": "https://onefootball.com/en/news/amazon-turns-prime-spot-on-galos-shirt-into-a-call-to-read-43867206",
-      "published_at": "2026-11-29T22:32:00+00:00",
-      "summary": "In the match against Vasco this Sunday (29) at Arena MRV, Atlético’s players will take the field with an unprecedented detail on their jerseys: book titles will replace the main sponsor’s logo. G...",
-      "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
-      "source": "newsapi",
-      "source_id": "https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
-      "title": "Trump says Nvidia’s Blackwell chip is ‘probably 10 years ahead’ of rivals",
-      "url": "https://cryptobriefing.com/trump-us-10-years-ahead-ai-nvidia/",
-      "published_at": "2026-11-29T22:31:24+00:00",
-      "summary": "The geopolitical implications of AI chip dominance highlight the strategic importance of semiconductor policy in global power dynamics. The post Trump says Nvidia’s Blackwell chip is ‘probably 10 years ahead’ of rivals appeared first on Crypto Briefing.",
-      "publisher": "Crypto Briefing",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
-      "source": "newsapi",
-      "source_id": "https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
-      "title": "New Hampshire’s Kitchen-Table Issues Carry the Weight of the World",
-      "url": "https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
-      "published_at": "2026-11-29T22:30:55+00:00",
-      "summary": "Rising household costs, property taxes, underfunded schools, and global threats are putting pressure on New Hampshire families and demanding action from lawmakers. The post New Hampshire’s Kitchen-Table Issues Carry the Weight of the World appeared first on T…",
-      "publisher": "The Good Men Project",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-      "source": "newsapi",
-      "source_id": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-      "title": "Best Cyber Monday gaming chair deals 2026",
-      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-      "published_at": "2026-11-29T22:28:05+00:00",
-      "summary": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality.",
-      "publisher": "Tom's Hardware UK",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/e425e6b2bd6ac666",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/e425e6b2bd6ac666",
-      "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guidance for December 2026 Quarter",
-      "url": "https://biztoc.com/x/e425e6b2bd6ac666",
-      "published_at": "2026-11-29T22:26:21+00:00",
-      "summary": "CHANDLER, Ariz., Nov. 29, 2026 (GLOBE NEWSWIRE) -- (NASDAQ: MCHP) - Microchip Technology Incorporated, a leading provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Business …",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/a8babe0b0283de7c",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/a8babe0b0283de7c",
-      "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
-      "url": "https://biztoc.com/x/a8babe0b0283de7c",
-      "published_at": "2026-11-29T22:26:17+00:00",
-      "summary": "The recent artificial intelligence sell-off has affected many of the largest tech businesses, including Alphabet (NASDAQ:GOOG)(NASDAQ:GOOGL), which is down 29% over the last six months (through Nov. 25). Although downturns are never fun, they can create attra…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/395430a98371baf4",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/395430a98371baf4",
-      "title": "3 US Software Stocks Built for Rising Compliance Demand",
-      "url": "https://biztoc.com/x/395430a98371baf4",
-      "published_at": "2026-11-29T22:26:07+00:00",
-      "summary": "Regulators are suddenly asking hard questions about Nvidia, export controls and who really keeps corporate risk in check, and that spotlight does not stop at one semiconductor giant. Heightened scrutiny can mean higher costs and headline swings for some busin…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
-      "source": "newsapi",
-      "source_id": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
-      "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
-      "published_at": "2026-11-29T22:18:29+00:00",
-      "summary": "OpenAI has reportedly countersued Apple, accusing the iPhone maker of stealing trade secrets. This new legal action also accuses Apple of blocking OpenAI’s access to hardware suppliers to “compete unfairly by any means available,” the Financial Times (FT) rep…",
-      "publisher": "pymnts.com",
-      "delayed_hours": 24
-    },
-    {
       "id": "newsapi:https://onefootball.com/en/news/brazil-u17s-face-mozambique-on-monday-for-a-place-in-the-last-16-43867138",
       "source": "newsapi",
       "source_id": "https://onefootball.com/en/news/brazil-u17s-face-mozambique-on-monday-for-a-place-in-the-last-16-43867138",
@@ -5089,7 +6257,29 @@
       "published_at": "2026-11-29T22:13:00+00:00",
       "summary": "Team has a perfect record in the competition Credits: Nelson Terme /CBFBrazil's men's U-17 national team begins its World Cup knockout campaign this Monday (30). After finishing top of Group I with th...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
     },
     {
       "id": "newsapi:https://onefootball.com/en/news/whos-new-in-chivas-squad-as-they-chase-an-ap26-semi-final-spot-43867133",
@@ -5100,73 +6290,29 @@
       "published_at": "2026-11-29T22:12:00+00:00",
       "summary": "Today more than ever, Chivas and the Red-and-White Nation will stand as one at Estadio AKRON. A comeback against Pachuca in the Quarterfinals is possible, and together we’ll make it happen on our ho...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
-      "title": "Sarvam AI's tn-parameter model may cost up to $200 million",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-tn-parameter-model-may-cost-up-to-200-million/articleshow/136277194.cms",
-      "published_at": "2026-11-29T22:10:05+00:00",
-      "summary": "BENGALURU: Homegrown artificial intelligence (AI) startup Sarvam expects its upcoming trillion-parameter model to cost between $150 million and $200",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/",
-      "source": "newsapi",
-      "source_id": "https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/",
-      "title": "Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030",
-      "url": "https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/",
-      "published_at": "2026-11-29T22:09:16+00:00",
-      "summary": "Armstrong's Bitcoin forecast could influence investor sentiment, potentially driving market dynamics and impacting crypto investment strategies. The post Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030 appeared first on Cryp…",
-      "publisher": "Crypto Briefing",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-      "source": "newsapi",
-      "source_id": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-      "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-      "published_at": "2026-11-29T22:00:00+00:00",
-      "summary": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coa…",
-      "publisher": "OilPrice.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://vedder.io/misc/end_of_robot_learning.html",
-      "source": "newsapi",
-      "source_id": "https://vedder.io/misc/end_of_robot_learning.html",
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "published_at": "2026-11-29T21:48:10+00:00",
-      "summary": "The End of Robot Learning and The Last Research Agenda",
-      "publisher": "Vedder.io",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
-      "source": "newsapi",
-      "source_id": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
-      "title": "Trump says China should not get access to Nvidia’s Blackwell AI chips",
-      "url": "https://cryptobriefing.com/trump-china-nvidia-blackwell-ai-chips/",
-      "published_at": "2026-11-29T21:42:58+00:00",
-      "summary": "Restricting Nvidia's Blackwell AI chips to the US could intensify tech competition, impacting global AI development and geopolitical dynamics. The post Trump says China should not get access to Nvidia’s Blackwell AI chips appeared first on Crypto Briefing.",
-      "publisher": "Crypto Briefing",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
-      "source": "newsapi",
-      "source_id": "https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
-      "title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO",
-      "url": "https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
-      "published_at": "2026-11-29T21:37:15+00:00",
-      "summary": "Microchip's spin-off strategy could enhance operational agility and market focus, potentially driving growth while maintaining control. The post Microchip to spin off data center unit as PMC Solutions, eyes IPO appeared first on Crypto Briefing.",
-      "publisher": "Crypto Briefing",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
     },
     {
       "id": "newsapi:https://onefootball.com/en/news/libertadores-in-sight-atletico-and-vasco-line-ups-set-for-br-26-clash-43866911",
@@ -5177,51 +6323,29 @@
       "published_at": "2026-11-29T21:32:00+00:00",
       "summary": "Sunday (29) brings a clash between teams trying to \"salvage\" the final stretch of their seasons.Atlético Mineiro and Vasco will face off at 7:30 p.m. (Brasília time).The match at the Mineirão is pa...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.newser.com/story/400789/trumps-ai-criticism-doesnt-budge-fox-host.html",
-      "source": "newsapi",
-      "source_id": "https://www.newser.com/story/400789/trumps-ai-criticism-doesnt-budge-fox-host.html",
-      "title": "Trump's 'AI' Criticism Doesn't Budge Fox Host",
-      "url": "https://www.newser.com/story/400789/trumps-ai-criticism-doesnt-budge-fox-host.html",
-      "published_at": "2026-11-29T21:30:00+00:00",
-      "summary": "Shannon Bream stuck with \"AI\" on Sunday—despite President Trump's public criticism of the Fox News host the day before. The president had called Bream out in a Truth Social post for not using his preferred term for the technology, imploring, \"Can someone plea…",
-      "publisher": "Newser",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/b7d6a7535c12977f",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/b7d6a7535c12977f",
-      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-      "url": "https://biztoc.com/x/b7d6a7535c12977f",
-      "published_at": "2026-11-29T21:23:50+00:00",
-      "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665",
-      "source": "newsapi",
-      "source_id": "https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665",
-      "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
-      "url": "https://abcnews.com/Business/wireStory/white-house-downplays-security-risk-jensen-huangs-affair-138518665",
-      "published_at": "2026-11-29T21:23:39+00:00",
-      "summary": "President Donald Trump’s top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands",
-      "publisher": "Abcnews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.newsday.com/news/nation/nvidia-trump-affair-congress-jensen-huang-s82142",
-      "source": "newsapi",
-      "source_id": "https://www.newsday.com/news/nation/nvidia-trump-affair-congress-jensen-huang-s82142",
-      "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill - Newsday",
-      "url": "https://www.newsday.com/news/nation/nvidia-trump-affair-congress-jensen-huang-s82142",
-      "published_at": "2026-11-29T21:21:56+00:00",
-      "summary": "President Donald Trump's top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands.",
-      "publisher": "Newsday",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
     },
     {
       "id": "newsapi:https://onefootball.com/en/news/vote-count-ordinary-general-meeting-of-29-november-2026-43866849",
@@ -5232,7 +6356,29 @@
       "published_at": "2026-11-29T21:15:00+00:00",
       "summary": "At the Annual General Meeting held this Sunday (29), members of São Paulo Futebol Clube elected 100 members to the Deliberative Council, with 60 from Slate 1 (White) and 40 from Slate 2 (Blue).Voting...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.7,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.24,
+          "other_technology": 0.76
+        }
+      }
     },
     {
       "id": "newsapi:https://onefootball.com/en/news/coritiba-v-flamengo-lethal-decisive-keeper-and-top-scorer-in-focus-43866788",
@@ -5243,84 +6389,29 @@
       "published_at": "2026-11-29T21:07:00+00:00",
       "summary": "Couto Pereira hosted an entertaining match this Sunday (29) in front of 31,080 fans.Chasing a place in the 2027 Copa Sudamericana, Coritiba battled to a 2–2 draw against champions Flamengo.The Brasi...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
-      "source": "newsapi",
-      "source_id": "https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
-      "title": "Firms must assign executives to manage AI risks – Institute",
-      "url": "https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
-      "published_at": "2026-11-29T21:05:09+00:00",
-      "summary": "The Chartered Institute of Loan and Risk Management says firms must assign an executive to own AI risks and keep humans in the loop on AI-generated decisio Read More: https://punchng.com/firms-must-assign-executives-to-manage-ai-risks-institute/",
-      "publisher": "The Punch",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://onefootball.com/en/news/sao-paulo-face-fluminense-in-the-third-round-of-copinha-f-43866779",
-      "source": "newsapi",
-      "source_id": "https://onefootball.com/en/news/sao-paulo-face-fluminense-in-the-third-round-of-copinha-f-43866779",
-      "title": "São Paulo face Fluminense in the third round of Copinha F",
-      "url": "https://onefootball.com/en/news/sao-paulo-face-fluminense-in-the-third-round-of-copinha-f-43866779",
-      "published_at": "2026-11-29T21:05:00+00:00",
-      "summary": "This Monday (30), São Paulo faces Fluminense in the third and final round of the Copinha F group stage. The match kicks off at 3 p.m. at Ibrachina Arena in São Paulo (SP) and will be streamed on Pau...",
-      "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://legalinsurrection.com/2026/11/ro-khanna-mocked-over-ai-altered-family-photo/",
-      "source": "newsapi",
-      "source_id": "https://legalinsurrection.com/2026/11/ro-khanna-mocked-over-ai-altered-family-photo/",
-      "title": "Ro Khanna Mocked Over AI-Altered Family Photo",
-      "url": "https://legalinsurrection.com/2026/11/ro-khanna-mocked-over-ai-altered-family-photo/",
-      "published_at": "2026-11-29T21:00:19+00:00",
-      "summary": "Rep. Ro Khanna admits using AI to alter a family football photo after online ridicule, while CNN’s Jake Tapper comes to his defense. The post Ro Khanna Mocked Over AI-Altered Family Photo first appeared on Le·gal In·sur·rec·tion.",
-      "publisher": "Legalinsurrection.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.rawstory.com/trump-2678565827/",
-      "source": "newsapi",
-      "source_id": "https://www.rawstory.com/trump-2678565827/",
-      "title": "'Brace yourselves': Veteran reporter warns Trump just ushered in 'the apocalypse'",
-      "url": "https://www.rawstory.com/trump-2678565827/",
-      "published_at": "2026-11-29T20:58:28+00:00",
-      "summary": "Veteran reporter Alisa Valdes-Rodriguez issued a dire warning Sunday that President Donald Trump’s sweeping deregulation campaign has opened the door to “the apocalypse” as warning signs pile up at an alarming pace.\"All I can say is brace yourselves,\" Valdes-…",
-      "publisher": "Raw Story",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c173b21-f451-45be-86cb-278c268a97ee",
-      "source": "newsapi",
-      "source_id": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c173b21-f451-45be-86cb-278c268a97ee",
-      "title": "White House downplays security risk of Nvidia CEO's affair as he heads to Capitol Hill",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7c173b21-f451-45be-86cb-278c268a97ee",
-      "published_at": "2026-11-29T20:58:17+00:00",
-      "summary": "WASHINGTON (AP) — President Donald Trump’s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands, but stopped short of confirming …",
-      "publisher": "Yahoo Entertainment",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/5bf37cd7c235b2e1",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/5bf37cd7c235b2e1",
-      "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "url": "https://biztoc.com/x/5bf37cd7c235b2e1",
-      "published_at": "2026-11-29T20:55:25+00:00",
-      "summary": "As artificial intelligence reshapes the global economy, investors are weighing hardware providers against software innovators. Choosing between Cerebras Systems (NASDAQ:CBRS) and SoundHound AI (NASDAQ:SOUN) involves deciding which part of the AI stack offers …",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.dailymail.com/media/article-16330999/Fox-News-Shannon-Bream-uses-artificial-instead-super-intelligence-Trump-criticism.html",
-      "source": "newsapi",
-      "source_id": "https://www.dailymail.com/media/article-16330999/Fox-News-Shannon-Bream-uses-artificial-instead-super-intelligence-Trump-criticism.html",
-      "title": "Trump's Fox News enemy defiantly uses 'artificial' instead of 'super' intelligence again... despite being singled out for blunder by president",
-      "url": "https://www.dailymail.com/media/article-16330999/Fox-News-Shannon-Bream-uses-artificial-instead-super-intelligence-Trump-criticism.html",
-      "published_at": "2026-11-29T20:46:06+00:00",
-      "summary": "The Fox News host used the term 'AI,' rather than Trump's preferred 'SI,' five times in just the first minute-and-a-half-long introduction sequence of her show.",
-      "publisher": "Dailymail.com",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
     },
     {
       "id": "newsapi:https://onefootball.com/en/news/neymar-scores-his-500th-career-goal-watch-it-and-see-the-breakdown-43866710",
@@ -5331,7 +6422,29 @@
       "published_at": "2026-11-29T20:44:00+00:00",
       "summary": "Neymar reached 500 career GOALS in Sunday's (29) Vitória vs. Santos match.The star found the net in the second half with a pinpoint free kick:See Neymar's career goal tally for each club and national...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
     },
     {
       "id": "newsapi:https://onefootball.com/en/news/internacional-and-red-bull-bragantino-line-ups-for-brasileirao-showdown-43866660",
@@ -5342,29 +6455,29 @@
       "published_at": "2026-11-29T20:37:00+00:00",
       "summary": "It’s a night with all the stakes of a final at Beira-Rio this Sunday (29).Internacional and Red Bull Bragantino face off at 6:30 p.m. (Brasília time).The match is part of Matchday 37 of the 2026 Br...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://m.economictimes.com/industry/banking/finance/banking/hsbcs-major-restructuring-in-india-hundreds-of-jobs-at-risk-as-ai-takes-over-finance-roles/articleshow/136206975.cms",
-      "source": "newsapi",
-      "source_id": "https://m.economictimes.com/industry/banking/finance/banking/hsbcs-major-restructuring-in-india-hundreds-of-jobs-at-risk-as-ai-takes-over-finance-roles/articleshow/136206975.cms",
-      "title": "HSBC reshuffles India operations, hundreds of roles may be hit",
-      "url": "https://m.economictimes.com/industry/banking/finance/banking/hsbcs-major-restructuring-in-india-hundreds-of-jobs-at-risk-as-ai-takes-over-finance-roles/articleshow/136206975.cms",
-      "published_at": "2026-11-29T20:28:45+00:00",
-      "summary": "HSBC Holdings Plc is reorganising its operations in India, affecting several hundred finance roles across various locations. The bank aims to streamline costs and increase the adoption of artificial intelligence technologies. Employees impacted by the changes…",
-      "publisher": "Economictimes.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.huffpost.com/entry/fox-news-shannon-bream-trump-super-intelligence_n_6b0c5560e4b01f494a04525b",
-      "source": "newsapi",
-      "source_id": "https://www.huffpost.com/entry/fox-news-shannon-bream-trump-super-intelligence_n_6b0c5560e4b01f494a04525b",
-      "title": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name",
-      "url": "https://www.huffpost.com/entry/fox-news-shannon-bream-trump-super-intelligence_n_6b0c5560e4b01f494a04525b",
-      "published_at": "2026-11-29T20:24:34+00:00",
-      "summary": "“Whether you want to call it AI, super intelligence, whatever it is, the questions are still the same,” Shannon Bream said on “Fox News Sunday.”",
-      "publisher": "HuffPost",
-      "delayed_hours": 24
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
     }
   ],
   "reddit": [],
@@ -5378,8 +6491,8 @@
       "published_at": "2026-11-30T14:53:22+00:00",
       "summary": "",
       "thread_url": "https://news.ycombinator.com/item?id=50700582",
-      "points": 304,
-      "comments": 421,
+      "points": 305,
+      "comments": 425,
       "matched_term": "Jensen Huang",
       "jev": {
         "model": "jev-1.14.0",
@@ -5413,8 +6526,8 @@
       "published_at": "2026-11-30T12:24:47+00:00",
       "summary": "",
       "thread_url": "https://news.ycombinator.com/item?id=50698903",
-      "points": 793,
-      "comments": 394,
+      "points": 797,
+      "comments": 398,
       "matched_term": "NVIDIA",
       "jev": {
         "model": "jev-1.14.0",
