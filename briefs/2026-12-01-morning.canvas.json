@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "date": "2026-12-01",
+  "session": "morning",
+  "tldr": "Anthropic's call for AI laws draws fire from David Sacks; Anthropic publishes cryptography results.",
+  "stories": [
+    {
+      "id": "frontier-definition",
+      "scene": "freeform",
+      "confidence": "Reported",
+      "question": "Why is Anthropic's push for AI laws getting pushback?",
+      "sources": [
+        {"label": "X @DavidSacks", "url": "https://x.com/DavidSacks/status/2127565936609882275"},
+        {"label": "X @dhh", "url": "https://x.com/dhh/status/2127653282260644013"}
+      ],
+      "beats": [
+        {"say": "Anthropic wants laws to slow the frontier of AI. Why are some people in tech angry about it?"},
+        {"say": "Dario Amodei runs Anthropic. Monday he laid out five principles for AI legislation, including a speed limit on AI improving itself.",
+         "draw": [
+           {"person": {"id": "dario", "x": 160, "y": 330, "label": "Dario Amodei", "fact": "Anthropic's CEO, who posted five principles for AI legislation on X on Monday."}},
+           {"box": {"id": "law", "x": 380, "y": 330, "w": 240, "h": 100, "label": "AI legislation", "kind": "gov", "fact": "Five principles including a speed limit on recursive self-improvement."}},
+           {"arrow": {"from": "dario", "to": "law", "label": "proposes"}}
+         ]},
+        {"say": "David Sacks, a White House adviser, says a fixed definition of a frontier model never updates. Eventually every model would be regulated (X).",
+         "draw": [
+           {"person": {"id": "sacks", "x": 800, "y": 170, "label": "David Sacks", "fact": "Chair of PCAST and former White House AI czar; wrote that a frozen frontier definition would eventually cover all models."}},
+           {"arrow": {"from": "sacks", "to": "law", "label": "objects"}}
+         ]},
+        {"say": "Sacks also reposted programmer DHH, who warns against Anthropic alone getting a regulatory monopoly on superintelligence (X).",
+         "draw": [
+           {"person": {"id": "dhh", "x": 800, "y": 440, "label": "DHH", "fact": "Programmer whose post Sacks reposted."}},
+           {"arrow": {"from": "dhh", "to": "law", "label": "monopoly?"}}
+         ]},
+        {"say": "The brief's own read: these are opinions about a bill nobody has published, so the fight is over a text not yet public.",
+         "draw": [
+           {"text": {"x": 500, "y": 560, "text": "no bill text in the record yet", "size": 22, "anchor": "middle"}}
+         ]},
+        {"say": "Watch for the draft bill text and whether other labs take sides."}
+      ],
+      "watch": [{"label": "bill text", "near": "law"}, {"label": "other labs", "near": "dario"}]
+    },
+    {
+      "id": "anthropic-crypto",
+      "scene": "text",
+      "confidence": "Reported",
+      "question": "Did Anthropic really break encryption?",
+      "sources": [
+        {"label": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"}
+      ],
+      "beats": [
+        {"say": "Researchers speculated for days that Anthropic had a bombshell breakthrough in encryption."},
+        {"say": "Anthropic has now published new results in a form of cryptography tied to defenses against quantum computers (MIT Technology Review)."},
+        {"say": "MIT Technology Review's headline says the news is kind of fine, actually. It expects some readers to be relieved."},
+        {"say": "The summary doesn't say what was found, so whether it connects to Monday's factoring rumor is still unknown."}
+      ],
+      "watch": [{"label": "what the paper shows"}]
+    }
+  ]
+}
