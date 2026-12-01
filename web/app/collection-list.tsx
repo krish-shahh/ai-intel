@@ -39,7 +39,7 @@ export function CollectionList({ name, heading }: { name: CollectionName; headin
 
   return (
     <>
-      <PageHeader eyebrow="Library" title={heading} aside={`${items.length} entries`} />
+      <PageHeader title={heading} aside={items.length} />
       {items.length === 0 ? (
         <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing tracked yet.</p>
       ) : (

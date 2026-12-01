@@ -27,11 +27,12 @@ export default function BriefsPage() {
     const people = (b.data.people as string[]) || [];
     const companies = (b.data.companies as string[]) || [];
     const topics = (b.data.topics as string[]) || [];
+    const counts: [number, string, string][] = [[people.length, 'person', 'people'], [companies.length, 'company', 'companies'], [topics.length, 'topic', 'topics']];
     return {
       slug: b.slug,
       href: `/briefs/${b.slug}`,
       title: briefLabel(b),
-      subtitle: `${plural(people.length, 'person', 'people')} · ${plural(companies.length, 'company', 'companies')} · ${plural(topics.length, 'topic', 'topics')}`,
+      subtitle: counts.flatMap(([n, one, many]) => (n ? [plural(n, one, many)] : [])).join(' · '),
       group: monthLabel(b.data.date as string),
       groupShort: monthShort(b.data.date as string),
     };
@@ -39,7 +40,7 @@ export default function BriefsPage() {
 
   return (
     <div>
-      <PageHeader eyebrow="Archive" title="Briefs" subtitle={`${briefs.length} briefs, newest first`} />
+      <PageHeader title="Briefs" aside={briefs.length} />
       {briefs.length === 0 ? (
         <p className="py-8 text-center font-sans text-sm text-muted-foreground">No briefs yet.</p>
       ) : (

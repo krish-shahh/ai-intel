@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 
 interface Props {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   subtitle?: ReactNode;
   aside?: ReactNode;
@@ -10,7 +10,7 @@ interface Props {
 export function PageHeader({ eyebrow, title, subtitle, aside }: Props) {
   return (
     <header className="mb-10">
-      <p className="mb-2 font-sans text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">{eyebrow}</p>
+      {eyebrow && <p className="mb-2 font-sans text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">{eyebrow}</p>}
       <div className="flex items-end justify-between gap-4">
         <h1 className="font-serif text-4xl leading-[1.1] font-bold tracking-tight text-balance sm:text-5xl">{title}</h1>
         {aside && <span className="pb-1.5 font-sans text-xs whitespace-nowrap text-muted-foreground tabular-nums">{aside}</span>}

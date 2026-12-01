@@ -12,7 +12,7 @@ export default function GraphPage() {
   const previews = getLinkPreviews(data.nodes.filter((node) => node.type !== 'brief').map((node) => node.href));
   return (
     <>
-      <PageHeader eyebrow="Explore" title="Graph" />
+      <PageHeader title="Graph" />
       <GraphView data={data} previews={previews} />
     </>
   );

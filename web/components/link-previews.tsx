@@ -121,7 +121,6 @@ function SourceCard({ card }: { card: Extract<Card, { type: 'source' }> }) {
       <p className="font-semibold">{card.host}</p>
       {card.text && <p className="font-serif text-sm leading-snug">{card.text}</p>}
       {card.path && <p className="truncate text-xs text-muted-foreground">{card.path}</p>}
-      <p className="text-xs text-muted-foreground">Original source, opens outside Today ↗</p>
     </div>
   );
 }

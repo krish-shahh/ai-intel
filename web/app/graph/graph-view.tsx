@@ -133,7 +133,7 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
         >
           {RANGES.map((item) => <ToggleGroupItem key={item.key} value={item.key}>{item.label}</ToggleGroupItem>)}
         </ToggleGroup>
-        {focus && <span className="text-xs text-muted-foreground tabular-nums sm:ml-auto">{model.degree.get(focus.id) ?? 0} briefs mention {focus.label}</span>}
+        {focus && <span className="text-xs text-muted-foreground tabular-nums sm:ml-auto">{model.degree.get(focus.id) ?? 0} briefs</span>}
       </div>
 
       {focus && (
@@ -149,7 +149,6 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
                 onCenter={chooseEntity}
               />
               <figcaption className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1 px-2 pb-1 text-xs text-muted-foreground">
-                <span>Bigger nodes and thicker lines mean more shared briefs. Click a node for details, double-click to center on it.</span>
                 <span className="flex items-center gap-4 sm:ml-auto">
                   {LEGEND.map(({ label, className }) => (
                     <span key={label} className="flex items-center gap-1.5">
@@ -191,11 +190,10 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
                         <li className="py-1.5" key={node.id}>
                           <button type="button" className="flex w-full cursor-pointer items-baseline justify-between gap-3 text-left font-serif text-base hover:underline hover:underline-offset-4" onClick={() => chooseEntity(node)}>
                             <span className="min-w-0">{node.label}</span>
-                            <small className="shrink-0 font-sans text-[0.6875rem] text-muted-foreground tabular-nums">{briefs.length}</small>
                           </button>
                           <Collapsible>
                             <CollapsibleTrigger className="cursor-pointer text-xs text-muted-foreground hover:text-foreground">
-                              {briefs.length === 1 ? 'See the brief' : `See the ${briefs.length} briefs`}
+                              {briefs.length} {briefs.length === 1 ? 'brief' : 'briefs'}
                             </CollapsibleTrigger>
                             <CollapsibleContent>
                               <ul className="mt-1 grid gap-0.5 pl-3 text-xs">
@@ -222,9 +220,9 @@ export function GraphView({ data, previews }: { data: GraphData; previews: Recor
 }
 
 const LEGEND = [
-  { label: 'People', className: 'border-[var(--tone-person)] bg-[color-mix(in_oklch,var(--tone-person)_16%,var(--background))]' },
-  { label: 'Companies', className: 'border-[var(--ink-accent)] bg-[color-mix(in_oklch,var(--ink-accent)_16%,var(--background))]' },
-  { label: 'Topics', className: 'border-[var(--tone-topic)] bg-[color-mix(in_oklch,var(--tone-topic)_16%,var(--background))]' },
+  { label: 'People', className: 'border-[var(--tone-person)] bg-[color-mix(in_srgb,var(--tone-person)_16%,var(--background))]' },
+  { label: 'Companies', className: 'border-[var(--ink-accent)] bg-[color-mix(in_srgb,var(--ink-accent)_16%,var(--background))]' },
+  { label: 'Topics', className: 'border-[var(--tone-topic)] bg-[color-mix(in_srgb,var(--tone-topic)_16%,var(--background))]' },
 ];
 
 // What a click on the map opens: a preview of the page, the briefs that connect it to the

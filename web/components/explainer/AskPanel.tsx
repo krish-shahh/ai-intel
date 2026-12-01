@@ -134,7 +134,6 @@ export function AskPanel({ nano, selection, anchor, onClose }: Props) {
             <MiniMarkdown text={answer} />
           </div>
         )}
-        <p className="text-[0.6875rem] text-muted-foreground">Gemini Nano, on this laptop, from this brief only.</p>
       </div>
     </Card>
   );

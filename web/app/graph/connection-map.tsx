@@ -17,9 +17,9 @@ const ENTITY_TYPES: GraphNodeType[] = ['person', 'company', 'topic'];
 // Kinds are told apart by tint and ink, not by position: people blue, companies red, topics green.
 const FILL: Record<GraphNodeType, string> = {
   brief: 'fill-muted',
-  person: 'fill-[color-mix(in_oklch,var(--tone-person)_16%,var(--background))]',
-  company: 'fill-[color-mix(in_oklch,var(--ink-accent)_16%,var(--background))]',
-  topic: 'fill-[color-mix(in_oklch,var(--tone-topic)_16%,var(--background))]',
+  person: 'fill-[color-mix(in_srgb,var(--tone-person)_16%,var(--background))]',
+  company: 'fill-[color-mix(in_srgb,var(--ink-accent)_16%,var(--background))]',
+  topic: 'fill-[color-mix(in_srgb,var(--tone-topic)_16%,var(--background))]',
 };
 const INK: Record<GraphNodeType, string> = {
   brief: 'text-foreground',
