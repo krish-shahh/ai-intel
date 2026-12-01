@@ -131,8 +131,9 @@ export function IndexedList({ items, placeholder }: { items: IndexedItem[]; plac
       <div className="grid gap-10 pr-6" ref={listRef}>
         {filtered.length === 0 && <p className="py-8 text-center font-sans text-sm text-muted-foreground">No matches.</p>}
         {filtered.map(({ group, items: groupItems }) => (
-          <section key={group} data-group={group} className="grid gap-4 sm:grid-cols-[5.5rem_minmax(0,1fr)]">
-            <h2 className="font-serif text-3xl leading-none font-bold text-muted-foreground/50 sm:pt-2">{group}</h2>
+          <section key={group} data-group={group} className={cn('grid gap-4', group.length <= 3 && 'sm:grid-cols-[5.5rem_minmax(0,1fr)]')}>
+            {/* A single letter sits beside its cards; a longer label such as a month sits above them. */}
+            <h2 className={cn('font-serif leading-none font-bold text-muted-foreground/50', group.length <= 3 ? 'text-3xl sm:pt-2' : 'text-xl')}>{group}</h2>
             <div className="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-2.5">
               {groupItems.map((item) => (
                 <Link key={item.slug} href={item.href} className="grid content-start gap-0.5 rounded-lg bg-muted/60 px-4 py-3 transition-colors hover:bg-muted">

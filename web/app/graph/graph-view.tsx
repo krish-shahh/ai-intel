@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from 'react';
 
-import { Badge } from '@/components/ui/badge';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
@@ -81,34 +80,32 @@ export function GraphView({ data }: { data: GraphData }) {
   if (model.ranked.length === 0) return <p className="py-8 text-center font-sans text-sm text-muted-foreground">Nothing to connect yet.</p>;
 
   return (
-    <div className="grid gap-x-12 gap-y-8 font-sans lg:grid-cols-[18rem_minmax(0,1fr)]">
-      <aside className="grid content-start gap-4 lg:sticky lg:top-6 lg:self-start">
-      <div className="grid gap-1.5">
-        <label className="text-xs whitespace-nowrap text-muted-foreground" htmlFor="graph-entity-select">Explore from</label>
-        <Select
-          value={focus?.id ?? ''}
-          onValueChange={(id) => {
-            const node = model.ranked.find((entity) => entity.id === id);
-            if (node) chooseEntity(node);
-          }}
-        >
-          <SelectTrigger id="graph-entity-select" className="w-full">
-            <SelectValue />
-          </SelectTrigger>
-          <SelectContent>
-            {ENTITY_TYPES.map((type) => (
-              <SelectGroup key={type}>
-                <SelectLabel>{TYPE_LABEL[type]}</SelectLabel>
-                {model.ranked.filter((node) => node.type === type).map((node) => (
-                  <SelectItem key={node.id} value={node.id}>{node.label}</SelectItem>
-                ))}
-              </SelectGroup>
-            ))}
-          </SelectContent>
-        </Select>
-      </div>
-
-      <div className="flex items-center justify-between gap-3">
+    <div className="grid gap-8 font-sans">
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+        <div className="flex items-center gap-3">
+          <label className="text-xs whitespace-nowrap text-muted-foreground" htmlFor="graph-entity-select">Explore from</label>
+          <Select
+            value={focus?.id ?? ''}
+            onValueChange={(id) => {
+              const node = model.ranked.find((entity) => entity.id === id);
+              if (node) chooseEntity(node);
+            }}
+          >
+            <SelectTrigger id="graph-entity-select" className="w-64">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              {ENTITY_TYPES.map((type) => (
+                <SelectGroup key={type}>
+                  <SelectLabel>{TYPE_LABEL[type]}</SelectLabel>
+                  {model.ranked.filter((node) => node.type === type).map((node) => (
+                    <SelectItem key={node.id} value={node.id}>{node.label}</SelectItem>
+                  ))}
+                </SelectGroup>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
         <ToggleGroup
           type="single"
           variant="outline"
@@ -119,71 +116,179 @@ export function GraphView({ data }: { data: GraphData }) {
         >
           {RANGES.map((item) => <ToggleGroupItem key={item.key} value={item.key}>{item.label}</ToggleGroupItem>)}
         </ToggleGroup>
-        {focus && <span className="text-xs text-muted-foreground tabular-nums">{model.degree.get(focus.id) ?? 0} briefs mention this</span>}
+        {focus && <span className="text-xs text-muted-foreground tabular-nums sm:ml-auto">{model.degree.get(focus.id) ?? 0} briefs mention {focus.label}</span>}
       </div>
 
       {focus && (
-        <div className="grid justify-items-center gap-1 rounded-lg bg-muted/60 px-4 py-6 text-center">
-            <Badge variant="secondary">{SINGULAR[focus.type]}</Badge>
-            <a href={focus.href} className="font-serif text-2xl leading-tight font-bold text-balance underline-offset-4 hover:underline">{focus.label}</a>
-            <span className="text-xs text-muted-foreground">Shared coverage connects this to</span>
-        </div>
-      )}
-      </aside>
+        <>
+          <ConnectionMap focus={focus} related={related} onSelect={chooseEntity} />
 
-      {focus && (
-        <div className="min-w-0">
-
-          <ToggleGroup
-            type="single"
-            size="sm"
-            value={typeFilter}
-            onValueChange={(value) => value && setTypeFilter(value as typeof typeFilter)}
-            aria-label="Filter connected entities"
-            className="flex-wrap justify-start"
-          >
-            {(['all', ...ENTITY_TYPES] as const).map((type) => (
-              <ToggleGroupItem key={type} value={type}>{type === 'all' ? 'All connections' : TYPE_LABEL[type]}</ToggleGroupItem>
-            ))}
-          </ToggleGroup>
-
-          {groups.length ? (
-            <div className="mt-6 grid gap-8 md:grid-cols-2">
-              {groups.map(({ type, items }) => (
-                <section key={type}>
-                  <h2 className="mb-2 flex items-center gap-2 text-[0.6875rem] font-semibold tracking-[0.1em] text-muted-foreground uppercase">
-                    {TYPE_LABEL[type]} <span className="tabular-nums">{items.length}</span>
-                  </h2>
-                  <ol>
-                    {items.map(({ node, briefs }) => (
-                      <li className="py-2" key={node.id}>
-                        <button type="button" className="flex w-full cursor-pointer items-baseline justify-between gap-3 text-left font-serif text-base hover:underline hover:underline-offset-4" onClick={() => chooseEntity(node)}>
-                          <span>{node.label}</span>
-                          <small className="shrink-0 font-sans text-[0.6875rem] text-muted-foreground">{briefs.length} {briefs.length === 1 ? 'shared brief' : 'shared briefs'} ↗</small>
-                        </button>
-                        <Collapsible>
-                          <CollapsibleTrigger className="mt-1 cursor-pointer text-xs text-muted-foreground hover:text-foreground">
-                            See {briefs.length === 1 ? 'brief' : 'briefs'} behind this link
-                          </CollapsibleTrigger>
-                          <CollapsibleContent>
-                            <ul className="mt-1.5 grid gap-0.5 pl-3 text-xs">
-                              {[...briefs].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).map((brief) => (
-                                <li key={brief.id}><a className="underline underline-offset-4" href={brief.href}>{shortDate(brief.date)} · {brief.label}</a></li>
-                              ))}
-                            </ul>
-                          </CollapsibleContent>
-                        </Collapsible>
-                      </li>
-                    ))}
-                  </ol>
-                </section>
+          <section aria-label="Connections">
+            <ToggleGroup
+              type="single"
+              size="sm"
+              value={typeFilter}
+              onValueChange={(value) => value && setTypeFilter(value as typeof typeFilter)}
+              aria-label="Filter connected entities"
+              className="mb-6 flex-wrap justify-start"
+            >
+              {(['all', ...ENTITY_TYPES] as const).map((type) => (
+                <ToggleGroupItem key={type} value={type}>{type === 'all' ? 'All connections' : TYPE_LABEL[type]}</ToggleGroupItem>
               ))}
-            </div>
-          ) : (
-            <p className="my-4 font-serif text-sm text-muted-foreground">No shared briefs connect this entity in the selected range.</p>
-          )}
-        </div>
+            </ToggleGroup>
+
+            {groups.length ? (
+              <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
+                {groups.map(({ type, items }) => (
+                  <section key={type} className="min-w-0">
+                    <h2 className="mb-2 flex items-center gap-2 text-[0.6875rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase">
+                      {TYPE_LABEL[type]} <span className="tabular-nums">{items.length}</span>
+                    </h2>
+                    <ol>
+                      {items.map(({ node, briefs }) => (
+                        <li className="py-1.5" key={node.id}>
+                          <button type="button" className="flex w-full cursor-pointer items-baseline justify-between gap-3 text-left font-serif text-base hover:underline hover:underline-offset-4" onClick={() => chooseEntity(node)}>
+                            <span className="min-w-0">{node.label}</span>
+                            <small className="shrink-0 font-sans text-[0.6875rem] text-muted-foreground tabular-nums">{briefs.length}</small>
+                          </button>
+                          <Collapsible>
+                            <CollapsibleTrigger className="cursor-pointer text-xs text-muted-foreground hover:text-foreground">
+                              {briefs.length === 1 ? 'See the brief' : `See the ${briefs.length} briefs`}
+                            </CollapsibleTrigger>
+                            <CollapsibleContent>
+                              <ul className="mt-1 grid gap-0.5 pl-3 text-xs">
+                                {[...briefs].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).map((brief) => (
+                                  <li key={brief.id}><a className="underline underline-offset-4" href={brief.href}>{shortDate(brief.date)} · {brief.label}</a></li>
+                                ))}
+                              </ul>
+                            </CollapsibleContent>
+                          </Collapsible>
+                        </li>
+                      ))}
+                    </ol>
+                  </section>
+                ))}
+              </div>
+            ) : (
+              <p className="font-serif text-sm text-muted-foreground">No shared briefs connect this entity in the selected range.</p>
+            )}
+          </section>
+        </>
       )}
     </div>
   );
+}
+
+interface Related { node: GraphNode; briefs: GraphNode[] }
+
+const MAP_W = 960;
+const MAP_H = 560;
+const MAP_LIMIT = 12;
+const CX = MAP_W / 2;
+const CY = MAP_H / 2;
+const RX = 270;
+const RY = 190;
+
+// The focused entity in the middle and its strongest connections around it. A node's size
+// and its line's weight show how many briefs they share; click a node to re-center on it.
+// Phones skip the map: the lists below carry the same information.
+function ConnectionMap({ focus, related, onSelect }: { focus: GraphNode; related: Related[]; onSelect: (node: GraphNode) => void }) {
+  const top = related.slice(0, MAP_LIMIT);
+  const order = ENTITY_TYPES.flatMap((type) => top.filter((item) => item.node.type === type));
+  const most = Math.max(...order.map((item) => item.briefs.length), 1);
+  const [hovered, setHovered] = useState<string | null>(null);
+
+  if (!order.length) return null;
+  return (
+    <figure className="hidden rounded-xl bg-muted/50 p-4 md:block">
+      <svg viewBox={`0 0 ${MAP_W} ${MAP_H}`} role="group" aria-label={`Strongest connections of ${focus.label}`} className="block w-full">
+        {order.map((item, i) => {
+          const angle = -Math.PI / 2 + ((i + 0.5) / order.length) * 2 * Math.PI;
+          const x = CX + RX * Math.cos(angle);
+          const y = CY + RY * Math.sin(angle);
+          const isActive = hovered === item.node.id;
+          return (
+            <line
+              key={item.node.id}
+              x1={CX} y1={CY} x2={x} y2={y}
+              stroke="currentColor"
+              strokeWidth={1 + (item.briefs.length / most) * 5}
+              className={isActive ? 'text-foreground' : 'text-foreground/20'}
+            />
+          );
+        })}
+
+        <g>
+          <rect x={CX - 100} y={CY - 24} width={200} height={48} rx={24} className="fill-foreground" />
+          <text x={CX} y={CY + 5} textAnchor="middle" className="fill-background font-serif text-[17px] font-bold">{clip(focus.label, 20)}</text>
+        </g>
+
+        {order.map((item, i) => {
+          const angle = -Math.PI / 2 + ((i + 0.5) / order.length) * 2 * Math.PI;
+          const cos = Math.cos(angle);
+          const x = CX + RX * cos;
+          const y = CY + RY * Math.sin(angle);
+          const radius = 7 + (item.briefs.length / most) * 11;
+          const side = cos > 0.2 ? 1 : cos < -0.2 ? -1 : 0;
+          const labelY = side === 0 ? y + (Math.sin(angle) < 0 ? -(radius + 10) : radius + 20) : y + 5;
+          return (
+            <g
+              key={item.node.id}
+              role="button"
+              tabIndex={0}
+              aria-label={`${item.node.label}, ${item.briefs.length} shared ${item.briefs.length === 1 ? 'brief' : 'briefs'}. Center the map on it.`}
+              className="cursor-pointer outline-none [&:focus-visible_circle]:stroke-ring [&:focus-visible_circle]:stroke-[3px]"
+              onClick={() => onSelect(item.node)}
+              onKeyDown={(event) => (event.key === 'Enter' || event.key === ' ') && (event.preventDefault(), onSelect(item.node))}
+              onPointerEnter={() => setHovered(item.node.id)}
+              onPointerLeave={() => setHovered(null)}
+              onFocus={() => setHovered(item.node.id)}
+              onBlur={() => setHovered(null)}
+            >
+              <circle cx={x} cy={y} r={radius} className={NODE_STYLE[item.node.type]} strokeWidth={2} />
+              <text
+                x={x + side * (radius + 10)}
+                y={labelY}
+                textAnchor={side === 1 ? 'start' : side === -1 ? 'end' : 'middle'}
+                className="fill-foreground stroke-background font-serif text-[15px] [paint-order:stroke] [stroke-linejoin:round] [stroke-width:5px]"
+              >
+                {clip(item.node.label, 18)}
+              </text>
+              <text
+                x={x + side * (radius + 10)}
+                y={labelY + 15}
+                textAnchor={side === 1 ? 'start' : side === -1 ? 'end' : 'middle'}
+                className="fill-muted-foreground stroke-background font-sans text-[11px] [paint-order:stroke] [stroke-linejoin:round] [stroke-width:4px]"
+              >
+                {item.briefs.length} shared {item.briefs.length === 1 ? 'brief' : 'briefs'}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+      <figcaption className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-muted-foreground">
+        <span>Bigger dots and thicker lines mean more shared briefs. Click a dot to re-center.</span>
+        <span className="flex items-center gap-4 sm:ml-auto">
+          {ENTITY_TYPES.map((type) => (
+            <span key={type} className="flex items-center gap-1.5">
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden><circle cx="6" cy="6" r="4.5" className={NODE_STYLE[type]} strokeWidth="1.5" /></svg>
+              {TYPE_LABEL[type]}
+            </span>
+          ))}
+        </span>
+      </figcaption>
+    </figure>
+  );
+}
+
+// People filled in ink, companies in the red accent, topics hollow.
+const NODE_STYLE: Record<GraphNodeType, string> = {
+  brief: 'fill-muted stroke-foreground',
+  person: 'fill-foreground stroke-foreground',
+  company: 'fill-[var(--ink-accent)] stroke-[var(--ink-accent)]',
+  topic: 'fill-background stroke-foreground',
+};
+
+function clip(text: string, max: number): string {
+  return text.length <= max ? text : `${text.slice(0, max - 1).trimEnd()}…`;
 }

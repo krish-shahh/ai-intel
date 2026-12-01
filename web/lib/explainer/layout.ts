@@ -90,6 +90,7 @@ export function layoutStory(story: Story): StoryLayout {
   const blockedPairs = new Set(story.beats.flatMap((beat) => (beat.draw || []).flatMap((item) => ('block' in item ? [[...barrierPair(item.on)].sort().join('|')] : []))));
   // A gap that will hold a barrier gets extra room so the arrow's label fits beside it.
   const gapAfter = rowIds.map((id, i) => (i < rowIds.length - 1 && blockedPairs.has([id, rowIds[i + 1]].sort().join('|')) ? 1.6 : 0));
+  const hasFlowLabels = story.beats.some((beat) => (beat.draw || []).some((item) => 'flow' in item && item.label));
   const slot = (ROW_RIGHT - ROW_LEFT) / Math.max(rowIds.length + gapAfter.reduce((a, b) => a + b, 0), 1);
   const boxes = new Map<string, { cx: number; top: number; bottom: number; left: number; right: number; labelBottom: number }>();
 
@@ -98,7 +99,8 @@ export function layoutStory(story: Story): StoryLayout {
     const actor = actors.get(id)!;
     const cx = cursor + slot / 2;
     cursor += slot * (1 + gapAfter[i]);
-    const { prims, box } = drawActor(actor, cx, Math.min(190, slot - 40));
+    // Labeled arrows need room between boxes, so boxes shrink before the gap does.
+    const { prims, box } = drawActor(actor, cx, Math.min(190, slot - (hasFlowLabels ? 95 : 40)));
     boxes.set(id, box);
     items[id] = { label: actor.label, fact: actor.fact };
     drawn.push({ key: `actor:${id}`, item: id, beat: firstBeat.get(id)!, tone: actor.kind, prims });

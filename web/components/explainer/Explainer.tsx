@@ -59,7 +59,14 @@ export function Explainer({ spec, briefHtml }: Props) {
       const shown = raw.w >= minW ? raw : { ...raw, x: raw.x - (minW - raw.w) / 2, w: minW };
       return pad({ x: activeRegion.x + shown.x * activeRegion.scale, y: activeRegion.y + shown.y * activeRegion.scale, w: shown.w * activeRegion.scale, h: shown.h * activeRegion.scale }, 14);
     }
-    if (activeRegion) return pad(activeRegion, 16);
+    if (activeRegion && active) {
+      // Fit the camera to everything the story draws, so the drawing fills the frame
+      // instead of floating in the middle of a fixed stage.
+      const all = union(active.drawn.map((d) => bboxOf(d.prims)));
+      const minW = 520;
+      const fit = all.w >= minW ? all : { ...all, x: all.x - (minW - all.w) / 2, w: minW };
+      return pad({ x: activeRegion.x + fit.x * activeRegion.scale, y: activeRegion.y + fit.y * activeRegion.scale, w: fit.w * activeRegion.scale, h: fit.h * activeRegion.scale }, 24);
+    }
     return pad({ x: 0, y: 0, w: edition.width, h: edition.height }, 60);
   }, [active, activeRegion, beat, edition, isNarrow]);
   const viewBox = useCamera(target);
@@ -207,7 +214,7 @@ export function Explainer({ spec, briefHtml }: Props) {
     <div className={hand.variable}>
       <div className="mb-3 flex items-center gap-3 font-sans">
         <Tabs value={activeId ?? 'overview'} onValueChange={(value) => go(value === 'overview' ? null : value)} className="min-w-0 flex-1">
-          <TabsList variant="line" aria-label="Stories in this brief" className="w-full justify-start overflow-x-auto [scrollbar-width:none]">
+          <TabsList variant="line" aria-label="Stories in this brief" className="w-full justify-start overflow-x-auto [mask-image:linear-gradient(to_right,black_calc(100%-2rem),transparent)] [scrollbar-width:none]">
             <TabsTrigger value="overview" className="flex-none">Overview</TabsTrigger>
             {spec.stories.map((s, i) => (
               <TabsTrigger key={s.id} value={s.id} className="flex-none">
@@ -256,7 +263,7 @@ export function Explainer({ spec, briefHtml }: Props) {
       >
         <svg
           ref={svgRef}
-          className={`block aspect-[25/16] w-full touch-pan-y select-none max-sm:aspect-[4/5] group-data-fullscreen/player:aspect-auto group-data-fullscreen/player:h-full [&_text]:fill-current [&_text]:font-hand [&_text]:stroke-background [&_text]:stroke-[6px] [&_text]:[paint-order:stroke] [&_text]:[stroke-linejoin:round] ${canAsk && active ? 'cursor-crosshair' : ''}`}
+          className={`block aspect-[25/16] w-full touch-pan-y select-none max-sm:aspect-[4/5] group-data-fullscreen/player:aspect-auto group-data-fullscreen/player:h-full [&_text]:fill-current [&_text]:font-hand [&_text]:stroke-background [&_text]:stroke-[9px] [&_text]:[paint-order:stroke] [&_text]:[stroke-linejoin:round] ${canAsk && active ? 'cursor-crosshair' : ''}`}
           viewBox={`${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`}
           role="img"
           aria-label={story ? story.question : `All stories: ${spec.tldr}`}

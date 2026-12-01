@@ -7,7 +7,7 @@ import { Explainer } from '../../../components/explainer/Explainer';
 import { PageHeader } from '../../../components/page-header';
 import { Prose } from '../../../components/prose';
 import { getBrief, getAllBriefSlugs, getBriefExplainer, getBriefNeighbors, getInternalHrefs, getLinkPreviews } from '../../../lib/vault';
-import { briefLabel, cap, fmtDate } from '../../../lib/format';
+import { briefLabel, cap, fmtDate, plural } from '../../../lib/format';
 
 export function generateStaticParams() {
   return getAllBriefSlugs().map((slug) => ({ slug }));
@@ -42,7 +42,7 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
       <PageHeader
         eyebrow={`${cap(brief.data.session as string)} edition`}
         title={fmtDate(brief.data.date as string, true)}
-        subtitle={`${entities.people.length} people · ${entities.companies.length} companies · ${entities.topics.length} topics`}
+        subtitle={`${plural(entities.people.length, 'person', 'people')} · ${plural(entities.companies.length, 'company', 'companies')} · ${plural(entities.topics.length, 'topic', 'topics')}`}
       />
       {explainer ? <Explainer spec={explainer} briefHtml={brief.html} /> : <Prose html={brief.html} />}
       <nav aria-label="Brief navigation" className="mt-12 flex justify-between gap-4 font-sans text-sm">
