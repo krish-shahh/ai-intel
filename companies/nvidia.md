@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-01** Nvidia and SpaceX revealed the chip configuration for Starmind; X posts relaying Ian Buck describe "Kyber Galaxy," a space NVL72 with 72 Rubin GPUs and 36 Vera CPUs, first launch 2027. TechCrunch says SpaceX plans $19B of chips launched per year. [TechCrunch](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/) · [X @FutureJurvetson](https://x.com/FutureJurvetson/status/2127873079305277699)
+
 - **2026-11-30** Nvidia is adding new hires and tracking requirements to its chip controls, per TechCrunch, which quotes the company: "We look forward to working with Congress and the Administration to combat smuggling and diversion." Headcount and tracking details not in the summary. Separately, Gigabyte says Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer (customer not named). [TechCrunch](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/) · [TechCrunch](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)
 
 - **2026-11-30** [[jensenhuang]] is scheduled to testify before both houses of Congress this week, and general counsel Tim Teter will be questioned by select House committees in a closed-door session on Wednesday, per The Verge. Members of three House committees, including intelligence and foreign affairs, question Huang on Tuesday. The summary doesn't give topics or the Senate date. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) (independent)

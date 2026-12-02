@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "date": "2026-12-01",
+  "session": "evening",
+  "tldr": "Sacks says Anthropic's bill threshold would catch every startup; Character.AI's chat sale faces 42 states; Amazon opens Ergo.",
+  "stories": [
+    {
+      "id": "frontier-threshold",
+      "scene": "freeform",
+      "confidence": "Reported",
+      "question": "Who would an AI law for \"frontier\" models actually cover?",
+      "sources": [
+        { "label": "X @firesidealpha (Sacks clip)", "url": "https://x.com/firesidealpha/status/2127895864303817177" }
+      ],
+      "beats": [
+        { "say": "A law for the most powerful AI models has to say what \"most powerful\" means. Who does the definition catch?" },
+        { "say": "David Sacks says draft legislation from Anthropic's lobbyists draws the line at 10^25 FLOPs, a measure of training compute (Sacks clip on X).",
+          "draw": [
+            { "person": { "id": "sacks", "x": 150, "y": 300, "label": "David Sacks", "kind": "people", "fact": "Former White House AI and crypto czar who chairs PCAST." } },
+            { "box": { "id": "line", "x": 330, "y": 180, "w": 260, "h": 100, "label": "Draft line: 10^25 FLOPs", "kind": "thing", "fact": "Sacks describes sample legislation from Anthropic's lobbyists as defining frontier models at 10^25 FLOPs." } },
+            { "arrow": { "from": "sacks", "to": "line", "label": "says" } }
+          ] },
+        { "say": "He says today's real frontier is closer to 10^27. That is a 100x gap, so the line sits at about 1% of frontier compute (Sacks clip on X).",
+          "draw": [
+            { "bars": { "x": 330, "y": 360, "w": 520, "h": 160, "items": [ { "label": "Draft line", "value": 1 }, { "label": "Frontier today", "value": 100 } ], "unit": "relative compute", "fact": "Sacks: 10^25 is about 1% of the compute current frontier models use." } }
+          ] },
+        { "say": "His conclusion: virtually every AI startup in Silicon Valley would face the heavy compliance rules (Sacks clip on X).",
+          "draw": [
+            { "box": { "id": "startups", "x": 730, "y": 180, "w": 250, "h": 100, "label": "Every AI startup", "kind": "company", "fact": "Sacks says the draft would burden startups that are not on the frontier." } },
+            { "arrow": { "from": "line", "to": "startups", "label": "hits" } }
+          ] },
+        { "say": "The brief's own read: whether that is true depends on bill text we haven't seen. Sacks is describing it, and he opposes it.",
+          "draw": [ { "text": { "x": 500, "y": 560, "text": "Unchecked: the draft language itself", "size": 20, "anchor": "middle" } } ] },
+        { "say": "Watch for the actual bill text, and for Anthropic's answer on the threshold." }
+      ],
+      "watch": [ { "label": "bill text", "near": "line" }, { "label": "Anthropic reply", "near": "sacks" } ]
+    },
+    {
+      "id": "cai-sale",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Can a bankrupt chatbot company sell your chats?",
+      "sources": [
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" }
+      ],
+      "actors": [
+        { "id": "cai", "kind": "company", "label": "Character.AI", "fact": "Bankrupt chatbot company once worth over $1B, per TechCrunch." },
+        { "id": "buyer", "kind": "unknown", "label": "Unnamed bidder", "fact": "TechCrunch says the bidder is anonymous and would pay $10M for the user data." },
+        { "id": "ags", "kind": "gov", "label": "42 state AGs", "fact": "Forty-two state attorneys general are trying to block the sale." }
+      ],
+      "beats": [
+        { "say": "If a chatbot company goes bankrupt, what happens to the data you gave it?" },
+        { "say": "Character.AI, once worth over $1 billion, is bankrupt and poised to sell user data for $10 million (TechCrunch).",
+          "draw": [ { "actor": "cai" }, { "stamp": "Bankrupt", "on": "cai" } ] },
+        { "say": "The buyer is anonymous.",
+          "draw": [ { "actor": "buyer" }, { "flow": ["cai", "buyer"], "label": "user data" } ] },
+        { "say": "Forty-two state attorneys general want it stopped. They argue the buyer wouldn't have to honor the chatbot's privacy policy (TechCrunch).",
+          "draw": [ { "actor": "ags" }, { "block": "ags", "on": ["cai", "buyer"] } ] },
+        { "say": "Watch for who the buyer is and whether a court sides with the states." }
+      ],
+      "watch": [ { "label": "buyer named?", "near": "buyer" }, { "label": "court ruling", "near": "ags" } ]
+    }
+  ]
+}

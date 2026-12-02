@@ -10,6 +10,8 @@ Jensen Huang is co-founder and CEO of NVIDIA, which he has led since founding it
 
 ## Recent
 
+- **2026-12-01** TechCrunch says Huang defended selling AI chips to China in House testimony and denied export-control violations. The Verge calls him "newly reinstated"; a TechCrunch timeline says he "has resigned" after the affair. The conflict is unexplained in the record. [TechCrunch](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) · [The Verge](https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill) · [TechCrunch](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+
 - **2026-11-30** A blog post titled "Jensen Huang's Return Is a Disgrace to the Tech Industry" drew 275 points and 359 comments on Hacker News (headline only in the record). No coverage yet of his Tuesday House testimony. [nelson.cloud](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/) · [HN](https://news.ycombinator.com/item?id=50700582)
 
 - **2026-11-30** Huang is scheduled to testify before both houses of Congress this week, per The Verge. On Tuesday, members of three House committees, including intelligence and foreign affairs, will question him; on Wednesday, [[nvidia]] general counsel Tim Teter faces select House committees in a closed-door session. The collected summary doesn't give the Senate date, the topics, or whether Huang's session is public. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) (independent)

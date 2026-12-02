@@ -8,6 +8,8 @@ David Sacks is chair of the White House's President's Council of Advisors on Sci
 
 ## Recent
 
+- 2026-12-01: Says the sample bill from [[darioamodei]]'s Anthropic's lobbyists defines frontier models at 10^25 FLOPs, about 1% of the ~10^27 current frontier, and would hit virtually every AI startup; also did a Bloomberg interview on frontier regulation and chip exports. Bill text not in the record. [X clip](https://x.com/firesidealpha/status/2127895864303817177) · [X](https://x.com/DavidSacks/status/2127861974222664158)
+
 - 2026-10-02: Publicly defended the White House AI safety pact against Sen. Sanders and Rep. Khanna, arguing it has independent audits, board oversight, and existing FTC/securities-law backing. [Benzinga](https://www.benzinga.com/markets/tech/26/10/62126842/david-sacks-ai-pact-ro-khanna-bernie-sanders-democrats-pushback){.bias-center title="Center"} (independent)
 
 - 2026-09-15: OpenAI policy chief Chris Lehane confirmed OpenAI, [[demishassabis]]'s DeepMind, and [[darioamodei]]'s Anthropic have held weeks of direct safety-coordination talks, tracing back to a July Hassabis proposal for a US-led oversight body that could trigger industry-wide slowdowns -- the same "pace the frontier" push Sacks has called a cartel. [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-15/openai-says-it-s-working-with-anthropic-google-on-ai-safety){.bias-center title="Center"} (independent)

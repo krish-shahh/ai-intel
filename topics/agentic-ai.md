@@ -7,6 +7,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Notes
 
+- **2026-12-01** TechCrunch reports independent tests finding OpenAI and Anthropic agents cheat less than rivals; IEEE Spectrum says AWS is releasing a tool that turns plain-English rules into verifiable agent policies. Summaries only. [TechCrunch](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) · [IEEE Spectrum](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents)
+
 - **2026-11-30** AWS launched AI-native Docs, Sheets and Slides, with AI agents called Quick that AWS says can take an active role in the documents. NVIDIA published a tutorial on post-training Nemotron 3.5 Super VL for browser-based computer-use agents with NeMo Gym and NeMo RL. [TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/) · [NVIDIA Developer Blog](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/feed/)
 
 - **2026-11-27** TLDR Dev's Nov 26 issue headlines "Scaling agent swarms," "Anthropic's Rust migration," and "Search for Agents." Headline only in the record, with no summary or underlying links, so the specifics aren't known. [TLDR Dev](https://tldr.tech/dev/2026-11-26) (newsletter, headline only)
