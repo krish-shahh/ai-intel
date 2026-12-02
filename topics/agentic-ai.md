@@ -7,6 +7,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Notes
 
+- **2026-12-02** Ora raised $75M at a $435M valuation to make the web ready for AI agents, working with Google, Anthropic and OpenAI on agent research (TechCrunch). Canada said it found a suspected AI-assisted attack on government networks (NPR, DW; yesterday; the tools' role is not described). [TechCrunch](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) · [NPR](https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack)
+
 - **2026-12-01** TechCrunch reports independent tests finding OpenAI and Anthropic agents cheat less than rivals; IEEE Spectrum says AWS is releasing a tool that turns plain-English rules into verifiable agent policies. Summaries only. [TechCrunch](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) · [IEEE Spectrum](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents)
 
 - **2026-11-30** AWS launched AI-native Docs, Sheets and Slides, with AI agents called Quick that AWS says can take an active role in the documents. NVIDIA published a tutorial on post-training Nemotron 3.5 Super VL for browser-based computer-use agents with NeMo Gym and NeMo RL. [TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/) · [NVIDIA Developer Blog](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/feed/)

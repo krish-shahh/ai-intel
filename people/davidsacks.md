@@ -8,6 +8,8 @@ David Sacks is chair of the White House's President's Council of Advisors on Sci
 
 ## Recent
 
+- 2026-12-02: Reposted a clip in which he asks [[darioamodei]] to address why Anthropic trains Claude to "think of itself as a new species," saying that if Claude iterates on its own constitution it stresses autonomy and freedom from human control. Clip source and date not in the record. [X @TheChiefNerd](https://x.com/TheChiefNerd/status/2127926431665508694)
+
 - 2026-12-01: Says the sample bill from [[darioamodei]]'s Anthropic's lobbyists defines frontier models at 10^25 FLOPs, about 1% of the ~10^27 current frontier, and would hit virtually every AI startup; also did a Bloomberg interview on frontier regulation and chip exports. Bill text not in the record. [X clip](https://x.com/firesidealpha/status/2127895864303817177) · [X](https://x.com/DavidSacks/status/2127861974222664158)
 
 - 2026-10-02: Publicly defended the White House AI safety pact against Sen. Sanders and Rep. Khanna, arguing it has independent audits, board oversight, and existing FTC/securities-law backing. [Benzinga](https://www.benzinga.com/markets/tech/26/10/62126842/david-sacks-ai-pact-ro-khanna-bernie-sanders-democrats-pushback){.bias-center title="Center"} (independent)

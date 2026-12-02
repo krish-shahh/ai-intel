@@ -10,6 +10,8 @@ Nathan Lambert is an AI researcher specializing in reinforcement learning from h
 
 ## Recent
 
+- 2026-12-02: Argues hyperscalers (Amazon, Microsoft, Meta, Google) are the most reasonable path for American open weights, calling Amazon's Ergo a "pleasant surprise." [X](https://x.com/natolambert/status/2127927365929972024)
+
 - **2026-11-30** Said DeepMind "coming out of no where" with Gemini Neon to catch up to Claude Opus 5.5 should "reduce the groupthink that Anthropic has an unassailable lead," adding that sustaining culture over years is the hardest part, which he says Anthropic has been best at. Separately argued that much alignment progress is available on current models by solving the "long tail of data & training problems." [X](https://x.com/natolambert/status/2127377335082955196) · [X](https://x.com/natolambert/status/2127442104536518670)
 
 - **2026-07-27** Kimi K3 weights released at midnight UTC today; community benchmarking on the actual weights begins; his pre-release estimate of "3-5 months" open-to-closed frontier gap -- and the 51% hallucination rate flagged by Artificial Analysis -- now both face independent replication. [interconnects.ai](https://www.interconnects.ai/p/kimi-k3-the-open-weights-escalation)

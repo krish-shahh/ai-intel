@@ -10,6 +10,8 @@ Greg Brockman is a co-founder, president, and chairman of OpenAI, and previously
 
 ## Recent
 
+- 2026-12-02: Says OpenAI is expanding its AWS partnership and that its models have grown faster than any other provider on Bedrock in under 6 months (no figures given). [X](https://x.com/gdb/status/2127922680372633952)
+
 - **2026-11-18** Brockman and [[sama]] pushed back on Silicon Valley's AI-takeover debate while acknowledging the difficulty of keeping advanced models under human control. [TechCrunch](https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/) (independent)
 
 - **2026-09-29** Signed the White House Accord on Superintelligence on OpenAI's behalf alongside [[darioamodei]], [[jensenhuang]], [[elonmusk]], Zuckerberg, and Pichai, while [[sama]] led OpenAI's DevDay the same day. [White House](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/) (primary)

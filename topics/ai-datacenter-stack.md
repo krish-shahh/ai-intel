@@ -7,6 +7,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Notes
 
+- **2026-12-02** Israel is to add 200,000+ Nvidia GPUs by 2030 across facilities from four companies (BusinessLine, yesterday). Anthropic's first Australian data center faces a 60-business-day Queensland assessment delay (Times of India, yesterday). [BusinessLine](https://www.thehindubusinessline.com/news/world/israel-to-deploy-over-200000-nvidia-gpus-across-ai-infrastructure-facilities-by-2030/article71764257.ece) · [Times of India](https://timesofindia.indiatimes.com/technology/tech-news/queensland-deputy-premier-jarrod-bleijie-on-delaying-assessment-of-anthropics-first-australian-data-center-project-were-ensuring-/articleshow/136322853.cms)
+
 - **2026-11-30** Eight-month-old CPU startup Nuvacore raised a $200 million Series A led by Coatue at a $2.2B valuation; the summary doesn't describe the chip. [TechCrunch](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
 
 - **2026-11-29** CNBC reports the AI datacenter boom is straining the supply of construction workers in Texas (headline only in the collected record, no figures). In the UK, Delia Smith is calling for the brakes on a proposed Keswick datacenter (EDP24, headline only). [CNBC](https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html) (independent) · [EDP24](https://www.edp24.co.uk/news/26771337.delia-smith-calls-brakes-building-keswick-data-centre/) (independent)

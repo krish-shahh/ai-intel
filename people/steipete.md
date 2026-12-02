@@ -10,6 +10,8 @@ Peter Steinberger is an Austrian programmer and entrepreneur who founded PSPDFKi
 
 ## Recent
 
+- 2026-12-02: Reposted lines from Shaya Zarkesh's essay arguing regulation calls would be stronger coming jointly from Anthropic, OpenAI and Google. [X](https://x.com/steipete/status/2127986497282580686)
+
 - **2026-07-06** CodexBar v0.40.0 is trending on GitHub (+598 stars today): macOS 14+ menu bar app tracking token limits, spend, and quota reset windows for 57+ AI coding providers (Claude, Codex, Cursor, Gemini, OpenCode, Perplexity, and more) without separate logins; 16.6k total stars. [repo](https://github.com/steipete/CodexBar) · [releases](https://github.com/steipete/CodexBar/releases)
 
 - **2026-06-08** Posted two sentences that hit 6.5M views on X: "Here's your monthly reminder that you shouldn't be prompting coding agents anymore. You should be designing loops that prompt your agents." Sparked a wave of "loop engineering" content and tutorials across the AI dev community. [ExplainX summary](https://explainx.ai/blog/loop-engineering-coding-agents-claude-code-guide-2026)

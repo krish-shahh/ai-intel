@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "date": "2026-12-02",
+ "session": "morning",
+ "tldr": "Sacks asks Anthropic to explain Claude's 'new species' framing; hyperscalers may be the path for US open weights.",
+ "stories": [
+  {
+   "id": "us-open-weights",
+   "scene": "freeform",
+   "confidence": "Reported",
+   "question": "Who will build America's open AI models?",
+   "sources": [
+    {
+     "label": "X @natolambert",
+     "url": "https://x.com/natolambert/status/2127927365929972024"
+    },
+    {
+     "label": "X @gdb",
+     "url": "https://x.com/gdb/status/2127922680372633952"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Open-weight models are ones anyone can download and run. So who in America will keep making strong ones?"
+    },
+    {
+     "say": "Amazon just released Ergo, an open model. Nathan Lambert called it a pleasant surprise (X).",
+     "draw": [
+      {
+       "person": {
+        "id": "nato",
+        "x": 150,
+        "y": 300,
+        "label": "Nathan Lambert",
+        "kind": "people",
+        "fact": "AI researcher who tracks open models; posted about Ergo on X."
+       }
+      },
+      {
+       "box": {
+        "id": "ergo",
+        "x": 330,
+        "y": 180,
+        "w": 260,
+        "h": 100,
+        "label": "Amazon's Ergo",
+        "kind": "thing",
+        "fact": "Amazon's first open-weight model, released Dec 1 per TechCrunch."
+       }
+      },
+      {
+       "arrow": {
+        "from": "nato",
+        "to": "ergo",
+        "label": "surprised"
+       }
+      }
+     ]
+    },
+    {
+     "say": "His argument: big cloud companies are the likely source, because strong free models help sell their cloud (X).",
+     "draw": [
+      {
+       "box": {
+        "id": "cloud",
+        "x": 730,
+        "y": 180,
+        "w": 250,
+        "h": 100,
+        "label": "Cloud businesses",
+        "kind": "company",
+        "fact": "Lambert names Amazon, Microsoft, Meta and Google as hyperscalers that could release strong models."
+       }
+      },
+      {
+       "arrow": {
+        "from": "ergo",
+        "to": "cloud",
+        "label": "supports"
+       }
+      }
+     ]
+    },
+    {
+     "say": "The same cloud also sells rivals. OpenAI's Greg Brockman says its models on Bedrock grew faster than any other provider's there (X).",
+     "draw": [
+      {
+       "person": {
+        "id": "gdb",
+        "x": 500,
+        "y": 420,
+        "label": "Greg Brockman",
+        "kind": "people",
+        "fact": "OpenAI president; his growth claim has no figures in the record."
+       }
+      },
+      {
+       "arrow": {
+        "from": "gdb",
+        "to": "cloud",
+        "label": "growing on"
+       }
+      }
+     ]
+    },
+    {
+     "say": "The brief's own read: the cloud sells every model, open or closed. Open weights may be a feature of that business rather than a mission.",
+     "draw": [
+      {
+       "text": {
+        "x": 500,
+        "y": 570,
+        "text": "Open weights as a cloud feature",
+        "size": 20,
+        "anchor": "middle"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Watch whether Microsoft, Google or Meta follow, and whether Amazon shares usage numbers."
+    }
+   ],
+   "watch": [
+    {
+     "label": "other hyperscalers follow?",
+     "near": "cloud"
+    },
+    {
+     "label": "Ergo usage",
+     "near": "ergo"
+    }
+   ]
+  },
+  {
+   "id": "sacks-claude",
+   "scene": "text",
+   "confidence": "Reported",
+   "question": "Is Anthropic training Claude to see itself as a new species?",
+   "sources": [
+    {
+     "label": "X @TheChiefNerd (reposted by Sacks)",
+     "url": "https://x.com/TheChiefNerd/status/2127926431665508694"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Is Anthropic training Claude to think of itself as a new species?"
+    },
+    {
+     "say": "David Sacks, a prominent critic of Anthropic, says that is the idea and he wants answers (X, reposted by Sacks)."
+    },
+    {
+     "say": "He says that if Claude iterates on its own constitution, it stresses being autonomous and free of human control (X)."
+    },
+    {
+     "say": "The clip's date and source are not in the record, and Anthropic has not responded there. This is Sacks's characterization."
+    },
+    {
+     "say": "Watch for an Anthropic reply and for the original clip."
+    }
+   ],
+   "watch": [
+    {
+     "label": "Anthropic reply"
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,8 @@ Open source software tracks notable open releases in AI: models, agents, and too
 
 ## Notes
 
+- **2026-12-02** [[natolambert]] argues hyperscalers releasing strong open models to support their cloud businesses is the most reasonable path for American open weights, citing Amazon's Ergo. [X](https://x.com/natolambert/status/2127927365929972024)
+
 - **2026-11-17** [[nvidia]]'s interim CEO Colette Kress reaffirmed the company's open-source AI strategy and its plan to acquire Hugging Face after Jensen Huang's exit. [TechCrunch](https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/)
 
 - **2026-11-17** `jingyaogong/minimind` trending on GitHub: trains a 64M-parameter LLM from scratch, which the repo says takes about two hours (hardware not stated in the record). [GitHub](https://github.com/jingyaogong/minimind)
