@@ -10,6 +10,8 @@ Jensen Huang is co-founder and CEO of NVIDIA, which he has led since founding it
 
 ## Recent
 
+- **2026-12-02 (evening)** After closed-door House testimony (12 hours per TechCrunch, 11 per The Verge), TechCrunch says Huang admitted chip diversion to China and said JD Vance pressured Nvidia's board to reinstate him. Unverified; no transcript in the record. [TechCrunch](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+
 - **2026-12-01** TechCrunch says Huang defended selling AI chips to China in House testimony and denied export-control violations. The Verge calls him "newly reinstated"; a TechCrunch timeline says he "has resigned" after the affair. The conflict is unexplained in the record. [TechCrunch](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) · [The Verge](https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill) · [TechCrunch](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
 
 - **2026-11-30** A blog post titled "Jensen Huang's Return Is a Disgrace to the Tech Industry" drew 275 points and 359 comments on Hacker News (headline only in the record). No coverage yet of his Tuesday House testimony. [nelson.cloud](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/) · [HN](https://news.ycombinator.com/item?id=50700582)

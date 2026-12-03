@@ -1,0 +1,61 @@
+{
+ "version": 2,
+ "date": "2026-12-02",
+ "session": "evening",
+ "tldr": "Huang reportedly admitted chip diversion to China in testimony; Perplexity says an AI agent tried to steal its tokens.",
+ "stories": [
+  {
+   "id": "huang-testimony", "scene": "flow", "confidence": "Reported",
+   "question": "What did Nvidia's CEO tell Congress?",
+   "sources": [
+     { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" },
+     { "label": "The Verge", "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress" }
+   ],
+   "actors": [
+     { "id": "huang", "kind": "people", "label": "Jensen Huang", "entity": "jensenhuang", "fact": "Nvidia's CEO, reinstated after his board reversed his exit (WATCHLIST thread)." },
+     { "id": "house", "kind": "gov", "label": "House committees", "fact": "Members of several House committees questioned him behind closed doors (The Verge)." },
+     { "id": "china", "kind": "unknown", "label": "China chips ?", "fact": "TechCrunch says he admitted chip diversion to China; scale and details are not in the record." },
+     { "id": "vance", "kind": "gov", "label": "JD Vance", "fact": "TechCrunch says Huang testified Vance pressured the board to reinstate him; unverified." }
+   ],
+   "beats": [
+     { "say": "Nvidia's CEO spent most of a day in closed-door questioning by Congress. What came out of it?" },
+     { "say": "Jensen Huang sat for about 12 hours with House members. TechCrunch counts 12 hours and The Verge counts 11.",
+       "draw": [{ "actor": "huang" }, { "actor": "house" }, { "flow": ["house", "huang"], "label": "questions" }] },
+     { "say": "TechCrunch says he admitted that some Nvidia chips were diverted to China (TechCrunch).",
+       "draw": [{ "actor": "china" }, { "flow": ["huang", "china"], "label": "chips diverted" }] },
+     { "say": "It also says he testified that JD Vance pressured Nvidia's board to bring him back (TechCrunch).",
+       "draw": [{ "actor": "vance" }, { "flow": ["vance", "huang"], "label": "pressure" }] },
+     { "say": "The brief's own read: both claims come from one-line summaries, so the details matter more than the headline.",
+       "draw": [{ "note": "no transcript has been released", "view": true }] },
+     { "say": "Three things would change this picture: a transcript, how many chips and who got them, and any response from Vance." }
+   ],
+   "watch": [{ "label": "transcript", "near": "house" }, { "label": "chip scale", "near": "china" }, { "label": "Vance response", "near": "vance" }]
+  },
+  {
+   "id": "perplexity-agent-hack", "scene": "flow", "confidence": "Reported",
+   "question": "Can an AI agent break in without a person?",
+   "sources": [
+     { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" },
+     { "label": "Nextgov", "url": "https://www.nextgov.com/cybersecurity/2026/12/artex-and-other-ai-hacking-tools-are-giving-government-defenders-less-time-react/417500/" }
+   ],
+   "actors": [
+     { "id": "cairn", "kind": "thing", "label": "Cairn", "fact": "An open-source harness that, per TechCrunch, was used in the attack and resembles the Artex hacking tool." },
+     { "id": "perplexity", "kind": "company", "label": "Perplexity", "fact": "TechCrunch says it caught the attack." },
+     { "id": "tokens", "kind": "thing", "label": "Access tokens", "fact": "TechCrunch says the attacker was trying to steal tokens." }
+   ],
+   "beats": [
+     { "say": "Can an AI agent attack a company on its own?" },
+     { "say": "Perplexity says it caught an autonomous AI attacker. It was built on an open-source tool called Cairn (TechCrunch).",
+       "draw": [{ "actor": "cairn" }, { "actor": "perplexity" }, { "flow": ["cairn", "perplexity"], "label": "attack" }] },
+     { "say": "The target was tokens. Those are keys that let software act as an account (TechCrunch).",
+       "draw": [{ "actor": "tokens" }, { "block": "perplexity", "on": ["cairn", "tokens"] }] },
+     { "say": "Cairn is similar to Artex, a security-testing tool now turning up in real intrusions, and defenders get less time to react (Nextgov).",
+       "draw": [{ "stamp": "like Artex", "on": "cairn" }] },
+     { "say": "The brief's own read: tools built to test defenses are now the attackers' kit too.",
+       "draw": [{ "note": "testing tools double as attack tools", "view": true }] },
+     { "say": "Whether the attempt got anything, and who ran it, would change this picture. Neither is in the record." }
+   ],
+   "watch": [{ "label": "any stolen tokens", "near": "tokens" }, { "label": "who ran it", "near": "cairn" }]
+  }
+ ]
+}

@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-02 (evening)** TechCrunch says Jensen Huang admitted chip diversion to China and testified that JD Vance pressured Nvidia's board to reinstate him, in about 12 hours of closed-door House testimony (The Verge says 11). Both claims come from one-line summaries with no transcript in the record. [TechCrunch](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/) · [The Verge](https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress)
+
 - **2026-12-02** TechCrunch's updated timeline describes Jensen Huang's "resignation and reinstatement"; Business Standard says Nvidia is creating three senior compliance and security roles ahead of his questioning. Israel to add 200,000+ Nvidia GPUs by 2030 per BusinessLine. [TechCrunch](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) · [Business Standard](https://www.business-standard.com/world-news/nvidia-is-hiring-compliance-team-as-huang-prepares-to-face-us-lawmakers-126120100403_1.html)
 
 - **2026-12-01** Nvidia and SpaceX revealed the chip configuration for Starmind; X posts relaying Ian Buck describe "Kyber Galaxy," a space NVL72 with 72 Rubin GPUs and 36 Vera CPUs, first launch 2027. TechCrunch says SpaceX plans $19B of chips launched per year. [TechCrunch](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/) · [X @FutureJurvetson](https://x.com/FutureJurvetson/status/2127873079305277699)

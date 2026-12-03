@@ -10,6 +10,8 @@ Nathan Lambert is an AI researcher specializing in reinforcement learning from h
 
 ## Recent
 
+- **2026-12-02 (evening)** Said that if Amazon's Ergo holds up in vibe-tests and post-training, it will be seen as a turning point for US versus Chinese open weights, and wondered whether Nvidia's Nemotron 4 comes next. His monthly podcast leads with Ergo. He also expects more big AI releases around NeurIPS. [X](https://x.com/natolambert/status/2128133023946113459) · [podcast post](https://x.com/natolambert/status/2128217754612224061)
+
 - 2026-12-02: Argues hyperscalers (Amazon, Microsoft, Meta, Google) are the most reasonable path for American open weights, calling Amazon's Ergo a "pleasant surprise." [X](https://x.com/natolambert/status/2127927365929972024)
 
 - **2026-11-30** Said DeepMind "coming out of no where" with Gemini Neon to catch up to Claude Opus 5.5 should "reduce the groupthink that Anthropic has an unassailable lead," adding that sustaining culture over years is the hardest part, which he says Anthropic has been best at. Separately argued that much alignment progress is available on current models by solving the "long tail of data & training problems." [X](https://x.com/natolambert/status/2127377335082955196) · [X](https://x.com/natolambert/status/2127442104536518670)

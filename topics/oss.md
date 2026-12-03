@@ -7,6 +7,8 @@ Open source software tracks notable open releases in AI: models, agents, and too
 
 ## Notes
 
+- **2026-12-02 (evening)** [[natolambert]] says Amazon's Ergo could mark a turning point in the US-versus-China open-weight balance if early results hold, and names Nvidia's Nemotron 4 as a possible next release. Opinion; no independent Ergo benchmarks in the record. [X](https://x.com/natolambert/status/2128133023946113459)
+
 - **2026-12-02** [[natolambert]] argues hyperscalers releasing strong open models to support their cloud businesses is the most reasonable path for American open weights, citing Amazon's Ergo. [X](https://x.com/natolambert/status/2127927365929972024)
 
 - **2026-11-17** [[nvidia]]'s interim CEO Colette Kress reaffirmed the company's open-source AI strategy and its plan to acquire Hugging Face after Jensen Huang's exit. [TechCrunch](https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/)
