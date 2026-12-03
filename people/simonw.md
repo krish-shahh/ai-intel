@@ -10,6 +10,8 @@ Simon Willison is a British programmer and open source developer, best known as 
 
 ## Recent
 
+- **2026-12-03** Demoed Datasette Charts, a charting library for Datasette that suggests charts from the shape of the data. [X](https://x.com/simonw/status/2128284377268515188)
+
 - **2026-10-01** Flagged Matthew Green's essay questioning whether sandboxing can really contain rogue AI agents, relevant as OpenAI's own sandbox-escape incidents continue. [simonwillison.net](https://simonwillison.net/2026/Oct/1/matthew-green/) · [original essay](https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents/)
 
 - **2026-09-18** Published "probably gonna eat you," arguing dismissing today's LLM progress as uninteresting is like a geneticist ignoring genetics breakthroughs. [simonwillison.net](https://simonwillison.net/2026/Sep/18/probably-gonna-eat-you/)

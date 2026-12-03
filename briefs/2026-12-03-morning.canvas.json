@@ -1,0 +1,125 @@
+{
+ "version": 2,
+ "date": "2026-12-03",
+ "session": "morning",
+ "tldr": "Eight big tech firms urged a rush to post-quantum encryption; the reason behind the alarm isn't public yet.",
+ "stories": [
+  {
+   "id": "crypto-alert",
+   "scene": "flow",
+   "confidence": "Reported",
+   "question": "Why are tech giants rushing to change encryption?",
+   "sources": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+     "label": "X @eastdakota",
+     "url": "https://x.com/eastdakota/status/2128329678633287903"
+    }
+   ],
+   "actors": [
+    {
+     "id": "firms",
+     "kind": "company",
+     "label": "8 tech firms",
+     "fact": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement (The Verge)."
+    },
+    {
+     "id": "gov",
+     "kind": "gov",
+     "label": "US guidance",
+     "fact": "The statement backs US government guidance on stronger encryption (The Verge)."
+    },
+    {
+     "id": "prince",
+     "kind": "people",
+     "label": "Cloudflare CEO",
+     "fact": "Cloudflare's CEO says he was briefed on something big and cannot share details yet (X)."
+    },
+    {
+     "id": "threat",
+     "kind": "unknown",
+     "label": "The threat ?",
+     "fact": "The summary says only that AI is evolving the threats; no specifics are public in the record."
+    }
+   ],
+   "beats": [
+    {
+     "say": "Encryption protects nearly everything online. Why are the biggest AI and tech companies asking everyone to upgrade it now?"
+    },
+    {
+     "say": "Eight companies, including Anthropic and OpenAI, signed one statement backing US guidance on stronger encryption (The Verge).",
+     "draw": [
+      {
+       "actor": "firms"
+      },
+      {
+       "actor": "gov"
+      },
+      {
+       "flow": [
+        "firms",
+        "gov"
+       ],
+       "label": "back guidance"
+      }
+     ]
+    },
+    {
+     "say": "Cloudflare's CEO says he was briefed on something big and urgent, but cannot share details yet (X).",
+     "draw": [
+      {
+       "actor": "prince"
+      },
+      {
+       "flow": [
+        "prince",
+        "firms"
+       ],
+       "label": "urgent"
+      }
+     ]
+    },
+    {
+     "say": "What the threat actually is has not been published. The statement points to evolving AI threats (The Verge).",
+     "draw": [
+      {
+       "actor": "threat"
+      },
+      {
+       "block": "threat",
+       "on": [
+        "prince",
+        "firms"
+       ]
+      }
+     ]
+    },
+    {
+     "say": "The brief's own read: companies are acting before the public gets the reason.",
+     "draw": [
+      {
+       "note": "action first, explanation later",
+       "view": true
+      }
+     ]
+    },
+    {
+     "say": "Three things would change this picture: a named threat, a paper, and a government advisory with specifics."
+    }
+   ],
+   "watch": [
+    {
+     "label": "named threat",
+     "near": "threat"
+    },
+    {
+     "label": "detailed advisory",
+     "near": "gov"
+    }
+   ]
+  }
+ ]
+}

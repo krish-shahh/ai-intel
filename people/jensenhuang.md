@@ -10,6 +10,8 @@ Jensen Huang is co-founder and CEO of NVIDIA, which he has led since founding it
 
 ## Recent
 
+- **2026-12-03** The Verge says general counsel Tim Teter gave House committee leaders "far more answers" than Huang's "frustrating 11-hour interview", but the answers raised more questions about Nvidia's national-security impact. Fox says Huang faces the Senate Banking Committee Thursday (yesterday's coverage). Summaries only; no transcript. [The Verge](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview) · [Fox News](https://www.foxnews.com/politics/why-washington-freaking-computer-chip-spy-scandal-means-you) (yesterday)
+
 - **2026-12-02 (evening)** After closed-door House testimony (12 hours per TechCrunch, 11 per The Verge), TechCrunch says Huang admitted chip diversion to China and said JD Vance pressured Nvidia's board to reinstate him. Unverified; no transcript in the record. [TechCrunch](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
 
 - **2026-12-01** TechCrunch says Huang defended selling AI chips to China in House testimony and denied export-control violations. The Verge calls him "newly reinstated"; a TechCrunch timeline says he "has resigned" after the affair. The conflict is unexplained in the record. [TechCrunch](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) · [The Verge](https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill) · [TechCrunch](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
