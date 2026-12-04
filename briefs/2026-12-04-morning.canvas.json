@@ -1,0 +1,53 @@
+{
+ "version": 2,
+ "date": "2026-12-04",
+ "session": "morning",
+ "tldr": "Gemini 4 Neon reaches Google Search's AI Mode; CNBC says Nvidia chips trained a satellite AI Iran used against US bases.",
+ "stories": [
+  {
+   "id": "neon-search",
+   "scene": "text",
+   "confidence": "Reported",
+   "question": "What changes in Google Search with Gemini 4 Neon?",
+   "sources": [
+    {"label": "X", "url": "https://x.com/rmstein/status/2128669477265170586"}
+   ],
+   "beats": [
+    {"say": "Google's search box is getting a new model. What changes for you?"},
+    {"say": "Gemini 4 Neon is rolling out in AI Mode for Google AI Pro and Ultra subscribers (X)."},
+    {"say": "Google says it is built for tougher, multi-step questions, with direct answers, fresh information and links to the web (X)."},
+    {"say": "Fans call it the best model ever. No benchmarks are in the record, so that is hype, not a measurement."},
+    {"say": "Three things would change this picture: independent benchmarks, a free-tier rollout, and whether OpenRouter usage stays ahead of Anthropic."}
+   ],
+   "watch": []
+  },
+  {
+   "id": "nvidia-satellite",
+   "scene": "chain",
+   "confidence": "Reported",
+   "question": "Did export-controlled chips end up aiding an attack?",
+   "sources": [
+    {"label": "CNBC", "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"}
+   ],
+   "actors": [
+    {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Its AI chips have been under US export controls since 2023 (CNBC)."},
+    {"id": "sat", "kind": "thing", "label": "Chinese satellite AI", "fact": "An Iranian-owned Chinese satellite whose AI was trained on Nvidia chips, per documents CNBC reviewed."},
+    {"id": "iran", "kind": "gov", "label": "Iran", "fact": "CNBC says Iran used the satellite to target US military bases in the Middle East."},
+    {"id": "gov", "kind": "unknown", "label": "Response ?", "fact": "No Nvidia or government response is in the record."}
+   ],
+   "beats": [
+    {"say": "The US restricts who can buy Nvidia's AI chips. What happens when they reach the wrong hands?"},
+    {"say": "Nvidia's AI chips have been under export controls since 2023 (CNBC).",
+     "draw": [{"actor": "nv"}]},
+    {"say": "Documents reviewed by CNBC show those chips trained the AI on an Iranian-owned Chinese satellite (CNBC).",
+     "draw": [{"actor": "sat"}, {"flow": ["nv", "sat"], "label": "trained"}]},
+    {"say": "CNBC says Iran then used that satellite to target US military bases in the Middle East (CNBC).",
+     "draw": [{"actor": "iran"}, {"flow": ["sat", "iran"], "label": "targeting"}]},
+    {"say": "No response from Nvidia or the government is in the record yet.",
+     "draw": [{"actor": "gov"}]},
+    {"say": "Three things would change this picture: Nvidia's answer, official confirmation, and whether it enters Huang's Senate fallout."}
+   ],
+   "watch": [{"label": "Nvidia response", "near": "gov"}, {"label": "official confirmation", "near": "iran"}]
+  }
+ ]
+}

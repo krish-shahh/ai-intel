@@ -18,3 +18,5 @@ Demis Hassabis is co-founder and CEO of Google DeepMind, formed from the 2023 me
 
 - **2026-08-05** Stepped back from CEO role to become chairman of Google DeepMind and Alphabet's chief scientist; Koray Kavukcuoglu (CTO/chief AI architect) assumes operational SVP role reporting directly to Pichai. Jeff Dean and Sanjay Ghemawat simultaneously departed after 27 years to launch Discovery Loop with Oriol Vinyals and Quoc Le. [Fortune](https://fortune.com/2026/08/05/demis-hassabis-steps-down-google-deepmind-ai-shakeup/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-06/google-shifts-ai-power-to-california-in-race-against-anthropic-openai) · [CNBC](https://www.cnbc.com/2026/08/06/demis-hassabis-google-reshuffle-deepmind-role.html)
 
+
+- **2026-12-04** Reposted the announcement of Gemini 4 Neon rolling out in Search AI Mode for AI Pro and Ultra subscribers. [X @rmstein](https://x.com/rmstein/status/2128669477265170586)
