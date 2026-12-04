@@ -1,0 +1,55 @@
+{
+ "version": 2,
+ "date": "2026-12-03",
+ "session": "evening",
+ "tldr": "Warren says Huang lied to the Senate and may seek a DOJ referral; the NSA urged quantum-safe crypto without saying why.",
+ "stories": [
+  {
+   "id": "huang-senate",
+   "scene": "flow",
+   "confidence": "Reported",
+   "question": "What did Jensen Huang tell the Senate about chip smuggling?",
+   "sources": [
+    {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"},
+    {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"},
+    {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"}
+   ],
+   "actors": [
+    {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Chip maker whose chips are alleged to have reached China through smuggling (TechCrunch)."},
+    {"id": "mega", "kind": "company", "label": "Megaspeed", "fact": "Malaysian data center operator Nvidia stopped supplying in June 2025 (TechCrunch)."},
+    {"id": "sen", "kind": "gov", "label": "Senate Banking", "fact": "Committee that questioned Huang for about three hours (The Verge)."},
+    {"id": "doj", "kind": "gov", "label": "DOJ referral ?", "fact": "Warren says she will talk with colleagues about a referral; nothing is filed in the record (TechCrunch)."}
+   ],
+   "beats": [
+    {"say": "Nvidia's chips are barred from China. Where did Huang say they leak out, and did senators believe him?"},
+    {"say": "Huang told senators Nvidia stopped supplying Megaspeed in June 2025, after it resisted equipment inspections (TechCrunch).",
+     "draw": [{"actor": "nv"}, {"actor": "mega"}, {"block": "mega", "on": ["nv", "mega"]}]},
+    {"say": "He blamed supply chain leakages. Nvidia, he said, can't reliably track chips once customers resell them (TechCrunch).",
+     "draw": [{"actor": "sen"}, {"flow": ["nv", "sen"], "label": "testimony"}]},
+    {"say": "Senator Warren says Huang lied to Congress. She would talk with colleagues about a Justice Department referral (TechCrunch).",
+     "draw": [{"actor": "doj"}, {"flow": ["sen", "doj"], "label": "possible"}]},
+    {"say": "The brief's own read: the hearing moved the fight from what Nvidia sold to whether its CEO was straight.",
+     "draw": [{"note": "from chips to credibility", "view": true}]},
+    {"say": "Three things would change this picture: a transcript, an actual referral, and a Commerce or DOJ statement."}
+   ],
+   "watch": [{"label": "referral filed", "near": "doj"}, {"label": "transcript", "near": "sen"}]
+  },
+  {
+   "id": "crypto-nsa",
+   "scene": "text",
+   "confidence": "Reported",
+   "question": "Why is the NSA pushing quantum-safe crypto right now?",
+   "sources": [
+    {"label": "Ars Technica", "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"},
+    {"label": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"}
+   ],
+   "beats": [
+    {"say": "Why is the NSA pushing everyone to quantum-safe encryption right now?"},
+    {"say": "The NSA advises an immediate switch. Ars Technica says something is afoot, but the NSA's vagueness makes it hard to know what."},
+    {"say": "Cloudflare's CEO told people not to ignore it, and rumors say Bitcoin is in trouble. The Verge treats those as rumors."},
+    {"say": "Three things would change this picture: a named threat, a paper, and advisory text with specifics."}
+   ],
+   "watch": []
+  }
+ ]
+}
