@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:17:39.154086+00:00",
+  "generated_at": "2026-12-04T13:20:27.230054+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -7,59 +7,19 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 1,
-    "x": 26,
+    "hackernews": 0,
+    "x": 10,
     "polymarket": 0,
-    "rss": 11,
+    "rss": 8,
     "arxiv": 0,
     "sec_edgar": 0,
     "github": 0,
-    "github_trending": 16,
+    "github_trending": 10,
     "gdelt": 0,
     "newsapi": 93,
     "mediastack": 0
   },
   "items": [
-    {
-      "id": "x:2128599927366300118",
-      "source": "x",
-      "source_id": "2128599927366300118",
-      "title": "Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert 0:00 Cold open & Intro 0:53 Neon and Google's",
-      "url": "https://x.com/mattturck/status/2128599927366300118",
-      "published_at": "2026-12-03T21:19:04+00:00",
-      "summary": "Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert 0:00 Cold open & Intro 0:53 Neon and Google's comeback 4:36 What makes an AI research lab culture win 7:28 Anthropic's culture and its safety blind spots 9:47 Dario's new essay on pacing the frontier 11:47 Should labs keep their best models internal? 13:22 Why readable chain of thought is going away 16:28 After coding: what AI automates next, and when 20:45 Why he doubts a software-only singularity 25:44 Leaving the Allen Institute to start Trillium 28:57 Why Trillium is a nonprofit, not a startup 31:25 What open post-training research really costs 34:07 Post-post-training: customizing open models 36:26 Can a custom open model keep up with the frontier? 40:19 If open models aren't cheaper, why use them 43:26 How open model labs can actually make money 45:25 What Jensen Huang's return means for open AI 46:49 Thinking Machines and the state of US open models 47:42 New US compute rules and China's open labs 51:00 American AI, Chinese Roots? Who is distilling whom 55:49 Washington's push to label Chinese AI models 58:25 Privacy and ownership: the case for open models 59:46 Open models and cyberattacks: how big is the risk? 1:03:19 The most exciting open problems in post-training 1:07:38 Prediction: a biology breakthrough in 2027",
-      "author": "mattturck",
-      "engagement": {
-        "likes": 19,
-        "reposts": 3,
-        "replies": 3,
-        "quotes": 0,
-        "views": 4044
-      },
-      "reposted_by": "natolambert",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.64,
-        "recommended": true,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.0,
-          "3": 0.34,
-          "4": 0.66
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.84,
-        "topic_probabilities": {
-          "ai_models_research": 0.87,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.13,
-          "other_technology": 0.0
-        }
-      }
-    },
     {
       "id": "newsapi:https://www.newmobilelife.com/2026/12/03/xiaomi-robotics-u1-release/",
       "source": "newsapi",
@@ -89,6 +49,39 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "source": "newsapi",
+      "source_id": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "published_at": "2026-12-03T08:49:53+00:00",
+      "summary": "Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race.",
+      "publisher": "Al Jazeera English",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.53,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.46,
+          "4": 0.54
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.07,
+          "policy_business": 0.93,
           "other_technology": 0.0
         }
       }
@@ -160,6 +153,71 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.24,
+        "recommended": true,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.7,
+          "4": 0.27
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.98,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
+      "source": "newsapi",
+      "source_id": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
+      "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
+      "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
+      "published_at": "2026-12-03T08:35:00+00:00",
+      "summary": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 2028), while high-performance 2nm products for AI chips have b…",
+      "publisher": "Digitimes",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.22,
+        "recommended": true,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.72,
+          "4": 0.25
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.98,
+          "policy_business": 0.02,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/4adbf64f4084d13a",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/4adbf64f4084d13a",
@@ -193,6 +251,39 @@
       }
     },
     {
+      "id": "newsapi:https://timesofindia.indiatimes.com/world/us/nvidia-ceo-huang-to-deny-megaspeed-chip-diversion-faces-senate-scrutiny-over-china/articleshow/136409200.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/world/us/nvidia-ceo-huang-to-deny-megaspeed-chip-diversion-faces-senate-scrutiny-over-china/articleshow/136409200.cms",
+      "title": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China",
+      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-ceo-huang-to-deny-megaspeed-chip-diversion-faces-senate-scrutiny-over-china/articleshow/136409200.cms",
+      "published_at": "2026-12-03T08:22:47+00:00",
+      "summary": "Nvidia CEO Jensen Huang is set to tell US senators on Thursday that he did not believe Singapore-based cloud computing firm Megaspeed was diverting the",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.15,
+        "recommended": true,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.05,
+          "3": 0.73,
+          "4": 0.21
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.16,
+          "policy_business": 0.84,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/",
       "source": "newsapi",
       "source_id": "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/",
@@ -221,86 +312,6 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.05,
           "policy_business": 0.95,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "x:2128606123565748272",
-      "source": "x",
-      "source_id": "2128606123565748272",
-      "title": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production sti",
-      "url": "https://x.com/Tesla/status/2128606123565748272",
-      "published_at": "2026-12-03T21:43:42+00:00",
-      "summary": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June. Volume production still targeting late 2028. At full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth. After 2032, it will produce 1 million wafers a month",
-      "author": "Tesla",
-      "engagement": {
-        "likes": 7332,
-        "reposts": 806,
-        "replies": 245,
-        "quotes": 120,
-        "views": 599602
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.11,
-        "recommended": true,
-        "relevance_confidence": 0.6,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.02,
-          "2": 0.15,
-          "3": 0.54,
-          "4": 0.29
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.99,
-          "policy_business": 0.01,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "x:2128718031333552329",
-      "source": "x",
-      "source_id": "2128718031333552329",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot! https://lspace.beehiiv.com/p/ainews-bots-drive-cognition-to-78b-base",
-      "url": "https://x.com/latentspacepod/status/2128718031333552329",
-      "published_at": "2026-12-04T05:08:22+00:00",
-      "summary": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot! https://lspace.beehiiv.com/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot - @cognition went $10.2B → $26B → $48B → $78B in about 15 months. Just 86 days between the last two rounds. Since September, it says “daily merged Devin PRs are up 95%” and its revenue run rate grew from $900M to over $1.4B. - @baseten went $2.15B → $5B → $13B → $30B. Its $3B Series G came in two tranches at $26B and $30B. Baseten calls inference “the operating cost of software and work.” Cognition’s example is a Devin Bot “keeping Android apps at parity with iOS.” Every iOS release gives the bot another job.",
-      "author": "latentspacepod",
-      "engagement": {
-        "likes": 18,
-        "reposts": 1,
-        "replies": 6,
-        "quotes": 0,
-        "views": 3454
-      },
-      "reposted_by": "swyx",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.06,
-        "recommended": true,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.03,
-          "2": 0.08,
-          "3": 0.69,
-          "4": 0.2
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.77,
-        "topic_probabilities": {
-          "ai_models_research": 0.15,
-          "developer_tools": 0.03,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.82,
           "other_technology": 0.0
         }
       }
@@ -405,45 +416,6 @@
       }
     },
     {
-      "id": "x:2128724609763877013",
-      "source": "x",
-      "source_id": "2128724609763877013",
-      "title": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.",
-      "url": "https://x.com/swyx/status/2128724609763877013",
-      "published_at": "2026-12-04T05:34:31+00:00",
-      "summary": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot. 02:35 Why agents are showing up as bots 04:10 Jira from Atlassian 07:22 What happens when the whole team has bots in Slack 09:05 Onboarding at Cursor without having to Slack your manager 09:38 What part of your job would you hire a bot for? 09:49 Turning feedback on X into work for a bot 11:36 What shipped in Grok Bot 1.0 12:37 The bot catches a performance idea Lauren missed in a meeting 13:45 The bot that brought a katana to a meeting 15:28 11,000 PRs in a month, and maybe fewer than 20% were new features 17:24 Lauren’s one-sentence “In Your Own Words” skill 24:13 Turn past sessions into skills 26:58 How to grade the same skill across models 31:44 What the harness still has to do 34:24 Two coworkers’ bots figure out a PR together 44:00 Why the bot gets its own VM 51:38 Why Matt’s walking demos beat more polished videos 58:05 Why the rewrite gets credit for what the team learned 1:01:19 How feedback gets straight to the engineers",
-      "author": "swyx",
-      "engagement": {
-        "likes": 375,
-        "reposts": 31,
-        "replies": 113,
-        "quotes": 17,
-        "views": 81757
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.02,
-        "recommended": true,
-        "relevance_confidence": 0.73,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.13,
-          "3": 0.69,
-          "4": 0.17
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.79,
-        "topic_probabilities": {
-          "ai_models_research": 0.83,
-          "developer_tools": 0.17,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.hurriyetdailynews.com/8-firms-back-projects-to-help-eu-compete-in-ai-race-230111",
       "source": "newsapi",
       "source_id": "https://www.hurriyetdailynews.com/8-firms-back-projects-to-help-eu-compete-in-ai-race-230111",
@@ -543,37 +515,68 @@
       }
     },
     {
-      "id": "hackernews:50753804",
-      "source": "hackernews",
-      "source_id": "50753804",
-      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "published_at": "2026-12-03T23:09:47+00:00",
-      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp",
-      "thread_url": "https://news.ycombinator.com/item?id=50753804",
-      "points": 239,
-      "comments": 671,
-      "matched_term": "Jensen Huang",
+      "id": "newsapi:https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
+      "source": "newsapi",
+      "source_id": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
+      "title": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
+      "url": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
+      "published_at": "2026-12-03T08:25:00+00:00",
+      "summary": "Ayar Labs and MediaTek have taped out multiple optical engines developed on Taiwan Semiconductor Manufacturing Co.'s (TSMC) COUPE platform, a key step toward sampling their first chips to customers for evaluation. The lineup spans several generations of the O…",
+      "publisher": "Digitimes",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.94,
+        "relevance_score": 2.98,
         "recommended": true,
-        "relevance_confidence": 0.68,
+        "relevance_confidence": 0.78,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.03,
-          "2": 0.15,
-          "3": 0.65,
-          "4": 0.17
+          "1": 0.01,
+          "2": 0.12,
+          "3": 0.75,
+          "4": 0.12
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.94,
+        "topic": "hardware_datacenters",
+        "topic_confidence": 1.0,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.05,
-          "policy_business": 0.95,
+          "hardware_datacenters": 1.0,
+          "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "source": "newsapi",
+      "source_id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "published_at": "2026-12-03T08:15:21+00:00",
+      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "publisher": "BBC News",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.97,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.12,
+          "3": 0.78,
+          "4": 0.09
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.66,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.73,
+          "other_technology": 0.23
         }
       }
     },
@@ -607,6 +610,72 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.08,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
+      "source": "newsapi",
+      "source_id": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
+      "title": "Big Tech urges encryption overhaul over AI advances",
+      "url": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
+      "published_at": "2026-12-03T08:50:51+00:00",
+      "summary": "Amazon, Apple, Google, Microsoft and others urged a faster switch to post-quantum encryption, which the EU also wants to adopt by 2030.",
+      "publisher": "POLITICO.eu",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.93,
+        "recommended": true,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.15,
+          "3": 0.72,
+          "4": 0.11
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.61,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.69,
+          "other_technology": 0.29
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
+      "source": "newsapi",
+      "source_id": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
+      "title": "Is the US economy too dependent on AI?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
+      "published_at": "2026-12-03T08:33:47+00:00",
+      "summary": "Jensen Huang’s return to Nvidia sent shares soaring and exposed how much US growth now relies on the AI investment boom.",
+      "publisher": "Al Jazeera English",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.91,
+        "recommended": true,
+        "relevance_confidence": 0.74,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.18,
+          "3": 0.7,
+          "4": 0.11
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.05,
+          "policy_business": 0.95,
+          "other_technology": 0.0
         }
       }
     },
@@ -710,39 +779,6 @@
       }
     },
     {
-      "id": "github_trending:jingyaogong/minimind",
-      "source": "github_trending",
-      "source_id": "jingyaogong/minimind",
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.83,
-        "recommended": true,
-        "relevance_confidence": 0.61,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.02,
-          "2": 0.28,
-          "3": 0.55,
-          "4": 0.15
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.99,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
       "source": "newsapi",
       "source_id": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
@@ -776,78 +812,6 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "published_at": "2026-12-03T22:22:38+00:00",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.79,
-        "recommended": true,
-        "relevance_confidence": 0.81,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.2,
-          "3": 0.78,
-          "4": 0.01
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.4,
-        "topic_probabilities": {
-          "ai_models_research": 0.04,
-          "developer_tools": 0.52,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.44,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "x:2128617557418725601",
-      "source": "x",
-      "source_id": "2128617557418725601",
-      "title": "Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today: 0:07 Amazing abundance vision 1:40 Universal high income,",
-      "url": "https://x.com/cb_doge/status/2128617557418725601",
-      "published_at": "2026-12-03T22:29:08+00:00",
-      "summary": "Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today: 0:07 Amazing abundance vision 1:40 Universal high income, Star Trek future 3:10 Better healthcare, explore stars 4:20 Debt solved only by SI + robots 5:40 Join Tesla for abundance 7:00 Cybercabs, lithium, Semi 8:30 10M vehicles + flying car 9:50 Focus autonomy/robotics 11:20 Scaling production is hard 12:50 100GW solar + batteries + EVs 14:10 Power Core + Crystal Sun 15:50 FSD V15: 1.7M users, 7x safer 17:20 EU/China approval, save 1M lives 18:50 Cybercab every 5-10s 20:10 Optimus ~80% revenue 21:40 Optimus challenges + Fremont line 23:00 Scaled Optimus Q4 next year 24:20 TerraFab for chips 25:20 Thanks team & shareholders",
-      "author": "cb_doge",
-      "engagement": {
-        "likes": 5014,
-        "reposts": 1066,
-        "replies": 226,
-        "quotes": 98,
-        "views": 444930
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.77,
-        "recommended": true,
-        "relevance_confidence": 0.62,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.07,
-          "2": 0.2,
-          "3": 0.62,
-          "4": 0.11
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.79,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.83,
-          "other_technology": 0.15
-        }
-      }
-    },
-    {
       "id": "x:2128669477265170586",
       "source": "x",
       "source_id": "2128669477265170586",
@@ -857,11 +821,11 @@
       "summary": "Gemini 4 Neon is rolling out in Search! Neon is a *really* incredible model – excited to bring it to all Google AI Pro & Ultra subs in AI Mode. You’ll get fast help on your tougher, multi-step Qs – plus responses are direct & clear with fresh info and links to the web.",
       "author": "rmstein",
       "engagement": {
-        "likes": 671,
-        "reposts": 42,
-        "replies": 50,
-        "quotes": 8,
-        "views": 64391
+        "likes": 747,
+        "reposts": 46,
+        "replies": 59,
+        "quotes": 10,
+        "views": 75157
       },
       "reposted_by": "demishassabis",
       "jev": {
@@ -953,66 +917,68 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "published_at": "2026-12-03T22:59:14+00:00",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-      "name": "The Verge",
+      "id": "newsapi:https://www.freemalaysiatoday.com/category/world/2026/12/03/ai-math-breakthroughs-raise-fears-of-cracking-encryption",
+      "source": "newsapi",
+      "source_id": "https://www.freemalaysiatoday.com/category/world/2026/12/03/ai-math-breakthroughs-raise-fears-of-cracking-encryption",
+      "title": "AI maths breakthroughs spark encryption security concerns",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/ai-math-breakthroughs-raise-fears-of-cracking-encryption",
+      "published_at": "2026-12-03T08:20:00+00:00",
+      "summary": "AI's growing ability to solve complex maths problems has raised fears that it could one day break the security codes that keep online activities safe.",
+      "publisher": "Free Malaysia Today",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.71,
+        "relevance_score": 2.72,
         "recommended": true,
-        "relevance_confidence": 0.63,
+        "relevance_confidence": 0.73,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.05,
-          "2": 0.27,
-          "3": 0.61,
-          "4": 0.07
+          "1": 0.0,
+          "2": 0.29,
+          "3": 0.68,
+          "4": 0.03
         },
         "topic": "ai_models_research",
-        "topic_confidence": 0.32,
+        "topic_confidence": 0.65,
         "topic_probabilities": {
-          "ai_models_research": 0.46,
-          "developer_tools": 0.01,
+          "ai_models_research": 0.72,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.15,
-          "other_technology": 0.38
+          "policy_business": 0.01,
+          "other_technology": 0.27
         }
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "title": "Congress to Jensen: Seriously?",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "published_at": "2026-12-03T21:36:56+00:00",
-      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few […]",
-      "name": "The Verge",
+      "id": "github_trending:ChromeDevTools/chrome-devtools-mcp",
+      "source": "github_trending",
+      "source_id": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "Chrome DevTools for coding agents",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.64,
+        "relevance_score": 2.69,
         "recommended": true,
-        "relevance_confidence": 0.52,
+        "relevance_confidence": 0.63,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.11,
-          "2": 0.25,
-          "3": 0.53,
-          "4": 0.11
+          "1": 0.02,
+          "2": 0.34,
+          "3": 0.58,
+          "4": 0.06
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.82,
+        "topic": "developer_tools",
+        "topic_confidence": 0.95,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.11,
-          "policy_business": 0.86,
-          "other_technology": 0.03
+          "ai_models_research": 0.04,
+          "developer_tools": 0.96,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -1050,68 +1016,35 @@
       }
     },
     {
-      "id": "github_trending:zhouxiaoka/autoclip",
-      "source": "github_trending",
-      "source_id": "zhouxiaoka/autoclip",
-      "title": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "newsapi:https://www.redbooks.ibm.com/docs/MD260025/MD260025.html",
+      "source": "newsapi",
+      "source_id": "https://www.redbooks.ibm.com/docs/MD260025/MD260025.html",
+      "title": "Securing AI Workloads on IBM Z and LinuxONE",
+      "url": "https://www.redbooks.ibm.com/docs/MD260025/MD260025.html",
+      "published_at": "2026-12-03T08:32:00+00:00",
+      "summary": "What does it take to secure AI workloads that are transforming your business while protecting the sensitive data, models, and systems they depend on? As artificial intelligence (AI), generative AI, and autonomous AI agents become integral to business...",
+      "publisher": "Ibm.com",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.62,
+        "relevance_score": 2.61,
         "recommended": true,
-        "relevance_confidence": 0.67,
+        "relevance_confidence": 0.62,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.01,
-          "2": 0.37,
-          "3": 0.61,
-          "4": 0.01
+          "1": 0.04,
+          "2": 0.35,
+          "3": 0.58,
+          "4": 0.03
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.41,
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.4,
         "topic_probabilities": {
-          "ai_models_research": 0.53,
-          "developer_tools": 0.46,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.01
-        }
-      }
-    },
-    {
-      "id": "github_trending:firecrawl/firecrawl",
-      "source": "github_trending",
-      "source_id": "firecrawl/firecrawl",
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.59,
-        "recommended": true,
-        "relevance_confidence": 0.59,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.03,
-          "2": 0.39,
-          "3": 0.54,
-          "4": 0.04
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.68,
-        "topic_probabilities": {
-          "ai_models_research": 0.26,
-          "developer_tools": 0.74,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "ai_models_research": 0.29,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.52,
+          "policy_business": 0.01,
+          "other_technology": 0.17
         }
       }
     },
@@ -1145,39 +1078,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.98,
           "other_technology": 0.01
-        }
-      }
-    },
-    {
-      "id": "github_trending:openvinotoolkit/openvino",
-      "source": "github_trending",
-      "source_id": "openvinotoolkit/openvino",
-      "title": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.56,
-        "recommended": true,
-        "relevance_confidence": 0.42,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.07,
-          "2": 0.45,
-          "3": 0.34,
-          "4": 0.14
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.59,
-        "topic_probabilities": {
-          "ai_models_research": 0.33,
-          "developer_tools": 0.67,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -1281,35 +1181,35 @@
       }
     },
     {
-      "id": "github_trending:sponsors/mjmirza",
-      "source": "github_trending",
-      "source_id": "sponsors/mjmirza",
-      "title": "sponsors/mjmirza",
-      "url": "https://github.com/sponsors/mjmirza",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "newsapi:https://www.data.gouv.fr/datasets/sfmn-dat-parkinsons-dataset-examens-datscan-annotes-normal-anormal-pour-laide-au-diagnostic-des-syndromes-parkinsoniens-par-ia",
+      "source": "newsapi",
+      "source_id": "https://www.data.gouv.fr/datasets/sfmn-dat-parkinsons-dataset-examens-datscan-annotes-normal-anormal-pour-laide-au-diagnostic-des-syndromes-parkinsoniens-par-ia",
+      "title": "SFMN DaT Parkinson's Dataset : examens DaTSCAN annotés (normal / anormal) pour l'aide au diagnostic des syndromes parkinsoniens par IA",
+      "url": "https://www.data.gouv.fr/datasets/sfmn-dat-parkinsons-dataset-examens-datscan-annotes-normal-anormal-pour-laide-au-diagnostic-des-syndromes-parkinsoniens-par-ia",
+      "published_at": "2026-12-03T08:32:00+00:00",
+      "summary": "## Présentation Ce jeu de données est issu du **DaT Parkinson's Challenge** (DaT-Park Challenge), un data challenge d'intelligence artificielle organisé par la **Société Française de Médecine Nucléaire et Imagerie Moléculaire (SFMN)**, avec le soutien de **B…",
+      "publisher": "Gouv.fr",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.53,
+        "relevance_score": 2.55,
         "recommended": true,
-        "relevance_confidence": 0.52,
+        "relevance_confidence": 0.62,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.09,
-          "2": 0.34,
-          "3": 0.52,
-          "4": 0.05
+          "1": 0.04,
+          "2": 0.37,
+          "3": 0.58,
+          "4": 0.01
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.96,
+        "topic": "ai_models_research",
+        "topic_confidence": 0.95,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.97,
+          "ai_models_research": 0.96,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.03,
-          "other_technology": 0.0
+          "policy_business": 0.0,
+          "other_technology": 0.04
         }
       }
     },
@@ -1343,6 +1243,72 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.99,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
+      "source": "newsapi",
+      "source_id": "https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
+      "title": "What time does Jensen Huang's public hearing in Congress begin?",
+      "url": "https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
+      "published_at": "2026-12-03T08:51:17+00:00",
+      "summary": "Reinstated Nvidia CEO Jensen Huang has conceded the likelihood that his company’s artificial intelligence chips have been improperly smuggled. (AP Photo)",
+      "publisher": "WWLTV.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.51,
+        "recommended": true,
+        "relevance_confidence": 0.48,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.16,
+          "2": 0.2,
+          "3": 0.56,
+          "4": 0.07
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.12,
+          "policy_business": 0.88,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://pypi.org/project/nvidia-ncore/20.1.0/",
+      "source": "newsapi",
+      "source_id": "https://pypi.org/project/nvidia-ncore/20.1.0/",
+      "title": "nvidia-ncore 20.1.0",
+      "url": "https://pypi.org/project/nvidia-ncore/20.1.0/",
+      "published_at": "2026-12-03T08:30:19+00:00",
+      "summary": "A unified data format and library for AV / robotics",
+      "publisher": "Pypi.org",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.5,
+        "recommended": true,
+        "relevance_confidence": 0.5,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.39,
+          "3": 0.48,
+          "4": 0.05
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.04,
+          "developer_tools": 0.94,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.0,
+          "other_technology": 0.01
         }
       }
     },
@@ -1446,38 +1412,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "published_at": "2026-12-03T21:47:18+00:00",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.43,
-        "recommended": true,
-        "relevance_confidence": 0.37,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.21,
-          "2": 0.21,
-          "3": 0.47,
-          "4": 0.1
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.91,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.05,
-          "policy_business": 0.93,
-          "other_technology": 0.02
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.freemalaysiatoday.com/category/nation/2026/12/03/malaysia-cannot-just-be-an-ai-technology-user-or-imitator-says-anwar",
       "source": "newsapi",
       "source_id": "https://www.freemalaysiatoday.com/category/nation/2026/12/03/malaysia-cannot-just-be-an-ai-technology-user-or-imitator-says-anwar",
@@ -1511,33 +1445,34 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "published_at": "2026-12-03T23:15:00+00:00",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-      "name": "The Verge",
+      "id": "newsapi:https://pypi.org/project/nvidia-ncore/19.9.3/",
+      "source": "newsapi",
+      "source_id": "https://pypi.org/project/nvidia-ncore/19.9.3/",
+      "title": "nvidia-ncore 19.9.3",
+      "url": "https://pypi.org/project/nvidia-ncore/19.9.3/",
+      "published_at": "2026-12-03T08:30:14+00:00",
+      "summary": "A unified data format and library for AV / robotics",
+      "publisher": "Pypi.org",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 2.4,
         "recommended": true,
-        "relevance_confidence": 0.38,
+        "relevance_confidence": 0.5,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.18,
-          "2": 0.31,
-          "3": 0.44,
-          "4": 0.07
+          "1": 0.1,
+          "2": 0.44,
+          "3": 0.42,
+          "4": 0.04
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.62,
+        "topic": "developer_tools",
+        "topic_confidence": 0.94,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.29,
-          "policy_business": 0.7,
+          "ai_models_research": 0.04,
+          "developer_tools": 0.95,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
           "other_technology": 0.01
         }
       }
@@ -1641,32 +1576,32 @@
       }
     },
     {
-      "id": "github_trending:google-labs-code/stitch-skills",
+      "id": "github_trending:TauricResearch/TradingAgents",
       "source": "github_trending",
-      "source_id": "google-labs-code/stitch-skills",
-      "title": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "source_id": "TauricResearch/TradingAgents",
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "TradingAgents: Towards Agentic Finance Research",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.33,
+        "relevance_score": 2.31,
         "recommended": true,
-        "relevance_confidence": 0.64,
+        "relevance_confidence": 0.61,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.05,
-          "2": 0.59,
-          "3": 0.34,
-          "4": 0.02
+          "1": 0.08,
+          "2": 0.53,
+          "3": 0.39,
+          "4": 0.0
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.82,
+        "topic": "ai_models_research",
+        "topic_confidence": 0.99,
         "topic_probabilities": {
-          "ai_models_research": 0.14,
-          "developer_tools": 0.86,
+          "ai_models_research": 0.99,
+          "developer_tools": 0.01,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
@@ -1736,39 +1671,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.54,
           "other_technology": 0.05
-        }
-      }
-    },
-    {
-      "id": "github_trending:mvanhorn/last30days-skill",
-      "source": "github_trending",
-      "source_id": "mvanhorn/last30days-skill",
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.29,
-        "recommended": true,
-        "relevance_confidence": 0.52,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.12,
-          "2": 0.49,
-          "3": 0.33,
-          "4": 0.05
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.8,
-        "topic_probabilities": {
-          "ai_models_research": 0.84,
-          "developer_tools": 0.16,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -1844,7 +1746,7 @@
       "source_id": "cursor/plugins",
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
       "summary": "Cursor plugin specification and official plugins",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1905,6 +1807,39 @@
       }
     },
     {
+      "id": "github_trending:thesysdev/openui",
+      "source": "github_trending",
+      "source_id": "thesysdev/openui",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "The Open Standard for Generative UI",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.21,
+        "recommended": true,
+        "relevance_confidence": 0.54,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.17,
+          "2": 0.47,
+          "3": 0.34,
+          "4": 0.02
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.86,
+        "topic_probabilities": {
+          "ai_models_research": 0.11,
+          "developer_tools": 0.89,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2128653093068042563",
       "source": "x",
       "source_id": "2128653093068042563",
@@ -1914,11 +1849,11 @@
       "summary": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed https://www.youtube.com/watch?v=i3dfR7xm3iI",
       "author": "simonw",
       "engagement": {
-        "likes": 61,
+        "likes": 63,
         "reposts": 2,
-        "replies": 65,
+        "replies": 72,
         "quotes": 2,
-        "views": 15480
+        "views": 16546
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -1977,68 +1912,69 @@
       }
     },
     {
-      "id": "github_trending:HKUDS/CLI-Anything",
-      "source": "github_trending",
-      "source_id": "HKUDS/CLI-Anything",
-      "title": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "tldr-tech:https://tldr.tech/tech/2026-12-04",
+      "source": "tldr-tech",
+      "source_id": "https://tldr.tech/tech/2026-12-04",
+      "title": "Meta considers phone 📱, OpenAI revenue flatlines 📉, systems research 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "",
+      "name": "TLDR",
+      "kind": "newsletter",
+      "publisher": "TLDR",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.11,
+        "relevance_score": 2.18,
         "recommended": true,
-        "relevance_confidence": 0.62,
+        "relevance_confidence": 0.28,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.17,
-          "2": 0.55,
-          "3": 0.27,
-          "4": 0.01
+          "0": 0.01,
+          "1": 0.22,
+          "2": 0.37,
+          "3": 0.38,
+          "4": 0.02
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.47,
+        "topic": "policy_business",
+        "topic_confidence": 0.59,
         "topic_probabilities": {
-          "ai_models_research": 0.42,
-          "developer_tools": 0.58,
+          "ai_models_research": 0.3,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "policy_business": 0.67,
+          "other_technology": 0.03
         }
       }
     },
     {
-      "id": "github_trending:sponsors/obra",
+      "id": "github_trending:ravindu644/Droidspaces-OSS",
       "source": "github_trending",
-      "source_id": "sponsors/obra",
-      "title": "sponsors/obra",
-      "url": "https://github.com/sponsors/obra",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "An agentic skills framework & software development methodology that works.",
+      "source_id": "ravindu644/Droidspaces-OSS",
+      "title": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.08,
+        "relevance_score": 2.07,
         "recommended": true,
-        "relevance_confidence": 0.62,
+        "relevance_confidence": 0.65,
         "relevance_probabilities": {
-          "0": 0.01,
+          "0": 0.0,
           "1": 0.17,
-          "2": 0.56,
-          "3": 0.25,
+          "2": 0.59,
+          "3": 0.23,
           "4": 0.01
         },
         "topic": "developer_tools",
-        "topic_confidence": 0.77,
+        "topic_confidence": 0.99,
         "topic_probabilities": {
-          "ai_models_research": 0.18,
-          "developer_tools": 0.82,
+          "ai_models_research": 0.0,
+          "developer_tools": 0.99,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
-          "other_technology": 0.0
+          "other_technology": 0.01
         }
       }
     },
@@ -2142,15 +2078,16 @@
       }
     },
     {
-      "id": "github_trending:sponsors/elementalsouls",
-      "source": "github_trending",
-      "source_id": "sponsors/elementalsouls",
-      "title": "sponsors/elementalsouls",
-      "url": "https://github.com/sponsors/elementalsouls",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "tldr-dev:https://tldr.tech/dev/2026-12-04",
+      "source": "tldr-dev",
+      "source_id": "https://tldr.tech/dev/2026-12-04",
+      "title": "Amazon’s writing culture vs. AI ✍️, Modern Web Guidance wins 🚀, the reality of building with AI 🤖",
+      "url": "https://tldr.tech/dev/2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "summary": "",
+      "name": "TLDR Dev",
+      "kind": "newsletter",
+      "publisher": "TLDR",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 1.96,
@@ -2159,84 +2096,117 @@
         "relevance_probabilities": {
           "0": 0.01,
           "1": 0.29,
-          "2": 0.46,
-          "3": 0.22,
-          "4": 0.02
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.94,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.95,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.03
-        }
-      }
-    },
-    {
-      "id": "github_trending:Tracer-Cloud/opensre",
-      "source": "github_trending",
-      "source_id": "Tracer-Cloud/opensre",
-      "title": "Tracer-Cloud/opensre",
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "The open-source agent for CI/CD reliability.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.96,
-        "recommended": false,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.21,
-          "2": 0.6,
-          "3": 0.18,
+          "2": 0.43,
+          "3": 0.27,
           "4": 0.0
         },
         "topic": "developer_tools",
-        "topic_confidence": 1.0,
+        "topic_confidence": 0.51,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 1.0,
+          "ai_models_research": 0.19,
+          "developer_tools": 0.61,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "policy_business": 0.16,
+          "other_technology": 0.04
         }
       }
     },
     {
-      "id": "github_trending:sponsors/toeverything",
-      "source": "github_trending",
-      "source_id": "sponsors/toeverything",
-      "title": "sponsors/toeverything",
-      "url": "https://github.com/sponsors/toeverything",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "newsapi:https://m.economictimes.com/news/india/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-s-jaishankar/articleshow/136409529.cms",
+      "source": "newsapi",
+      "source_id": "https://m.economictimes.com/news/india/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-s-jaishankar/articleshow/136409529.cms",
+      "title": "India must leverage its diversity, talent and scale in global tech race: S Jaishankar",
+      "url": "https://m.economictimes.com/news/india/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-s-jaishankar/articleshow/136409529.cms",
+      "published_at": "2026-12-03T08:23:05+00:00",
+      "summary": "During his keynote speech at the Global Technology Summit, External Affairs Minister S Jaishankar highlighted the escalating significance of technology in our interconnected world. He raised alarms regarding the risks of technology breaches, stressing the nee…",
+      "publisher": "Economictimes.com",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.89,
+        "relevance_score": 1.95,
         "recommended": false,
-        "relevance_confidence": 0.65,
+        "relevance_confidence": 0.74,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.25,
-          "2": 0.59,
+          "0": 0.0,
+          "1": 0.18,
+          "2": 0.69,
+          "3": 0.13,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.75,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.8,
+          "other_technology": 0.2
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms",
+      "title": "Taylor Swift vows to do 'whatever I need' to protect her music from AI; singer says: Whether it's a fake picture of my wedding or a strange song prompted by my music, it's all...",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms",
+      "published_at": "2026-12-03T08:09:53+00:00",
+      "summary": "Taylor Swift spoke out against AI in a cover interview with Julia Roberts for The Hollywood Reporter, vowing to do \"whatever I need\" to protect her music. The singer called AI fakes, from viral wedding dress images to songs built off her catalogue, \"all weird…",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.93,
+        "recommended": false,
+        "relevance_confidence": 0.69,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.22,
+          "2": 0.63,
           "3": 0.15,
           "4": 0.0
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.95,
+        "topic": "policy_business",
+        "topic_confidence": 0.81,
+        "topic_probabilities": {
+          "ai_models_research": 0.07,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.85,
+          "other_technology": 0.08
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://en.antaranews.com/news/447095/tv-sd-opens-its-international-technology-innovation-campus-in-the-guangdong-hong-kong",
+      "source": "newsapi",
+      "source_id": "https://en.antaranews.com/news/447095/tv-sd-opens-its-international-technology-innovation-campus-in-the-guangdong-hong-kong",
+      "title": "T�V S�D opens its International Technology & Innovation Campus in the Guangdong-Hong Kong",
+      "url": "https://en.antaranews.com/news/447095/tv-sd-opens-its-international-technology-innovation-campus-in-the-guangdong-hong-kong",
+      "published_at": "2026-12-03T08:27:53+00:00",
+      "summary": "On 20 November 2026, TÜV SÜD has officially inaugurated its International Technology & Innovation Campus in the Greater Bay Area (GBA). The new ...",
+      "publisher": "Antaranews.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.91,
+        "recommended": false,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.3,
+          "2": 0.46,
+          "3": 0.22,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.75,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.96,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.04
+          "policy_business": 0.8,
+          "other_technology": 0.2
         }
       }
     },
@@ -2273,67 +2243,35 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "published_at": "2026-12-03T21:33:10+00:00",
-      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.89,
-        "recommended": false,
-        "relevance_confidence": 0.53,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.32,
-          "2": 0.45,
-          "3": 0.22,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.74,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.79,
-          "other_technology": 0.21
-        }
-      }
-    },
-    {
-      "id": "github_trending:sponsors/cathrynlavery",
+      "id": "github_trending:Universidade-Livre/ciencia-da-computacao",
       "source": "github_trending",
-      "source_id": "sponsors/cathrynlavery",
-      "title": "sponsors/cathrynlavery",
-      "url": "https://github.com/sponsors/cathrynlavery",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "source_id": "Universidade-Livre/ciencia-da-computacao",
+      "title": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.85,
+        "relevance_score": 1.87,
         "recommended": false,
-        "relevance_confidence": 0.55,
+        "relevance_confidence": 0.62,
         "relevance_probabilities": {
           "0": 0.01,
-          "1": 0.33,
-          "2": 0.49,
-          "3": 0.15,
-          "4": 0.02
+          "1": 0.27,
+          "2": 0.6,
+          "3": 0.08,
+          "4": 0.04
         },
         "topic": "developer_tools",
-        "topic_confidence": 0.84,
+        "topic_confidence": 0.82,
         "topic_probabilities": {
-          "ai_models_research": 0.12,
-          "developer_tools": 0.87,
+          "ai_models_research": 0.0,
+          "developer_tools": 0.86,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
-          "other_technology": 0.01
+          "other_technology": 0.14
         }
       }
     },
@@ -2347,11 +2285,11 @@
       "summary": "So every interaction is going to be recorded now by one of the many devices being launched to do so, right? And, while recordings were not that useful because no one had time to listen to them all, now LLMs can sort out valuable (or unfortunate) stuff. Seems like a big shift.",
       "author": "emollick",
       "engagement": {
-        "likes": 381,
-        "reposts": 16,
-        "replies": 124,
+        "likes": 454,
+        "reposts": 17,
+        "replies": 148,
         "quotes": 6,
-        "views": 26300
+        "views": 31721
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2443,6 +2381,72 @@
       }
     },
     {
+      "id": "github_trending:sponsors/mattpocock",
+      "source": "github_trending",
+      "source_id": "sponsors/mattpocock",
+      "title": "sponsors/mattpocock",
+      "url": "https://github.com/sponsors/mattpocock",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.8,
+        "recommended": false,
+        "relevance_confidence": 0.47,
+        "relevance_probabilities": {
+          "0": 0.04,
+          "1": 0.35,
+          "2": 0.41,
+          "3": 0.19,
+          "4": 0.01
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.22,
+          "developer_tools": 0.78,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "github_trending:sponsors/Infisical",
+      "source": "github_trending",
+      "source_id": "sponsors/Infisical",
+      "title": "sponsors/Infisical",
+      "url": "https://github.com/sponsors/Infisical",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.8,
+        "recommended": false,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.34,
+          "2": 0.52,
+          "3": 0.14,
+          "4": 0.0
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.99,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088",
       "source": "newsapi",
       "source_id": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088",
@@ -2476,6 +2480,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.cnet.com/videos/iphone-duo-fold-a-phone-recap-and-qa-how-has-the-duo-held-up-in-our-folding-machine-day-26/",
+      "source": "newsapi",
+      "source_id": "https://www.cnet.com/videos/iphone-duo-fold-a-phone-recap-and-qa-how-has-the-duo-held-up-in-our-folding-machine-day-26/",
+      "title": "iPhone Duo Fold-a-Phone Recap and Q&A: How Has the Duo Held Up in Our Folding Machine? Day 26",
+      "url": "https://www.cnet.com/videos/iphone-duo-fold-a-phone-recap-and-qa-how-has-the-duo-held-up-in-our-folding-machine-day-26/",
+      "published_at": "2026-12-03T08:13:57+00:00",
+      "summary": "We've been folding the iPhone Duo for over a month in our custom Fold-a-Phone machine, and it's high time for a check-in. CNET editors will examine the iPhone Duo's durability over the course of our folding phone experiment. Join CNET's Patrick Holland, Abrar…",
+      "publisher": "CNET",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.78,
+        "recommended": false,
+        "relevance_confidence": 0.69,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.28,
+          "2": 0.64,
+          "3": 0.07,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
       "source": "newsapi",
       "source_id": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
@@ -2505,45 +2542,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.53,
           "other_technology": 0.47
-        }
-      }
-    },
-    {
-      "id": "x:2128622834083627300",
-      "source": "x",
-      "source_id": "2128622834083627300",
-      "title": "Minimax has picked up a bit of a reputation as benchmaxxing more than the other top open model labs, hoping for them (and the ecosystem) tha",
-      "url": "https://x.com/natolambert/status/2128622834083627300",
-      "published_at": "2026-12-03T22:50:06+00:00",
-      "summary": "Minimax has picked up a bit of a reputation as benchmaxxing more than the other top open model labs, hoping for them (and the ecosystem) that these scores are the real deal!",
-      "author": "natolambert",
-      "engagement": {
-        "likes": 120,
-        "reposts": 2,
-        "replies": 21,
-        "quotes": 0,
-        "views": 11794
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.73,
-        "recommended": false,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.33,
-          "2": 0.61,
-          "3": 0.06,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -2590,11 +2588,11 @@
       "summary": "I caused Claude to do an analysis of the changelog, and there is no sign of an acceleration in major launches, though updates are increasing.",
       "author": "emollick",
       "engagement": {
-        "likes": 162,
+        "likes": 179,
         "reposts": 6,
-        "replies": 72,
+        "replies": 77,
         "quotes": 3,
-        "views": 21812
+        "views": 23510
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2751,73 +2749,35 @@
       }
     },
     {
-      "id": "x:2128796425622552680",
-      "source": "x",
-      "source_id": "2128796425622552680",
-      "title": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
-      "url": "https://x.com/elonmusk/status/2128796425622552680",
-      "published_at": "2026-12-04T10:19:53+00:00",
-      "summary": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 11141,
-        "reposts": 1990,
-        "replies": 1483,
-        "quotes": 573,
-        "views": 867404
-      },
+      "id": "github_trending:bitcoin/bitcoin",
+      "source": "github_trending",
+      "source_id": "bitcoin/bitcoin",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "Bitcoin Core integration/staging tree",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.52,
+        "relevance_score": 1.54,
         "recommended": false,
-        "relevance_confidence": 0.56,
+        "relevance_confidence": 0.49,
         "relevance_probabilities": {
-          "0": 0.01,
+          "0": 0.04,
           "1": 0.52,
-          "2": 0.42,
-          "3": 0.05,
-          "4": 0.0
+          "2": 0.32,
+          "3": 0.11,
+          "4": 0.01
         },
-        "topic": "other_technology",
-        "topic_confidence": 0.77,
-        "topic_probabilities": {
-          "ai_models_research": 0.18,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.82
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
-      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "published_at": "2026-12-03T21:28:07+00:00",
-      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.52,
-        "recommended": false,
-        "relevance_confidence": 0.56,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.51,
-          "2": 0.44,
-          "3": 0.04,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.47,
+        "topic": "developer_tools",
+        "topic_confidence": 0.92,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.42,
+          "developer_tools": 0.94,
+          "hardware_datacenters": 0.0,
           "policy_business": 0.0,
-          "other_technology": 0.58
+          "other_technology": 0.06
         }
       }
     },
@@ -2888,45 +2848,6 @@
       }
     },
     {
-      "id": "x:2128773172526997784",
-      "source": "x",
-      "source_id": "2128773172526997784",
-      "title": "best response/addendum/criticism of my list. i talked about a lot of these in my @temporalio blogpost (look it up), which i lump under \"work",
-      "url": "https://x.com/swyx/status/2128773172526997784",
-      "published_at": "2026-12-04T08:47:29+00:00",
-      "summary": "best response/addendum/criticism of my list. i talked about a lot of these in my @temporalio blogpost (look it up), which i lump under \"workflows\". the term i tend to use is \"graceful degradation\" but perhaps these are more precise. https://x.com/eulerfx/status/2128507750099685589?a=EH5imxmcsA6iO-TZMNY&s=20",
-      "author": "swyx",
-      "engagement": {
-        "likes": 2,
-        "reposts": 0,
-        "replies": 8,
-        "quotes": 0,
-        "views": 1517
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.44,
-        "recommended": false,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.03,
-          "1": 0.55,
-          "2": 0.36,
-          "3": 0.06,
-          "4": 0.0
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.95,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.96,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.02
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/",
       "source": "newsapi",
       "source_id": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/",
@@ -2969,11 +2890,11 @@
       "summary": "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.",
       "author": "emollick",
       "engagement": {
-        "likes": 79,
+        "likes": 83,
         "reposts": 0,
-        "replies": 59,
+        "replies": 65,
         "quotes": 3,
-        "views": 15810
+        "views": 16676
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3041,11 +2962,11 @@
       "summary": "This was the original formulation of the DeepMind mission when we founded it in back 2010!",
       "author": "demishassabis",
       "engagement": {
-        "likes": 1130,
-        "reposts": 100,
-        "replies": 68,
-        "quotes": 13,
-        "views": 38476
+        "likes": 2263,
+        "reposts": 170,
+        "replies": 114,
+        "quotes": 22,
+        "views": 71602
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3067,78 +2988,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.78,
           "other_technology": 0.02
-        }
-      }
-    },
-    {
-      "id": "x:2128659841426325550",
-      "source": "x",
-      "source_id": "2128659841426325550",
-      "title": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enter",
-      "url": "https://x.com/swyx/status/2128659841426325550",
-      "published_at": "2026-12-04T01:17:09+00:00",
-      "summary": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews https://latent.space/jobs full plan coming but we need talented writers! SF preferred, US remote ok",
-      "author": "swyx",
-      "engagement": {
-        "likes": 34,
-        "reposts": 3,
-        "replies": 22,
-        "quotes": 0,
-        "views": 6797
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.33,
-        "recommended": false,
-        "relevance_confidence": 0.64,
-        "relevance_probabilities": {
-          "0": 0.05,
-          "1": 0.62,
-          "2": 0.28,
-          "3": 0.05,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.35,
-        "topic_probabilities": {
-          "ai_models_research": 0.11,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.4,
-          "other_technology": 0.48
-        }
-      }
-    },
-    {
-      "id": "github_trending:nginx/nginx",
-      "source": "github_trending",
-      "source_id": "nginx/nginx",
-      "title": "nginx/nginx",
-      "url": "https://github.com/nginx/nginx",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "The official NGINX Open Source repository.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.31,
-        "recommended": false,
-        "relevance_confidence": 0.65,
-        "relevance_probabilities": {
-          "0": 0.07,
-          "1": 0.62,
-          "2": 0.27,
-          "3": 0.04,
-          "4": 0.0
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 1.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -3242,35 +3091,34 @@
       }
     },
     {
-      "id": "github_trending:XiaoYouChR/Ghost-Downloader-3",
-      "source": "github_trending",
-      "source_id": "XiaoYouChR/Ghost-Downloader-3",
-      "title": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "published_at": "2026-12-04T11:19:24.448518+00:00",
-      "summary": "The only downloader you need. 下载器的集大成者。",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "the-verge:https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.11,
+        "relevance_score": 1.13,
         "recommended": false,
-        "relevance_confidence": 0.8,
+        "relevance_confidence": 0.69,
         "relevance_probabilities": {
-          "0": 0.07,
-          "1": 0.77,
-          "2": 0.15,
-          "3": 0.01,
+          "0": 0.13,
+          "1": 0.67,
+          "2": 0.16,
+          "3": 0.04,
           "4": 0.0
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.95,
+        "topic": "other_technology",
+        "topic_confidence": 0.51,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.96,
+          "developer_tools": 0.02,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.04
+          "policy_business": 0.37,
+          "other_technology": 0.61
         }
       }
     },
@@ -3350,11 +3198,11 @@
       "summary": "Gemini 4 Neon is the best model ever released. End of discussion.",
       "author": "ai_for_success",
       "engagement": {
-        "likes": 471,
-        "reposts": 13,
-        "replies": 58,
-        "quotes": 2,
-        "views": 24401
+        "likes": 676,
+        "reposts": 17,
+        "replies": 72,
+        "quotes": 6,
+        "views": 34421
       },
       "reposted_by": "demishassabis",
       "jev": {
@@ -3381,6 +3229,39 @@
       }
     },
     {
+      "id": "github_trending:andrewyng/openworker",
+      "source": "github_trending",
+      "source_id": "andrewyng/openworker",
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "published_at": "2026-12-04T13:22:23.846596+00:00",
+      "summary": "",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.91,
+        "recommended": false,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.28,
+          "1": 0.57,
+          "2": 0.12,
+          "3": 0.03,
+          "4": 0.0
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.75,
+        "topic_probabilities": {
+          "ai_models_research": 0.12,
+          "developer_tools": 0.8,
+          "hardware_datacenters": 0.04,
+          "policy_business": 0.01,
+          "other_technology": 0.03
+        }
+      }
+    },
+    {
       "id": "x:2128678966169137263",
       "source": "x",
       "source_id": "2128678966169137263",
@@ -3390,11 +3271,11 @@
       "summary": "On the other hand, we still do all of these things for fun and care about the best human in the world for all of them. And, on the plus side, none of them died while trying to beat the machine",
       "author": "emollick",
       "engagement": {
-        "likes": 13,
+        "likes": 14,
         "reposts": 0,
         "replies": 2,
         "quotes": 0,
-        "views": 6414
+        "views": 6783
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3420,84 +3301,6 @@
       }
     },
     {
-      "id": "x:2128798065846817220",
-      "source": "x",
-      "source_id": "2128798065846817220",
-      "title": "Just ask Grok",
-      "url": "https://x.com/elonmusk/status/2128798065846817220",
-      "published_at": "2026-12-04T10:26:24+00:00",
-      "summary": "Just ask Grok",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 2101,
-        "reposts": 270,
-        "replies": 559,
-        "quotes": 54,
-        "views": 625944
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.79,
-        "recommended": false,
-        "relevance_confidence": 0.81,
-        "relevance_probabilities": {
-          "0": 0.22,
-          "1": 0.77,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.94,
-        "topic_probabilities": {
-          "ai_models_research": 0.95,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.04
-        }
-      }
-    },
-    {
-      "id": "x:2128728823843958893",
-      "source": "x",
-      "source_id": "2128728823843958893",
-      "title": "@poteto @mattyp https://youtu.be/wyM8cSv85hk",
-      "url": "https://x.com/swyx/status/2128728823843958893",
-      "published_at": "2026-12-04T05:51:16+00:00",
-      "summary": "@poteto @mattyp https://youtu.be/wyM8cSv85hk",
-      "author": "swyx",
-      "engagement": {
-        "likes": 14,
-        "reposts": 1,
-        "replies": 1,
-        "quotes": 0,
-        "views": 5458
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.77,
-        "recommended": false,
-        "relevance_confidence": 0.38,
-        "relevance_probabilities": {
-          "0": 0.44,
-          "1": 0.42,
-          "2": 0.1,
-          "3": 0.04,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.41,
-        "topic_probabilities": {
-          "ai_models_research": 0.08,
-          "developer_tools": 0.36,
-          "hardware_datacenters": 0.02,
-          "policy_business": 0.01,
-          "other_technology": 0.53
-        }
-      }
-    },
-    {
       "id": "x:2128726958242460047",
       "source": "x",
       "source_id": "2128726958242460047",
@@ -3507,11 +3310,11 @@
       "summary": "Wow, the bot answers are particularly bad at catching the actual implications I am referring to here. YES FELLOW HUMAN, GOOD POINT THOSE RECORDINGS ARE VERY USEFUL AS YOU SAY THERE SHOULD BE MORE RECORDINGS. THAT IS THE THING I KEEP COMING BACK TO.",
       "author": "emollick",
       "engagement": {
-        "likes": 61,
+        "likes": 73,
         "reposts": 0,
         "replies": 4,
         "quotes": 1,
-        "views": 7324
+        "views": 8612
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3570,45 +3373,6 @@
       }
     },
     {
-      "id": "x:2128742810132369633",
-      "source": "x",
-      "source_id": "2128742810132369633",
-      "title": "one is the king of sequoia, the other is a bloomberg journalist. nuff said https://x.com/alfred_lin/status/2128503430482419764?a=UBxVuVHua_",
-      "url": "https://x.com/swyx/status/2128742810132369633",
-      "published_at": "2026-12-04T06:46:50+00:00",
-      "summary": "one is the king of sequoia, the other is a bloomberg journalist. nuff said https://x.com/alfred_lin/status/2128503430482419764?a=UBxVuVHua_X5werTlxo&s=46",
-      "author": "swyx",
-      "engagement": {
-        "likes": 3,
-        "reposts": 0,
-        "replies": 0,
-        "quotes": 0,
-        "views": 1644
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.6,
-        "recommended": false,
-        "relevance_confidence": 0.63,
-        "relevance_probabilities": {
-          "0": 0.42,
-          "1": 0.56,
-          "2": 0.02,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.51,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.38,
-          "other_technology": 0.61
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.foxnews.com/lifestyle/inside-fedex-memphis-hub-holiday-shipping-rush",
       "source": "newsapi",
       "source_id": "https://www.foxnews.com/lifestyle/inside-fedex-memphis-hub-holiday-shipping-rush",
@@ -3638,6 +3402,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.35,
           "other_technology": 0.65
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
+      "source": "newsapi",
+      "source_id": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
+      "title": "Gold price expectations: How US jobs data impacted the yellow metal; here's what investors should look out for",
+      "url": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
+      "published_at": "2026-12-03T08:06:28+00:00",
+      "summary": "Gold held its gains after a sharp rise as AI stocks rebounded, while investors awaited US jobs data. Analysts cautioned the price outlook depends on employment figures, US Federal Reserve policy and interest rates.",
+      "publisher": "Livemint",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.54,
+        "recommended": false,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.47,
+          "1": 0.52,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.76,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.81,
+          "other_technology": 0.19
         }
       }
     },
@@ -3704,6 +3501,39 @@
           "hardware_datacenters": 0.02,
           "policy_business": 0.73,
           "other_technology": 0.25
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
+      "title": "Vigyan Mela brings science and school memories together",
+      "url": "https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
+      "published_at": "2026-12-03T08:30:25+00:00",
+      "summary": "At Vigyan Mela 2026 hosted by City Montessori School, Group Captain Shubhanshu Shukla and Air Chief Marshal Ashutosh Dixit reflected on their educational journeys. Shubhanshu recounted his initial academic challenges, drawing parallels with his exploration of…",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.24,
+        "recommended": false,
+        "relevance_confidence": 0.8,
+        "relevance_probabilities": {
+          "0": 0.76,
+          "1": 0.24,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     },
@@ -3840,45 +3670,6 @@
       }
     },
     {
-      "id": "x:2128746614563258680",
-      "source": "x",
-      "source_id": "2128746614563258680",
-      "title": "Remind me in 10 years",
-      "url": "https://x.com/elonmusk/status/2128746614563258680",
-      "published_at": "2026-12-04T07:01:57+00:00",
-      "summary": "Remind me in 10 years",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 8183,
-        "reposts": 936,
-        "replies": 1220,
-        "quotes": 138,
-        "views": 1205904
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.1,
-        "recommended": false,
-        "relevance_confidence": 0.92,
-        "relevance_probabilities": {
-          "0": 0.91,
-          "1": 0.09,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.05,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.02,
-          "other_technology": 0.91
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.livemint.com/opinion/online-views/warren-buffetts-legacy-a-lifetime-of-timeless-insights-anyone-can-aspire-to-11796201866251.html",
       "source": "newsapi",
       "source_id": "https://www.livemint.com/opinion/online-views/warren-buffetts-legacy-a-lifetime-of-timeless-insights-anyone-can-aspire-to-11796201866251.html",
@@ -3921,11 +3712,11 @@
       "summary": "That is an unexpected jump.",
       "author": "emollick",
       "engagement": {
-        "likes": 399,
-        "reposts": 13,
-        "replies": 18,
+        "likes": 501,
+        "reposts": 18,
+        "replies": 19,
         "quotes": 0,
-        "views": 17960
+        "views": 21709
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4017,85 +3808,6 @@
       }
     },
     {
-      "id": "x:2128669679698731271",
-      "source": "x",
-      "source_id": "2128669679698731271",
-      "title": "This statement, from a very, very impressive person, shows that the BBC edited her interview with them in a way that aligned with their hidd",
-      "url": "https://x.com/JohnCleese/status/2128669679698731271",
-      "published_at": "2026-12-04T01:56:15+00:00",
-      "summary": "This statement, from a very, very impressive person, shows that the BBC edited her interview with them in a way that aligned with their hidden woke agenda Utterly disgraceful The BBC are not to be trusted",
-      "author": "JohnCleese",
-      "engagement": {
-        "likes": 8944,
-        "reposts": 1591,
-        "replies": 215,
-        "quotes": 29,
-        "views": 350713
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.04,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.97,
-          "1": 0.03,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.87,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.1,
-          "other_technology": 0.9
-        }
-      }
-    },
-    {
-      "id": "x:2128605632261697772",
-      "source": "x",
-      "source_id": "2128605632261697772",
-      "title": "seems right!",
-      "url": "https://x.com/gdb/status/2128605632261697772",
-      "published_at": "2026-12-03T21:41:44+00:00",
-      "summary": "seems right!",
-      "author": "gdb",
-      "engagement": {
-        "likes": 4418,
-        "reposts": 181,
-        "replies": 187,
-        "quotes": 19,
-        "views": 185152
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.03,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.98,
-          "1": 0.02,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.92,
-        "topic_probabilities": {
-          "ai_models_research": 0.04,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.94
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.boredpanda.com/taylor-swift-mar-a-lago-face-cosmetic-gala-speculation/",
       "source": "newsapi",
       "source_id": "https://www.boredpanda.com/taylor-swift-mar-a-lago-face-cosmetic-gala-speculation/",
@@ -4129,41 +3841,68 @@
       }
     },
     {
-      "id": "x:2128749101663854695",
-      "source": "x",
-      "source_id": "2128749101663854695",
-      "title": "Banger 😂",
-      "url": "https://x.com/elonmusk/status/2128749101663854695",
-      "published_at": "2026-12-04T07:11:50+00:00",
-      "summary": "Banger 😂",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 10299,
-        "reposts": 610,
-        "replies": 766,
-        "quotes": 74,
-        "views": 1025746
-      },
+      "id": "newsapi:https://www.livemint.com/money/personal-finance/how-global-indians-can-save-spend-and-build-wealth-beyond-borders-11796204315638.html",
+      "source": "newsapi",
+      "source_id": "https://www.livemint.com/money/personal-finance/how-global-indians-can-save-spend-and-build-wealth-beyond-borders-11796204315638.html",
+      "title": "How global Indians can save, spend and build wealth beyond borders",
+      "url": "https://www.livemint.com/money/personal-finance/how-global-indians-can-save-spend-and-build-wealth-beyond-borders-11796204315638.html",
+      "published_at": "2026-12-03T08:32:42+00:00",
+      "summary": "HSBC India's Sandeep Batra explains why global diversification matters, how GIFT City is widening investment choices and what investors should consider before investing overseas.",
+      "publisher": "Livemint",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.01,
+        "relevance_score": 0.02,
         "recommended": false,
-        "relevance_confidence": 0.99,
+        "relevance_confidence": 0.98,
         "relevance_probabilities": {
-          "0": 0.99,
-          "1": 0.01,
+          "0": 0.98,
+          "1": 0.02,
           "2": 0.0,
           "3": 0.0,
           "4": 0.0
         },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
+        "topic": "policy_business",
+        "topic_confidence": 0.7,
         "topic_probabilities": {
-          "ai_models_research": 0.01,
+          "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.99
+          "policy_business": 0.76,
+          "other_technology": 0.24
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://m.economictimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
+      "source": "newsapi",
+      "source_id": "https://m.economictimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
+      "title": "Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak",
+      "url": "https://m.economictimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
+      "published_at": "2026-12-03T08:05:55+00:00",
+      "summary": "Bank of India anticipates a need for interest rate hikes as cheap deposits are diminishing. CEO Rajneesh Karnatak highlights that corporate and retail credit growth may remain resilient despite challenges. The bank's loan pricing aligns with repo rate changes…",
+      "publisher": "Economictimes.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.02,
+        "recommended": false,
+        "relevance_confidence": 0.98,
+        "relevance_probabilities": {
+          "0": 0.98,
+          "1": 0.02,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.88,
+          "other_technology": 0.12
         }
       }
     },
@@ -4300,204 +4039,6 @@
       }
     },
     {
-      "id": "newsapi:https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
-      "source": "newsapi",
-      "source_id": "https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
-      "title": "What time does Jensen Huang's public hearing in Congress begin?",
-      "url": "https://www.wwltv.com/article/news/nation-world/jensen-huang-capitol-hill-nvidia/507-e365a381-8853-4864-9562-99c43da50606",
-      "published_at": "2026-12-03T08:51:17+00:00",
-      "summary": "Reinstated Nvidia CEO Jensen Huang has conceded the likelihood that his company’s artificial intelligence chips have been improperly smuggled. (AP Photo)",
-      "publisher": "WWLTV.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
-      "source": "newsapi",
-      "source_id": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
-      "title": "Big Tech urges encryption overhaul over AI advances",
-      "url": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
-      "published_at": "2026-12-03T08:50:51+00:00",
-      "summary": "Amazon, Apple, Google, Microsoft and others urged a faster switch to post-quantum encryption, which the EU also wants to adopt by 2030.",
-      "publisher": "POLITICO.eu",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
-      "source": "newsapi",
-      "source_id": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
-      "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
-      "published_at": "2026-12-03T08:49:53+00:00",
-      "summary": "Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race.",
-      "publisher": "Al Jazeera English",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
-      "source": "newsapi",
-      "source_id": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
-      "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
-      "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
-      "published_at": "2026-12-03T08:35:00+00:00",
-      "summary": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 2028), while high-performance 2nm products for AI chips have b…",
-      "publisher": "Digitimes",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
-      "source": "newsapi",
-      "source_id": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
-      "title": "Is the US economy too dependent on AI?",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
-      "published_at": "2026-12-03T08:33:47+00:00",
-      "summary": "Jensen Huang’s return to Nvidia sent shares soaring and exposed how much US growth now relies on the AI investment boom.",
-      "publisher": "Al Jazeera English",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.livemint.com/money/personal-finance/how-global-indians-can-save-spend-and-build-wealth-beyond-borders-11796204315638.html",
-      "source": "newsapi",
-      "source_id": "https://www.livemint.com/money/personal-finance/how-global-indians-can-save-spend-and-build-wealth-beyond-borders-11796204315638.html",
-      "title": "How global Indians can save, spend and build wealth beyond borders",
-      "url": "https://www.livemint.com/money/personal-finance/how-global-indians-can-save-spend-and-build-wealth-beyond-borders-11796204315638.html",
-      "published_at": "2026-12-03T08:32:42+00:00",
-      "summary": "HSBC India's Sandeep Batra explains why global diversification matters, how GIFT City is widening investment choices and what investors should consider before investing overseas.",
-      "publisher": "Livemint",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.data.gouv.fr/datasets/sfmn-dat-parkinsons-dataset-examens-datscan-annotes-normal-anormal-pour-laide-au-diagnostic-des-syndromes-parkinsoniens-par-ia",
-      "source": "newsapi",
-      "source_id": "https://www.data.gouv.fr/datasets/sfmn-dat-parkinsons-dataset-examens-datscan-annotes-normal-anormal-pour-laide-au-diagnostic-des-syndromes-parkinsoniens-par-ia",
-      "title": "SFMN DaT Parkinson's Dataset : examens DaTSCAN annotés (normal / anormal) pour l'aide au diagnostic des syndromes parkinsoniens par IA",
-      "url": "https://www.data.gouv.fr/datasets/sfmn-dat-parkinsons-dataset-examens-datscan-annotes-normal-anormal-pour-laide-au-diagnostic-des-syndromes-parkinsoniens-par-ia",
-      "published_at": "2026-12-03T08:32:00+00:00",
-      "summary": "## Présentation Ce jeu de données est issu du **DaT Parkinson's Challenge** (DaT-Park Challenge), un data challenge d'intelligence artificielle organisé par la **Société Française de Médecine Nucléaire et Imagerie Moléculaire (SFMN)**, avec le soutien de **B…",
-      "publisher": "Gouv.fr",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.redbooks.ibm.com/docs/MD260025/MD260025.html",
-      "source": "newsapi",
-      "source_id": "https://www.redbooks.ibm.com/docs/MD260025/MD260025.html",
-      "title": "Securing AI Workloads on IBM Z and LinuxONE",
-      "url": "https://www.redbooks.ibm.com/docs/MD260025/MD260025.html",
-      "published_at": "2026-12-03T08:32:00+00:00",
-      "summary": "What does it take to secure AI workloads that are transforming your business while protecting the sensitive data, models, and systems they depend on? As artificial intelligence (AI), generative AI, and autonomous AI agents become integral to business...",
-      "publisher": "Ibm.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
-      "title": "Vigyan Mela brings science and school memories together",
-      "url": "https://timesofindia.indiatimes.com/entertainment/events/lucknow/vigyan-mela-brings-science-and-school-memories-together/articleshow/136409634.cms",
-      "published_at": "2026-12-03T08:30:25+00:00",
-      "summary": "At Vigyan Mela 2026 hosted by City Montessori School, Group Captain Shubhanshu Shukla and Air Chief Marshal Ashutosh Dixit reflected on their educational journeys. Shubhanshu recounted his initial academic challenges, drawing parallels with his exploration of…",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://pypi.org/project/nvidia-ncore/20.1.0/",
-      "source": "newsapi",
-      "source_id": "https://pypi.org/project/nvidia-ncore/20.1.0/",
-      "title": "nvidia-ncore 20.1.0",
-      "url": "https://pypi.org/project/nvidia-ncore/20.1.0/",
-      "published_at": "2026-12-03T08:30:19+00:00",
-      "summary": "A unified data format and library for AV / robotics",
-      "publisher": "Pypi.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://pypi.org/project/nvidia-ncore/19.9.3/",
-      "source": "newsapi",
-      "source_id": "https://pypi.org/project/nvidia-ncore/19.9.3/",
-      "title": "nvidia-ncore 19.9.3",
-      "url": "https://pypi.org/project/nvidia-ncore/19.9.3/",
-      "published_at": "2026-12-03T08:30:14+00:00",
-      "summary": "A unified data format and library for AV / robotics",
-      "publisher": "Pypi.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://en.antaranews.com/news/447095/tv-sd-opens-its-international-technology-innovation-campus-in-the-guangdong-hong-kong",
-      "source": "newsapi",
-      "source_id": "https://en.antaranews.com/news/447095/tv-sd-opens-its-international-technology-innovation-campus-in-the-guangdong-hong-kong",
-      "title": "T�V S�D opens its International Technology & Innovation Campus in the Guangdong-Hong Kong",
-      "url": "https://en.antaranews.com/news/447095/tv-sd-opens-its-international-technology-innovation-campus-in-the-guangdong-hong-kong",
-      "published_at": "2026-12-03T08:27:53+00:00",
-      "summary": "On 20 November 2026, TÜV SÜD has officially inaugurated its International Technology & Innovation Campus in the Greater Bay Area (GBA). The new ...",
-      "publisher": "Antaranews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
-      "source": "newsapi",
-      "source_id": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
-      "title": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
-      "url": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
-      "published_at": "2026-12-03T08:25:00+00:00",
-      "summary": "Ayar Labs and MediaTek have taped out multiple optical engines developed on Taiwan Semiconductor Manufacturing Co.'s (TSMC) COUPE platform, a key step toward sampling their first chips to customers for evaluation. The lineup spans several generations of the O…",
-      "publisher": "Digitimes",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://m.economictimes.com/news/india/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-s-jaishankar/articleshow/136409529.cms",
-      "source": "newsapi",
-      "source_id": "https://m.economictimes.com/news/india/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-s-jaishankar/articleshow/136409529.cms",
-      "title": "India must leverage its diversity, talent and scale in global tech race: S Jaishankar",
-      "url": "https://m.economictimes.com/news/india/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-s-jaishankar/articleshow/136409529.cms",
-      "published_at": "2026-12-03T08:23:05+00:00",
-      "summary": "During his keynote speech at the Global Technology Summit, External Affairs Minister S Jaishankar highlighted the escalating significance of technology in our interconnected world. He raised alarms regarding the risks of technology breaches, stressing the nee…",
-      "publisher": "Economictimes.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/world/us/nvidia-ceo-huang-to-deny-megaspeed-chip-diversion-faces-senate-scrutiny-over-china/articleshow/136409200.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/world/us/nvidia-ceo-huang-to-deny-megaspeed-chip-diversion-faces-senate-scrutiny-over-china/articleshow/136409200.cms",
-      "title": "Nvidia CEO Huang to deny Megaspeed chip diversion, faces Senate scrutiny over China",
-      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-ceo-huang-to-deny-megaspeed-chip-diversion-faces-senate-scrutiny-over-china/articleshow/136409200.cms",
-      "published_at": "2026-12-03T08:22:47+00:00",
-      "summary": "Nvidia CEO Jensen Huang is set to tell US senators on Thursday that he did not believe Singapore-based cloud computing firm Megaspeed was diverting the",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.freemalaysiatoday.com/category/world/2026/12/03/ai-math-breakthroughs-raise-fears-of-cracking-encryption",
-      "source": "newsapi",
-      "source_id": "https://www.freemalaysiatoday.com/category/world/2026/12/03/ai-math-breakthroughs-raise-fears-of-cracking-encryption",
-      "title": "AI maths breakthroughs spark encryption security concerns",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/ai-math-breakthroughs-raise-fears-of-cracking-encryption",
-      "published_at": "2026-12-03T08:20:00+00:00",
-      "summary": "AI's growing ability to solve complex maths problems has raised fears that it could one day break the security codes that keep online activities safe.",
-      "publisher": "Free Malaysia Today",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-      "source": "newsapi",
-      "source_id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-      "published_at": "2026-12-03T08:15:21+00:00",
-      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-      "publisher": "BBC News",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.cnet.com/videos/iphone-duo-fold-a-phone-recap-and-qa-how-has-the-duo-held-up-in-our-folding-machine-day-26/",
-      "source": "newsapi",
-      "source_id": "https://www.cnet.com/videos/iphone-duo-fold-a-phone-recap-and-qa-how-has-the-duo-held-up-in-our-folding-machine-day-26/",
-      "title": "iPhone Duo Fold-a-Phone Recap and Q&A: How Has the Duo Held Up in Our Folding Machine? Day 26",
-      "url": "https://www.cnet.com/videos/iphone-duo-fold-a-phone-recap-and-qa-how-has-the-duo-held-up-in-our-folding-machine-day-26/",
-      "published_at": "2026-12-03T08:13:57+00:00",
-      "summary": "We've been folding the iPhone Duo for over a month in our custom Fold-a-Phone machine, and it's high time for a check-in. CNET editors will examine the iPhone Duo's durability over the course of our folding phone experiment. Join CNET's Patrick Holland, Abrar…",
-      "publisher": "CNET",
-      "delayed_hours": 24
-    },
-    {
       "id": "newsapi:https://onefootball.com/en/news/first-flares-then-kneeling-neymar-soaks-up-the-adulation-again-43888052",
       "source": "newsapi",
       "source_id": "https://onefootball.com/en/news/first-flares-then-kneeling-neymar-soaks-up-the-adulation-again-43888052",
@@ -4506,79 +4047,32 @@
       "published_at": "2026-12-03T08:11:00+00:00",
       "summary": "With a 4–0 win over Botafogo on the final day of the Brazilian Serie A season, Neymar Jr. qualified for the Copa Libertadores with Santos for the first time since 2012. Afterwards, there was no stop...",
       "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms",
-      "title": "Taylor Swift vows to do 'whatever I need' to protect her music from AI; singer says: Whether it's a fake picture of my wedding or a strange song prompted by my music, it's all...",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms",
-      "published_at": "2026-12-03T08:09:53+00:00",
-      "summary": "Taylor Swift spoke out against AI in a cover interview with Julia Roberts for The Hollywood Reporter, vowing to do \"whatever I need\" to protect her music. The singer called AI fakes, from viral wedding dress images to songs built off her catalogue, \"all weird…",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
-      "source": "newsapi",
-      "source_id": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
-      "title": "Gold price expectations: How US jobs data impacted the yellow metal; here's what investors should look out for",
-      "url": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
-      "published_at": "2026-12-03T08:06:28+00:00",
-      "summary": "Gold held its gains after a sharp rise as AI stocks rebounded, while investors awaited US jobs data. Analysts cautioned the price outlook depends on employment figures, US Federal Reserve policy and interest rates.",
-      "publisher": "Livemint",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://m.economictimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
-      "source": "newsapi",
-      "source_id": "https://m.economictimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
-      "title": "Cheap deposits a key challenge for banks, says Bank of India CEO Rajneesh Karnatak",
-      "url": "https://m.economictimes.com/industry/banking/finance/banking/cheap-deposits-a-key-challenge-for-banks-says-bank-of-india-ceo-rajneesh-karnatak/articleshow/136389621.cms",
-      "published_at": "2026-12-03T08:05:55+00:00",
-      "summary": "Bank of India anticipates a need for interest rate hikes as cheap deposits are diminishing. CEO Rajneesh Karnatak highlights that corporate and retail credit growth may remain resilient despite challenges. The bank's loan pricing aligns with repo rate changes…",
-      "publisher": "Economictimes.com",
-      "delayed_hours": 24
-    }
-  ],
-  "reddit": [],
-  "hn": [
-    {
-      "id": "hackernews:50753804",
-      "source": "hackernews",
-      "source_id": "50753804",
-      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "published_at": "2026-12-03T23:09:47+00:00",
-      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp",
-      "thread_url": "https://news.ycombinator.com/item?id=50753804",
-      "points": 239,
-      "comments": 671,
-      "matched_term": "Jensen Huang",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.94,
-        "recommended": true,
-        "relevance_confidence": 0.68,
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.03,
-          "2": 0.15,
-          "3": 0.65,
-          "4": 0.17
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.94,
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.05,
-          "policy_business": 0.95,
-          "other_technology": 0.0
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     }
   ],
+  "reddit": [],
+  "hn": [],
   "polymarket": []
 }
