@@ -1,0 +1,43 @@
+{
+  "version": 2, "date": "2026-12-05", "session": "morning",
+  "tldr": "Nvidia blames its own leadership tone for a late filing, and Gemini 4 Neon usage numbers come from Google itself.",
+  "stories": [
+    {
+      "id": "nvidia-late-filing", "scene": "chain", "confidence": "Reported",
+      "question": "Why is Nvidia's quarterly report late?",
+      "sources": [
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" }
+      ],
+      "actors": [
+        { "id": "probe", "kind": "gov", "label": "Huang probe", "fact": "The probe into Jensen Huang is still going (TechCrunch)." },
+        { "id": "nvidia", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Filed a document with the SEC explaining why its quarterly report is late (TechCrunch)." },
+        { "id": "tone", "kind": "unknown", "label": "Tone at the top", "fact": "Nvidia's own phrase for the problem; the record does not say what it means (TechCrunch)." }
+      ],
+      "beats": [
+        { "say": "A public company has to file quarterly results on time. Why is Nvidia's report late?" },
+        { "say": "The probe into CEO Jensen Huang is still going (TechCrunch).",
+          "draw": [{ "actor": "probe" }, { "actor": "nvidia" }, { "flow": ["probe", "nvidia"], "label": "scrutiny" }] },
+        { "say": "In a new SEC filing, Nvidia explains the delay. It points to a problem with the tone at the top (TechCrunch).",
+          "draw": [{ "actor": "tone" }, { "flow": ["nvidia", "tone"], "label": "blames" }] },
+        { "say": "That is the company faulting its own leadership. The record does not say what the problem is or who it means.",
+          "draw": [{ "stamp": "Unexplained", "on": "tone" }] },
+        { "say": "What would change this: details from the filing, and whether the report arrives soon." }
+      ],
+      "watch": [{ "label": "filing details", "near": "tone" }, { "label": "probe outcome", "near": "probe" }]
+    },
+    {
+      "id": "gemini-neon-numbers", "scene": "text", "confidence": "Company-reported",
+      "question": "Is Gemini 4 Neon really taking off?",
+      "sources": [
+        { "label": "X @sundarpichai", "url": "https://x.com/sundarpichai/status/2129009868380279120" }
+      ],
+      "beats": [
+        { "say": "Is Google's newest model really taking off?" },
+        { "say": "Sundar Pichai says Gemini 4 Neon passed 100 trillion cumulative tokens on Google's APIs, 50% faster than any earlier model (X)." },
+        { "say": "He also says Antigravity daily users are up over 60%, and Google AI Ultra paid subscribers have more than doubled (X)." },
+        { "say": "These are Google's own numbers. No baselines or independent benchmarks are in the record, so treat them as a claim." }
+      ],
+      "watch": []
+    }
+  ]
+}
