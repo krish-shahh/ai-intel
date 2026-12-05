@@ -1,0 +1,47 @@
+{
+  "version": 2, "date": "2026-12-04", "session": "evening",
+  "tldr": "TSMC adds $100B in Arizona, Trump backs Huang for now, and OpenAI is accused of limiting outside testers.",
+  "stories": [
+    {
+      "id": "huang-senate", "scene": "chain", "confidence": "Reported",
+      "question": "Did Huang's Senate week settle the chip-smuggling story?",
+      "sources": [
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" },
+        { "label": "The Verge", "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth" }
+      ],
+      "actors": [
+        { "id": "huang", "kind": "people", "label": "Jensen Huang", "entity": "jensenhuang", "fact": "Nvidia's CEO spent two days before the Senate Banking Committee (The Verge)." },
+        { "id": "senate", "kind": "gov", "label": "Senate Banking", "fact": "Questioned Huang in a private session and a public hearing (The Verge)." },
+        { "id": "trump", "kind": "gov", "label": "Trump", "fact": "Told reporters he saw nothing criminal, certainly (The Verge)." }
+      ],
+      "beats": [
+        { "say": "Nvidia's CEO went to Washington to end a chip-smuggling story. Did it end?" },
+        { "say": "Jensen Huang spent most of the week answering senators, first in private, then in public.",
+          "draw": [{ "actor": "huang" }, { "actor": "senate" }, { "flow": ["senate", "huang"], "label": "questions" }] },
+        { "say": "TechCrunch says the testimony had the opposite effect and made the problem bigger.",
+          "draw": [{ "stamp": "Bigger", "on": "huang" }] },
+        { "say": "Then the White House weighed in. Trump said he saw nothing criminal, certainly (The Verge).",
+          "draw": [{ "actor": "trump" }, { "flow": ["trump", "huang"], "label": "backing" }] },
+        { "say": "The Verge adds that a day earlier Trump had said something different to the New York Times. His support reads as for now.",
+          "draw": [{ "block": "trump", "on": ["trump", "huang"] }] },
+        { "say": "What would change this: whether senators widen the probe, and whether Trump keeps backing him." }
+      ],
+      "watch": [{ "label": "wider probe", "near": "senate" }, { "label": "Trump's stance", "near": "trump" }]
+    },
+    {
+      "id": "tsmc-arizona", "scene": "text", "confidence": "Reported",
+      "question": "Why is TSMC pouring another $100B into Arizona?",
+      "sources": [
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" },
+        { "label": "The Verge", "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm" }
+      ],
+      "beats": [
+        { "say": "Why is the world's biggest chipmaker adding another $100 billion in Arizona?" },
+        { "say": "TSMC broke ground on its fifth Arizona chip plant on Friday, with Trump and a row of chip CEOs there (The Verge)." },
+        { "say": "TechCrunch's reading is simple: everyone wants chips, and the demand is big enough to justify the money." },
+        { "say": "The records give no schedule or chip technology for the new plant. Those details are the thing to watch." }
+      ],
+      "watch": []
+    }
+  ]
+}

@@ -9,6 +9,8 @@ Taiwan Semiconductor Manufacturing Company is the foundry that actually fabricat
 
 ## Recent
 
+- **2026-12-04** TSMC broke ground on its fifth Arizona fab in Phoenix with Trump, Tim Cook, Lisa Su, Hock Tan and Cristiano Amon present (The Verge, citing CNBC and AP); TechCrunch says TSMC is adding $100B to the Arizona build. No node or schedule in the records. [TechCrunch](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) · [The Verge](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)
+
 - **2026-10-15** Q3 2026 net sales hit a record ~NT$1.49T (up ~51% YoY), beating estimates; raised full-year 2026 dollar revenue growth guidance to ~44% (from ~40%) and guided Q4 revenue to $52.3-54.3B. Management struck a "prudent" tone on 2027, citing softer consumer and price-sensitive demand, while confirming N2 capacity will more than double in 2027 and holding 2026 capex at $60-64B. No direct comment on the Texas investment or US tax credit question. [TSMC 6-K filing](https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm) (primary) · [CNBC](https://www.cnbc.com/2026/10/15/tsmc-third-quarter-profit-global-ai-.html) (independent)
 
 - **2026-10-08** September revenue printed at NT$511.86B, down 0.6% MoM but up 54.6% YoY; nine-month 2026 revenue reached NT$3,898.73B, up 41.1%. Back-of-envelope Q3 revenue (~$46.7B) would clear the top of the $44.6-45.8B guidance given in July. [SEC filing](https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000680/tsm-revenue20261008.htm) (primary)

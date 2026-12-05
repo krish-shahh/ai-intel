@@ -10,6 +10,8 @@ François Chollet created the Keras deep learning library and the ARC-AGI benchm
 
 ## Recent
 
+- **2026-12-04** Reposted ARC Prize's Mike Knoop saying ARC-AGI-1, 2 and now 3 have each saturated quickly, that systems solving ARC-AGI-3 are strong "idea automators" but not yet innovators, and that ARC-AGI-4 is planned for early next year; Knoop adds "we don't have AGI yet." [X @mikeknoop (reposted by fchollet)](https://x.com/mikeknoop/status/2128938842560630956)
+
 - **2026-12-03** Noted a trickle of 2009-2010 Bitcoin wallets (50 BTC rewards, 16 so far) being drained after 16-17 years untouched, calling it probably owners upgrading, and relayed that "several people" think it's over for BTC. Speculation; nothing in the record ties it to a cryptographic break. [X](https://x.com/fchollet/status/2128458236647059903) · [X](https://x.com/fchollet/status/2128435582850457855)
 
 - **2026-11-19** Cal Newport's IEEE Spectrum essay against the superintelligence story leans on Chollet's hypothesis that the "jagged frontier" may be mainly math and code, with everything else plateauing "because it is still bottlenecked by human generated data." [IEEE Spectrum](https://spectrum.ieee.org/ai-superintelligence-debate) (independent)
