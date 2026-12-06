@@ -1,0 +1,64 @@
+{
+  "version": 2, "date": "2026-12-06", "session": "morning",
+  "tldr": "Nvidia missed its SEC filing over weak internal controls; Bitcoin fell on AI-and-encryption fears.",
+  "stories": [
+    {
+      "id": "nvidia-late-filing", "scene": "chain", "confidence": "Reported",
+      "question": "Why did Nvidia miss a deadline to report its earnings?",
+      "sources": [
+        { "label": "ABC News", "url": "https://abcnews.com/Technology/wireStory/nvidia-misses-sec-deadline-quarterly-report-investigates-jensen-138679908" },
+        { "label": "Livemint", "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html" },
+        { "label": "Free Malaysia Today", "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/us-congress-releases-transcript-of-jensen-huang-s-closed-door-testimony" }
+      ],
+      "actors": [
+        { "id": "huang", "kind": "people", "label": "Jensen Huang", "entity": "jensenhuang", "fact": "Nvidia's CEO is under investigation over his affairs, and Congress has released his closed-door testimony transcript (Free Malaysia Today)" },
+        { "id": "nvidia", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Missed its quarterly report deadline after finding material weaknesses in internal controls over financial reporting (ABC News)" },
+        { "id": "sec", "kind": "gov", "label": "SEC filing", "fact": "The filing that explains the delay was made on Friday (Biztoc)" },
+        { "id": "google", "kind": "company", "label": "Google", "fact": "Has passed Nvidia in market value (Livemint)" }
+      ],
+      "beats": [
+        { "say": "Nvidia is the most valuable name in AI chips. Why did it just miss a deadline to file its quarterly report?" },
+        { "say": "Nvidia says it found material weaknesses in how it controls its financial reporting. Those are gaps that could let errors slip through (ABC News).",
+          "draw": [{ "actor": "nvidia" }] },
+        { "say": "The delay comes while the company investigates CEO Jensen Huang's affairs (ABC News).",
+          "draw": [{ "actor": "huang" }, { "flow": ["huang", "nvidia"], "label": "investigation" }] },
+        { "say": "The released testimony transcript says Huang stayed in contact with an alleged Chinese spy until mid-2026, later than he had said (Free Malaysia Today).",
+          "draw": [{ "stamp": "Under probe", "on": "huang" }] },
+        { "say": "Livemint says Google has now passed Nvidia in market value.",
+          "draw": [{ "actor": "google" }, { "flow": ["nvidia", "google"], "label": "market cap" }] },
+        { "say": "The records don't say what the weaknesses are or when the report will arrive." },
+        { "say": "Three things would change this picture: the filing date, what the weaknesses are, and whether regulators widen the probe.",
+          "draw": [] }
+      ],
+      "watch": [{ "label": "filing date", "near": "nvidia" }, { "label": "what the weaknesses are", "near": "nvidia" }, { "label": "wider probe", "near": "huang" }]
+    },
+    {
+      "id": "bitcoin-encryption", "scene": "chain", "confidence": "Reported",
+      "question": "Why is Bitcoin falling over AI and encryption?",
+      "sources": [
+        { "label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html" },
+        { "label": "Biztoc", "url": "https://biztoc.com/x/1418386607626f8b" },
+        { "label": "WLTX", "url": "https://www.wltx.com/article/tech/nsa-faster-encryption-upgrades-usc-cybersecurity-expert-explains/101-a48963e4-59eb-4460-a562-4b272a590297" }
+      ],
+      "actors": [
+        { "id": "ai", "kind": "thing", "label": "AI findings", "fact": "OpenAI and Anthropic said last night they each found weaknesses in current cryptography and told the US government (see the Dec 5 evening brief)" },
+        { "id": "nsa", "kind": "gov", "label": "NSA", "fact": "Warned on Dec. 2 that AI discoveries have implications for existing cryptography (Biztoc)" },
+        { "id": "btc", "kind": "thing", "label": "Bitcoin", "fact": "Fell below $43,000, down 60% from its peak, per Yahoo; Biztoc's headline says below $50,000" },
+        { "id": "holders", "kind": "people", "label": "Holders", "fact": "A USC expert says personal data isn't in immediate jeopardy (WLTX)" }
+      ],
+      "beats": [
+        { "say": "Bitcoin's security rests on math. What happens to its price when people worry AI could weaken that math?" },
+        { "say": "The NSA and other US bodies warned on Dec. 2 that AI discoveries have implications for existing cryptography (Biztoc).",
+          "draw": [{ "actor": "nsa" }, { "actor": "ai" }, { "flow": ["ai", "nsa"], "label": "warning" }] },
+        { "say": "Markets reacted. Bitcoin fell below $43,000 for the first time in nearly three years (Yahoo Finance).",
+          "draw": [{ "actor": "btc" }, { "flow": ["nsa", "btc"], "label": "fear" }] },
+        { "say": "Sources disagree on the level: another outlet says below $50,000. Experts say personal data isn't in immediate danger (WLTX).",
+          "draw": [{ "actor": "holders" }] },
+        { "say": "The brief's own read: the price is falling on fear of what the weaknesses could become, not on a known attack.",
+          "draw": [{ "note": "fear is moving the price before any known attack", "view": true }] },
+        { "say": "Three things would change this picture: which algorithms are affected, the timeline, and any real exploit." }
+      ],
+      "watch": [{ "label": "which algorithms", "near": "ai" }, { "label": "any real exploit", "near": "btc" }]
+    }
+  ]
+}
