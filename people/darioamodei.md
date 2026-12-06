@@ -10,6 +10,8 @@ Dario Amodei is co-founder and CEO of Anthropic, the AI safety company behind th
 
 ## Recent
 
+- **2026-12-05 (evening)** Anthropic and OpenAI issued a joint statement on cryptography weaknesses each found and reported to the US government. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+
 - 2026-12-01: Sacks criticizes an essay he says Dario just wrote, alleging Anthropic lobbies for rules that favor large labs; former employee Shaya Zarkesh says Anthropic's need to stay ahead has accelerated the race. Both are opinion; Anthropic's response is not in the record. [X clip](https://x.com/firesidealpha/status/2127895864303817177) · [X](https://x.com/shaya_zarkesh/status/2127832540467933197)
 
 - **2026-11-30** Posted on X that he has written a second part to "We Must Pace the Frontier," laying out five principles for AI legislation, including "a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development." He says Anthropic has delayed pretraining its next model by at least six weeks (the post is cut off before the reason). TechCrunch says critics think Anthropic's lobbying and a leaked draft bill tell a different story; critics and bill contents not in the summary. [X](https://x.com/DarioAmodei/status/2127395811915145423) · [TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)

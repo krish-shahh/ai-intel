@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-05 (evening)** TechCrunch counts [[jensenhuang]]'s closed-door answers: "I do not recall" 138 times, "I don't know" 122 times. Biztoc (yesterday) says Nvidia fell more than 3% premarket on OpenAI revenue worries (headline-level). [TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) · [Biztoc](https://biztoc.com/x/01f3ec5a268cbd15)
+
 - **2026-12-04** Q3 graphics card shipments fell 9.9% as AI demand lifted memory and component prices; AMD gained slightly on Nvidia in the shrinking market (Notebookcheck, Dec 3). Separately, Huang's Senate week continued to draw coverage; see [[jensenhuang]]. [Notebookcheck](https://www.notebookcheck.net/Nvidia-loses-share-to-AMD-as-graphics-card-shipments-fall-9-9-in-Q3.1467215.0.html) (single outlet)
 
 - **2026-12-03 (evening)** At the Senate Banking hearing [[jensenhuang]] said Nvidia stopped supplying Megaspeed in June 2025 over refused inspections and blamed customer resale "leakages" for smuggling (TechCrunch). Separately, TechCrunch says GPU rental prices are holding steady as the market assesses Nvidia (no figures in the summary). [TechCrunch](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/) · [TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)

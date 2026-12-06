@@ -10,6 +10,8 @@ Sam Altman is co-founder and CEO of OpenAI, the company behind ChatGPT and the G
 
 ## Recent
 
+- **2026-12-05 (evening)** OpenAI and Anthropic issued a joint statement on cryptography weaknesses each found and reported to the US government. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+
 - **2026-11-18** Altman and [[gdb]] pushed back on Silicon Valley's AI-takeover debate while acknowledging the difficulty of keeping advanced models under human control. Altman also said it's "hard to imagine the AI industry without Jensen" after [[jensenhuang]]'s exit. [TechCrunch: takeover](https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/) (independent) · [TechCrunch: Jensen](https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/) (independent)
 
 - **2026-11-16** Said the industry will be "fine" without [[jensenhuang]] running [[nvidia]], while acknowledging Huang's special role in the AI boom. Separately addressed his earlier PC RAM comments: "I want people to have a lot of RAM." Same day, California's AG sued OpenAI over its rogue-agent incidents. [TechCrunch](https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/) (independent) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor) (independent) · [The Verge: lawsuit](https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit) (independent)

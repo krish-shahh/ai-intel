@@ -10,6 +10,8 @@ Demis Hassabis is co-founder and CEO of Google DeepMind, formed from the 2023 me
 
 ## Recent
 
+- **2026-12-05 (evening)** Reposted a post saying Google's Antigravity hit 5 million weekly active users (company-reported). [X @_mohansolo](https://x.com/_mohansolo/status/2129336314948681895)
+
 - **2026-11-30** Reposted OpenRouter's post that its users spent more on Google's models than Anthropic's on Nov 29 for the first time in 2026, with Google the top model maker by total spend on the platform. [X @OpenRouter](https://x.com/OpenRouter/status/2127441848339988867)
 
 - **2026-09-30** Google shipped Gemini 4 Argon, a new frontier model with a 1M-token output limit, claiming SOTA on coding and knowledge-work benchmarks against GPT-6 Astra and Anthropic's top models; initial access limited to its "Fairwind Program" cybersecurity partners before wider rollout. [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/) (primary) · [Hacker News discussion](https://news.ycombinator.com/item?id=49913571) (community, 696 points)

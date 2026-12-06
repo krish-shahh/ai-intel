@@ -1,0 +1,53 @@
+{
+  "version": 2, "date": "2026-12-05", "session": "evening",
+  "tldr": "OpenAI and Anthropic say they each found cryptography weaknesses, told the US government, and call it no immediate threat.",
+  "stories": [
+    {
+      "id": "crypto-weaknesses", "scene": "freeform", "confidence": "Reported",
+      "question": "Did AI labs just find a way to break internet encryption?",
+      "sources": [
+        { "label": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" },
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
+        { "label": "X @fchollet", "url": "https://x.com/fchollet/status/2129285542634570186" }
+      ],
+      "beats": [
+        { "say": "For two weeks there have been rumors that an AI lab broke the encryption that protects banks and websites. What do the labs say now?" },
+        { "say": "OpenAI and Anthropic released a joint statement. Each says it separately found weaknesses in the cryptography behind internet security (The Verge).",
+          "draw": [
+            { "box": { "id": "openai", "x": 60, "y": 180, "w": 240, "h": 90, "label": "OpenAI", "kind": "company", "fact": "Says it separately found weaknesses in current cryptography (The Verge)." } },
+            { "box": { "id": "anthropic", "x": 60, "y": 400, "w": 240, "h": 90, "label": "Anthropic", "kind": "company", "fact": "Says it separately found weaknesses in current cryptography (The Verge)." } },
+            { "box": { "id": "crypto", "x": 420, "y": 290, "w": 240, "h": 100, "label": "Internet cryptography", "kind": "thing", "fact": "The math that secures internet traffic; the record does not say which algorithms are affected (The Verge)." } },
+            { "arrow": { "from": "openai", "to": "crypto", "label": "found flaws" } },
+            { "arrow": { "from": "anthropic", "to": "crypto", "label": "found flaws" } } ] },
+        { "say": "Both say they told the US government right away. The flaws are in the mathematics itself, not in one product (The Verge).",
+          "draw": [
+            { "box": { "id": "gov", "x": 780, "y": 290, "w": 190, "h": 100, "label": "US government", "kind": "gov", "fact": "Told immediately by both companies (The Verge)." } },
+            { "arrow": { "from": "crypto", "to": "gov", "label": "disclosed" } } ] },
+        { "say": "The labs also say the weaknesses are not an immediate threat (TechCrunch). The record does not say how long that holds.",
+          "draw": [
+            { "text": { "x": 540, "y": 520, "text": "not an immediate threat", "size": 26, "anchor": "middle" } } ] },
+        { "say": "Not everyone is calm. Researcher François Chollet posted that elliptic-curve keys at or below 256 bits should be treated as insecure. That is his claim, not the labs' (X).",
+          "draw": [
+            { "person": { "id": "chollet", "x": 880, "y": 440, "label": "F. Chollet", "kind": "people", "fact": "Posted that ECC at or below 256 bit is crackable; opinion on X, unverified." } },
+            { "arrow": { "from": "chollet", "to": "crypto", "label": "disputes", "dashed": true } } ] },
+        { "say": "Still unknown: which algorithms, how the attack works, and what the labs mean by not immediate. The brief's own read: the headline is stronger than the evidence we have.",
+          "draw": [] }
+      ],
+      "watch": [{ "label": "which algorithms", "near": "crypto" }, { "label": "government advisory", "near": "gov" }]
+    },
+    {
+      "id": "huang-testimony", "scene": "text", "confidence": "Reported",
+      "question": "What did Jensen Huang actually say behind closed doors?",
+      "sources": [
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" },
+        { "label": "CNBC", "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html" }
+      ],
+      "beats": [
+        { "say": "What did Jensen Huang actually say in his closed-door testimony?" },
+        { "say": "He said I do not recall 138 times and I don't know 122 times (TechCrunch). No transcript is in the record." },
+        { "say": "Next up: Commerce Secretary Howard Lutnick is due to testify under oath before the Senate Banking Committee on December 17 (CNBC)." }
+      ],
+      "watch": []
+    }
+  ]
+}
