@@ -10,6 +10,8 @@ Ethan Mollick is an associate professor at the Wharton School of the University 
 
 ## Recent
 
+- **2026-12-06** Argued against matching the cheapest model to a job: smarter models lower error rates, which compounds over long tasks, and Epoch estimates cost for a given performance level falls 47% per quarter (~13x a year). Also said inline graphical simulations in ChatGPT, Claude and Gemini answers deserve more discussion. [X](https://x.com/emollick/status/2129636554201022496)
+
 - **2026-11-30** Said AI can't yet spontaneously do interesting work in many fields but can do "profoundly interesting work" when directed by someone with good taste and deep knowledge, and that it's unclear how long this period lasts. [X](https://x.com/emollick/status/2127453677564633090)
 
 - **2026-08-10** Announced "Co-Existence: The Next Phase of AI" (Penguin/Random House, Oct 20, 2026) -- a follow-up to Co-Intelligence (2024 NYT bestseller). Also named to TIME100 Creators 2026. [co-existence.ai](https://co-existence.ai/) · [TIME](https://time.com/collection/time100-creators/2026/ethan-mollick/)

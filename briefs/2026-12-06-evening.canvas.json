@@ -1,0 +1,146 @@
+{
+ "version": 2,
+ "date": "2026-12-06",
+ "session": "evening",
+ "tldr": "AI-and-encryption fears hit Bitcoin and drew government warnings; now critics dispute how real the threat was.",
+ "stories": [
+  {
+   "id": "ai-encryption-scare",
+   "scene": "chain",
+   "confidence": "Reported",
+   "question": "Did AI just break the internet's encryption?",
+   "sources": [
+    {
+     "label": "Netnewsledger",
+     "url": "https://www.netnewsledger.com/2026/12/06/openai-and-anthropic-say-unreleased-ai-models-found-weaknesses-in-online-cryptography/"
+    },
+    {
+     "label": "Biztoc",
+     "url": "https://biztoc.com/x/2586201ef327df95"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+    },
+    {
+     "label": "X @sleepy0x13",
+     "url": "https://x.com/sleepy0x13/status/2129576333655359848"
+    }
+   ],
+   "actors": [
+    {
+     "id": "labs",
+     "kind": "company",
+     "label": "OpenAI + Anthropic",
+     "fact": "Say unreleased models found weaknesses in online cryptography (Netnewsledger)"
+    },
+    {
+     "id": "crypto",
+     "kind": "thing",
+     "label": "Encryption",
+     "fact": "The math that protects online banking, messages and Bitcoin wallets"
+    },
+    {
+     "id": "btc",
+     "kind": "thing",
+     "label": "Bitcoin",
+     "fact": "Traded below $41,000, cut in half in a month (Biztoc)"
+    },
+    {
+     "id": "critics",
+     "kind": "people",
+     "label": "Critics",
+     "fact": "Bill Gurley is said to want companies held accountable for the panic (X @sleepy0x13, second-hand)"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Lots of people fear AI can now break the encryption that protects banking, messages and Bitcoin. Did it?"
+    },
+    {
+     "say": "OpenAI and Anthropic said their unreleased models found weaknesses in online cryptography (Netnewsledger).",
+     "draw": [
+      {
+       "actor": "labs"
+      },
+      {
+       "actor": "crypto"
+      },
+      {
+       "flow": [
+        "labs",
+        "crypto"
+       ],
+       "label": "found weaknesses"
+      }
+     ]
+    },
+    {
+     "say": "Markets listened. Bitcoin fell below $41,000, half its value a month ago, on fears about AI and encryption (Biztoc).",
+     "draw": [
+      {
+       "actor": "btc"
+      },
+      {
+       "flow": [
+        "crypto",
+        "btc"
+       ],
+       "label": "fear"
+      }
+     ]
+    },
+    {
+     "say": "Officials listened too. The head of MI6 said to prepare for a period of broad, complex cyber disruption (CBS News).",
+     "draw": [
+      {
+       "stamp": "Warnings",
+       "on": "crypto"
+      }
+     ]
+    },
+    {
+     "say": "Now the pushback. A summary of investor Bill Gurley's call says the published research was far from the doomsday rumor, and that the labs should answer for the panic (X).",
+     "draw": [
+      {
+       "actor": "critics"
+      },
+      {
+       "block": "critics",
+       "on": [
+        "labs",
+        "crypto"
+       ]
+      }
+     ]
+    },
+    {
+     "say": "The brief's own read: finding weaknesses is not the same as breaking encryption, and the records can't say which one happened.",
+     "draw": [
+      {
+       "note": "found weaknesses is not broke it",
+       "view": true
+      }
+     ]
+    },
+    {
+     "say": "Three things would settle it: the labs' actual paper, a response from cryptographers, and whether Bitcoin recovers."
+    }
+   ],
+   "watch": [
+    {
+     "label": "the actual paper",
+     "near": "labs"
+    },
+    {
+     "label": "cryptographer response",
+     "near": "crypto"
+    },
+    {
+     "label": "Bitcoin price",
+     "near": "btc"
+    }
+   ]
+  }
+ ]
+}
