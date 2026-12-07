@@ -1,0 +1,214 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "session": "morning",
+  "tldr": "Amodei defends Anthropic's policy record; a thread says the SAFE AI Act would hit open models.",
+  "stories": [
+    {
+      "id": "safe-ai-act-claim",
+      "scene": "freeform",
+      "confidence": "Claimed",
+      "question": "Would a new bill make open AI models too risky to share?",
+      "sources": [
+        {
+          "label": "X (JacobRobinsonJD)",
+          "url": "https://x.com/JacobRobinsonJD/status/2129760529937846775"
+        }
+      ],
+      "beats": [
+        {
+          "say": "A viral thread says a 108-page federal bill could end open-weight AI models. What does it claim?"
+        },
+        {
+          "say": "Someone shares an open model. The thread says the bill would require permission from a federal office first (X).",
+          "draw": [
+            {
+              "person": {
+                "id": "dev",
+                "x": 150,
+                "y": 300,
+                "label": "model publisher"
+              }
+            },
+            {
+              "box": {
+                "id": "office",
+                "x": 420,
+                "y": 240,
+                "w": 260,
+                "h": 110,
+                "label": "Federal office",
+                "kind": "gov",
+                "fact": "The thread says publishing a model would need this office's permission"
+              }
+            },
+            {
+              "arrow": {
+                "from": "dev",
+                "to": "office",
+                "label": "permission"
+              }
+            }
+          ]
+        },
+        {
+          "say": "It also says labs would be liable for anything done with their models, even versions others tune later (X).",
+          "draw": [
+            {
+              "box": {
+                "id": "users",
+                "x": 420,
+                "y": 440,
+                "w": 260,
+                "h": 100,
+                "label": "Anyone who tunes it",
+                "kind": "people",
+                "fact": "The thread says liability would follow tuned versions"
+              }
+            },
+            {
+              "arrow": {
+                "from": "dev",
+                "to": "users",
+                "label": "liability",
+                "dashed": true
+              }
+            }
+          ]
+        },
+        {
+          "say": "And the thread says a company fine-tuning on its own files would be presumed to have built a frontier model until it proves otherwise (X).",
+          "draw": [
+            {
+              "box": {
+                "id": "frontier",
+                "x": 760,
+                "y": 340,
+                "w": 200,
+                "h": 120,
+                "label": "Presumed frontier model",
+                "kind": "thing",
+                "fact": "The thread says a fine-tuned model is presumed frontier until shown otherwise"
+              }
+            },
+            {
+              "arrow": {
+                "from": "users",
+                "to": "frontier",
+                "label": "presumed"
+              }
+            }
+          ]
+        },
+        {
+          "say": "This is one author's reading, reposted by Yann LeCun. The bill's text isn't in the collected records, so none of it is checked."
+        }
+      ],
+      "watch": [
+        {
+          "label": "bill text",
+          "near": "office"
+        },
+        {
+          "label": "reaction from lawmakers",
+          "near": "frontier"
+        }
+      ]
+    },
+    {
+      "id": "hynix-phone-memory",
+      "scene": "chain",
+      "confidence": "Reported",
+      "question": "Can phones run giant AI models by 2028?",
+      "sources": [
+        {
+          "label": "Wccftech",
+          "url": "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/"
+        },
+        {
+          "label": "Biztoc",
+          "url": "https://biztoc.com/x/dac41f24c3a888c1"
+        }
+      ],
+      "actors": [
+        {
+          "id": "qc",
+          "kind": "company",
+          "label": "Qualcomm",
+          "fact": "CEO Cristiano Amon believes phones could run 100B-parameter AI models by 2028 (Wccftech)"
+        },
+        {
+          "id": "phone",
+          "kind": "thing",
+          "label": "Phone memory",
+          "fact": "The 24GB LPDDR5X package is a flagship phone memory chip (Biztoc)"
+        },
+        {
+          "id": "hynix",
+          "kind": "company",
+          "label": "SK Hynix",
+          "entity": "sk-hynix",
+          "fact": "Reportedly decided not to produce the 24GB LPDDR5X package in 2027, citing industry sources (Maeil Business via Biztoc)"
+        }
+      ],
+      "beats": [
+        {
+          "say": "Qualcomm's boss says phones could run 100-billion-parameter AI models by 2028. Is the hardware there?"
+        },
+        {
+          "say": "Wccftech ties that goal to phone memory, such as the 24GB LPDDR5X package.",
+          "draw": [
+            {
+              "actor": "qc"
+            },
+            {
+              "actor": "phone"
+            },
+            {
+              "flow": [
+                "phone",
+                "qc"
+              ],
+              "label": "memory"
+            }
+          ]
+        },
+        {
+          "say": "A Korean newspaper reports SK Hynix will not make that chip in 2027 (Biztoc).",
+          "draw": [
+            {
+              "actor": "hynix"
+            },
+            {
+              "flow": [
+                "hynix",
+                "phone"
+              ],
+              "label": "supply"
+            },
+            {
+              "stamp": "Paused 2027",
+              "on": "hynix"
+            }
+          ]
+        },
+        {
+          "say": "The reason isn't in the report. Wccftech says it puts a dent in Qualcomm's ambitions."
+        },
+        {
+          "say": "Three things would change this: SK Hynix explaining why, whether other suppliers cover it, and Qualcomm's reply."
+        }
+      ],
+      "watch": [
+        {
+          "label": "SK Hynix reason",
+          "near": "hynix"
+        },
+        {
+          "label": "Qualcomm reply",
+          "near": "qc"
+        }
+      ]
+    }
+  ]
+}

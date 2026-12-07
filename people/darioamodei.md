@@ -130,3 +130,5 @@ Dario Amodei is co-founder and CEO of Anthropic, the AI safety company behind th
 
 - **2026-07-21** Anthropic spent $1.97M on federal lobbying in Q2 2026 (up 26% QoQ), outspending Nvidia and OpenAI, with H1 2026 total already exceeding all of 2025. Focus areas: export controls, AI safety standards, DoD procurement, and Energy Dept Genesis Mission. Context: Commerce Dept imposed an 18-day export ban on Fable 5 and Mythos 5 in June, driving the surge. [Axios](https://www.axios.com/2026/07/21/anthropic-ramps-up-lobbying-spending-ai-policy-fights) · [CNBC](https://www.cnbc.com/2026/07/21/openai-anthropic-ai-lobbying-spending-q2-2026.html)
 
+
+- **2026-12-07** In a long X post replying to a critic (post not in the record), says Anthropic will support the five elements of his pacing essay, admits the leaked federal draft was packaged as a complete-looking bill and had overly broad preemption text, and says Anthropic's position "will be clear soon." His own account, unverified. [X](https://x.com/DarioAmodei/status/2129813875638100084) (first-hand)

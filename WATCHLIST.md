@@ -88,3 +88,6 @@ Unresolved threads carried across briefs. Each routine reads this before searchi
 - Gemini 4 Neon in Search: rolling out in AI Mode for Pro and Ultra subscribers; watching independent benchmarks and a wider rollout (opened 2026-12-04)
 - Nvidia late 10-Q: SEC filing blames "tone at the top" for the delay while the Huang probe continues; watching filing details and when the report lands (opened 2026-12-05)
 - Apple agent App Store: Bloomberg's Gurman says Apple may go beyond an extensions section for agentic Siri (The Verge; excerpt cut off); watching for Apple confirmation (opened 2026-12-06)
+- SAFE AI Act: a viral X thread claims it would require federal permission to publish models and impose open-ended liability, reposted by [[ylecun]]; watching for the bill text and lawmaker or lab responses (opened 2026-12-07)
+- SK Hynix reportedly skips its 24GB LPDDR5X phone memory in 2027 (Maeil via Biztoc); watching for the reason and company confirmation (opened 2026-12-07)
+- [[darioamodei]] says Anthropic's policy position "will be clear soon"; watching for it (opened 2026-12-07)
