@@ -132,3 +132,5 @@ Dario Amodei is co-founder and CEO of Anthropic, the AI safety company behind th
 
 
 - **2026-12-07** In a long X post replying to a critic (post not in the record), says Anthropic will support the five elements of his pacing essay, admits the leaked federal draft was packaged as a complete-looking bill and had overly broad preemption text, and says Anthropic's position "will be clear soon." His own account, unverified. [X](https://x.com/DarioAmodei/status/2129813875638100084) (first-hand)
+
+- **2026-12-07** Livemint headline says Amodei argues AI development should pause only if China also agrees; an X post by adam_karvonen contrasts this with OpenAI chief scientist Pachocki ("We must establish a stopping point") quoting Dario that a global pause is "very low" odds "but we should try." Headline and one commenter only. [Livemint](https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html) · [X](https://x.com/adam_karvonen/status/2129983389260509512) (secondary)

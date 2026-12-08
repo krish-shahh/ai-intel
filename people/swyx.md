@@ -15,3 +15,5 @@ Shawn Wang, who goes by swyx, is a developer and writer known for coining and po
 - **2026-07-16** Published AINews naming Inkling (Thinking Machines Lab) and Kimi K3 as the dominant stories of July 16, calling Inkling "new best American Apache 2.0 open model." [latent.space](https://www.latent.space/p/ainews-thinkys-inkling-975b-a41b)
 
 - **2026-06-06** Called PewDiePie's Odysseus launch (a self-hosted AI workspace built on OpenCode) a genuine vibe shift. Framed it as validation of Soumithchintala's February 2025 prediction about personal, local, private agents. ([tweet](https://x.com/swyx/status/2061256096719970337))
+
+- **2026-12-07** AIE + NeurIPS Sydney field notes: 42% more submissions than NeurIPS 2025, 20-30% of papers flagged P(AI)>90% by Pangram, shift from RL papers back to architectures and pretraining. [X](https://x.com/swyx/status/2130021565748429019) (first-hand)

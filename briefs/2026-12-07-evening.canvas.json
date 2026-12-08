@@ -1,0 +1,235 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "session": "evening",
+  "tldr": "OpenAI's chief scientist wants a stopping point; Amodei says a pause needs China; DeepSeek cites a secret Nvidia deal.",
+  "stories": [
+    {
+      "id": "pause-debate",
+      "scene": "freeform",
+      "confidence": "Reported",
+      "question": "Who would an AI pause have to include?",
+      "sources": [
+        {
+          "label": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        },
+        {
+          "label": "Livemint",
+          "url": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
+        },
+        {
+          "label": "X (adam_karvonen)",
+          "url": "https://x.com/adam_karvonen/status/2129983389260509512"
+        }
+      ],
+      "beats": [
+        {
+          "say": "Two AI lab leaders are talking about stopping. What would a pause actually need?"
+        },
+        {
+          "say": "OpenAI's chief scientist Jakub Pachocki says the scenario he fears most is an AI arms race (MIT Technology Review).",
+          "draw": [
+            {
+              "person": {
+                "id": "jakub",
+                "x": 200,
+                "y": 300,
+                "label": "Jakub Pachocki"
+              }
+            },
+            {
+              "box": {
+                "id": "race",
+                "x": 420,
+                "y": 260,
+                "w": 280,
+                "h": 100,
+                "label": "AI arms race",
+                "kind": "thing",
+                "fact": "Pachocki told MIT Technology Review it is the scenario he is most concerned about"
+              }
+            },
+            {
+              "arrow": {
+                "from": "jakub",
+                "to": "race",
+                "label": "fears"
+              }
+            }
+          ]
+        },
+        {
+          "say": "He says a stopping point is needed, and that this is hard to do internationally (X).",
+          "draw": [
+            {
+              "box": {
+                "id": "stop",
+                "x": 420,
+                "y": 440,
+                "w": 280,
+                "h": 100,
+                "label": "Stopping point",
+                "kind": "thing",
+                "fact": "Quoted: \"We must establish a stopping point\""
+              }
+            },
+            {
+              "arrow": {
+                "from": "jakub",
+                "to": "stop",
+                "label": "wants"
+              }
+            }
+          ]
+        },
+        {
+          "say": "Anthropic's Dario Amodei says a pause should only happen if China also agrees (Livemint).",
+          "draw": [
+            {
+              "person": {
+                "id": "dario",
+                "x": 850,
+                "y": 150,
+                "label": "Dario Amodei"
+              }
+            },
+            {
+              "box": {
+                "id": "china",
+                "x": 780,
+                "y": 400,
+                "w": 190,
+                "h": 90,
+                "label": "China",
+                "kind": "gov",
+                "fact": "Amodei's condition for a pause, per the Livemint headline"
+              }
+            },
+            {
+              "arrow": {
+                "from": "dario",
+                "to": "china",
+                "label": "joins"
+              }
+            }
+          ]
+        },
+        {
+          "say": "One commentator says China doesn't want a pause, but does want to cooperate on cyber and bio risks (X).",
+          "draw": [
+            {
+              "text": {
+                "x": 878,
+                "y": 545,
+                "text": "cooperate on cyber and bio",
+                "size": 16,
+                "anchor": "middle"
+              }
+            }
+          ]
+        },
+        {
+          "say": "For now it is words, not policy. Watch whether any government puts a stopping point on the table."
+        }
+      ],
+      "watch": [
+        {
+          "label": "China's position",
+          "near": "china"
+        },
+        {
+          "label": "what stopping point means",
+          "near": "stop"
+        }
+      ]
+    },
+    {
+      "id": "minimax-open-weights",
+      "scene": "chain",
+      "confidence": "Reported",
+      "question": "Why is a Chinese lab holding back open models?",
+      "sources": [
+        {
+          "label": "X (vince_chow1, citing SCMP)",
+          "url": "https://x.com/vince_chow1/status/2129958362255356054"
+        }
+      ],
+      "actors": [
+        {
+          "id": "fear",
+          "kind": "thing",
+          "label": "Encryption fears",
+          "fact": "Concern that AI could compromise advanced encryption systems"
+        },
+        {
+          "id": "mm",
+          "kind": "company",
+          "label": "MiniMax",
+          "fact": "Chinese AI lab; its M4 model still lags US models"
+        },
+        {
+          "id": "open",
+          "kind": "thing",
+          "label": "Open weights",
+          "fact": "Release of downloadable model files is delayed until safety evaluations finish"
+        }
+      ],
+      "beats": [
+        {
+          "say": "Why would an AI lab hold back models it might otherwise release for free?"
+        },
+        {
+          "say": "There is growing worry that AI could break the math that protects bank data and state secrets (X).",
+          "draw": [
+            {
+              "actor": "fear"
+            }
+          ]
+        },
+        {
+          "say": "MiniMax's new head of AI safety says the company has begun restricting access to its models (X).",
+          "draw": [
+            {
+              "actor": "mm"
+            },
+            {
+              "flow": [
+                "fear",
+                "mm"
+              ],
+              "label": "restricts"
+            }
+          ]
+        },
+        {
+          "say": "It will also delay open-weight releases until internal and third-party safety evaluations are done (X).",
+          "draw": [
+            {
+              "actor": "open"
+            },
+            {
+              "flow": [
+                "mm",
+                "open"
+              ],
+              "label": "delayed"
+            }
+          ]
+        },
+        {
+          "say": "MiniMax's latest model still trails US models, so the caution comes early (X)."
+        },
+        {
+          "say": "The open question is whether other labs copy this, and what the evaluations will decide."
+        }
+      ],
+      "watch": [
+        {
+          "label": "which models get released",
+          "near": "open"
+        }
+      ]
+    }
+  ]
+}
