@@ -91,3 +91,5 @@ Unresolved threads carried across briefs. Each routine reads this before searchi
 - SAFE AI Act: a viral X thread claims it would require federal permission to publish models and impose open-ended liability, reposted by [[ylecun]]; watching for the bill text and lawmaker or lab responses (opened 2026-12-07)
 - SK Hynix reportedly skips its 24GB LPDDR5X phone memory in 2027 (Maeil via Biztoc); watching for the reason and company confirmation (opened 2026-12-07)
 - [[darioamodei]] says Anthropic's policy position "will be clear soon"; watching for it (opened 2026-12-07)
+- NYT v. SpaceX (Grok): filed Dec 8 in San Francisco federal court alleging Grok was trained on and regurgitates Times articles (The Verge); watching for SpaceX's response and relief sought (opened 2026-12-08)
+- Broadcom fiscal Q4 earnings Wednesday Dec 9: watching AI chip revenue vs expectations (opened 2026-12-08)

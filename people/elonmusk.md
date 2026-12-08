@@ -10,6 +10,8 @@ Elon Musk is the founder and CEO of xAI, the AI company he started in 2023 that 
 
 ## Recent
 
+- **2026-12-08** The New York Times sued SpaceX in San Francisco federal court over Grok, alleging unlawful use of its articles to train and run the chatbot and that Grok regurgitates or closely paraphrases them (The Verge). Separately, Tesla ended merger talks with SpaceX on Dec 7 over valuation and other terms (Reuters via CNA). [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) · [CNA](https://www.channelnewsasia.com/business/instant-view-tesla-spacex-end-merger-talks-in-setback-elon-)
+
 - **2026-11-26** The FCC authorized SpaceX to deploy up to 1 million AI chip-equipped satellites under its "Starmind" initiative, which The Verge says is the agency's first approval for a space datacenter; Google and Blue Origin are pursuing the idea too. No launch timeline in the record. [The Verge](https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers) (independent)
 
 - **2026-11-24** Reacted to [[nvidia]] reinstating [[jensenhuang]] as CEO: "The mistake has been corrected," per TechCrunch. [TechCrunch](https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/) (independent)

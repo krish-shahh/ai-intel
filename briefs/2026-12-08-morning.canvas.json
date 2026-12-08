@@ -1,0 +1,49 @@
+{
+  "version": 2, "date": "2026-12-08", "session": "morning",
+  "tldr": "NYT sues SpaceX over Grok; TSMC's CEO says no spare wafers are left.",
+  "stories": [
+    {
+      "id": "nyt-grok", "scene": "flow", "confidence": "Reported",
+      "question": "Can a chatbot be sued for what it read?",
+      "sources": [{ "label": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright" }],
+      "actors": [
+        { "id": "nyt", "kind": "company", "label": "New York Times", "fact": "Filed a copyright suit on Monday in a San Francisco federal court." },
+        { "id": "grok", "kind": "thing", "label": "Grok", "fact": "The suit says SpaceX promotes Grok as a source of news." },
+        { "id": "spacex", "kind": "company", "label": "SpaceX", "fact": "The defendant; the suit says it unlawfully used Times articles to train and run Grok." }
+      ],
+      "beats": [
+        { "say": "A newspaper says an AI chatbot learned from its articles without permission. What happens next?" },
+        { "say": "The New York Times writes news articles. It filed suit on Monday in San Francisco (The Verge).",
+          "draw": [{ "actor": "nyt" }] },
+        { "say": "The suit says Grok was trained on those articles, and still uses them to answer questions (The Verge).",
+          "draw": [{ "actor": "grok" }, { "flow": ["nyt", "grok"], "label": "articles" }] },
+        { "say": "The defendant is SpaceX. The suit says it promotes Grok as a source of news and that Grok repeats or closely paraphrases Times text (The Verge).",
+          "draw": [{ "actor": "spacex" }, { "flow": ["spacex", "grok"], "label": "promotes" }] },
+        { "say": "The brief's own read: the claim covers both training and answers, so a ruling could reach either.",
+          "draw": [{ "note": "training and answers both at issue", "view": true }] },
+        { "say": "The excerpt does not say what the Times is asking for, or how SpaceX will respond." }
+      ],
+      "watch": [{ "label": "SpaceX response", "near": "spacex" }, { "label": "relief sought", "near": "nyt" }]
+    },
+    {
+      "id": "tsmc-wafers", "scene": "chain", "confidence": "Reported",
+      "question": "Why can't anyone buy more AI chips?",
+      "sources": [{ "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply" }],
+      "actors": [
+        { "id": "tools", "kind": "company", "label": "Tool makers", "fact": "ASML, Lam Research and Applied Materials are named in the headline." },
+        { "id": "tsmc", "kind": "company", "label": "TSMC", "entity": "tsmc", "fact": "CEO C.C. Wei said the company has no extra wafers." },
+        { "id": "buyers", "kind": "company", "label": "Chip customers", "fact": "Customers were in the room when Wei spoke." }
+      ],
+      "beats": [
+        { "say": "AI chips keep selling out. Where does the line actually back up?" },
+        { "say": "TSMC makes the wafers that chips are cut from. Its CEO told a room of customers: no extra wafers (Tom's Hardware).",
+          "draw": [{ "actor": "tsmc" }, { "actor": "buyers" }, { "flow": ["tsmc", "buyers"], "label": "no spare" }] },
+        { "say": "He said the good news is everyone in the room now knows whose fault that is (Tom's Hardware).",
+          "draw": [{ "actor": "tools" }, { "flow": ["tools", "tsmc"], "label": "machines" }] },
+        { "say": "The headline points at the chipmaking-tool makers: ASML, Lam Research and Applied Materials (Tom's Hardware)." },
+        { "say": "The excerpt does not show how short the tools are, or what the tool makers said." }
+      ],
+      "watch": [{ "label": "tool maker reply", "near": "tools" }, { "label": "added capacity", "near": "tsmc" }]
+    }
+  ]
+}

@@ -10,6 +10,8 @@ Nathan Lambert is an AI researcher specializing in reinforcement learning from h
 
 ## Recent
 
+- **2026-12-08** Posted slides for an RL-systems lecture given at Cornell and MIT: policy gradients, async RL infrastructure from Olmo 3, training-inference mismatch, and managing asynchronous RL. [X](https://x.com/natolambert/status/2130289474319900998)
+
 - **2026-12-06 (evening)** Mocked the report line "They have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it" as "cooked"; said releasing recovered base models could influence research communities; and called a claim from a founder of open source that powerful entities want to take down open-source AI "surreal" (quoted post not in the record). [X](https://x.com/natolambert/status/2129690502526353708)
 
 - **2026-12-02 (evening)** Said that if Amazon's Ergo holds up in vibe-tests and post-training, it will be seen as a turning point for US versus Chinese open weights, and wondered whether Nvidia's Nemotron 4 comes next. His monthly podcast leads with Ergo. He also expects more big AI releases around NeurIPS. [X](https://x.com/natolambert/status/2128133023946113459) · [podcast post](https://x.com/natolambert/status/2128217754612224061)
