@@ -1,0 +1,56 @@
+{
+  "version": 2, "date": "2026-12-08", "session": "evening",
+  "tldr": "Microsoft says humanity lost control of AI; DOJ names Megaspeed in Nvidia chip case.",
+  "stories": [
+    {
+      "id": "ai-rules-push", "scene": "freeform", "confidence": "Reported",
+      "question": "Why are AI companies suddenly asking for rules?",
+      "sources": [
+        { "label": "The Verge", "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety" },
+        { "label": "X", "url": "https://x.com/DarioAmodei/status/2130409054237298715" },
+        { "label": "X", "url": "https://x.com/satyanadella/status/2130367291191968139" }
+      ],
+      "beats": [
+        { "say": "Two of the biggest AI companies are now asking Washington for rules. Why now?" },
+        { "say": "Microsoft's president Brad Smith told a Washington crowd that humanity has lost control of the AI it created (The Verge).",
+          "draw": [
+            { "person": { "id": "smith", "x": 200, "y": 190, "label": "Brad Smith", "kind": "people", "fact": "Microsoft president, speaking Tuesday in Washington, DC." } },
+            { "box": { "id": "law", "x": 560, "y": 300, "w": 300, "h": 100, "label": "Congress", "kind": "gov", "fact": "Smith wants swift legislation as its balance of power shifts." } },
+            { "arrow": { "from": "smith", "to": "law", "label": "act now" } } ] },
+        { "say": "Satya Nadella agrees it is time to formalize the rules of the road (X).",
+          "draw": [
+            { "person": { "id": "nadella", "x": 200, "y": 440, "label": "Satya Nadella", "kind": "people", "fact": "Microsoft CEO; says there are two frontiers, sovereign and commercial." } },
+            { "arrow": { "from": "nadella", "to": "law", "label": "formalize" } } ] },
+        { "say": "Anthropic's Dario Amodei likes parts of the new California bills, including a lower size threshold for regulated models (X).",
+          "draw": [
+            { "box": { "id": "ca", "x": 560, "y": 160, "w": 300, "h": 90, "label": "California bills", "kind": "gov", "fact": "Includes the ASSURE Act and the Keep Human Control of AI Act." } },
+            { "arrow": { "from": "law", "to": "ca", "label": "states first" } } ] },
+        { "say": "Amodei says Congress could move next month, and that Anthropic has not yet taken a position on the bills (X)." }
+      ],
+      "watch": [{ "label": "Anthropic's position" }, { "label": "Congress next month" }]
+    },
+    {
+      "id": "megaspeed", "scene": "chain", "confidence": "Reported",
+      "question": "How do banned AI chips end up in China?",
+      "sources": [
+        { "label": "The Verge", "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj" },
+        { "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/" }
+      ],
+      "actors": [
+        { "id": "nvidia", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Maker of the AI chips named in the indictment." },
+        { "id": "mega", "kind": "company", "label": "Megaspeed", "fact": "The DOJ ties a Chinese executive to Megaspeed's diversion of chips." },
+        { "id": "china", "kind": "unknown", "label": "China", "fact": "The indictment says the chips were diverted to China." }
+      ],
+      "beats": [
+        { "say": "The US limits who can buy the most powerful AI chips. How do they still get out?" },
+        { "say": "Nvidia makes the chips. The Justice Department says a Chinese executive worked for Megaspeed to divert them (The Verge).",
+          "draw": [{ "actor": "nvidia" }, { "actor": "mega" }, { "flow": ["nvidia", "mega"], "label": "GPUs" }] },
+        { "say": "The indictment says the chips ended up in China. Three men face charges of smuggling and defrauding the US (TechCrunch).",
+          "draw": [{ "actor": "china" }, { "flow": ["mega", "china"], "label": "diverted" }] },
+        { "say": "TechCrunch reports many Nvidia executives seemed to learn about the problem from a New York Times story in October 2025." },
+        { "say": "The excerpts do not say whether Nvidia is accused of wrongdoing." }
+      ],
+      "watch": [{ "label": "Nvidia response", "near": "nvidia" }, { "label": "court case", "near": "mega" }]
+    }
+  ]
+}
