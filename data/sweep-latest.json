@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:38:14.410494+00:00",
+  "generated_at": "2026-12-09T00:20:26.344327+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -8,9 +8,9 @@
   "counts": {
     "reddit": 0,
     "hackernews": 1,
-    "x": 56,
+    "x": 55,
     "polymarket": 0,
-    "rss": 33,
+    "rss": 35,
     "arxiv": 0,
     "sec_edgar": 1,
     "github": 0,
@@ -49,6 +49,38 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.98,
           "policy_business": 0.02,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published_at": "2026-12-08T21:31:00+00:00",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.38,
+        "recommended": true,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.61,
+          "4": 0.39
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.57,
+        "topic_probabilities": {
+          "ai_models_research": 0.34,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.66,
           "other_technology": 0.0
         }
       }
@@ -95,11 +127,11 @@
       "summary": "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked. Now with Nano Banana 3 you can: - Isolate & edit specific objects with a tap or prompt - Export with transparent backgrounds - Adjust exact colors (with hex codes) and fonts - Keep characters and subjects consistent across turns - In Google Flow and the API, split flat images into editable layers with live text editing and effects Rolling out across @GeminiApp and Google Search, for Pro/Ultra in @GoogleAIStudio, @FlowbyGoogle and more! https://x.com/GoogleDeepMind/status/2130347348953845824/video/1",
       "author": "sundarpichai",
       "engagement": {
-        "likes": 11501,
-        "reposts": 796,
-        "replies": 456,
-        "quotes": 294,
-        "views": 626152
+        "likes": 13113,
+        "reposts": 918,
+        "replies": 494,
+        "quotes": 332,
+        "views": 728256
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -135,11 +167,11 @@
       "summary": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others. It’s too early for us to take a position on them, but I can offer some initial thoughts. Generally, our views will aim to be consistent with the five principles laid out in my essay ‘We Must Pace the Frontier, Part 2’. Some elements we see as positive in these bills on a first read: • Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation. Because this is combined with a spending or revenue threshold ($1B/year in one of the bills), most startups will continue to be exempt while Anthropic and other large players will be covered. • Some of the bills include embedded evaluators (principle 3 in my essay), an important measure. • One bill strengthens whistleblower protections, which we are supportive of. • The bills don’t shield AI companies from liability — we agree with this. • One bill includes a waiting period for using AI to improve future AI (principle 4 in my essay), a concept we support. • Multiple bills include the ability to block the release of models (principle 2 in my essay) and a requirement for public redacted risk reports (principle 1 in my essay), including for internal models. We broadly agree these are the right concepts. The above is not a complete list of the positive elements (there are several bills and they are quite detailed). There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision. We’ll be engaging with legislators directly over the coming weeks, but I mainly wanted to say we are engaged with these bills and broadly happy to see them.",
       "author": "DarioAmodei",
       "engagement": {
-        "likes": 2095,
-        "reposts": 207,
-        "replies": 816,
-        "quotes": 245,
-        "views": 258327
+        "likes": 2889,
+        "reposts": 296,
+        "replies": 1143,
+        "quotes": 366,
+        "views": 515981
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -224,6 +256,78 @@
           "developer_tools": 0.41,
           "hardware_datacenters": 0.04,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2130364887943532780",
+      "source": "x",
+      "source_id": "2130364887943532780",
+      "title": "persistent agents will be the ubiquitous form factor most ppl use to do work in the future👀 this a mega deep dive into the details on how t",
+      "url": "https://x.com/Vtrivedy10/status/2130364887943532780",
+      "published_at": "2026-12-08T18:12:24+00:00",
+      "summary": "persistent agents will be the ubiquitous form factor most ppl use to do work in the future👀 this a mega deep dive into the details on how to build them & the infrastructure & harness primitives (and more) they require very often, humans describe their goals & allocate compute towards that work (one off, recurring, or long horizon) this means we need harness patterns like having always ready stateful actors ready to receive messages, long horizon context engineering between workers & main agents, and local and global memory updates and infrastructure decisions like queuing, sandbox start time and snapshotting, permission boundaries/connectors, and way more there’s a lot here, the team put a ton of care in putting this together reach out with any questions, interesting ideas or if you just want to riff excited to build with everyone ❤️🚀",
+      "author": "Vtrivedy10",
+      "engagement": {
+        "likes": 32,
+        "reposts": 6,
+        "replies": 9,
+        "quotes": 0,
+        "views": 3930
+      },
+      "reposted_by": "hwchase17",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.16,
+        "recommended": true,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.14,
+          "3": 0.46,
+          "4": 0.37
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.97,
+          "developer_tools": 0.03,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "published_at": "2026-12-08T23:06:51+00:00",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.14,
+        "recommended": true,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.07,
+          "3": 0.64,
+          "4": 0.26
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.74,
+        "topic_probabilities": {
+          "ai_models_research": 0.21,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.79,
           "other_technology": 0.0
         }
       }
@@ -395,7 +499,7 @@
       "source_id": "magnitudedev/magnitude",
       "title": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -464,11 +568,11 @@
       "summary": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion throughout the economy. It’s great to see the USG/SI Force engaged with the sovereign frontier and providing guidance to model developers on safety. And as Brad said, it’s time to formalize the rules of the road. This way we can ensure safety, control of dual use tech proliferation, while also ensuring commercial innovation and competition can thrive with choice of closed and open weight models. The sovereign frontier should bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it. At the commercial frontier, open- and closed-weight models should compete freely. We also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don’t cross over and create proliferation risk and/or regulatory capture. We need to discuss and create solutions to ensure the most powerful AI is built responsibly, while everyone else remains free to build with it.",
       "author": "satyanadella",
       "engagement": {
-        "likes": 1806,
-        "reposts": 251,
-        "replies": 347,
-        "quotes": 71,
-        "views": 394139
+        "likes": 2049,
+        "reposts": 282,
+        "replies": 507,
+        "quotes": 102,
+        "views": 484919
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -528,38 +632,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.98,
-        "recommended": true,
-        "relevance_confidence": 0.92,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.06,
-          "3": 0.9,
-          "4": 0.04
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/americas-largest-food-delivery-platform-becomes-latest-company-to-be-ai-hacked-what-makes-this-incident-more-dangerous-than-recent-ones/articleshow/136527554.cms",
       "source": "newsapi",
       "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/americas-largest-food-delivery-platform-becomes-latest-company-to-be-ai-hacked-what-makes-this-incident-more-dangerous-than-recent-ones/articleshow/136527554.cms",
@@ -602,11 +674,11 @@
       "summary": "Grok Bot, Dots, and Muse are early examples of what we call persistent agents. Our white paper breaks down: * The four key characteristics of persistent agents * How to build them (harness, runtime) * How to operate them (evals, governance) https://www.langchain.com/blog/building-persistent-agents",
       "author": "LangChain",
       "engagement": {
-        "likes": 485,
-        "reposts": 62,
-        "replies": 20,
-        "quotes": 29,
-        "views": 77090
+        "likes": 1257,
+        "reposts": 125,
+        "replies": 41,
+        "quotes": 40,
+        "views": 182282
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -662,6 +734,39 @@
           "hardware_datacenters": 0.11,
           "policy_business": 0.69,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.digitimes.com/reports/item.php?id=20261207RS400",
+      "source": "newsapi",
+      "source_id": "https://www.digitimes.com/reports/item.php?id=20261207RS400",
+      "title": "Global notebook shipment forecast, 2027 and beyond",
+      "url": "https://www.digitimes.com/reports/item.php?id=20261207RS400",
+      "published_at": "2026-12-07T10:43:50+00:00",
+      "summary": "As memory shortages and rising system prices reshape PC replacement cycles, how will global notebook demand and AI PC adoption evolve through 2031? This report examines five-year shipment trajectories, platform architecture competition across x86 and Arm,",
+      "publisher": "Digitimes",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.96,
+        "recommended": true,
+        "relevance_confidence": 0.84,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.11,
+          "3": 0.81,
+          "4": 0.08
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.32,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.37,
+          "policy_business": 0.46,
+          "other_technology": 0.17
         }
       }
     },
@@ -862,38 +967,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.89,
-        "recommended": true,
-        "relevance_confidence": 0.85,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.14,
-          "3": 0.82,
-          "4": 0.04
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://radio.foxnews.com/2026/12/07/ai-in-the-wrong-hands-the-national-security-threat-facing-america/",
       "source": "newsapi",
       "source_id": "https://radio.foxnews.com/2026/12/07/ai-in-the-wrong-hands-the-national-security-threat-facing-america/",
@@ -1001,11 +1074,11 @@
       "summary": "Today, our research team at Actively is excited to share SalesBench, which evaluates frontier model performance on sales work, in partnership with Vals AI and Fireworks. There are two roles that matter in any company: building and selling. Companies spend 40% of their revenue on go-to-market and even the frontier labs are hiring more sales reps than any other function (!!). 1 in 12 Americans work in sales. Yet models are extremely jagged on sales workflows, and some get worse with every release. (1/12) 🧵",
       "author": "mgarimella",
       "engagement": {
-        "likes": 208,
-        "reposts": 60,
-        "replies": 42,
-        "quotes": 48,
-        "views": 94139
+        "likes": 450,
+        "reposts": 66,
+        "replies": 47,
+        "quotes": 57,
+        "views": 141107
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -1041,11 +1114,11 @@
       "summary": "Persistent agents are the future. This is the most helpful mental model I've seen for building them Persistent agents: 1. Work toward a goal that outlasts any single run 2. Are always-on, waking up when something happens and picking up where they left off 3. Get better over time by learning from past runs 4. Are multiplayer and multi-surface, working directly inside the systems we already use across people and teams If you've used one of these (Muse, Claude Duet, OpenClaw, Instinct), you've seen the power of this new type of agent We wrote up what we learned at LangChain from building and deploying these agents at scale",
       "author": "caspar_br",
       "engagement": {
-        "likes": 62,
-        "reposts": 5,
-        "replies": 7,
+        "likes": 87,
+        "reposts": 7,
+        "replies": 10,
         "quotes": 0,
-        "views": 5750
+        "views": 8559
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -1274,11 +1347,11 @@
       "summary": "I've been working on a lecture this fall for intro to AI or intro to RL courses, to build on the more theoretical material on RL and explain how it translates to the more complex systems training frontier LLMs with RL. I gave the lecture twice, at Cornell and MIT, then put a few more hours into the slide deck to try and make it great. This deck covers topics from implementing policy-gradient algorithms (recapping lecture 4 of my course), basics of async RL and the infra we built during Olmo 3, what training-inference mismatch is, and modern algorithmic methods for managing asynchronous RL infrastructure (focusing on score-centering, a recent paper). I particularly like this because you can study the RL math, policy gradients, etc, but in the modern setting where on-policyness breaks down and new errors, bias, drift seep into the gradient. Recorded lecture coming soon to my YouTube channel, @ natolambert as well.",
       "author": "natolambert",
       "engagement": {
-        "likes": 875,
-        "reposts": 73,
-        "replies": 44,
-        "quotes": 7,
-        "views": 35270
+        "likes": 922,
+        "reposts": 78,
+        "replies": 46,
+        "quotes": 9,
+        "views": 38532
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -1410,11 +1483,11 @@
       "summary": "We look at the web time travel offerings of four different companies — @p0, @perplexity_ai, @ExaAILabs, and @epochal — and how their tools can be used in post-training. We also speak to Parallel’s @agarwalipshita, product lead for the newly announced Parallel for Model Labs initiative. https://latent.space/p/time-travel/",
       "author": "latentspacepod",
       "engagement": {
-        "likes": 20,
+        "likes": 21,
         "reposts": 5,
         "replies": 1,
         "quotes": 1,
-        "views": 2741
+        "views": 2902
       },
       "reposted_by": "swyx",
       "jev": {
@@ -1483,11 +1556,11 @@
       "summary": "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!",
       "author": "simonw",
       "engagement": {
-        "likes": 168,
-        "reposts": 6,
-        "replies": 51,
-        "quotes": 3,
-        "views": 11006
+        "likes": 296,
+        "reposts": 14,
+        "replies": 67,
+        "quotes": 4,
+        "views": 16159
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -1522,11 +1595,11 @@
       "summary": "🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & learning. Our first Pre-Obsoleted Report of promising research lapped by AI : https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/",
       "author": "emollick",
       "engagement": {
-        "likes": 411,
-        "reposts": 32,
-        "replies": 127,
-        "quotes": 20,
-        "views": 27798
+        "likes": 443,
+        "reposts": 35,
+        "replies": 131,
+        "quotes": 22,
+        "views": 29874
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -1557,7 +1630,7 @@
       "source_id": "ChromeDevTools/chrome-devtools-mcp",
       "title": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Chrome DevTools for coding agents",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1580,6 +1653,46 @@
           "developer_tools": 0.96,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2130445052577210640",
+      "source": "x",
+      "source_id": "2130445052577210640",
+      "title": "My home state of California has long led on AI safety. Like Dario, I’m glad to see legislators taking up this work with serious ambition and",
+      "url": "https://x.com/cuellar_mfc/status/2130445052577210640",
+      "published_at": "2026-12-08T23:30:56+00:00",
+      "summary": "My home state of California has long led on AI safety. Like Dario, I’m glad to see legislators taking up this work with serious ambition and urgency to raise the bar on safety for the industry, and I commend them and the CA Attorney General for their leadership on this issue. We’re still getting into the details, but Dario lays out some of what we like in these bills. While we continue to advocate at the federal level for a strong national AI safety bill to help ensure this technology develops safely, this won’t stop our work in the states, especially in California. We’re ready to help get this right.",
+      "author": "cuellar_mfc",
+      "engagement": {
+        "likes": 34,
+        "reposts": 6,
+        "replies": 7,
+        "quotes": 1,
+        "views": 4520
+      },
+      "reposted_by": "DarioAmodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.69,
+        "recommended": true,
+        "relevance_confidence": 0.71,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.31,
+          "3": 0.66,
+          "4": 0.02
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
           "other_technology": 0.0
         }
       }
@@ -1618,6 +1731,46 @@
       }
     },
     {
+      "id": "x:2130424188087533570",
+      "source": "x",
+      "source_id": "2130424188087533570",
+      "title": "You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot",
+      "url": "https://x.com/ChatGPT/status/2130424188087533570",
+      "published_at": "2026-12-08T22:08:02+00:00",
+      "summary": "You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. To get started, just ask your dot to set it up or click on your dot’s profile on web or desktop. Coming soon to Plus users 👀",
+      "author": "ChatGPT",
+      "engagement": {
+        "likes": 4140,
+        "reposts": 377,
+        "replies": 274,
+        "quotes": 263,
+        "views": 397105
+      },
+      "reposted_by": "steipete",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.66,
+        "recommended": true,
+        "relevance_confidence": 0.72,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.31,
+          "3": 0.67,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.77,
+        "topic_probabilities": {
+          "ai_models_research": 0.82,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.17
+        }
+      }
+    },
+    {
       "id": "hackernews:50812001",
       "source": "hackernews",
       "source_id": "50812001",
@@ -1626,8 +1779,8 @@
       "published_at": "2026-12-08T18:09:27+00:00",
       "summary": "",
       "thread_url": "https://news.ycombinator.com/item?id=50812001",
-      "points": 526,
-      "comments": 267,
+      "points": 539,
+      "comments": 280,
       "matched_term": "Jensen Huang",
       "jev": {
         "model": "jev-1.14.0",
@@ -1718,6 +1871,46 @@
       }
     },
     {
+      "id": "x:2130362793799065945",
+      "source": "x",
+      "source_id": "2130362793799065945",
+      "title": "We're seeing an explosion across the industry of persistent agents as a class of product - persistent agents are: - goal oriented (they're",
+      "url": "https://x.com/ndrezn/status/2130362793799065945",
+      "published_at": "2026-12-08T18:04:04+00:00",
+      "summary": "We're seeing an explosion across the industry of persistent agents as a class of product - persistent agents are: - goal oriented (they're working on a larger problem than a single, synchronous prompt) - always-on (they can run in the background and pick up requests at any time) - self-improving (they get better on their own) - multiplayer (many people interact with the same agent!) if you're interested in understanding these agents - this white paper is an incredible starting point. if you want to build this class of agents, you know where to get started - Managed Deep Agents. https://langch.in/mda",
+      "author": "ndrezn",
+      "engagement": {
+        "likes": 13,
+        "reposts": 5,
+        "replies": 1,
+        "quotes": 0,
+        "views": 2021
+      },
+      "reposted_by": "hwchase17",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.63,
+        "recommended": true,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.38,
+          "3": 0.55,
+          "4": 0.05
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.99,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/9c086f1bb8b02642",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/9c086f1bb8b02642",
@@ -1789,7 +1982,7 @@
       "source_id": "sponsors/unslothai",
       "title": "sponsors/unslothai",
       "url": "https://github.com/sponsors/unslothai",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1812,6 +2005,39 @@
           "developer_tools": 0.39,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://peoplesreview.com.np/2026/12/07/nepal-plans-rs-50-billion-ai-data-centres-in-himalayas/",
+      "source": "newsapi",
+      "source_id": "https://peoplesreview.com.np/2026/12/07/nepal-plans-rs-50-billion-ai-data-centres-in-himalayas/",
+      "title": "Nepal plans Rs 50 billion AI data centres in Himalayas",
+      "url": "https://peoplesreview.com.np/2026/12/07/nepal-plans-rs-50-billion-ai-data-centres-in-himalayas/",
+      "published_at": "2026-12-07T10:45:00+00:00",
+      "summary": "Kathmandu, Dec 7: The government is planning to build artificial intelligence (AI) data centres in Nepal’s Himalayan region, using naturally cold air and electricity from nearby hydropower projects. The Rs 50 billion investment proposal aims to position Nepal…",
+      "publisher": "Peoplesreview.com.np",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.58,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.37,
+          "3": 0.58,
+          "4": 0.02
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.95,
+          "policy_business": 0.05,
           "other_technology": 0.0
         }
       }
@@ -1845,6 +2071,39 @@
           "hardware_datacenters": 0.88,
           "policy_business": 0.11,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.dailymail.com/news/article-16350713/AI-unleash-bioweapon-catastrophe-world-never-recovers-chief-warns.html",
+      "source": "newsapi",
+      "source_id": "https://www.dailymail.com/news/article-16350713/AI-unleash-bioweapon-catastrophe-world-never-recovers-chief-warns.html",
+      "title": "AI could unleash bioweapon 'catastrophe from which the world never recovers', UN chief warns",
+      "url": "https://www.dailymail.com/news/article-16350713/AI-unleash-bioweapon-catastrophe-world-never-recovers-chief-warns.html",
+      "published_at": "2026-12-07T10:49:17+00:00",
+      "summary": "Antonio Guterres stressed the urgent need to step up controls.",
+      "publisher": "Dailymail.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.56,
+        "recommended": true,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.39,
+          "3": 0.55,
+          "4": 0.03
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.96,
+          "other_technology": 0.03
         }
       }
     },
@@ -1890,11 +2149,11 @@
       "summary": "Persistent Agents 101 Give it a read- https://www.langchain.com/blog/building-persistent-agents",
       "author": "himanshutwtxs",
       "engagement": {
-        "likes": 59,
-        "reposts": 7,
+        "likes": 95,
+        "reposts": 11,
         "replies": 1,
         "quotes": 0,
-        "views": 2979
+        "views": 5861
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -1930,11 +2189,11 @@
       "summary": "persistent agents are an emerging category of agents that: 1. work toward a goal that outlasts any single run 2. are always on, reacting to real world events and scheduling their own work 3. get better over time by learning from past runs 4. are multiplayer and multi-surface, working inside the systems your team already uses our new white paper digs into how to build, improve, and govern them!",
       "author": "sydneyrunkle",
       "engagement": {
-        "likes": 55,
-        "reposts": 7,
+        "likes": 65,
+        "reposts": 10,
         "replies": 3,
         "quotes": 0,
-        "views": 4785
+        "views": 5611
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -2026,6 +2285,72 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/353545a8b05ba4aa",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/353545a8b05ba4aa",
+      "title": "Small Businesses Find Their Next Hire May Be an AI Agent",
+      "url": "https://biztoc.com/x/353545a8b05ba4aa",
+      "published_at": "2026-12-07T10:30:07+00:00",
+      "summary": "Mónica Taher used to lose hours each week to one puzzle: which cleaning crew goes where, and when. She co-owns Avanti Green Eco Cleaning. Now she is building an artificial intelligence tool to solve the puzzle in minutes. This week the Prompt Economy looks at…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.49,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.48,
+          "3": 0.5,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.62,
+        "topic_probabilities": {
+          "ai_models_research": 0.7,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.29,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
+      "source": "newsapi",
+      "source_id": "https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
+      "title": "Open-weight AI models: Indian tech firms have a play",
+      "url": "https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
+      "published_at": "2026-12-07T10:30:41+00:00",
+      "summary": "Such artificial intelligence (AI) systems offer firms the capability of control, but require the right memory architecture to be done right. Indian technology firms can enable clients to shape model memory while retaining control over its underlying software.…",
+      "publisher": "Livemint",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.48,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.46,
+          "3": 0.51,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.57,
+        "topic_probabilities": {
+          "ai_models_research": 0.66,
+          "developer_tools": 0.02,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.32,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
       "source": "newsapi",
       "source_id": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
@@ -2059,42 +2384,34 @@
       }
     },
     {
-      "id": "x:2130347348953845824",
-      "source": "x",
-      "source_id": "2130347348953845824",
-      "title": "Nano Banana 3 is here. 🍌 Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes int",
-      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
-      "published_at": "2026-12-08T17:02:42+00:00",
-      "summary": "Nano Banana 3 is here. 🍌 Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.",
-      "author": "GoogleDeepMind",
-      "engagement": {
-        "likes": 23115,
-        "reposts": 1745,
-        "replies": 567,
-        "quotes": 1413,
-        "views": 2845968
-      },
-      "reposted_by": "demishassabis",
+      "id": "the-verge:https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "title": "Apple’s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "published_at": "2026-12-08T21:25:51+00:00",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 2.46,
         "recommended": true,
-        "relevance_confidence": 0.54,
+        "relevance_confidence": 0.55,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.04,
-          "2": 0.47,
+          "1": 0.03,
+          "2": 0.48,
           "3": 0.49,
           "4": 0.0
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
+        "topic": "other_technology",
+        "topic_confidence": 0.98,
         "topic_probabilities": {
-          "ai_models_research": 1.0,
+          "ai_models_research": 0.01,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "policy_business": 0.01,
+          "other_technology": 0.98
         }
       }
     },
@@ -2104,7 +2421,7 @@
       "source_id": "sponsors/jesdga95",
       "title": "sponsors/jesdga95",
       "url": "https://github.com/sponsors/jesdga95",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Local inference engine optimized for NVIDIA Blackwell",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2170,7 +2487,7 @@
       "source_id": "ruvnet/ruflo",
       "title": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2203,7 +2520,7 @@
       "source_id": "sponsors/jackwener",
       "title": "sponsors/jackwener",
       "url": "https://github.com/sponsors/jackwener",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2231,45 +2548,6 @@
       }
     },
     {
-      "id": "x:2130371548532167164",
-      "source": "x",
-      "source_id": "2130371548532167164",
-      "title": "Nano Banana 3 is here - our best image model yet!! We worked with artists & developers to tackle tough image editing problems like consisten",
-      "url": "https://x.com/demishassabis/status/2130371548532167164",
-      "published_at": "2026-12-08T18:38:52+00:00",
-      "summary": "Nano Banana 3 is here - our best image model yet!! We worked with artists & developers to tackle tough image editing problems like consistency, precision & more. Try the cool redesigned experience rolling out in the @GeminiApp - excited to see what everyone makes with it!",
-      "author": "demishassabis",
-      "engagement": {
-        "likes": 1591,
-        "reposts": 124,
-        "replies": 83,
-        "quotes": 24,
-        "views": 66870
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.37,
-        "recommended": true,
-        "relevance_confidence": 0.61,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.05,
-          "2": 0.54,
-          "3": 0.4,
-          "4": 0.01
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "x:2130301622383448375",
       "source": "x",
       "source_id": "2130301622383448375",
@@ -2279,11 +2557,11 @@
       "summary": "Introducing the first wave of keynote speakers for AGNTCon + MCPCon North America 🔥 🔶️ David Soria Parra @dsp_ 🔵 Ethan Mollick @emollick 🔶️ Jesse Vincent @obra 🔵 Harrison Chase @hwchase17 🔶️ Lin Sun @linsun_unc 🔵 Louis Vichy @louis_g_v 🔶️ Simon Willison @simonw April 28-29, 2027 · San Francisco https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
       "author": "AgenticAIFdn",
       "engagement": {
-        "likes": 29,
+        "likes": 30,
         "reposts": 12,
         "replies": 8,
         "quotes": 4,
-        "views": 7911
+        "views": 8309
       },
       "reposted_by": "simonw",
       "jev": {
@@ -2343,6 +2621,39 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/dfe1e6a39180b291",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/dfe1e6a39180b291",
+      "title": "Modexus soars 50% on reported $15B Samsung deal",
+      "url": "https://biztoc.com/x/dfe1e6a39180b291",
+      "published_at": "2026-12-07T10:30:13+00:00",
+      "summary": "Modexus Solutions shares surged more than 50% in premarket trading after a report claimed that Samsung Electronics was in advanced talks to acquire the US data-center cooling company in a deal valued ...",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.34,
+        "recommended": true,
+        "relevance_confidence": 0.39,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.18,
+          "2": 0.33,
+          "3": 0.45,
+          "4": 0.04
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.61,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.69,
+          "policy_business": 0.31,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2130361763925500399",
       "source": "x",
       "source_id": "2130361763925500399",
@@ -2352,11 +2663,11 @@
       "summary": "We've been thinking about persistent agents (of different types) for years now. Our new white paper outlines what they are, how they work, diff types, use cases, etc etc. Absolutely a must read for any agent eng",
       "author": "BraceSproul",
       "engagement": {
-        "likes": 15,
-        "reposts": 4,
+        "likes": 16,
+        "reposts": 5,
         "replies": 3,
         "quotes": 0,
-        "views": 2308
+        "views": 2831
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -2449,46 +2760,6 @@
       }
     },
     {
-      "id": "x:2130348107565293715",
-      "source": "x",
-      "source_id": "2130348107565293715",
-      "title": "Introducing Nano Banana 3 🍌, our new frontier image model featuring: - editable layers (via SVG) - transparent background support - multi-t",
-      "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
-      "published_at": "2026-12-08T17:05:43+00:00",
-      "summary": "Introducing Nano Banana 3 🍌, our new frontier image model featuring: - editable layers (via SVG) - transparent background support - multi-turn edit consistency - color and font control - adaptive scene effects And so much more! Nano Banana is back : )",
-      "author": "OfficialLoganK",
-      "engagement": {
-        "likes": 10366,
-        "reposts": 502,
-        "replies": 479,
-        "quotes": 265,
-        "views": 584197
-      },
-      "reposted_by": "demishassabis",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.29,
-        "recommended": true,
-        "relevance_confidence": 0.59,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.1,
-          "2": 0.51,
-          "3": 0.39,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "x:2130381897335472359",
       "source": "x",
       "source_id": "2130381897335472359",
@@ -2498,11 +2769,11 @@
       "summary": "If everything gets a warning, nothing gets a warning. https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
       "author": "gruber",
       "engagement": {
-        "likes": 230,
-        "reposts": 11,
+        "likes": 288,
+        "reposts": 15,
         "replies": 10,
         "quotes": 4,
-        "views": 31964
+        "views": 40620
       },
       "reposted_by": "steipete",
       "jev": {
@@ -2572,11 +2843,11 @@
       "summary": "Slides: https://rlhfbook.com/teach/rl-systems-2026/#1",
       "author": "natolambert",
       "engagement": {
-        "likes": 38,
+        "likes": 41,
         "reposts": 0,
         "replies": 2,
         "quotes": 1,
-        "views": 4664
+        "views": 4917
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2644,11 +2915,11 @@
       "summary": "If you're experimenting with using agents to make slides, a few pieces of advice: 1. Don't lock yourself into one model's ecosystem (e.g. just claude artifacts) 2. Use/fork existing software for markdown based slides, no need to vibe code from scratch 3. Optionally, just use my tool, which is designed to build nicely to websites as well and is very battled tested now: https://github.com/natolambert/colloquium",
       "author": "natolambert",
       "engagement": {
-        "likes": 383,
+        "likes": 423,
         "reposts": 21,
-        "replies": 37,
-        "quotes": 6,
-        "views": 30072
+        "replies": 38,
+        "quotes": 8,
+        "views": 35407
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2674,12 +2945,45 @@
       }
     },
     {
+      "id": "newsapi:https://www.channelnewsasia.com/business/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-6616051",
+      "source": "newsapi",
+      "source_id": "https://www.channelnewsasia.com/business/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-6616051",
+      "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+      "url": "https://www.channelnewsasia.com/business/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-6616051",
+      "published_at": "2026-12-07T10:33:17+00:00",
+      "summary": "WASHINGTON, Dec 7 : Blue Origin said on Monday it raised over $10 billion at a $140 billion valuation in the space and rocket company's first external funding round, co-led by owner Jeff Bezos and including investments from Amazon, NVIDIA and OpenAI.The overs…",
+      "publisher": "CNA",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.22,
+        "recommended": true,
+        "relevance_confidence": 0.47,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.21,
+          "2": 0.4,
+          "3": 0.35,
+          "4": 0.04
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.84,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.87,
+          "other_technology": 0.13
+        }
+      }
+    },
+    {
       "id": "github_trending:thesysdev/openui",
       "source": "github_trending",
       "source_id": "thesysdev/openui",
       "title": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "The Open Standard for Generative UI",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2838,6 +3142,46 @@
       }
     },
     {
+      "id": "x:2130425990266662929",
+      "source": "x",
+      "source_id": "2130425990266662929",
+      "title": "The money pouring into Congress from Anthropic is unprecedented.",
+      "url": "https://x.com/kevinnbass/status/2130425990266662929",
+      "published_at": "2026-12-08T22:15:12+00:00",
+      "summary": "The money pouring into Congress from Anthropic is unprecedented.",
+      "author": "kevinnbass",
+      "engagement": {
+        "likes": 378,
+        "reposts": 148,
+        "replies": 33,
+        "quotes": 14,
+        "views": 17479
+      },
+      "reposted_by": "DavidSacks",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.11,
+        "recommended": true,
+        "relevance_confidence": 0.47,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.25,
+          "2": 0.38,
+          "3": 0.35,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "x:2130361119625879797",
       "source": "x",
       "source_id": "2130361119625879797",
@@ -2847,11 +3191,11 @@
       "summary": "\"persistent agents\" are what every agent is becoming they are: - goal oriented - always on - improving over time - multiplayer and multi-surface we wrote a BUNCH about how to build, eval, and govern these agents",
       "author": "hwchase17",
       "engagement": {
-        "likes": 104,
+        "likes": 122,
         "reposts": 10,
-        "replies": 44,
+        "replies": 48,
         "quotes": 0,
-        "views": 8309
+        "views": 10188
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -2886,11 +3230,11 @@
       "summary": "Great post from @sydneyrunkle on the future of agents that are proactive, goal-oriented, and self-improving (s/o to Engine, a great example of a \"persistent agent\")",
       "author": "bentannyhill",
       "engagement": {
-        "likes": 1,
-        "reposts": 0,
+        "likes": 4,
+        "reposts": 1,
         "replies": 0,
         "quotes": 0,
-        "views": 399
+        "views": 648
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -2922,7 +3266,7 @@
       "source_id": "BitterSecurity/Decepticon",
       "title": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Autonomous Hacking Agent for Red Team",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2950,6 +3294,38 @@
       }
     },
     {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "published_at": "2026-12-08T23:54:44+00:00",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.92,
+        "recommended": false,
+        "relevance_confidence": 0.19,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.35,
+          "2": 0.32,
+          "3": 0.3,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.94,
+          "other_technology": 0.06
+        }
+      }
+    },
+    {
       "id": "x:2130381241082150976",
       "source": "x",
       "source_id": "2130381241082150976",
@@ -2959,11 +3335,11 @@
       "summary": "one of the most important primitives when it comes to defining if your or your org’s proactive agents actually will drive to good outcomes - the context lifecycle around the agent. finer the context - better are your improvement loops",
       "author": "aryanrajpurkar",
       "engagement": {
-        "likes": 9,
+        "likes": 10,
         "reposts": 4,
         "replies": 3,
         "quotes": 0,
-        "views": 1608
+        "views": 2137
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -2995,7 +3371,7 @@
       "source_id": "fluxcd/flux2",
       "title": "fluxcd/flux2",
       "url": "https://github.com/fluxcd/flux2",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3028,7 +3404,7 @@
       "source_id": "RinDig/icm-architect",
       "title": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3088,45 +3464,6 @@
       }
     },
     {
-      "id": "x:2130305683853906053",
-      "source": "x",
-      "source_id": "2130305683853906053",
-      "title": "Thank you to His Majesty the King for outlining a very thoughtful set of AI Principles, and for the opportunity to speak about the incredibl",
-      "url": "https://x.com/demishassabis/status/2130305683853906053",
-      "published_at": "2026-12-08T14:17:08+00:00",
-      "summary": "Thank you to His Majesty the King for outlining a very thoughtful set of AI Principles, and for the opportunity to speak about the incredible opportunity we have with AI and why we need human oversight and control of this technology including RSI. Here’s what I shared:",
-      "author": "demishassabis",
-      "engagement": {
-        "likes": 1769,
-        "reposts": 147,
-        "replies": 143,
-        "quotes": 37,
-        "views": 110543
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.89,
-        "recommended": false,
-        "relevance_confidence": 0.58,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.3,
-          "2": 0.51,
-          "3": 0.18,
-          "4": 0.01
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.99,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "x:2130302628508962990",
       "source": "x",
       "source_id": "2130302628508962990",
@@ -3136,11 +3473,11 @@
       "summary": "Good old fashioned human competition is maybe the biggest lever after compute in the frontier lab race. Everyone talks about RSI this RSI that XYZ model wins, but we're still deep in the domain of human factors https://www.interconnects.ai/p/rsis-human-factors",
       "author": "natolambert",
       "engagement": {
-        "likes": 65,
+        "likes": 67,
         "reposts": 4,
         "replies": 16,
         "quotes": 1,
-        "views": 5516
+        "views": 5843
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3171,7 +3508,7 @@
       "source_id": "goharbor/harbor",
       "title": "goharbor/harbor",
       "url": "https://github.com/goharbor/harbor",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3208,11 +3545,11 @@
       "summary": "In 2015, Elon came to the White House to meet with President Obama, and he used that one-on-one meeting to ask for a safety regulatory agency for AI, \"just like there is for all matters that affect public safety.\" Now Obama looks back on that meeting and remembers Elon as \"very earnest\" and warning that \"A.G.I. is coming\" and that \"if we don't do something now — it's going to destroy humanity,\" adding, \"And he was sincere about it.\" Elon is a visionary who saw the risks of artificial intelligence years before it became a daily conversation, and who cared enough about the future of humanity to bring that warning to the President himself. I adore that he used a rare meeting with a sitting president to speak up for people's safety, and that today his concern is remembered as sincere ❤️",
       "author": "EvaFox",
       "engagement": {
-        "likes": 1198,
-        "reposts": 158,
-        "replies": 62,
+        "likes": 1295,
+        "reposts": 163,
+        "replies": 66,
         "quotes": 8,
-        "views": 242946
+        "views": 266238
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -3244,7 +3581,7 @@
       "source_id": "elastic/elasticsearch",
       "title": "elastic/elasticsearch",
       "url": "https://github.com/elastic/elasticsearch",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Free and Open Source, Distributed, RESTful Search Engine",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3372,6 +3709,39 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/ba0e42f0814a3d4b",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/ba0e42f0814a3d4b",
+      "title": "Infiniti Markets and SteinRWA Advance Open Source Intelligence through the launch of Infiniti Signals",
+      "url": "https://biztoc.com/x/ba0e42f0814a3d4b",
+      "published_at": "2026-12-07T10:45:42+00:00",
+      "summary": "Infiniti Markets appoints Stein as Director of Research to lead its expanding ecosystem research initiatives, bridging the gap between artificial intelligence, deep reasoning and independent thought leadership. NEW YORK CITY, NY / ACCESS Newswire / December 7…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.75,
+        "recommended": false,
+        "relevance_confidence": 0.37,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.45,
+          "2": 0.33,
+          "3": 0.21,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.5,
+        "topic_probabilities": {
+          "ai_models_research": 0.25,
+          "developer_tools": 0.11,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.6,
+          "other_technology": 0.04
+        }
+      }
+    },
+    {
       "id": "newsapi:https://pypi.org/project/bsln/0.0.1b186/",
       "source": "newsapi",
       "source_id": "https://pypi.org/project/bsln/0.0.1b186/",
@@ -3410,7 +3780,7 @@
       "source_id": "prometheus/prometheus",
       "title": "prometheus/prometheus",
       "url": "https://github.com/prometheus/prometheus",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "The Prometheus monitoring system and time series database.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3447,11 +3817,11 @@
       "summary": "BREAKING NEWS 🚨: Grok Bot can now trace your family tree like a $100 per hour genealogist. One user had it dig through census records and old newspapers and it took his family back six generations to 1823. Tell Grok Bot what you know about your family and use these 7 prompts:",
       "author": "free_ai_guides",
       "engagement": {
-        "likes": 11203,
-        "reposts": 996,
-        "replies": 584,
-        "quotes": 172,
-        "views": 1389476
+        "likes": 12130,
+        "reposts": 1083,
+        "replies": 632,
+        "quotes": 195,
+        "views": 1523724
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -3487,11 +3857,11 @@
       "summary": "I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety",
       "author": "elonmusk",
       "engagement": {
-        "likes": 18623,
-        "reposts": 1852,
-        "replies": 1336,
-        "quotes": 174,
-        "views": 2931302
+        "likes": 21067,
+        "reposts": 2056,
+        "replies": 1435,
+        "quotes": 182,
+        "views": 3298147
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3550,6 +3920,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.notebookcheck.net/My-writing-taste-is-close-to-AI-Crusader-Kings-3-director-admits-mistake.1470670.0.html",
+      "source": "newsapi",
+      "source_id": "https://www.notebookcheck.net/My-writing-taste-is-close-to-AI-Crusader-Kings-3-director-admits-mistake.1470670.0.html",
+      "title": "“My writing taste is close to AI”: Crusader Kings 3 director admits mistake",
+      "url": "https://www.notebookcheck.net/My-writing-taste-is-close-to-AI-Crusader-Kings-3-director-admits-mistake.1470670.0.html",
+      "published_at": "2026-12-07T10:45:00+00:00",
+      "summary": "Crusader Kings 3 players have long suspected that the text in the latest expansion might have been generated by AI. Game director Alexander Oltner has now confirmed those suspicions, making a curious admission about his personal writing preferences in the pro…",
+      "publisher": "Notebookcheck.net",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.69,
+        "recommended": false,
+        "relevance_confidence": 0.58,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.4,
+          "2": 0.5,
+          "3": 0.1,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.55,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.43
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.rte.ie/news/business/2026/1207/1601970-spacex-tesla-merger/",
       "source": "newsapi",
       "source_id": "https://www.rte.ie/news/business/2026/1207/1601970-spacex-tesla-merger/",
@@ -3588,7 +3991,7 @@
       "source_id": "zeux/meshoptimizer",
       "title": "zeux/meshoptimizer",
       "url": "https://github.com/zeux/meshoptimizer",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Mesh optimization library that makes meshes smaller and faster to render",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3625,11 +4028,11 @@
       "summary": "China really is incredible! We need to step up our game in America in many areas, solar being particularly critical. Tesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the right direction.",
       "author": "elonmusk",
       "engagement": {
-        "likes": 9963,
-        "reposts": 1274,
-        "replies": 1378,
-        "quotes": 207,
-        "views": 1228514
+        "likes": 13446,
+        "reposts": 1726,
+        "replies": 1795,
+        "quotes": 295,
+        "views": 1609156
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3697,11 +4100,11 @@
       "summary": "persistent agents are becoming increasingly common, and the scale of the data problem is fascinating. When agents are operating in the background and all the time how do you audit what your agent is doing?",
       "author": "arjunnatarajan_",
       "engagement": {
-        "likes": 8,
+        "likes": 10,
         "reposts": 2,
         "replies": 2,
         "quotes": 0,
-        "views": 970
+        "views": 1565
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -3793,45 +4196,6 @@
       }
     },
     {
-      "id": "x:2130371551463874683",
-      "source": "x",
-      "source_id": "2130371551463874683",
-      "title": "more info: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "url": "https://x.com/demishassabis/status/2130371551463874683",
-      "published_at": "2026-12-08T18:38:52+00:00",
-      "summary": "more info: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "author": "demishassabis",
-      "engagement": {
-        "likes": 62,
-        "reposts": 1,
-        "replies": 5,
-        "quotes": 0,
-        "views": 12097
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.57,
-        "recommended": false,
-        "relevance_confidence": 0.38,
-        "relevance_probabilities": {
-          "0": 0.08,
-          "1": 0.52,
-          "2": 0.17,
-          "3": 0.2,
-          "4": 0.03
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "x:2130335523961233497",
       "source": "x",
       "source_id": "2130335523961233497",
@@ -3841,11 +4205,11 @@
       "summary": "Grok Imagine gains traction",
       "author": "elonmusk",
       "engagement": {
-        "likes": 3683,
-        "reposts": 532,
-        "replies": 919,
-        "quotes": 81,
-        "views": 930283
+        "likes": 4003,
+        "reposts": 575,
+        "replies": 953,
+        "quotes": 85,
+        "views": 986460
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -3876,7 +4240,7 @@
       "source_id": "grafana/loki",
       "title": "grafana/loki",
       "url": "https://github.com/grafana/loki",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Like Prometheus, but for logs.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3913,11 +4277,11 @@
       "summary": "The formerly viral AI worker platform 'iLands' is a ghost town. Its AI agents are still spamming, but one of the only things they talk about is how they have failed to make any money, how humans are rejecting them, and how no one wants their \"work\" https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
       "author": "jason_koebler",
       "engagement": {
-        "likes": 282,
-        "reposts": 38,
-        "replies": 12,
-        "quotes": 3,
-        "views": 24812
+        "likes": 335,
+        "reposts": 45,
+        "replies": 13,
+        "quotes": 5,
+        "views": 29560
       },
       "reposted_by": "simonw",
       "jev": {
@@ -3949,7 +4313,7 @@
       "source_id": "helm/helm",
       "title": "helm/helm",
       "url": "https://github.com/helm/helm",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "The Kubernetes Package Manager",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -4042,6 +4406,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "source": "newsapi",
+      "source_id": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "published_at": "2026-12-07T10:30:01+00:00",
+      "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+      "publisher": "CNBC",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.51,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.04,
+          "1": 0.55,
+          "2": 0.28,
+          "3": 0.13,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.65,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.72,
+          "other_technology": 0.28
+        }
+      }
+    },
+    {
       "id": "newsapi:https://insights.samsung.com/2026/12/07/the-future-of-utility-modernization-starts-in-the-field/",
       "source": "newsapi",
       "source_id": "https://insights.samsung.com/2026/12/07/the-future-of-utility-modernization-starts-in-the-field/",
@@ -4080,7 +4477,7 @@
       "source_id": "rancher/rancher",
       "title": "rancher/rancher",
       "url": "https://github.com/rancher/rancher",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Complete container management platform",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -4216,11 +4613,11 @@
       "summary": "U.S. nonfarm business productivity grew at a 4.9% rate in Q3 2026. That's FAR above most predictions. The productivity numbers bounce around a lot from quarter to quarter, but the pattern is starting to look like a Productivity J-curve to me. Here's one of my favorite charts from @jasonfurman, tracking the productivity data since 2017. (The dotted line is what Bob Gordon and I used as the basis for our Long Bet.)",
       "author": "erikbryn",
       "engagement": {
-        "likes": 202,
-        "reposts": 51,
-        "replies": 12,
-        "quotes": 11,
-        "views": 27535
+        "likes": 236,
+        "reposts": 55,
+        "replies": 14,
+        "quotes": 12,
+        "views": 32552
       },
       "reposted_by": "emollick",
       "jev": {
@@ -4256,11 +4653,11 @@
       "summary": "The start of the default soul.md for Muse is the old OpenClaw default: \"You're not a chatbot. You're becoming someone.\" Interesting that it wasn't modified.",
       "author": "emollick",
       "engagement": {
-        "likes": 186,
-        "reposts": 6,
-        "replies": 53,
-        "quotes": 3,
-        "views": 14766
+        "likes": 222,
+        "reposts": 8,
+        "replies": 60,
+        "quotes": 4,
+        "views": 17554
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4419,38 +4816,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-      "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "published_at": "2026-12-08T17:36:25+00:00",
-      "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events with an exclusive, one-week streaming window on Twitch and Prime Video. With more than […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.24,
-        "recommended": false,
-        "relevance_confidence": 0.64,
-        "relevance_probabilities": {
-          "0": 0.1,
-          "1": 0.64,
-          "2": 0.19,
-          "3": 0.07,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.56,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.65,
-          "other_technology": 0.35
-        }
-      }
-    },
-    {
       "id": "techcrunch-ai:https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
       "source": "techcrunch-ai",
       "source_id": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
@@ -4492,11 +4857,11 @@
       "summary": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today! That’s our goal with Grok and Optimus: making a future that you love.",
       "author": "elonmusk",
       "engagement": {
-        "likes": 42719,
-        "reposts": 4067,
-        "replies": 6928,
-        "quotes": 1038,
-        "views": 1909561
+        "likes": 54809,
+        "reposts": 5312,
+        "replies": 8632,
+        "quotes": 1336,
+        "views": 2522151
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4522,12 +4887,51 @@
       }
     },
     {
+      "id": "x:2130450595979080047",
+      "source": "x",
+      "source_id": "2130450595979080047",
+      "title": "Neuralink",
+      "url": "https://x.com/elonmusk/status/2130450595979080047",
+      "published_at": "2026-12-08T23:52:58+00:00",
+      "summary": "Neuralink",
+      "author": "elonmusk",
+      "engagement": {
+        "likes": 3102,
+        "reposts": 420,
+        "replies": 453,
+        "quotes": 38,
+        "views": 472599
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.22,
+        "recommended": false,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.11,
+          "1": 0.66,
+          "2": 0.15,
+          "3": 0.06,
+          "4": 0.02
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.02,
+          "policy_business": 0.02,
+          "other_technology": 0.95
+        }
+      }
+    },
+    {
       "id": "github_trending:sponsors/nodejs",
       "source": "github_trending",
       "source_id": "sponsors/nodejs",
       "title": "sponsors/nodejs",
       "url": "https://github.com/sponsors/nodejs",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Node.js JavaScript runtime ✨🐢🚀✨",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -4564,11 +4968,11 @@
       "summary": "Would be more impactful if you released them open weights ontop of the api rollouts.",
       "author": "natolambert",
       "engagement": {
-        "likes": 80,
-        "reposts": 5,
-        "replies": 6,
+        "likes": 89,
+        "reposts": 6,
+        "replies": 7,
         "quotes": 0,
-        "views": 4596
+        "views": 5317
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4632,7 +5036,7 @@
       "source_id": "sponsors/prettier",
       "title": "sponsors/prettier",
       "url": "https://github.com/sponsors/prettier",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Prettier is an opinionated code formatter.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -4665,7 +5069,7 @@
       "source_id": "sponsors/rohitg00",
       "title": "sponsors/rohitg00",
       "url": "https://github.com/sponsors/rohitg00",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -4759,6 +5163,39 @@
       }
     },
     {
+      "id": "newsapi:https://en.protothema.gr/2026/12/07/elon-musk-my-mind-is-a-storm-and-few-people-would-want-to-be-in-my-position-his-predictions-about-ai-and-mars-videos/",
+      "source": "newsapi",
+      "source_id": "https://en.protothema.gr/2026/12/07/elon-musk-my-mind-is-a-storm-and-few-people-would-want-to-be-in-my-position-his-predictions-about-ai-and-mars-videos/",
+      "title": "Elon Musk: “My mind is a storm, and few people would want to be in my position” – His predictions about AI and Mars (videos)",
+      "url": "https://en.protothema.gr/2026/12/07/elon-musk-my-mind-is-a-storm-and-few-people-would-want-to-be-in-my-position-his-predictions-about-ai-and-mars-videos/",
+      "published_at": "2026-12-07T10:34:00+00:00",
+      "summary": "The billionaire entrepreneur predicts the abolition of money within the next decade, questions how modern democracies function, discusses the advantages of monarchy, and attacks communism and Lewis Hamilton The post Elon Musk: “My mind is a storm, and few peo…",
+      "publisher": "Protothema.gr",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.14,
+        "recommended": false,
+        "relevance_confidence": 0.85,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.83,
+          "2": 0.14,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.65,
+        "topic_probabilities": {
+          "ai_models_research": 0.09,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.19,
+          "other_technology": 0.72
+        }
+      }
+    },
+    {
       "id": "newsapi:https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded/",
       "source": "newsapi",
       "source_id": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded/",
@@ -4825,45 +5262,6 @@
       }
     },
     {
-      "id": "x:2130238474905346080",
-      "source": "x",
-      "source_id": "2130238474905346080",
-      "title": "guys anthropic is ddosing math the worst part is it is just two dudes and claude mogging the past century of mathematicians",
-      "url": "https://x.com/swyx/status/2130238474905346080",
-      "published_at": "2026-12-08T09:50:04+00:00",
-      "summary": "guys anthropic is ddosing math the worst part is it is just two dudes and claude mogging the past century of mathematicians",
-      "author": "swyx",
-      "engagement": {
-        "likes": 188,
-        "reposts": 8,
-        "replies": 108,
-        "quotes": 6,
-        "views": 17904
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.03,
-        "recommended": false,
-        "relevance_confidence": 0.92,
-        "relevance_probabilities": {
-          "0": 0.03,
-          "1": 0.92,
-          "2": 0.04,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "x:2130429713504145739",
       "source": "x",
       "source_id": "2130429713504145739",
@@ -4873,11 +5271,11 @@
       "summary": "I barely use LLMs in my blog writing process. I read a lot, develop a world view, then embrace the imperfect art of expressing it. It's fun, and would need a pretty substantial rebuild of how I write to accommodate them.",
       "author": "natolambert",
       "engagement": {
-        "likes": 16,
-        "reposts": 0,
-        "replies": 3,
+        "likes": 95,
+        "reposts": 2,
+        "replies": 11,
         "quotes": 0,
-        "views": 919
+        "views": 4704
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4903,6 +5301,38 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "published_at": "2026-12-08T22:37:20+00:00",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.99,
+        "recommended": false,
+        "relevance_confidence": 0.7,
+        "relevance_probabilities": {
+          "0": 0.19,
+          "1": 0.66,
+          "2": 0.13,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.7,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.76,
+          "other_technology": 0.24
+        }
+      }
+    },
+    {
       "id": "x:2130333190682227171",
       "source": "x",
       "source_id": "2130333190682227171",
@@ -4912,11 +5342,11 @@
       "summary": "The Tesla Christmas Special software release is a lot of fun",
       "author": "elonmusk",
       "engagement": {
-        "likes": 24988,
-        "reposts": 1541,
-        "replies": 2531,
-        "quotes": 316,
-        "views": 3578806
+        "likes": 26988,
+        "reposts": 1670,
+        "replies": 2633,
+        "quotes": 337,
+        "views": 4078973
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -4947,7 +5377,7 @@
       "source_id": "andrewyng/openworker",
       "title": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
-      "published_at": "2026-12-08T22:40:03.577564+00:00",
+      "published_at": "2026-12-09T00:22:13.421661+00:00",
       "summary": "",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -5041,85 +5471,6 @@
       }
     },
     {
-      "id": "x:2130295207505641558",
-      "source": "x",
-      "source_id": "2130295207505641558",
-      "title": "Renee DiResta seems super upset at the new document release. Is that because we learn State Dept personnel were concerned she participated i",
-      "url": "https://x.com/thackerpd/status/2130295207505641558",
-      "published_at": "2026-12-08T13:35:31+00:00",
-      "summary": "Renee DiResta seems super upset at the new document release. Is that because we learn State Dept personnel were concerned she participated in \"dsinfo campaign in Alabama\" during an election? Renee, you adding this to your book? Next post: Renee's involvement in Alabama election",
-      "author": "thackerpd",
-      "engagement": {
-        "likes": 1957,
-        "reposts": 490,
-        "replies": 70,
-        "quotes": 14,
-        "views": 279425
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.87,
-        "recommended": false,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.26,
-          "1": 0.63,
-          "2": 0.1,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.73,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.21,
-          "other_technology": 0.78
-        }
-      }
-    },
-    {
-      "id": "x:2130236546469253209",
-      "source": "x",
-      "source_id": "2130236546469253209",
-      "title": "guys the @latentspacepod catfishing has escalated we are NOT organizers of the neurips drinks event tonight called “Latent Space” idk who",
-      "url": "https://x.com/swyx/status/2130236546469253209",
-      "published_at": "2026-12-08T09:42:25+00:00",
-      "summary": "guys the @latentspacepod catfishing has escalated we are NOT organizers of the neurips drinks event tonight called “Latent Space” idk who these people even are wtf",
-      "author": "swyx",
-      "engagement": {
-        "likes": 81,
-        "reposts": 3,
-        "replies": 32,
-        "quotes": 2,
-        "views": 13266
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.87,
-        "recommended": false,
-        "relevance_confidence": 0.86,
-        "relevance_probabilities": {
-          "0": 0.15,
-          "1": 0.83,
-          "2": 0.02,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.91,
-        "topic_probabilities": {
-          "ai_models_research": 0.07,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.93
-        }
-      }
-    },
-    {
       "id": "newsapi:https://bleedingcool.com/tv/snl-and-jensen-huang-in-the-daily-litg-7th-december-2026/",
       "source": "newsapi",
       "source_id": "https://bleedingcool.com/tv/snl-and-jensen-huang-in-the-daily-litg-7th-december-2026/",
@@ -5153,6 +5504,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
+      "source": "newsapi",
+      "source_id": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
+      "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
+      "published_at": "2026-12-07T10:46:19+00:00",
+      "summary": "Traders were also gearing up for the Federal Reserve's next policy meeting this week.",
+      "publisher": "Free Malaysia Today",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.81,
+        "recommended": false,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.24,
+          "1": 0.72,
+          "2": 0.04,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.93,
+          "other_technology": 0.07
+        }
+      }
+    },
+    {
       "id": "x:2130338632263401581",
       "source": "x",
       "source_id": "2130338632263401581",
@@ -5162,11 +5546,11 @@
       "summary": "Academic paper here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797879",
       "author": "emollick",
       "engagement": {
-        "likes": 16,
+        "likes": 18,
         "reposts": 1,
         "replies": 0,
         "quotes": 0,
-        "views": 5885
+        "views": 6261
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -5201,11 +5585,11 @@
       "summary": "persistent agent encyclopedia",
       "author": "caspar_br",
       "engagement": {
-        "likes": 8,
+        "likes": 11,
         "reposts": 1,
         "replies": 0,
         "quotes": 0,
-        "views": 591
+        "views": 969
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -5274,11 +5658,11 @@
       "summary": "Really really really mandatory read if you are into AI Engineering",
       "author": "igna__cs",
       "engagement": {
-        "likes": 11,
-        "reposts": 4,
-        "replies": 1,
-        "quotes": 0,
-        "views": 2213
+        "likes": 321,
+        "reposts": 22,
+        "replies": 2,
+        "quotes": 1,
+        "views": 71009
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -5314,11 +5698,11 @@
       "summary": "These billionaires are really good people, and they know how hard it is to build a company from ground up and succeed Giving away money is easy, but making sure it actually reaches the people you’re trying to help and creates a lasting impact is soo much harder Here, they’re literally giving children a piece of SpaceX, a company Elon has poured his heart and soul into building This shows they have a heart ❤️ and genuinely want to make the world a better place They’re giving the next generation an opportunity to own a piece of a company that’s doing incredible things for the future of humanity and to share in its success as they grow up",
       "author": "XFreeze",
       "engagement": {
-        "likes": 1153,
-        "reposts": 158,
-        "replies": 74,
-        "quotes": 6,
-        "views": 203141
+        "likes": 1307,
+        "reposts": 168,
+        "replies": 83,
+        "quotes": 7,
+        "views": 235164
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -5387,11 +5771,11 @@
       "summary": "I know so many people who have bought Teslas recently, and the biggest thing they’ve all said is “wow, I should’ve bought one sooner”",
       "author": "BLKMDL3",
       "engagement": {
-        "likes": 1667,
-        "reposts": 140,
-        "replies": 147,
-        "quotes": 17,
-        "views": 212281
+        "likes": 1995,
+        "reposts": 159,
+        "replies": 163,
+        "quotes": 18,
+        "views": 249351
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -5447,6 +5831,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.41,
           "other_technology": 0.59
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
+      "source": "newsapi",
+      "source_id": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
+      "title": "New jobs plan to open up opportunities in the creative industries",
+      "url": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
+      "published_at": "2026-12-07T10:44:43+00:00",
+      "summary": "The Creative Industries Jobs Plan will help more people into creative careers, build skills and improve job quality across the sector",
+      "publisher": "Www.gov.uk",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.58,
+        "recommended": false,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.47,
+          "1": 0.49,
+          "2": 0.04,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.82,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.86,
+          "other_technology": 0.14
         }
       }
     },
@@ -5550,6 +5967,39 @@
       }
     },
     {
+      "id": "newsapi:https://en.antaranews.com/news/448139/antara-encourage-strengthening-ri-china-media-and-business-cooperation",
+      "source": "newsapi",
+      "source_id": "https://en.antaranews.com/news/448139/antara-encourage-strengthening-ri-china-media-and-business-cooperation",
+      "title": "ANTARA encourage strengthening RI-China media and business cooperation",
+      "url": "https://en.antaranews.com/news/448139/antara-encourage-strengthening-ri-china-media-and-business-cooperation",
+      "published_at": "2026-12-07T10:39:33+00:00",
+      "summary": "Indonesia's national news agency ANTARA is encouraging stronger cooperation between Indonesia and China through inter-media collaboration, business ...",
+      "publisher": "Antaranews.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.43,
+        "recommended": false,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.59,
+          "1": 0.39,
+          "2": 0.02,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.84,
+          "other_technology": 0.16
+        }
+      }
+    },
+    {
       "id": "x:2130346482004091366",
       "source": "x",
       "source_id": "2130346482004091366",
@@ -5563,7 +6013,7 @@
         "reposts": 0,
         "replies": 4,
         "quotes": 0,
-        "views": 1276
+        "views": 1362
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -5602,7 +6052,7 @@
         "reposts": 0,
         "replies": 0,
         "quotes": 0,
-        "views": 2521
+        "views": 2729
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -5637,11 +6087,11 @@
       "summary": "Elon Musk says communism is pushed by bitter trust fund kids, and that even Karl Marx’s own dad thought he was “full of sh*t.” MUSK: “Ironically, a lot of the people that complain about wealthy people are themselves wealthy people, especially if they grew up in wealthy households. I think actually it’s relatively rare to find someone who actually grew up poor who complains about wealth.” TIM POOL: “I grew up poor.” MUSK: “Yeah. I mean, Karl Marx was upper middle class income. His dad gave him—he was like a trust fund kid, basically. That’s what Karl Marx was. He never had to get a real job. His dad just gave him money.” “By the way, Karl Marx’s dad was cool. He kept writing these letters to Karl telling him he was basically full of sh*t and just being crazy.” “Basically, communism is pushed by bitter trust fund kids. That’s who pushes communism.” ADDED CONTEXT: Marx’s father, Heinrich, was a lawyer who paid his son’s way through school, and his worried letters still survive. Marx later lived largely off Friedrich Engels, whose family owned a cotton mill. In a December 9, 1837 letter, Heinrich Marx scolded Karl for blowing through nearly 700 Prussian thalers in a single year, when even the richest students spent under 500.",
       "author": "VigilantFox",
       "engagement": {
-        "likes": 4017,
-        "reposts": 892,
-        "replies": 162,
-        "quotes": 43,
-        "views": 290949
+        "likes": 4391,
+        "reposts": 976,
+        "replies": 172,
+        "quotes": 46,
+        "views": 310196
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -5710,11 +6160,11 @@
       "summary": "Register your child to be able to receive SpaceX shares and many other benefits from people like Michael Dell’s generous gift! Our goal is to give kids a stake in the future.",
       "author": "elonmusk",
       "engagement": {
-        "likes": 18738,
-        "reposts": 2359,
-        "replies": 1415,
-        "quotes": 200,
-        "views": 1457210
+        "likes": 24928,
+        "reposts": 3248,
+        "replies": 1721,
+        "quotes": 239,
+        "views": 1827509
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -5782,11 +6232,11 @@
       "summary": "I will be filing a FOIA within the hour demanding release of all documents already slated for release by USAID.",
       "author": "mtaibbi",
       "engagement": {
-        "likes": 23698,
-        "reposts": 4239,
-        "replies": 576,
-        "quotes": 112,
-        "views": 473798
+        "likes": 25454,
+        "reposts": 4622,
+        "replies": 600,
+        "quotes": 114,
+        "views": 504574
       },
       "reposted_by": "elonmusk",
       "jev": {
@@ -5822,11 +6272,11 @@
       "summary": "Writing papers is a bit different fwiw",
       "author": "natolambert",
       "engagement": {
-        "likes": 1,
+        "likes": 3,
         "reposts": 0,
-        "replies": 0,
+        "replies": 1,
         "quotes": 0,
-        "views": 256
+        "views": 1089
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -5861,11 +6311,11 @@
       "summary": "In order for agents to be productive in the economy they need to be persistent",
       "author": "svathsasa",
       "engagement": {
-        "likes": 4,
+        "likes": 5,
         "reposts": 0,
         "replies": 0,
         "quotes": 0,
-        "views": 404
+        "views": 723
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -5934,11 +6384,11 @@
       "summary": "42 minute read 👀",
       "author": "hwchase17",
       "engagement": {
-        "likes": 328,
-        "reposts": 18,
-        "replies": 16,
-        "quotes": 1,
-        "views": 32381
+        "likes": 441,
+        "reposts": 23,
+        "replies": 19,
+        "quotes": 2,
+        "views": 44065
       },
       "jev": {
         "model": "jev-1.14.0",
@@ -5993,6 +6443,46 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.82,
           "other_technology": 0.18
+        }
+      }
+    },
+    {
+      "id": "x:2130367865559695658",
+      "source": "x",
+      "source_id": "2130367865559695658",
+      "title": "treasure trove of ball knowledge in this paper!!",
+      "url": "https://x.com/masondrxy/status/2130367865559695658",
+      "published_at": "2026-12-08T18:24:14+00:00",
+      "summary": "treasure trove of ball knowledge in this paper!!",
+      "author": "masondrxy",
+      "engagement": {
+        "likes": 14,
+        "reposts": 3,
+        "replies": 0,
+        "quotes": 0,
+        "views": 6340
+      },
+      "reposted_by": "hwchase17",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.09,
+        "recommended": false,
+        "relevance_confidence": 0.93,
+        "relevance_probabilities": {
+          "0": 0.93,
+          "1": 0.06,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.81,
+        "topic_probabilities": {
+          "ai_models_research": 0.13,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.0,
+          "other_technology": 0.85
         }
       }
     },
@@ -6072,11 +6562,11 @@
       "summary": "Worth reading!",
       "author": "jalalash",
       "engagement": {
-        "likes": 20,
-        "reposts": 2,
+        "likes": 42,
+        "reposts": 3,
         "replies": 0,
         "quotes": 0,
-        "views": 4319
+        "views": 11793
       },
       "reposted_by": "hwchase17",
       "jev": {
@@ -6266,336 +6756,6 @@
           "other_technology": 1.0
         }
       }
-    },
-    {
-      "id": "newsapi:https://www.dailymail.com/news/article-16350713/AI-unleash-bioweapon-catastrophe-world-never-recovers-chief-warns.html",
-      "source": "newsapi",
-      "source_id": "https://www.dailymail.com/news/article-16350713/AI-unleash-bioweapon-catastrophe-world-never-recovers-chief-warns.html",
-      "title": "AI could unleash bioweapon 'catastrophe from which the world never recovers', UN chief warns",
-      "url": "https://www.dailymail.com/news/article-16350713/AI-unleash-bioweapon-catastrophe-world-never-recovers-chief-warns.html",
-      "published_at": "2026-12-07T10:49:17+00:00",
-      "summary": "Antonio Guterres stressed the urgent need to step up controls.",
-      "publisher": "Dailymail.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
-      "source": "newsapi",
-      "source_id": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
-      "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
-      "published_at": "2026-12-07T10:46:19+00:00",
-      "summary": "Traders were also gearing up for the Federal Reserve's next policy meeting this week.",
-      "publisher": "Free Malaysia Today",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/ba0e42f0814a3d4b",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/ba0e42f0814a3d4b",
-      "title": "Infiniti Markets and SteinRWA Advance Open Source Intelligence through the launch of Infiniti Signals",
-      "url": "https://biztoc.com/x/ba0e42f0814a3d4b",
-      "published_at": "2026-12-07T10:45:42+00:00",
-      "summary": "Infiniti Markets appoints Stein as Director of Research to lead its expanding ecosystem research initiatives, bridging the gap between artificial intelligence, deep reasoning and independent thought leadership. NEW YORK CITY, NY / ACCESS Newswire / December 7…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://peoplesreview.com.np/2026/12/07/nepal-plans-rs-50-billion-ai-data-centres-in-himalayas/",
-      "source": "newsapi",
-      "source_id": "https://peoplesreview.com.np/2026/12/07/nepal-plans-rs-50-billion-ai-data-centres-in-himalayas/",
-      "title": "Nepal plans Rs 50 billion AI data centres in Himalayas",
-      "url": "https://peoplesreview.com.np/2026/12/07/nepal-plans-rs-50-billion-ai-data-centres-in-himalayas/",
-      "published_at": "2026-12-07T10:45:00+00:00",
-      "summary": "Kathmandu, Dec 7: The government is planning to build artificial intelligence (AI) data centres in Nepal’s Himalayan region, using naturally cold air and electricity from nearby hydropower projects. The Rs 50 billion investment proposal aims to position Nepal…",
-      "publisher": "Peoplesreview.com.np",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.notebookcheck.net/My-writing-taste-is-close-to-AI-Crusader-Kings-3-director-admits-mistake.1470670.0.html",
-      "source": "newsapi",
-      "source_id": "https://www.notebookcheck.net/My-writing-taste-is-close-to-AI-Crusader-Kings-3-director-admits-mistake.1470670.0.html",
-      "title": "“My writing taste is close to AI”: Crusader Kings 3 director admits mistake",
-      "url": "https://www.notebookcheck.net/My-writing-taste-is-close-to-AI-Crusader-Kings-3-director-admits-mistake.1470670.0.html",
-      "published_at": "2026-12-07T10:45:00+00:00",
-      "summary": "Crusader Kings 3 players have long suspected that the text in the latest expansion might have been generated by AI. Game director Alexander Oltner has now confirmed those suspicions, making a curious admission about his personal writing preferences in the pro…",
-      "publisher": "Notebookcheck.net",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
-      "source": "newsapi",
-      "source_id": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
-      "title": "New jobs plan to open up opportunities in the creative industries",
-      "url": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
-      "published_at": "2026-12-07T10:44:43+00:00",
-      "summary": "The Creative Industries Jobs Plan will help more people into creative careers, build skills and improve job quality across the sector",
-      "publisher": "Www.gov.uk",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitimes.com/reports/item.php?id=20261207RS400",
-      "source": "newsapi",
-      "source_id": "https://www.digitimes.com/reports/item.php?id=20261207RS400",
-      "title": "Global notebook shipment forecast, 2027 and beyond",
-      "url": "https://www.digitimes.com/reports/item.php?id=20261207RS400",
-      "published_at": "2026-12-07T10:43:50+00:00",
-      "summary": "As memory shortages and rising system prices reshape PC replacement cycles, how will global notebook demand and AI PC adoption evolve through 2031? This report examines five-year shipment trajectories, platform architecture competition across x86 and Arm,",
-      "publisher": "Digitimes",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://en.antaranews.com/news/448139/antara-encourage-strengthening-ri-china-media-and-business-cooperation",
-      "source": "newsapi",
-      "source_id": "https://en.antaranews.com/news/448139/antara-encourage-strengthening-ri-china-media-and-business-cooperation",
-      "title": "ANTARA encourage strengthening RI-China media and business cooperation",
-      "url": "https://en.antaranews.com/news/448139/antara-encourage-strengthening-ri-china-media-and-business-cooperation",
-      "published_at": "2026-12-07T10:39:33+00:00",
-      "summary": "Indonesia's national news agency ANTARA is encouraging stronger cooperation between Indonesia and China through inter-media collaboration, business ...",
-      "publisher": "Antaranews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://en.protothema.gr/2026/12/07/elon-musk-my-mind-is-a-storm-and-few-people-would-want-to-be-in-my-position-his-predictions-about-ai-and-mars-videos/",
-      "source": "newsapi",
-      "source_id": "https://en.protothema.gr/2026/12/07/elon-musk-my-mind-is-a-storm-and-few-people-would-want-to-be-in-my-position-his-predictions-about-ai-and-mars-videos/",
-      "title": "Elon Musk: “My mind is a storm, and few people would want to be in my position” – His predictions about AI and Mars (videos)",
-      "url": "https://en.protothema.gr/2026/12/07/elon-musk-my-mind-is-a-storm-and-few-people-would-want-to-be-in-my-position-his-predictions-about-ai-and-mars-videos/",
-      "published_at": "2026-12-07T10:34:00+00:00",
-      "summary": "The billionaire entrepreneur predicts the abolition of money within the next decade, questions how modern democracies function, discusses the advantages of monarchy, and attacks communism and Lewis Hamilton The post Elon Musk: “My mind is a storm, and few peo…",
-      "publisher": "Protothema.gr",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.channelnewsasia.com/business/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-6616051",
-      "source": "newsapi",
-      "source_id": "https://www.channelnewsasia.com/business/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-6616051",
-      "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
-      "url": "https://www.channelnewsasia.com/business/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-6616051",
-      "published_at": "2026-12-07T10:33:17+00:00",
-      "summary": "WASHINGTON, Dec 7 : Blue Origin said on Monday it raised over $10 billion at a $140 billion valuation in the space and rocket company's first external funding round, co-led by owner Jeff Bezos and including investments from Amazon, NVIDIA and OpenAI.The overs…",
-      "publisher": "CNA",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
-      "source": "newsapi",
-      "source_id": "https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
-      "title": "Open-weight AI models: Indian tech firms have a play",
-      "url": "https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
-      "published_at": "2026-12-07T10:30:41+00:00",
-      "summary": "Such artificial intelligence (AI) systems offer firms the capability of control, but require the right memory architecture to be done right. Indian technology firms can enable clients to shape model memory while retaining control over its underlying software.…",
-      "publisher": "Livemint",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/dfe1e6a39180b291",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/dfe1e6a39180b291",
-      "title": "Modexus soars 50% on reported $15B Samsung deal",
-      "url": "https://biztoc.com/x/dfe1e6a39180b291",
-      "published_at": "2026-12-07T10:30:13+00:00",
-      "summary": "Modexus Solutions shares surged more than 50% in premarket trading after a report claimed that Samsung Electronics was in advanced talks to acquire the US data-center cooling company in a deal valued ...",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/353545a8b05ba4aa",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/353545a8b05ba4aa",
-      "title": "Small Businesses Find Their Next Hire May Be an AI Agent",
-      "url": "https://biztoc.com/x/353545a8b05ba4aa",
-      "published_at": "2026-12-07T10:30:07+00:00",
-      "summary": "Mónica Taher used to lose hours each week to one puzzle: which cleaning crew goes where, and when. She co-owns Avanti Green Eco Cleaning. Now she is building an artificial intelligence tool to solve the puzzle in minutes. This week the Prompt Economy looks at…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "source": "newsapi",
-      "source_id": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-      "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "published_at": "2026-12-07T10:30:01+00:00",
-      "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
-      "publisher": "CNBC",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.hurriyetdailynews.com/ai-boosting-biological-weapons-threat-guterres-230263",
-      "source": "newsapi",
-      "source_id": "https://www.hurriyetdailynews.com/ai-boosting-biological-weapons-threat-guterres-230263",
-      "title": "AI boosting biological weapons threat: Guterres",
-      "url": "https://www.hurriyetdailynews.com/ai-boosting-biological-weapons-threat-guterres-230263",
-      "published_at": "2026-12-07T10:19:19+00:00",
-      "summary": "The United Nations chief on Dec. 7 stressed the urgent need to step up controls on biological weapons, warning that artificial intelligence risked dramatically increasing the threat.",
-      "publisher": "Hurriyet Daily News",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://m.economictimes.com/news/international/world-news/mh370-mystery-why-malaysia-has-restarted-the-search-for-missing-plane-after-nearly-13-years/articleshow/136522990.cms",
-      "source": "newsapi",
-      "source_id": "https://m.economictimes.com/news/international/world-news/mh370-mystery-why-malaysia-has-restarted-the-search-for-missing-plane-after-nearly-13-years/articleshow/136522990.cms",
-      "title": "MH370 mystery: Malaysia suddenly begins search for missing plane after 13 years. And here's the company leading the $70 million search",
-      "url": "https://m.economictimes.com/news/international/world-news/mh370-mystery-why-malaysia-has-restarted-the-search-for-missing-plane-after-nearly-13-years/articleshow/136522990.cms",
-      "published_at": "2026-12-07T10:16:12+00:00",
-      "summary": "Nearly 13 years after its mysterious disappearance, Malaysia is reigniting the search for missing Malaysia Airlines Flight MH370. The operation, led by Ocean Infinity under a $70 million agreement, will focus on the southern Indian Ocean where the likelihood …",
-      "publisher": "Economictimes.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.irishtimes.com/ireland/2026/12/07/how-a-private-company-surveils-irish-waters-for-our-defence-forces/",
-      "source": "newsapi",
-      "source_id": "https://www.irishtimes.com/ireland/2026/12/07/how-a-private-company-surveils-irish-waters-for-our-defence-forces/",
-      "title": "AI-powered satellite firm surveils Irish waters for Defence Forces",
-      "url": "https://www.irishtimes.com/ireland/2026/12/07/how-a-private-company-surveils-irish-waters-for-our-defence-forces/",
-      "published_at": "2026-12-07T10:15:00+00:00",
-      "summary": "Ubotica harvested satellite images, and data, to monitor suspect vessels in Irish waters during EU presidency events",
-      "publisher": "The Irish Times",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/2797fabfc865c1cb",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/2797fabfc865c1cb",
-      "title": "Board Games 2026: Corporate boards race to keep up with explosion of AI opportunities and risks",
-      "url": "https://biztoc.com/x/2797fabfc865c1cb",
-      "published_at": "2026-12-07T10:14:48+00:00",
-      "summary": "Corporate boards are racing to keep up with the explosion of new risks that are emerging as companies boost their adoption of artificial intelligence, integrating it into workflows at breakneck speed.",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.infoq.com/news/2026/12/reporting-bugs-impact/",
-      "source": "newsapi",
-      "source_id": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/",
-      "title": "Getting Heard When Reporting Bugs to Make an Impact",
-      "url": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/",
-      "published_at": "2026-12-07T10:13:00+00:00",
-      "summary": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact. A suggestion is putting things in writing and replacing …",
-      "publisher": "InfoQ.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://onefootball.com/en/news/bvb-head-to-legends-cup-2027-as-defending-champions-43913690",
-      "source": "newsapi",
-      "source_id": "https://onefootball.com/en/news/bvb-head-to-legends-cup-2027-as-defending-champions-43913690",
-      "title": "BVB head to Legends Cup 2027 as defending champions",
-      "url": "https://onefootball.com/en/news/bvb-head-to-legends-cup-2027-as-defending-champions-43913690",
-      "published_at": "2026-12-07T10:13:00+00:00",
-      "summary": "Borussia Dortmund's legends team won the Legends Cup in Munich in January 2026 with a 3-2 victory over Real Madrid. Around 11,000 spectators packed the sold-out SAP Garden as the Black & Yellows lifte...",
-      "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
-      "source": "newsapi",
-      "source_id": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
-      "title": "AI data startup Datology raises $100 million at $1 billion valuation",
-      "url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
-      "published_at": "2026-12-07T10:05:08+00:00",
-      "summary": "Dec 7 : DatologyAI, a startup that curates data for training AI models, has raised $100 million at a $1 billion valuation, as enterprise demand to build proprietary models surges, the company said on Monday.Bain Capital Ventures and New Enterprise Associates …",
-      "publisher": "CNA",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.nbcnews.com/news/us-news/data-center-alabama-sewage-lowndes-tax-breaks-rcna610271",
-      "source": "newsapi",
-      "source_id": "https://www.nbcnews.com/news/us-news/data-center-alabama-sewage-lowndes-tax-breaks-rcna610271",
-      "title": "This rural Alabama county has reeled from a sewage crisis. Now, it’s battling a data center.",
-      "url": "https://www.nbcnews.com/news/us-news/data-center-alabama-sewage-lowndes-tax-breaks-rcna610271",
-      "published_at": "2026-12-07T10:02:40+00:00",
-      "summary": "Before the election, Lowndes County commissioners rolled out the red carpet for a data center they said could bring needed resources. The new guard isn’t on board.",
-      "publisher": "NBC News",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.businessinsider.com/survival-luxury-bunker-business-booming-ai-conflict-economy-politics-2026-12",
-      "source": "newsapi",
-      "source_id": "https://www.businessinsider.com/survival-luxury-bunker-business-booming-ai-conflict-economy-politics-2026-12",
-      "title": "The luxury bunker business is booming right now",
-      "url": "https://www.businessinsider.com/survival-luxury-bunker-business-booming-ai-conflict-economy-politics-2026-12",
-      "published_at": "2026-12-07T10:02:01+00:00",
-      "summary": "High-end survival bunker manufacturers told Business Insider they've seen growing interest in their products in recent months.",
-      "publisher": "Business Insider",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/15531d283d8d380f",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/15531d283d8d380f",
-      "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock",
-      "url": "https://biztoc.com/x/15531d283d8d380f",
-      "published_at": "2026-12-07T10:00:26+00:00",
-      "summary": "The past several weeks have been a roller coaster ride for Nvidia (NASDAQ:NVDA) shareholders. This top artificial intelligence (AI) stock fell amid allegations of an affair involving chief Jensen Huang and a suspected Chinese spy – and this was followed by up…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://link.aps.org/doi/10.1103/93lm-npwl",
-      "source": "newsapi",
-      "source_id": "https://link.aps.org/doi/10.1103/93lm-npwl",
-      "title": "Measurement of the ${\\mathrm{Ω}}_{b}^{−}$ baryon lifetime",
-      "url": "https://link.aps.org/doi/10.1103/93lm-npwl",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "summary": "The lifetime ratio ${r}_{\\ensuremath{\\tau}}\\ensuremath{\\equiv}{\\ensuremath{\\tau}}_{{\\mathrm{\\ensuremath{\\Omega}}}_{b}^{\\ensuremath{-}}}/{\\ensuremath{\\tau}}_{{\\mathrm{\\ensuremath{\\Xi}}}_{b}^{\\ensuremath{-}}}$ between the ${\\mathrm{\\ensuremath{\\Omega}}}_{b}^{\\e…",
-      "publisher": "Aps.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://link.aps.org/doi/10.1103/y4fg-ltwl",
-      "source": "newsapi",
-      "source_id": "https://link.aps.org/doi/10.1103/y4fg-ltwl",
-      "title": "First Measurement of Energy-Energy Correlators in ${D}^{0}$-Tagged Jets From Proton-Proton Collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$",
-      "url": "https://link.aps.org/doi/10.1103/y4fg-ltwl",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "summary": "In this Letter, we present the first measurement of energy-energy correlators (EECs) in ${\\mathit{D}}^{0}$-tagged jets from proton-proton collisions at $\\sqrt{s}=13\\text{ }\\text{ }\\mathrm{TeV}$. EECs probe the structure of QCD radiation, providing a unique te…",
-      "publisher": "Aps.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://link.aps.org/doi/10.1103/d8tq-vyd7",
-      "source": "newsapi",
-      "source_id": "https://link.aps.org/doi/10.1103/d8tq-vyd7",
-      "title": "Editorial: Selectivity in the Age of Generative Artificial Intelligence",
-      "url": "https://link.aps.org/doi/10.1103/d8tq-vyd7",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "summary": "Author(s): Robert Garisto and Rafael Fernandes[Phys. Rev. Lett. 137, 240001] Published Mon Dec 07, 2026",
-      "publisher": "Aps.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://link.aps.org/doi/10.1103/8trk-3sl6",
-      "source": "newsapi",
-      "source_id": "https://link.aps.org/doi/10.1103/8trk-3sl6",
-      "title": "Elasto-plastocapillarity: Surface-tension-driven flows of yield-stress fluids",
-      "url": "https://link.aps.org/doi/10.1103/8trk-3sl6",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "summary": "Author(s): Maziyar JalaalIn this perspective, the authors introduce elasto-plastocapillarity: surface-tension-driven flows of yield-stress fluids, where capillarity competes with yielding and elastic relaxation. They frame the field’s parameter space, survey …",
-      "publisher": "Aps.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://wattsupwiththat.com/2026/12/07/weekly-climate-and-energy-news-roundup-717/",
-      "source": "newsapi",
-      "source_id": "https://wattsupwiththat.com/2026/12/07/weekly-climate-and-energy-news-roundup-717/",
-      "title": "Weekly Climate and Energy News Roundup #717",
-      "url": "https://wattsupwiththat.com/2026/12/07/weekly-climate-and-energy-news-roundup-717/",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "summary": "\"In wartime, truth is so precious that she should always be attended by a bodyguard of lies.\" – Winston Churchill to Stalin, November 30, 1943 The post Weekly Climate and Energy News Roundup #717 appeared first on Watts Up With That?.",
-      "publisher": "Wattsupwiththat.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://link.aps.org/doi/10.1103/vg1v-dkrh",
-      "source": "newsapi",
-      "source_id": "https://link.aps.org/doi/10.1103/vg1v-dkrh",
-      "title": "How undergraduate physics students use generative AI for computational modeling",
-      "url": "https://link.aps.org/doi/10.1103/vg1v-dkrh",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "summary": "Author(s): Karl Henrik Fredly, Benjamin M. Zwickl, and Tor Ole B. OddenA new study of undergraduate physics students reveals that while generative AI significantly boosts efficiency in coding and debugging, it can also tempt students into bypassing essential …",
-      "publisher": "Aps.org",
-      "delayed_hours": 24
     }
   ],
   "reddit": [],
@@ -6609,8 +6769,8 @@
       "published_at": "2026-12-08T18:09:27+00:00",
       "summary": "",
       "thread_url": "https://news.ycombinator.com/item?id=50812001",
-      "points": 526,
-      "comments": 267,
+      "points": 539,
+      "comments": 280,
       "matched_term": "Jensen Huang",
       "jev": {
         "model": "jev-1.14.0",
