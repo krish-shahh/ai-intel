@@ -1,0 +1,108 @@
+{
+ "version": 2,
+ "date": "2026-12-09",
+ "session": "morning",
+ "tldr": "Secret Nvidia concession to China surfaces; encryption fears still move markets.",
+ "stories": [
+  {
+   "id": "nvidia-china-deal",
+   "scene": "chain",
+   "confidence": "Reported",
+   "question": "What did Nvidia promise China to close a deal?",
+   "sources": [
+    {
+     "label": "BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/article71789834.ece"
+    },
+    {
+     "label": "Economic Times",
+     "url": "https://m.economictimes.com/tech/artificial-intelligence/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/articleshow/136546337.cms"
+    }
+   ],
+   "actors": [
+    {
+     "id": "nvidia",
+     "kind": "company",
+     "label": "Nvidia",
+     "entity": "nvidia",
+     "fact": "Was buying an Israeli company and needed Chinese regulators to approve."
+    },
+    {
+     "id": "china",
+     "kind": "gov",
+     "label": "Chinese regulators",
+     "fact": "Anti-monopoly regulators threatened to block the deal."
+    },
+    {
+     "id": "congress",
+     "kind": "gov",
+     "label": "Congress",
+     "fact": "Released testimony; Huang is due back for more questions."
+    }
+   ],
+   "beats": [
+    {
+     "say": "Nvidia needed China's approval to buy a company. What did it give up to get it?"
+    },
+    {
+     "say": "Chinese anti-monopoly regulators threatened to block Nvidia's purchase of an Israeli company (BusinessLine).",
+     "draw": [
+      {
+       "actor": "nvidia"
+      },
+      {
+       "actor": "china"
+      },
+      {
+       "flow": [
+        "china",
+        "nvidia"
+       ],
+       "label": "threatened"
+      }
+     ]
+    },
+    {
+     "say": "Testimony says Nvidia made a private concession, redacted in documents: not to move key technology to the US (BusinessLine).",
+     "draw": [
+      {
+       "flow": [
+        "nvidia",
+        "china"
+       ],
+       "label": "secret promise"
+      }
+     ]
+    },
+    {
+     "say": "The transcript surfaces days before Jensen Huang returns to Congress for more questions (Economic Times).",
+     "draw": [
+      {
+       "actor": "congress"
+      },
+      {
+       "flow": [
+        "china",
+        "congress"
+       ],
+       "label": "testimony"
+      }
+     ]
+    },
+    {
+     "say": "The excerpts don't say what Nvidia or Huang will answer, or whether the promise broke any rule."
+    }
+   ],
+   "watch": [
+    {
+     "label": "Huang's testimony",
+     "near": "congress"
+    },
+    {
+     "label": "Nvidia response",
+     "near": "nvidia"
+    }
+   ]
+  }
+ ]
+}
