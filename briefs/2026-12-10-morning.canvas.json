@@ -1,0 +1,58 @@
+{
+  "version": 2, "date": "2026-12-10", "session": "morning",
+  "tldr": "Nvidia's 10-Q lists new warnings, Congress eyes China chip limits, and AI memory demand may add $300 to a car.",
+  "stories": [
+    {
+      "id": "nvidia-squeeze", "scene": "chain", "confidence": "Reported",
+      "question": "Why is Nvidia suddenly squeezed from several sides?",
+      "sources": [
+        {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"},
+        {"label": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"},
+        {"label": "Politicalwire", "url": "https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/"}
+      ],
+      "actors": [
+        {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Its 10-Q warns of problems from export compliance to China sales to neocloud troubles (TechCrunch)."},
+        {"id": "congress", "kind": "gov", "label": "Congress", "fact": "Negotiators put provisions from three China chip measures into competing defense bill versions (Yahoo Finance)."},
+        {"id": "warren", "kind": "gov", "label": "Sen. Warren", "fact": "Planned a speech tying the Huang saga to the dangers of self-regulation (Politicalwire)."}
+      ],
+      "beats": [
+        {"say": "Why is the world's biggest AI chip company suddenly facing pressure from every direction?"},
+        {"say": "Start with Nvidia's own quarterly filing. It lists warnings from export compliance to China sales to troubled neocloud customers (TechCrunch).",
+         "draw": [{"actor": "nv"}, {"stamp": "10-Q warnings", "on": "nv"}]},
+        {"say": "Congress is now writing limits on chip sales to China into versions of the annual defense bill (Yahoo Finance).",
+         "draw": [{"actor": "congress"}, {"flow": ["congress", "nv"], "label": "China limits"}]},
+        {"say": "Sen. Warren planned a speech using the Jensen Huang saga to argue tech companies cannot police themselves (Politicalwire).",
+         "draw": [{"actor": "warren"}, {"flow": ["warren", "congress"], "label": "tougher rules"}]},
+        {"say": "The brief's own read: the company's risk list and Washington's agenda are now pointing at the same problem.",
+         "draw": [{"note": "same problem, two audiences", "view": true}]},
+        {"say": "What would change this picture: the final defense bill text, and any response from Nvidia."}
+      ],
+      "watch": [{"label": "final defense bill", "near": "congress"}, {"label": "Nvidia response", "near": "nv"}]
+    },
+    {
+      "id": "dram-cars", "scene": "chain", "confidence": "Estimate",
+      "question": "How can AI make your next car cost more?",
+      "sources": [
+        {"label": "Times of India", "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms"},
+        {"label": "Biztoc", "url": "https://biztoc.com/x/199c2364fa1ffcb5"}
+      ],
+      "actors": [
+        {"id": "dc", "kind": "company", "label": "AI data centers", "fact": "Outbidding carmakers for DRAM memory chips (Times of India)."},
+        {"id": "dram", "kind": "thing", "label": "DRAM chips", "fact": "The memory both data centers and cars need (Times of India)."},
+        {"id": "car", "kind": "company", "label": "Carmakers", "fact": "Subaru paused production at its Indiana plant (Times of India)."}
+      ],
+      "beats": [
+        {"say": "What does an AI data center have to do with the price of a car?"},
+        {"say": "Both need DRAM, the memory chips that hold data a processor is working on (Times of India).",
+         "draw": [{"actor": "dc"}, {"actor": "dram"}, {"flow": ["dram", "dc"], "label": "memory"}]},
+        {"say": "Data centers are outbidding carmakers for those chips (Times of India).",
+         "draw": [{"actor": "car"}, {"block": "dc", "on": ["dram", "car"]}]},
+        {"say": "Subaru has already paused production at its Indiana plant (Times of India).",
+         "draw": [{"stamp": "Paused", "on": "car"}]},
+        {"say": "One industry estimate says the scramble adds about 300 dollars to an average new car in 2027 (Times of India)."},
+        {"say": "Western Digital's biggest customers describe data center spending through 2031, so the pull may last (Biztoc)."}
+      ],
+      "watch": [{"label": "DRAM prices", "near": "dram"}, {"label": "more plant pauses", "near": "car"}]
+    }
+  ]
+}

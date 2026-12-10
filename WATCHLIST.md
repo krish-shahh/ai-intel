@@ -94,3 +94,5 @@ Unresolved threads carried across briefs. Each routine reads this before searchi
 - [[darioamodei]] says Anthropic's policy position "will be clear soon"; watching for it (opened 2026-12-07)
 - NYT v. SpaceX (Grok): filed Dec 8 in San Francisco federal court alleging Grok was trained on and regurgitates Times articles (The Verge); watching for SpaceX's response and relief sought (opened 2026-12-08)
 - Broadcom fiscal Q4 earnings Wednesday Dec 9: watching AI chip revenue vs expectations (opened 2026-12-08)
+- Congress China chip limits in the defense bill: provisions from three measures sit in competing versions; watching final text and Nvidia's response (opened 2026-12-10)
+- DRAM squeeze on carmakers: Mobility Global estimates ~$300 added per new car in 2027, Subaru Indiana paused; watching DRAM pricing and more plant pauses (opened 2026-12-10)
