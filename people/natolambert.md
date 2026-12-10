@@ -40,3 +40,5 @@ Nathan Lambert is an AI researcher specializing in reinforcement learning from h
 - **2026-06-06** Flagged rapid political pressure to ban AI "distillation attacks," warning that early legislation could trigger serious unintended second-order effects. [Substack](https://substack.com/@natolambert/note/c-248222393)
 
 - **2026-12-07** Posted a piece on human and organizational factors in the AI race, crediting Anthropic with strong organization design and Gemini's resurgence partly to it; also called Dario "extremely honest" for explaining policy positions publicly. [X](https://x.com/natolambert/status/2130062432311836708) · [X](https://x.com/natolambert/status/2130020324662239349) (first-hand)
+
+- **2026-12-09 (evening)** Argues misuse liability should sit with whoever delivers inference, and that freezing the open-weights frontier would concentrate power; opinion. [X](https://x.com/natolambert/status/2130724775253455011)

@@ -171,3 +171,5 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 - **2026-12-05 (evening)** Google's Antigravity coding tool says it reached 5 million weekly active users (company-reported, via X). [X @_mohansolo](https://x.com/_mohansolo/status/2129336314948681895)
 
 - **2026-12-08 (evening)** LangChain pushes "persistent agents" as the next form factor via a white paper (X, company-authored). Separately, Microsoft's Brad Smith said AI agents use a "language" humans can't read (Ars Technica summary; evidence not in the excerpt) and called for rules. OpenAI's ChatGPT gave "dots" their own email addresses (X). [X](https://x.com/hwchase17/status/2130361119625879797) · [Ars Technica](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/) · [X](https://x.com/ChatGPT/status/2130424188087533570)
+
+- **2026-12-09 (evening)** LangChain launched LangSmith Managed Agents (persistent agents with schedules, memory, sandboxes, per-user auth; free for new users), amplified by many team reposts; no independent test in the record. [X](https://x.com/PigeonDeskAI/status/2130722509729190249)

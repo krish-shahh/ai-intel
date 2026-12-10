@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "date": "2026-12-09",
+ "session": "evening",
+ "tldr": "Anthropic reports 7x more merged changes with fewer reverts; a data center built to slow down.",
+ "stories": [
+  {
+   "id": "anthropic-reverts",
+   "scene": "before_after",
+   "confidence": "Company claim",
+   "question": "Can AI-written code ship faster without breaking more?",
+   "sources": [
+    {
+     "label": "X (ClaudeDevs)",
+     "url": "https://x.com/ClaudeDevs/status/2130803209757458886"
+    }
+   ],
+   "actors": [],
+   "beats": [
+    {
+     "say": "If AI writes more of the code, does more of it break?"
+    },
+    {
+     "say": "Anthropic says that from June to October it merged 7x as many changes across Claude Code and its apps (ClaudeDevs on X).",
+     "draw": [
+      {
+       "panel": "before",
+       "title": "June",
+       "lines": [
+        "Baseline number of merged changes"
+       ]
+      },
+      {
+       "panel": "after",
+       "title": "October",
+       "lines": [
+        "7x as many merged changes"
+       ]
+      }
+     ]
+    },
+    {
+     "say": "Over the same months, its revert rate fell by two thirds (ClaudeDevs on X).",
+     "draw": [
+      {
+       "panel": "before",
+       "title": "June",
+       "lines": [
+        "Baseline revert rate"
+       ]
+      },
+      {
+       "panel": "after",
+       "title": "October",
+       "lines": [
+        "Revert rate down by two thirds"
+       ]
+      }
+     ]
+    },
+    {
+     "say": "The company also wrote up how it decides which pull requests still need a human reviewer, and tested that rule against a year of real incidents (ClaudeDevs on X)."
+    },
+    {
+     "say": "This is Anthropic's own account. The post gives no baseline counts, and the write-up wasn't in the records."
+    }
+   ],
+   "watch": []
+  },
+  {
+   "id": "flexible-datacenter",
+   "scene": "chain",
+   "confidence": "Reported",
+   "question": "What if a data center could slow down when the grid is stressed?",
+   "sources": [
+    {
+     "label": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    }
+   ],
+   "actors": [
+    {
+     "id": "grid",
+     "kind": "gov",
+     "label": "Grid operators",
+     "fact": "Are scrambling to meet the electricity needs of AI data centers (IEEE Spectrum)."
+    },
+    {
+     "id": "dc",
+     "kind": "thing",
+     "label": "96 MW data center",
+     "fact": "Due to begin operating in early 2027 (IEEE Spectrum)."
+    },
+    {
+     "id": "hawley",
+     "kind": "gov",
+     "label": "Sen. Hawley",
+     "fact": "Introduced a data center moratorium bill, the first from a Republican (TechCrunch)."
+    }
+   ],
+   "beats": [
+    {
+     "say": "AI data centers eat huge amounts of power. What if one could ease off when the grid is struggling?"
+    },
+    {
+     "say": "Most data centers run flat out to make as many AI tokens as they can. Grid operators are scrambling to keep up (IEEE Spectrum).",
+     "draw": [
+      {
+       "actor": "grid"
+      },
+      {
+       "actor": "dc"
+      },
+      {
+       "flow": [
+        "grid",
+        "dc"
+       ],
+       "label": "power"
+      }
+     ]
+    },
+    {
+     "say": "This 96-megawatt site, due in early 2027, will slow, pause or delay compute when the grid signals strain. It won't switch to backup power (IEEE Spectrum).",
+     "draw": [
+      {
+       "flow": [
+        "dc",
+        "grid"
+       ],
+       "label": "eases off"
+      }
+     ]
+    },
+    {
+     "say": "Meanwhile, Sen. Josh Hawley filed a data center moratorium bill, the first from a Republican. Midterm results showed data centers are unpopular with voters (TechCrunch).",
+     "draw": [
+      {
+       "actor": "hawley"
+      },
+      {
+       "block": "hawley",
+       "on": [
+        "grid",
+        "dc"
+       ]
+      }
+     ]
+    },
+    {
+     "say": "Nothing in the records says whether the bill has co-sponsors or whether other sites will copy the flexible design."
+    }
+   ],
+   "watch": [
+    {
+     "label": "bill co-sponsors",
+     "near": "hawley"
+    },
+    {
+     "label": "early 2027 start",
+     "near": "dc"
+    }
+   ]
+  }
+ ]
+}

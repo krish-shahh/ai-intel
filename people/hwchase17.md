@@ -15,3 +15,5 @@ Harrison Chase is co-founder and CEO of LangChain, the company behind the widely
 - **2026-06-06** Shipped LangChain Engine: an agent that mines LangSmith production traces, patches agent code, and sets up evals autonomously. [LangChain Blog](https://www.langchain.com/blog)
 
 - **2026-12-08** LangChain published a white paper and a long post on "persistent agents" (goal outlasts one run, always on, improves over time); he posted it and many team members and others reposted. Company-authored framing. [X](https://x.com/hwchase17/status/2130361119625879797)
+
+- **2026-12-09 (evening)** Posted that off-the-shelf persistent agents are coming ("content design" and a general company harness) after LangSmith Managed Agents launched today with schedules, memory, sandboxes and per-user auth; company-authored. [X](https://x.com/hwchase17/status/2130791148344205769)
