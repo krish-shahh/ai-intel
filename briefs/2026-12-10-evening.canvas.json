@@ -1,0 +1,55 @@
+{
+  "version": 2, "date": "2026-12-10", "session": "evening",
+  "tldr": "Huang says Nvidia will keep ownership of chip systems it supplies, and an Anthropic data center is on hold.",
+  "stories": [
+    {
+      "id": "nvidia-ownership", "scene": "flow", "confidence": "Reported",
+      "question": "How do you stop chips being smuggled after a sale?",
+      "sources": [
+        {"label": "The Verge", "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"},
+        {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion"}
+      ],
+      "actors": [
+        {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Will adopt a new compliance policy in response to chip-smuggling concerns (The Verge)."},
+        {"id": "cloud", "kind": "company", "label": "Regional clouds", "fact": "Regional cloud providers receive computer systems from Nvidia (The Verge)."},
+        {"id": "house", "kind": "gov", "label": "House Intelligence", "fact": "Held a closed-door hearing where Huang appeared (The Verge)."}
+      ],
+      "beats": [
+        {"say": "If a chip can be resold after a sale, how does the maker stop it ending up where it shouldn't?"},
+        {"say": "Nvidia supplies computer systems to regional cloud providers (The Verge).",
+         "draw": [{"actor": "nv"}, {"actor": "cloud"}, {"flow": ["nv", "cloud"], "label": "systems"}]},
+        {"say": "Jensen Huang says Nvidia will now retain ownership of those systems, as a response to smuggling concerns (The Verge).",
+         "draw": [{"stamp": "Nvidia keeps ownership", "on": "nv"}]},
+        {"say": "He set this out in remarks prepared for a closed-door House Intelligence Committee hearing, his third appearance in Congress this month (TechCrunch).",
+         "draw": [{"actor": "house"}, {"flow": ["house", "nv"], "label": "hearing"}]},
+        {"say": "The brief's own read: owning the systems is a different promise from selling them, and the record does not say how it would be checked.",
+         "draw": [{"note": "a promise, not yet a mechanism", "view": true}]},
+        {"say": "What would change this picture: the policy's details, and how lawmakers respond."}
+      ],
+      "watch": [{"label": "policy details", "near": "nv"}, {"label": "lawmakers' response", "near": "house"}]
+    },
+    {
+      "id": "nscale-anthropic", "scene": "chain", "confidence": "Headline",
+      "question": "Can one company's cutbacks stall another's data center?",
+      "sources": [
+        {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites"}
+      ],
+      "actors": [
+        {"id": "nscale", "kind": "company", "label": "Nscale", "fact": "Says it is halting construction at a data center being built for Anthropic (TechCrunch)."},
+        {"id": "anth", "kind": "company", "label": "Anthropic", "fact": "The customer the halted data center is being built for (TechCrunch)."},
+        {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "TechCrunch's headline says its austerity is biting Nscale."}
+      ],
+      "beats": [
+        {"say": "Can one company's cutbacks stall another company's data center?"},
+        {"say": "Nscale is building a data center for Anthropic (TechCrunch).",
+         "draw": [{"actor": "nscale"}, {"actor": "anth"}, {"flow": ["nscale", "anth"], "label": "data center"}]},
+        {"say": "Nscale says it is now halting construction (TechCrunch).",
+         "draw": [{"stamp": "Halted", "on": "nscale"}]},
+        {"say": "TechCrunch's headline blames Nvidia's austerity. The summary does not say what Nvidia changed (TechCrunch).",
+         "draw": [{"actor": "nv"}, {"flow": ["nv", "nscale"], "label": "austerity"}]},
+        {"say": "What would change this picture: what Nvidia changed, and whether construction restarts."}
+      ],
+      "watch": [{"label": "what Nvidia changed", "near": "nv"}, {"label": "restart", "near": "nscale"}]
+    }
+  ]
+}

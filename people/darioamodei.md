@@ -140,3 +140,5 @@ Dario Amodei is co-founder and CEO of Anthropic, the AI safety company behind th
 - **2026-12-09** Gergely Orosz (reposted by steipete) calls Dario's open account of drafting AI bills "regulatory capture"; opinion, full quote not in the record. [X](https://x.com/GergelyOrosz/status/2130446724221305334)
 
 - **2026-12-09 (evening)** Hacker News (531 points) carries a headline that Dario approved torrenting 5M books from LibGen, per lawsuit filings; headline only, no body in the record. Business Insider says a job post for in-house robot builds was removed after it asked Anthropic. [Hacker News](https://news.ycombinator.com/item?id=50826766) · [Business Insider](https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12)
+
+- **2026-12-10 (evening)** Hacker News (23 points) links TIME naming him its 2026 Person of the Year; headline only, no article text in the record. [TIME](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) · [HN](https://news.ycombinator.com/item?id=50837761)
