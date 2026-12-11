@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:20:27.722072+00:00",
+  "generated_at": "2026-12-11T00:20:27.041916+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -7,13 +7,13 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 0,
-    "x": 13,
+    "hackernews": 1,
+    "x": 0,
     "polymarket": 0,
-    "rss": 9,
+    "rss": 24,
     "arxiv": 0,
-    "sec_edgar": 4,
-    "github": 4,
+    "sec_edgar": 1,
+    "github": 0,
     "github_trending": 12,
     "gdelt": 0,
     "newsapi": 98,
@@ -54,38 +54,6 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "published_at": "2026-12-10T00:38:14+00:00",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.43,
-        "recommended": true,
-        "relevance_confidence": 0.62,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.01,
-          "3": 0.55,
-          "4": 0.44
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.75,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.2,
-          "policy_business": 0.8,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html",
       "source": "newsapi",
       "source_id": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html",
@@ -119,6 +87,136 @@
       }
     },
     {
+      "id": "newsapi:https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "source": "newsapi",
+      "source_id": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "published_at": "2026-12-09T11:30:00+00:00",
+      "summary": "MIT’s Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system, enabling researchers from MIT and other eligible institutions to access quantum research capabilities as they pursue solutions to some …",
+      "publisher": "Mit.edu",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.25,
+        "recommended": true,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.06,
+          "3": 0.61,
+          "4": 0.33
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.89,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.91,
+          "policy_business": 0.01,
+          "other_technology": 0.07
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published_at": "2026-12-10T21:28:16+00:00",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.19,
+        "recommended": true,
+        "relevance_confidence": 0.8,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.02,
+          "3": 0.76,
+          "4": 0.22
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.16,
+          "policy_business": 0.84,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "ars-technica-technology:https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "ars-technica-technology",
+      "source_id": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "published_at": "2026-12-10T21:02:53+00:00",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "name": "Ars Technica Technology",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.14,
+        "recommended": true,
+        "relevance_confidence": 0.72,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.07,
+          "3": 0.68,
+          "4": 0.24
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.99
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/84daa42c1f4e0b03",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/84daa42c1f4e0b03",
+      "title": "Inside the Freakout Over Encryption",
+      "url": "https://biztoc.com/x/84daa42c1f4e0b03",
+      "published_at": "2026-12-09T11:14:22+00:00",
+      "summary": "Leading artificial intelligence models recently identified a weakness in a common encryption standard used widely on the internet, according to people with knowledge of the matter.",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.1,
+        "recommended": true,
+        "relevance_confidence": 0.69,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.07,
+          "3": 0.66,
+          "4": 0.24
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.58,
+          "developer_tools": 0.02,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.39
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
       "source": "newsapi",
       "source_id": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
@@ -148,6 +246,70 @@
           "hardware_datacenters": 0.0,
           "policy_business": 1.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published_at": "2026-12-10T21:20:03+00:00",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.08,
+        "recommended": true,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.09,
+          "3": 0.71,
+          "4": 0.19
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.16,
+          "policy_business": 0.84,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published_at": "2026-12-10T21:59:56+00:00",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.02,
+        "recommended": true,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.06,
+          "3": 0.85,
+          "4": 0.09
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.49,
+        "topic_probabilities": {
+          "ai_models_research": 0.59,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.4
         }
       }
     },
@@ -223,7 +385,7 @@
       "source_id": "magnitudedev/magnitude",
       "title": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -246,6 +408,103 @@
           "developer_tools": 0.51,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "published_at": "2026-12-10T14:58:02+00:00",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.0,
+        "recommended": true,
+        "relevance_confidence": 0.86,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.08,
+          "3": 0.83,
+          "4": 0.09
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.96,
+          "policy_business": 0.04,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "published_at": "2026-12-10T19:29:32+00:00",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.97,
+        "recommended": true,
+        "relevance_confidence": 0.92,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.06,
+          "3": 0.91,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms",
+      "title": "AI data centers are competing with carmakers for the same memory chips, and a new industry estimate suggests that the race to build more powerful AI could add $300 to the cost of an average new car in 2027",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms",
+      "published_at": "2026-12-09T11:17:13+00:00",
+      "summary": "AI data centers are outbidding carmakers for DRAM memory chips, and automotive-data firm Mobility Global estimates the scramble will add about $300 to the price of an average new car in 2027. Subaru has already paused production at its Indiana plant, while GM…",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.97,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.11,
+          "3": 0.78,
+          "4": 0.1
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.84,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.87,
+          "policy_business": 0.13,
           "other_technology": 0.0
         }
       }
@@ -280,6 +539,70 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.35,
           "other_technology": 0.26
+        }
+      }
+    },
+    {
+      "id": "nvidia-developer-blog:https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/feed/",
+      "source": "nvidia-developer-blog",
+      "source_id": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/feed/",
+      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/feed/",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "summary": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+      "name": "NVIDIA Developer Blog",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.95,
+        "recommended": true,
+        "relevance_confidence": 0.83,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.12,
+          "3": 0.8,
+          "4": 0.08
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.36,
+        "topic_probabilities": {
+          "ai_models_research": 0.47,
+          "developer_tools": 0.49,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.04
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.94,
+        "recommended": true,
+        "relevance_confidence": 0.9,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.09,
+          "3": 0.88,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.98,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.02
         }
       }
     },
@@ -346,6 +669,38 @@
           "hardware_datacenters": 0.0,
           "policy_business": 1.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "published_at": "2026-12-10T16:39:55+00:00",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.89,
+        "recommended": true,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.12,
+          "3": 0.86,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.99,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.01
         }
       }
     },
@@ -448,6 +803,39 @@
       }
     },
     {
+      "id": "newsapi:https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/",
+      "source": "newsapi",
+      "source_id": "https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/",
+      "title": "Elizabeth Warren’s Next Target Is AI Companies",
+      "url": "https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/",
+      "published_at": "2026-12-09T11:25:41+00:00",
+      "summary": "“Sen. Elizabeth Warren (D-MA) is set to argue in a speech Wednesday that the Jensen Huang saga highlights the dangers of allowing tech companies to self-regulate, previewing how Democrats plan to push for tougher artificial-intelligence rules when they take b…",
+      "publisher": "Politicalwire.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.85,
+        "recommended": true,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.17,
+          "3": 0.79,
+          "4": 0.03
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
       "source": "newsapi",
       "source_id": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
@@ -477,40 +865,6 @@
           "hardware_datacenters": 0.03,
           "policy_business": 0.56,
           "other_technology": 0.11
-        }
-      }
-    },
-    {
-      "id": "tldr-dev:https://tldr.tech/dev/2026-12-10",
-      "source": "tldr-dev",
-      "source_id": "https://tldr.tech/dev/2026-12-10",
-      "title": "State of Production AI 2026 ⚡, React Native 0.89 📱, AI's water and power use 💧",
-      "url": "https://tldr.tech/dev/2026-12-10",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "summary": "",
-      "name": "TLDR Dev",
-      "kind": "newsletter",
-      "publisher": "TLDR",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.8,
-        "recommended": true,
-        "relevance_confidence": 0.61,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.07,
-          "2": 0.16,
-          "3": 0.62,
-          "4": 0.14
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.26,
-        "topic_probabilities": {
-          "ai_models_research": 0.41,
-          "developer_tools": 0.27,
-          "hardware_datacenters": 0.14,
-          "policy_business": 0.03,
-          "other_technology": 0.15
         }
       }
     },
@@ -586,8 +940,8 @@
       "source_id": "langbot-app/LangBot",
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
-      "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
       "jev": {
@@ -610,6 +964,38 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "published_at": "2026-12-10T15:20:13+00:00",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.77,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.23,
+          "3": 0.77,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.74,
+        "topic_probabilities": {
+          "ai_models_research": 0.79,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.2,
+          "other_technology": 0.01
         }
       }
     },
@@ -647,12 +1033,45 @@
       }
     },
     {
+      "id": "newsapi:https://m.economictimes.com/industry/healthcare/biotech/healthcare/how-do-ai-powered-medical-robots-read-human-tissue-to-detect-diseases/articleshow/136590726.cms",
+      "source": "newsapi",
+      "source_id": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/how-do-ai-powered-medical-robots-read-human-tissue-to-detect-diseases/articleshow/136590726.cms",
+      "title": "How do AI-powered medical robots read human tissue to detect diseases?",
+      "url": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/how-do-ai-powered-medical-robots-read-human-tissue-to-detect-diseases/articleshow/136590726.cms",
+      "published_at": "2026-12-09T11:24:38+00:00",
+      "summary": "Researchers are on the brink of revolutionizing medical diagnostics with robots designed to assist physicians in examining human tissue for abnormalities. Utilizing advanced sensors, these robots measure tissue stiffness and apply precise pressure during eval…",
+      "publisher": "Economictimes.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.75,
+        "recommended": true,
+        "relevance_confidence": 0.78,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.25,
+          "3": 0.74,
+          "4": 0.01
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.55,
+        "topic_probabilities": {
+          "ai_models_research": 0.36,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.64
+        }
+      }
+    },
+    {
       "id": "github_trending:sponsors/PurpleDoubleD",
       "source": "github_trending",
       "source_id": "sponsors/PurpleDoubleD",
       "title": "sponsors/PurpleDoubleD",
       "url": "https://github.com/sponsors/PurpleDoubleD",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -676,6 +1095,72 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "published_at": "2026-12-10T21:14:59+00:00",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.73,
+        "recommended": true,
+        "relevance_confidence": 0.73,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.28,
+          "3": 0.69,
+          "4": 0.02
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.97,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "a16z-news:https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "source": "a16z-news",
+      "source_id": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "title": "Uncovering Hidden Giants in the Industrial Stack",
+      "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "published_at": "2026-12-10T15:33:06+00:00",
+      "summary": "AI for Continuous Manufacturing",
+      "name": "a16z News",
+      "kind": "newsletter",
+      "publisher": "a16z",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.7,
+        "recommended": true,
+        "relevance_confidence": 0.72,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.25,
+          "3": 0.7,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.5,
+        "topic_probabilities": {
+          "ai_models_research": 0.6,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.17,
+          "other_technology": 0.21
         }
       }
     },
@@ -713,41 +1198,67 @@
       }
     },
     {
-      "id": "x:2130831125681693005",
-      "source": "x",
-      "source_id": "2130831125681693005",
-      "title": "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even",
-      "url": "https://x.com/simonw/status/2130831125681693005",
-      "published_at": "2026-12-10T01:05:03+00:00",
-      "summary": "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards Video also introduces the new datasette-llama-server plugin for running local modals https://www.youtube.com/watch?v=_cUd4W6HMXI",
-      "author": "simonw",
-      "engagement": {
-        "likes": 179,
-        "reposts": 13,
-        "replies": 137,
-        "quotes": 7,
-        "views": 19770
-      },
+      "id": "nvidia-developer-blog:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/feed/",
+      "source": "nvidia-developer-blog",
+      "source_id": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/feed/",
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/feed/",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+      "name": "NVIDIA Developer Blog",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.62,
+        "relevance_score": 2.64,
+        "recommended": true,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.04,
+          "2": 0.3,
+          "3": 0.64,
+          "4": 0.02
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.97,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source": "newsapi",
+      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "published_at": "2026-12-09T11:21:14+00:00",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…",
+      "publisher": "The Verge",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.64,
         "recommended": true,
         "relevance_confidence": 0.68,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.01,
-          "2": 0.36,
-          "3": 0.63,
-          "4": 0.0
+          "1": 0.04,
+          "2": 0.3,
+          "3": 0.65,
+          "4": 0.01
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.65,
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
         "topic_probabilities": {
-          "ai_models_research": 0.72,
-          "developer_tools": 0.28,
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "policy_business": 0.98,
+          "other_technology": 0.01
         }
       }
     },
@@ -851,6 +1362,38 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "published_at": "2026-12-10T17:37:01+00:00",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.58,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.05,
+          "2": 0.37,
+          "3": 0.54,
+          "4": 0.04
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.64,
+        "topic_probabilities": {
+          "ai_models_research": 0.21,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.07,
+          "other_technology": 0.71
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.insurancejournal.com/news/international/2026/12/09/895108.htm",
       "source": "newsapi",
       "source_id": "https://www.insurancejournal.com/news/international/2026/12/09/895108.htm",
@@ -913,6 +1456,71 @@
           "hardware_datacenters": 0.97,
           "policy_business": 0.01,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.55,
+        "recommended": true,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.4,
+          "3": 0.58,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.39,
+        "topic_probabilities": {
+          "ai_models_research": 0.3,
+          "developer_tools": 0.08,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.11,
+          "other_technology": 0.51
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.thehindubusinessline.com/news/india-must-incentivise-buyers-of-homegrown-chips-says-ivp-semi-founder-raja-manickam/article71794623.ece",
+      "source": "newsapi",
+      "source_id": "https://www.thehindubusinessline.com/news/india-must-incentivise-buyers-of-homegrown-chips-says-ivp-semi-founder-raja-manickam/article71794623.ece",
+      "title": "India must incentivise buyers of homegrown chips, says iVP Semi Founder Raja Manickam",
+      "url": "https://www.thehindubusinessline.com/news/india-must-incentivise-buyers-of-homegrown-chips-says-ivp-semi-founder-raja-manickam/article71794623.ece",
+      "published_at": "2026-12-09T11:07:43+00:00",
+      "summary": "India should back homegrown chips with buyer incentives and a five-year auto-like protection runway, says iVP Semi founder.",
+      "publisher": "BusinessLine",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.54,
+        "recommended": true,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.06,
+          "2": 0.35,
+          "3": 0.58,
+          "4": 0.01
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.49,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.59,
+          "policy_business": 0.41,
+          "other_technology": 0.0
         }
       }
     },
@@ -1049,44 +1657,12 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "published_at": "2026-12-10T10:00:00+00:00",
-      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.47,
-        "recommended": true,
-        "relevance_confidence": 0.53,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.07,
-          "2": 0.4,
-          "3": 0.51,
-          "4": 0.02
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.66,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.02,
-          "hardware_datacenters": 0.25,
-          "policy_business": 0.0,
-          "other_technology": 0.73
-        }
-      }
-    },
-    {
       "id": "github_trending:sponsors/mksglu",
       "source": "github_trending",
       "source_id": "sponsors/mksglu",
       "title": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1110,6 +1686,38 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "published_at": "2026-12-10T20:00:01+00:00",
+      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.46,
+        "recommended": true,
+        "relevance_confidence": 0.56,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.37,
+          "3": 0.55,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.69,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.75,
+          "other_technology": 0.25
         }
       }
     },
@@ -1185,7 +1793,7 @@
       "source_id": "koala73/worldmonitor",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1246,6 +1854,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+      "source": "newsapi",
+      "source_id": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+      "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
+      "url": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+      "published_at": "2026-12-09T11:30:00+00:00",
+      "summary": "WD’s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25% more capacity in UltraSMR mode.",
+      "publisher": "Tom's Hardware UK",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.38,
+        "recommended": true,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.09,
+          "2": 0.46,
+          "3": 0.43,
+          "4": 0.02
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 1.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990",
       "source": "newsapi",
       "source_id": "https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990",
@@ -1284,7 +1925,7 @@
       "source_id": "hindsightai/hindsight",
       "title": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "Hindsight: Agent Memory That Learns",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1317,7 +1958,7 @@
       "source_id": "MiniMax-AI/minimax-code",
       "title": "MiniMax-AI/minimax-code",
       "url": "https://github.com/MiniMax-AI/minimax-code",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1341,38 +1982,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "published_at": "2026-12-10T02:00:00+00:00",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.35,
-        "recommended": true,
-        "relevance_confidence": 0.65,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.58,
-          "3": 0.38,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.89,
-        "topic_probabilities": {
-          "ai_models_research": 0.05,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.91,
-          "other_technology": 0.04
         }
       }
     },
@@ -1448,7 +2057,7 @@
       "source_id": "sponsors/zed-industries",
       "title": "sponsors/zed-industries",
       "url": "https://github.com/sponsors/zed-industries",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1679,7 +2288,7 @@
       "source_id": "forcedotcom/sf-skills",
       "title": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1740,6 +2349,72 @@
       }
     },
     {
+      "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
+      "title": "Amazon Robotics' chief technologist has a personal reason for wanting robots to move beyond warehouses: His 85-year-old father needs help getting into bed, and he wants technology that can assist him at home",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
+      "published_at": "2026-12-09T11:12:56+00:00",
+      "summary": "Tye Brady of Amazon Robotics envisions robots that can assist elderly individuals with mobility issues at home. Jonathan Hurst from Agility Robotics mentioned that effective assistance will require a significant amount of time and testing. While robots are cu…",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.2,
+        "recommended": true,
+        "relevance_confidence": 0.71,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.65,
+          "3": 0.27,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.03,
+          "other_technology": 0.96
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.thehindubusinessline.com/news/science/claude-helped-find-dwarf-planet-candidate-anthropic-says/article71794364.ece",
+      "source": "newsapi",
+      "source_id": "https://www.thehindubusinessline.com/news/science/claude-helped-find-dwarf-planet-candidate-anthropic-says/article71794364.ece",
+      "title": "Claude helped find dwarf planet candidate, Anthropic says",
+      "url": "https://www.thehindubusinessline.com/news/science/claude-helped-find-dwarf-planet-candidate-anthropic-says/article71794364.ece",
+      "published_at": "2026-12-09T11:11:38+00:00",
+      "summary": "Nolan Koblischke, a PhD student at the University of Toronto studying galaxies, used Claude to find a new dwarf planet candidate hidden in public telescope data",
+      "publisher": "BusinessLine",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.19,
+        "recommended": true,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.12,
+          "2": 0.57,
+          "3": 0.31,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.93,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.07
+        }
+      }
+    },
+    {
       "id": "newsapi:https://abcnews.com/Technology/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138781175",
       "source": "newsapi",
       "source_id": "https://abcnews.com/Technology/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138781175",
@@ -1758,6 +2433,39 @@
           "0": 0.0,
           "1": 0.13,
           "2": 0.64,
+          "3": 0.23,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.02,
+          "other_technology": 0.98
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+      "source": "newsapi",
+      "source_id": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+      "title": "UK says Iranian state actors likely carried out July cyberattack",
+      "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+      "published_at": "2026-12-09T11:30:21+00:00",
+      "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company",
+      "publisher": "Abcnews.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.08,
+        "recommended": true,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.15,
+          "2": 0.61,
           "3": 0.23,
           "4": 0.0
         },
@@ -1877,7 +2585,7 @@
       "source_id": "NousResearch/hermes-agent",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "The agent that grows with you",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1905,42 +2613,37 @@
       }
     },
     {
-      "id": "x:2130885396573925702",
-      "source": "x",
-      "source_id": "2130885396573925702",
-      "title": "🌴🌴 Miami 🌴🌴 Cybercab rides start 11am EST tomorrow",
-      "url": "https://x.com/robotaxi/status/2130885396573925702",
-      "published_at": "2026-12-10T04:40:43+00:00",
-      "summary": "🌴🌴 Miami 🌴🌴 Cybercab rides start 11am EST tomorrow",
-      "author": "robotaxi",
-      "engagement": {
-        "likes": 6055,
-        "reposts": 580,
-        "replies": 216,
-        "quotes": 132,
-        "views": 339249
-      },
-      "reposted_by": "elonmusk",
+      "id": "hackernews:50837761",
+      "source": "hackernews",
+      "source_id": "50837761",
+      "title": "Dario Amodei Is TIME's 2026 Person of the Year",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "published_at": "2026-12-10T13:11:53+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50837761",
+      "points": 23,
+      "comments": 10,
+      "matched_term": "Dario Amodei",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.0,
-        "recommended": true,
-        "relevance_confidence": 0.52,
+        "relevance_score": 1.99,
+        "recommended": false,
+        "relevance_confidence": 0.53,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.27,
-          "2": 0.44,
-          "3": 0.27,
-          "4": 0.01
+          "0": 0.0,
+          "1": 0.28,
+          "2": 0.46,
+          "3": 0.24,
+          "4": 0.02
         },
         "topic": "other_technology",
-        "topic_confidence": 0.8,
+        "topic_confidence": 0.34,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
+          "ai_models_research": 0.29,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.16,
-          "other_technology": 0.84
+          "policy_business": 0.24,
+          "other_technology": 0.47
         }
       }
     },
@@ -2082,7 +2785,7 @@
       "source_id": "elastic/elasticsearch",
       "title": "elastic/elasticsearch",
       "url": "https://github.com/elastic/elasticsearch",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "Free and Open Source, Distributed, RESTful Search Engine",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2110,108 +2813,102 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-      "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn't […]",
-      "name": "The Verge",
+      "id": "a16z-news:https://www.a16z.news/p/investing-in-tacit-labs",
+      "source": "a16z-news",
+      "source_id": "https://www.a16z.news/p/investing-in-tacit-labs",
+      "title": "Investing in Tacit Labs",
+      "url": "https://www.a16z.news/p/investing-in-tacit-labs",
+      "published_at": "2026-12-10T14:02:35+00:00",
+      "summary": "This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice.",
+      "name": "a16z News",
+      "kind": "newsletter",
+      "publisher": "a16z",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.81,
+        "relevance_score": 1.69,
         "recommended": false,
-        "relevance_confidence": 0.68,
+        "relevance_confidence": 0.25,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.27,
-          "2": 0.63,
-          "3": 0.09,
-          "4": 0.0
+          "0": 0.1,
+          "1": 0.37,
+          "2": 0.27,
+          "3": 0.25,
+          "4": 0.01
         },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
+        "topic": "policy_business",
+        "topic_confidence": 0.91,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
+          "ai_models_research": 0.04,
+          "developer_tools": 0.01,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
+          "policy_business": 0.93,
+          "other_technology": 0.02
         }
       }
     },
     {
-      "id": "x:2130923161474793487",
-      "source": "x",
-      "source_id": "2130923161474793487",
-      "title": "特斯拉辅助驾驶，现已可在中国大陆所有特斯拉门店体验！🎉",
-      "url": "https://x.com/Tesla_Asia/status/2130923161474793487",
-      "published_at": "2026-12-10T07:10:46+00:00",
-      "summary": "特斯拉辅助驾驶，现已可在中国大陆所有特斯拉门店体验！🎉",
-      "author": "Tesla_Asia",
-      "engagement": {
-        "likes": 2893,
-        "reposts": 317,
-        "replies": 150,
-        "quotes": 89,
-        "views": 283743
-      },
-      "reposted_by": "elonmusk",
+      "id": "newsapi:https://timesofindia.indiatimes.com/world/us/obama-recalls-musks-2015-warning-at-the-white-house-that-ai-could-destroy-humanity/articleshow/136590280.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/world/us/obama-recalls-musks-2015-warning-at-the-white-house-that-ai-could-destroy-humanity/articleshow/136590280.cms",
+      "title": "Obama recalls Musk's 2015 warning at the White House that AI could destroy humanity",
+      "url": "https://timesofindia.indiatimes.com/world/us/obama-recalls-musks-2015-warning-at-the-white-house-that-ai-could-destroy-humanity/articleshow/136590280.cms",
+      "published_at": "2026-12-09T11:16:28+00:00",
+      "summary": "“In 2015, Elon Musk calls, and this is obviously pre-MAGA, pre-DOGE Elon. This is SpaceX and Tesla and clean energy Elon,” Obama said, referring to Musk's involvement with the Department of Government Efficiency during Donald Trump's second administration. Ob…",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.73,
+        "relevance_score": 1.69,
         "recommended": false,
         "relevance_confidence": 0.61,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.37,
+          "1": 0.39,
           "2": 0.53,
-          "3": 0.1,
+          "3": 0.08,
           "4": 0.0
         },
-        "topic": "other_technology",
-        "topic_confidence": 0.5,
+        "topic": "policy_business",
+        "topic_confidence": 0.52,
         "topic_probabilities": {
-          "ai_models_research": 0.09,
+          "ai_models_research": 0.12,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.31,
-          "other_technology": 0.6
+          "policy_business": 0.62,
+          "other_technology": 0.26
         }
       }
     },
     {
-      "id": "tldr-tech:https://tldr.tech/tech/2026-12-10",
-      "source": "tldr-tech",
-      "source_id": "https://tldr.tech/tech/2026-12-10",
-      "title": "Gemini minis 🤖, Meta universal brain model 🧠, figuring stuff out 💡",
-      "url": "https://tldr.tech/tech/2026-12-10",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "summary": "",
-      "name": "TLDR",
-      "kind": "newsletter",
-      "publisher": "TLDR",
+      "id": "newsapi:https://biztoc.com/x/aadbbf1e40cb7c02",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/aadbbf1e40cb7c02",
+      "title": "Elon Musk has a new slogan for his vision of an abundant future",
+      "url": "https://biztoc.com/x/aadbbf1e40cb7c02",
+      "published_at": "2026-12-09T11:29:22+00:00",
+      "summary": "Elon Musk says superintelligence and robotics could bring about \"universal epic income.\" Kevin Dietsch/Getty Images Elon Musk has a new slogan for his AI-driven future: \"universal epic income.\" He says Grok and Optimus could help people live better than today…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.66,
+        "relevance_score": 1.67,
         "recommended": false,
-        "relevance_confidence": 0.38,
+        "relevance_confidence": 0.61,
         "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.51,
-          "2": 0.24,
-          "3": 0.17,
-          "4": 0.04
+          "0": 0.0,
+          "1": 0.4,
+          "2": 0.53,
+          "3": 0.07,
+          "4": 0.0
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
+        "topic": "policy_business",
+        "topic_confidence": 0.42,
         "topic_probabilities": {
-          "ai_models_research": 1.0,
+          "ai_models_research": 0.36,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "policy_business": 0.54,
+          "other_technology": 0.1
         }
       }
     },
@@ -2254,7 +2951,7 @@
       "source_id": "XiaomingX/ai-money-maker-handbook",
       "title": "XiaomingX/ai-money-maker-handbook",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "published_at": "2026-12-10T13:22:20.321090+00:00",
+      "published_at": "2026-12-11T00:22:32.464654+00:00",
       "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2348,6 +3045,40 @@
       }
     },
     {
+      "id": "a16z-news:https://www.a16z.news/p/daisy-wolf",
+      "source": "a16z-news",
+      "source_id": "https://www.a16z.news/p/daisy-wolf",
+      "title": "Daisy Wolf",
+      "url": "https://www.a16z.news/p/daisy-wolf",
+      "published_at": "2026-12-10T15:02:11+00:00",
+      "summary": "Daisy Wolf promoted to a16z General Partner",
+      "name": "a16z News",
+      "kind": "newsletter",
+      "publisher": "a16z",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.54,
+        "recommended": false,
+        "relevance_confidence": 0.45,
+        "relevance_probabilities": {
+          "0": 0.05,
+          "1": 0.48,
+          "2": 0.34,
+          "3": 0.12,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.74,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.79,
+          "other_technology": 0.21
+        }
+      }
+    },
+    {
       "id": "newsapi:https://healthsystemcio.com/2026/12/09/epic-experience-it-executives/",
       "source": "newsapi",
       "source_id": "https://healthsystemcio.com/2026/12/09/epic-experience-it-executives/",
@@ -2381,76 +3112,35 @@
       }
     },
     {
-      "id": "x:2130889911993876828",
-      "source": "x",
-      "source_id": "2130889911993876828",
-      "title": "FSD v15 is incredibly capable, and you feel that when you drive it. You can tell how smart it is, of course a bit cautious right now, but",
-      "url": "https://x.com/BLKMDL3/status/2130889911993876828",
-      "published_at": "2026-12-10T04:58:39+00:00",
-      "summary": "FSD v15 is incredibly capable, and you feel that when you drive it. You can tell how smart it is, of course a bit cautious right now, but super intelligent and makes human like decisions.",
-      "author": "BLKMDL3",
-      "engagement": {
-        "likes": 970,
-        "reposts": 104,
-        "replies": 61,
-        "quotes": 7,
-        "views": 194964
-      },
-      "reposted_by": "elonmusk",
+      "id": "newsapi:https://en.protothema.gr/2026/12/09/harvard-announces-new-scholarships-and-educational-programmes-for-greeks-who-can-apply/",
+      "source": "newsapi",
+      "source_id": "https://en.protothema.gr/2026/12/09/harvard-announces-new-scholarships-and-educational-programmes-for-greeks-who-can-apply/",
+      "title": "Harvard announces new scholarships and educational programmes for Greeks: Who can apply",
+      "url": "https://en.protothema.gr/2026/12/09/harvard-announces-new-scholarships-and-educational-programmes-for-greeks-who-can-apply/",
+      "published_at": "2026-12-09T11:21:19+00:00",
+      "summary": "Opportunities for researchers, PhD candidates, medical students and secondary school pupils – Programmes in Greece and the US, covering everything from artificial intelligence to genomic medicine – Application deadlines run until January 2027 The post Harvard…",
+      "publisher": "Protothema.gr",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.43,
+        "relevance_score": 1.49,
         "recommended": false,
-        "relevance_confidence": 0.64,
+        "relevance_confidence": 0.56,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.6,
-          "2": 0.37,
-          "3": 0.03,
+          "0": 0.02,
+          "1": 0.52,
+          "2": 0.41,
+          "3": 0.05,
           "4": 0.0
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.7,
+        "topic": "other_technology",
+        "topic_confidence": 0.65,
         "topic_probabilities": {
-          "ai_models_research": 0.76,
+          "ai_models_research": 0.01,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.24
-        }
-      }
-    },
-    {
-      "id": "sec_edgar:000104617926000870",
-      "source": "sec_edgar",
-      "source_id": "000104617926000870",
-      "title": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD filed 6-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "summary": "",
-      "ticker": "TSM",
-      "form": "6-K",
-      "cik": "0001046179",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.43,
-        "recommended": false,
-        "relevance_confidence": 0.5,
-        "relevance_probabilities": {
-          "0": 0.09,
-          "1": 0.54,
-          "2": 0.25,
-          "3": 0.1,
-          "4": 0.02
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.7,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.76,
-          "policy_business": 0.23,
-          "other_technology": 0.01
+          "policy_business": 0.27,
+          "other_technology": 0.72
         }
       }
     },
@@ -2587,112 +3277,66 @@
       }
     },
     {
-      "id": "x:2130960295254450378",
-      "source": "x",
-      "source_id": "2130960295254450378",
-      "title": "We put a lot of effort into ensuring Robotaxi does not run over your pets",
-      "url": "https://x.com/elonmusk/status/2130960295254450378",
-      "published_at": "2026-12-10T09:38:20+00:00",
-      "summary": "We put a lot of effort into ensuring Robotaxi does not run over your pets",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 8489,
-        "reposts": 811,
-        "replies": 1116,
-        "quotes": 99,
-        "views": 1263924
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.19,
-        "recommended": false,
-        "relevance_confidence": 0.82,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.79,
-          "2": 0.18,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.79,
-        "topic_probabilities": {
-          "ai_models_research": 0.12,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.05,
-          "other_technology": 0.83
-        }
-      }
-    },
-    {
-      "id": "x:2130959696656031982",
-      "source": "x",
-      "source_id": "2130959696656031982",
-      "title": "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.",
-      "url": "https://x.com/elonmusk/status/2130959696656031982",
-      "published_at": "2026-12-10T09:35:57+00:00",
-      "summary": "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 8917,
-        "reposts": 700,
-        "replies": 977,
-        "quotes": 103,
-        "views": 1308667
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.17,
-        "recommended": false,
-        "relevance_confidence": 0.84,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.82,
-          "2": 0.16,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.76,
-        "topic_probabilities": {
-          "ai_models_research": 0.18,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.81
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "id": "the-verge:https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
       "source": "the-verge",
-      "source_id": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-      "published_at": "2026-12-10T00:45:02+00:00",
-      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year […]",
+      "source_id": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "published_at": "2026-12-10T21:57:50+00:00",
+      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued […]",
       "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.16,
+        "relevance_score": 1.25,
         "recommended": false,
-        "relevance_confidence": 0.67,
+        "relevance_confidence": 0.72,
         "relevance_probabilities": {
-          "0": 0.12,
-          "1": 0.66,
-          "2": 0.16,
-          "3": 0.06,
+          "0": 0.05,
+          "1": 0.68,
+          "2": 0.25,
+          "3": 0.02,
           "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.54,
+        "topic": "other_technology",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.02,
+          "policy_business": 0.01,
+          "other_technology": 0.97
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+      "published_at": "2026-12-10T17:30:00+00:00",
+      "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at checkout), while Best Buy and Sony are selling them for $10 more. That’s $30 less […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.25,
+        "recommended": false,
+        "relevance_confidence": 0.72,
+        "relevance_probabilities": {
+          "0": 0.04,
+          "1": 0.69,
+          "2": 0.25,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.63,
-          "other_technology": 0.37
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     },
@@ -2730,74 +3374,34 @@
       }
     },
     {
-      "id": "x:2130822375797334341",
-      "source": "x",
-      "source_id": "2130822375797334341",
-      "title": "Ben Horowitz on the entrepreneur as the differentiator between a great idea and a great company: \"If you look at Tesla... what you would se",
-      "url": "https://x.com/a16z/status/2130822375797334341",
-      "published_at": "2026-12-10T00:30:17+00:00",
-      "summary": "Ben Horowitz on the entrepreneur as the differentiator between a great idea and a great company: \"If you look at Tesla... what you would see is big oil, big auto, big government, were never going to let that happen.\" \"They would kill you. But the reality is, Elon Musk, he's hard to kill. He by himself kind of decarbonized the American auto industry, which is unbelievable in retrospect.\" \"If you listen to the politicians now, they're like 'Oh, he didn't build Tesla, he just struck a gold mine and is pulling the gold out, all the people built it.'\" \"Why didn't all those people build another Tesla? Because there's only one non-fungible, very rare person in that equation who could do that. That's why there's only one SpaceX.\" \"To build a company, a great company, it's always a great entrepreneur.\" @bhorowitz",
-      "author": "a16z",
-      "engagement": {
-        "likes": 1653,
-        "reposts": 206,
-        "replies": 88,
-        "quotes": 19,
-        "views": 232200
-      },
-      "reposted_by": "elonmusk",
+      "id": "the-verge:https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+      "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+      "published_at": "2026-12-10T17:55:08+00:00",
+      "summary": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. Thankfully, you now have another chance to score one of these limited-edition consoles — only 25,000 were made — from Amazon and Best […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.11,
+        "relevance_score": 1.12,
         "recommended": false,
         "relevance_confidence": 0.82,
         "relevance_probabilities": {
-          "0": 0.06,
-          "1": 0.79,
-          "2": 0.14,
+          "0": 0.04,
+          "1": 0.8,
+          "2": 0.15,
           "3": 0.01,
           "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.54,
+        "topic": "other_technology",
+        "topic_confidence": 0.99,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.63,
-          "other_technology": 0.37
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-      "title": "How do you capture a data center?",
-      "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area of Virginia, not far from Washington, was (and […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.08,
-        "recommended": false,
-        "relevance_confidence": 0.88,
-        "relevance_probabilities": {
-          "0": 0.04,
-          "1": 0.86,
-          "2": 0.1,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.95,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.96,
-          "policy_business": 0.0,
-          "other_technology": 0.04
+          "policy_business": 0.01,
+          "other_technology": 0.99
         }
       }
     },
@@ -2835,42 +3439,35 @@
       }
     },
     {
-      "id": "x:2130862724221653253",
-      "source": "x",
-      "source_id": "2130862724221653253",
-      "title": "if you are agent pilled it seems like you’re going to eject out of macos might not be immediate but i think the frustration will become har",
-      "url": "https://x.com/thdxr/status/2130862724221653253",
-      "published_at": "2026-12-10T03:10:37+00:00",
-      "summary": "if you are agent pilled it seems like you’re going to eject out of macos might not be immediate but i think the frustration will become hard to ignore",
-      "author": "thdxr",
-      "engagement": {
-        "likes": 1248,
-        "reposts": 36,
-        "replies": 153,
-        "quotes": 22,
-        "views": 94343
-      },
-      "reposted_by": "steipete",
+      "id": "newsapi:https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12",
+      "source": "newsapi",
+      "source_id": "https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12",
+      "title": "Elon Musk has a new slogan for his vision of an abundant future",
+      "url": "https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12",
+      "published_at": "2026-12-09T11:20:34+00:00",
+      "summary": "First it was \"universal basic income,\" then it was \"universal high income.\" Now, Elon Musk is forecasting \"universal epic income.\"",
+      "publisher": "Business Insider",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.01,
+        "relevance_score": 1.03,
         "recommended": false,
-        "relevance_confidence": 0.91,
+        "relevance_confidence": 0.92,
         "relevance_probabilities": {
-          "0": 0.05,
-          "1": 0.89,
+          "0": 0.04,
+          "1": 0.9,
           "2": 0.06,
           "3": 0.0,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.25,
+        "topic_confidence": 0.4,
         "topic_probabilities": {
-          "ai_models_research": 0.39,
-          "developer_tools": 0.2,
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.4
+          "policy_business": 0.48,
+          "other_technology": 0.52
         }
       }
     },
@@ -2908,82 +3505,35 @@
       }
     },
     {
-      "id": "x:2130814323929051409",
-      "source": "x",
-      "source_id": "2130814323929051409",
-      "title": "A recent study cited by The New York Times was co-authored by a researcher in Massachusetts who is retained by trial lawyers suing SpaceXSI.",
-      "url": "https://x.com/SpaceXMidSouth/status/2130814323929051409",
-      "published_at": "2026-12-09T23:58:18+00:00",
-      "summary": "A recent study cited by The New York Times was co-authored by a researcher in Massachusetts who is retained by trial lawyers suing SpaceXSI. The study’s conclusions rest on a complex chain of estimation techniques based on a new NASA data product from the TEMPO satellite, and not direct measurements. As the Times itself acknowledges, satellites can't directly detect a power plant's emissions. Current monitoring shows that local air quality continues to meet or exceed EPA standards. A local study by the University of Memphis found no significant increase in air pollution or surface temperature around Colossus I, and health officials in Shelby County, Tennessee have said SpaceXSI is not even ranked in the top 20 among sources of air pollution in the county.",
-      "author": "SpaceXMidSouth",
-      "engagement": {
-        "likes": 2578,
-        "reposts": 271,
-        "replies": 41,
-        "quotes": 18,
-        "views": 248579
-      },
-      "reposted_by": "elonmusk",
+      "id": "newsapi:https://timesofindia.indiatimes.com/education/news/iit-delhi-placements-2026-27-over-1270-job-offers-recorded-1050-students-accept-offers-35-international-offers-secured/articleshow/136590162.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/education/news/iit-delhi-placements-2026-27-over-1270-job-offers-recorded-1050-students-accept-offers-35-international-offers-secured/articleshow/136590162.cms",
+      "title": "IIT Delhi placements 2026-27: Over 1,270 job offers recorded, 1,050 students accept offers; 35 international offers secured",
+      "url": "https://timesofindia.indiatimes.com/education/news/iit-delhi-placements-2026-27-over-1270-job-offers-recorded-1050-students-accept-offers-35-international-offers-secured/articleshow/136590162.cms",
+      "published_at": "2026-12-09T11:11:11+00:00",
+      "summary": "IIT Delhi has recorded over 1,270 job offers during its 2026-27 placement season as of December 5, with approximately 1,050 students accepting offers, including 315 pre-placement offers. Around 35 international offers have also been made. Recruitment spans te…",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 0.98,
         "recommended": false,
-        "relevance_confidence": 0.58,
+        "relevance_confidence": 0.74,
         "relevance_probabilities": {
-          "0": 0.26,
-          "1": 0.55,
+          "0": 0.17,
+          "1": 0.69,
           "2": 0.14,
-          "3": 0.05,
+          "3": 0.0,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.52,
+        "topic_confidence": 0.8,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.17,
-          "policy_business": 0.21,
-          "other_technology": 0.62
-        }
-      }
-    },
-    {
-      "id": "x:2130858026844508232",
-      "source": "x",
-      "source_id": "2130858026844508232",
-      "title": "Today is my last day at Blizzard Entertainment. For eleven years, I told myself staying on the inside was the best way to preserve the Bliz",
-      "url": "https://x.com/WolfsheadPress/status/2130858026844508232",
-      "published_at": "2026-12-10T02:51:57+00:00",
-      "summary": "Today is my last day at Blizzard Entertainment. For eleven years, I told myself staying on the inside was the best way to preserve the Blizzard we all loved. And now, purely by coincidence, 48 hours after my final Microsoft RSUs vested, my conscience will no longer let me stay silent. Under Mike Morhaime, we learned that every game had to become an instrument of social change. Under Bobby Kotick, we learned that every game had to become a billion-dollar franchise. Somewhere between the two, we forgot how to make video games. For years, we blamed Activision for destroying Blizzard's culture. That was convenient, because it let us off the hook for what we were doing to Blizzard's culture ourselves. We promised to build worlds people would live in for decades. Instead, we built a theme park, reworked every talent tree every expansion, burned seven years on Titan, and called it \"evergreen engagement.\" We spent twenty years making Azeroth more convenient until there was no reason to live in it. We stripped out danger, distance, dependency and discovery, then hired social scientists to find out why nobody was making friends anymore. When Nostalrius proved there was a huge audience for a World of Warcraft we were unwilling or unable to make, we did what any legendary developer would do and sent in the lawyers. We couldn't compete with our own legacy, so we litigated against it. Three years later, that same fan project's DNA saved us. The hypocrisy is suffocating. The office had the scandal, and Azeroth did the penance. We pried \"Gameplay First\" off the orc statue, swapped in values a McKinsey alumnus could love, announced \"culture first, then product,\" and then acted shocked when the product noticed. Making a great game takes years of work, real talent and real risk. Raising an ESG score takes a pronoun update, a Pride event and a press release. Naturally, we went with the latter. We used to compete for Game of the Year. Now we compete for a perfect 100 from the Human Rights Campaign. Now every hero goes through three employee networks before it ships. We took Male and Female out of character creation and called \"Body Type 1\" a breakthrough, which turns out to be much easier than making another Warcraft. Our DEI consultants taught us to value diversity in everything except thought. We told people to bring their authentic selves to work, as long as those selves agreed with HR. Worst of all is the stewardship caste system we built. If you're an HRC auditor, you get a lanyard at BlizzCon. If you're a 20-year raider asking for Male and Female back, your forum thread gets unlisted and a moderator calls you \"not constructive.\" We spent millions studying belonging while tearing down the world our players already belonged to. Everyone became a stakeholder except the player. I can't keep quoting the Blizzard Way with one hand while giving the Magic Circle to advocacy groups with the other. At some point, you have to take a stand, ideally after Microsoft has processed your final equity payment. I wish the best to the remaining game developers at Blizzard. I'm told there are still a few left. As for me, I'm stepping away to rediscover the magic of playing video games before Blizzard appoints a Vice President of Magic to build a framework for it. Every Voice Matters. Unless you've been playing since 2004.",
-      "author": "WolfsheadPress",
-      "engagement": {
-        "likes": 10933,
-        "reposts": 1093,
-        "replies": 438,
-        "quotes": 142,
-        "views": 738912
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.94,
-        "recommended": false,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.2,
-          "1": 0.68,
-          "2": 0.1,
-          "3": 0.02,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.44,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.01,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.55,
-          "other_technology": 0.44
+          "policy_business": 0.16,
+          "other_technology": 0.84
         }
       }
     },
@@ -3054,6 +3604,71 @@
       }
     },
     {
+      "id": "newsapi:https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194",
+      "source": "newsapi",
+      "source_id": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194",
+      "title": "G20 summit: Can it overcome growing geopolitical divisions?",
+      "url": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194",
+      "published_at": "2026-12-09T11:26:00+00:00",
+      "summary": "As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?",
+      "publisher": "DW (English)",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.65,
+        "recommended": false,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.39,
+          "1": 0.57,
+          "2": 0.04,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.62,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.7,
+          "other_technology": 0.3
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "title": "The Verge’s 2026 holiday gift guide for moms",
+      "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.58,
+        "recommended": false,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.43,
+          "1": 0.56,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://oilprice.com/Latest-Energy-News/World-News/US-Japan-Row-over-550-Billion-Japanese-Investment-Escalates.html",
       "source": "newsapi",
       "source_id": "https://oilprice.com/Latest-Energy-News/World-News/US-Japan-Row-over-550-Billion-Japanese-Investment-Escalates.html",
@@ -3083,6 +3698,104 @@
           "hardware_datacenters": 0.01,
           "policy_business": 0.83,
           "other_technology": 0.16
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
+      "source": "newsapi",
+      "source_id": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
+      "title": "Fed poised to unveil rate hike, updated policymaker projections",
+      "url": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
+      "published_at": "2026-12-09T11:23:46+00:00",
+      "summary": "WASHINGTON, Dec 9 : The US central bank is expected to hike interest rates by a quarter of a percentage point on Wednesday, but new economic projections and Federal Reserve Chair Kevin Warsh's post-meeting press conference will show how much more officials ex…",
+      "publisher": "CNA",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.47,
+        "recommended": false,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.58,
+          "1": 0.38,
+          "2": 0.04,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.79,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.83,
+          "other_technology": 0.17
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymakers-projections-6653891",
+      "source": "newsapi",
+      "source_id": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymakers-projections-6653891",
+      "title": "Fed poised to unveil rate hike, updated policymakers' projections",
+      "url": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymakers-projections-6653891",
+      "published_at": "2026-12-09T11:23:46+00:00",
+      "summary": "WASHINGTON, Dec 9 : The US central bank is expected to hike interest rates by a quarter of a percentage point on Wednesday, but new economic projections and Federal Reserve Chair Kevin Warsh's post-meeting press conference will show how much more officials ex…",
+      "publisher": "CNA",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.46,
+        "recommended": false,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.59,
+          "1": 0.36,
+          "2": 0.05,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.69,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.75,
+          "other_technology": 0.25
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "published_at": "2026-12-10T22:01:48+00:00",
+      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.4,
+        "recommended": false,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.61,
+          "1": 0.39,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     },
@@ -3186,6 +3899,39 @@
       }
     },
     {
+      "id": "newsapi:https://fontsinuse.com/uses/81666/summaery26",
+      "source": "newsapi",
+      "source_id": "https://fontsinuse.com/uses/81666/summaery26",
+      "title": "Summaery26",
+      "url": "https://fontsinuse.com/uses/81666/summaery26",
+      "published_at": "2026-12-09T11:15:30+00:00",
+      "summary": "Contributed by Ivo GabrowitschAngye Diener. License: All Rights Reserved. Bauhaus University Weimar is one of those places where design is not only taught but constantly called into question. This is especially true for Visual Communication. Concept, image, l…",
+      "publisher": "Fontsinuse.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.14,
+        "recommended": false,
+        "relevance_confidence": 0.89,
+        "relevance_probabilities": {
+          "0": 0.87,
+          "1": 0.13,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://toronto.citynews.ca/2026/12/09/bank-of-canada-set-for-final-interest-rate-decision-of-the-year/",
       "source": "newsapi",
       "source_id": "https://toronto.citynews.ca/2026/12/09/bank-of-canada-set-for-final-interest-rate-decision-of-the-year/",
@@ -3219,41 +3965,35 @@
       }
     },
     {
-      "id": "x:2130936776105828399",
-      "source": "x",
-      "source_id": "2130936776105828399",
-      "title": "Compliment sandwich 😂",
-      "url": "https://x.com/elonmusk/status/2130936776105828399",
-      "published_at": "2026-12-10T08:04:52+00:00",
-      "summary": "Compliment sandwich 😂",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 4862,
-        "reposts": 562,
-        "replies": 671,
-        "quotes": 45,
-        "views": 1043485
-      },
+      "id": "newsapi:https://m.economictimes.com/news/india/world-hindu-expo-to-bring-businesses-investors-and-diaspora-leaders-from-over-60-countries/articleshow/136590612.cms",
+      "source": "newsapi",
+      "source_id": "https://m.economictimes.com/news/india/world-hindu-expo-to-bring-businesses-investors-and-diaspora-leaders-from-over-60-countries/articleshow/136590612.cms",
+      "title": "World Hindu Expo to bring businesses, investors and diaspora leaders from over 60 countries",
+      "url": "https://m.economictimes.com/news/india/world-hindu-expo-to-bring-businesses-investors-and-diaspora-leaders-from-over-60-countries/articleshow/136590612.cms",
+      "published_at": "2026-12-09T11:20:00+00:00",
+      "summary": "Mumbai will host the World Hindu Expo from December 18 to 20, attracting over 5,000 visitors each day. The event will feature around 230 exhibitors and participation from diaspora organizations across 68 countries. Additionally, the expo coincides with the fo…",
+      "publisher": "Economictimes.com",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.04,
+        "relevance_score": 0.08,
         "recommended": false,
-        "relevance_confidence": 0.98,
+        "relevance_confidence": 0.93,
         "relevance_probabilities": {
-          "0": 0.97,
-          "1": 0.03,
+          "0": 0.92,
+          "1": 0.08,
           "2": 0.0,
           "3": 0.0,
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.98,
+        "topic_confidence": 0.49,
         "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.01,
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.98
+          "policy_business": 0.41,
+          "other_technology": 0.59
         }
       }
     },
@@ -3324,21 +4064,48 @@
       }
     },
     {
-      "id": "x:2130959325086785944",
-      "source": "x",
-      "source_id": "2130959325086785944",
-      "title": "True",
-      "url": "https://x.com/elonmusk/status/2130959325086785944",
-      "published_at": "2026-12-10T09:34:29+00:00",
-      "summary": "True",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 6230,
-        "reposts": 1211,
-        "replies": 309,
-        "quotes": 25,
-        "views": 928942
-      },
+      "id": "newsapi:https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "source": "newsapi",
+      "source_id": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "published_at": "2026-12-09T11:08:17+00:00",
+      "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+      "publisher": "CNBC",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.04,
+        "recommended": false,
+        "relevance_confidence": 0.97,
+        "relevance_probabilities": {
+          "0": 0.96,
+          "1": 0.04,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.61,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.69,
+          "other_technology": 0.31
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://timesofindia.indiatimes.com/city/mangaluru/sports-tourney-organisers-booked-for-using-loudspeakers-beyond-permitted-hours/articleshow/136590293.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/city/mangaluru/sports-tourney-organisers-booked-for-using-loudspeakers-beyond-permitted-hours/articleshow/136590293.cms",
+      "title": "Sports tourney organisers booked for using loudspeakers beyond permitted hours",
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/sports-tourney-organisers-booked-for-using-loudspeakers-beyond-permitted-hours/articleshow/136590293.cms",
+      "published_at": "2026-12-09T11:08:50+00:00",
+      "summary": "Vittal police booked sports tournament organisers and a sound system owner for using loudspeakers past permitted hours, violating noise pollution rules in Mangaluru.",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 0.03,
@@ -3352,52 +4119,13 @@
           "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.92,
+        "topic_confidence": 0.65,
         "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.01,
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.02,
-          "other_technology": 0.94
-        }
-      }
-    },
-    {
-      "id": "x:2130958776899698881",
-      "source": "x",
-      "source_id": "2130958776899698881",
-      "title": "🤔",
-      "url": "https://x.com/elonmusk/status/2130958776899698881",
-      "published_at": "2026-12-10T09:32:18+00:00",
-      "summary": "🤔",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 14529,
-        "reposts": 2294,
-        "replies": 474,
-        "quotes": 42,
-        "views": 1497780
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.02,
-        "recommended": false,
-        "relevance_confidence": 0.98,
-        "relevance_probabilities": {
-          "0": 0.98,
-          "1": 0.02,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.94,
-        "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.95
+          "policy_business": 0.28,
+          "other_technology": 0.72
         }
       }
     },
@@ -3633,6 +4361,39 @@
       }
     },
     {
+      "id": "newsapi:https://timesofindia.indiatimes.com/city/chennai/chennai-man-buys-liquor-from-four-tasmac-shops-overcharged-everywhere-consumer-forum-rejects-tasmacs-arguments-directs-salespersons-to-pay-him-a-compensation-of-5000-each-and-litigation-costs/articleshow/136590307.cms",
+      "source": "newsapi",
+      "source_id": "https://timesofindia.indiatimes.com/city/chennai/chennai-man-buys-liquor-from-four-tasmac-shops-overcharged-everywhere-consumer-forum-rejects-tasmacs-arguments-directs-salespersons-to-pay-him-a-compensation-of-5000-each-and-litigation-costs/articleshow/136590307.cms",
+      "title": "Chennai man buys liquor from four Tasmac shops, overcharged everywhere; consumer forum rejects Tasmac’s arguments, directs salespersons to pay him a compensation 5,000 each and litigation costs",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-man-buys-liquor-from-four-tasmac-shops-overcharged-everywhere-consumer-forum-rejects-tasmacs-arguments-directs-salespersons-to-pay-him-a-compensation-of-5000-each-and-litigation-costs/articleshow/136590307.cms",
+      "published_at": "2026-12-09T11:19:14+00:00",
+      "summary": "The commission held the salespersons responsible for deficiency in service and unfair trade practice. It also observed that collecting more than the MRP and failing to issue receipts could not be justified.",
+      "publisher": "The Times of India",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.01,
+        "recommended": false,
+        "relevance_confidence": 0.99,
+        "relevance_probabilities": {
+          "0": 0.99,
+          "1": 0.01,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.42,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.54,
+          "other_technology": 0.46
+        }
+      }
+    },
+    {
       "id": "newsapi:https://chicagoreader.com/city-life/hawthorne-race-course-backstretch-final-months/",
       "source": "newsapi",
       "source_id": "https://chicagoreader.com/city-life/hawthorne-race-course-backstretch-final-months/",
@@ -3697,273 +4458,45 @@
           "other_technology": 1.0
         }
       }
-    },
-    {
-      "id": "newsapi:https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
-      "source": "newsapi",
-      "source_id": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
-      "title": "UK says Iranian state actors likely carried out July cyberattack",
-      "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
-      "published_at": "2026-12-09T11:30:21+00:00",
-      "summary": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company",
-      "publisher": "Abcnews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
-      "source": "newsapi",
-      "source_id": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
-      "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
-      "url": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
-      "published_at": "2026-12-09T11:30:00+00:00",
-      "summary": "WD’s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25% more capacity in UltraSMR mode.",
-      "publisher": "Tom's Hardware UK",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "source": "newsapi",
-      "source_id": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "published_at": "2026-12-09T11:30:00+00:00",
-      "summary": "MIT’s Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system, enabling researchers from MIT and other eligible institutions to access quantum research capabilities as they pursue solutions to some …",
-      "publisher": "Mit.edu",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/aadbbf1e40cb7c02",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/aadbbf1e40cb7c02",
-      "title": "Elon Musk has a new slogan for his vision of an abundant future",
-      "url": "https://biztoc.com/x/aadbbf1e40cb7c02",
-      "published_at": "2026-12-09T11:29:22+00:00",
-      "summary": "Elon Musk says superintelligence and robotics could bring about \"universal epic income.\" Kevin Dietsch/Getty Images Elon Musk has a new slogan for his AI-driven future: \"universal epic income.\" He says Grok and Optimus could help people live better than today…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194",
-      "source": "newsapi",
-      "source_id": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194",
-      "title": "G20 summit: Can it overcome growing geopolitical divisions?",
-      "url": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194",
-      "published_at": "2026-12-09T11:26:00+00:00",
-      "summary": "As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?",
-      "publisher": "DW (English)",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/",
-      "source": "newsapi",
-      "source_id": "https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/",
-      "title": "Elizabeth Warren’s Next Target Is AI Companies",
-      "url": "https://politicalwire.com/2026/12/09/elizabeth-warrens-next-target-is-ai-companies/",
-      "published_at": "2026-12-09T11:25:41+00:00",
-      "summary": "“Sen. Elizabeth Warren (D-MA) is set to argue in a speech Wednesday that the Jensen Huang saga highlights the dangers of allowing tech companies to self-regulate, previewing how Democrats plan to push for tougher artificial-intelligence rules when they take b…",
-      "publisher": "Politicalwire.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://m.economictimes.com/industry/healthcare/biotech/healthcare/how-do-ai-powered-medical-robots-read-human-tissue-to-detect-diseases/articleshow/136590726.cms",
-      "source": "newsapi",
-      "source_id": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/how-do-ai-powered-medical-robots-read-human-tissue-to-detect-diseases/articleshow/136590726.cms",
-      "title": "How do AI-powered medical robots read human tissue to detect diseases?",
-      "url": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/how-do-ai-powered-medical-robots-read-human-tissue-to-detect-diseases/articleshow/136590726.cms",
-      "published_at": "2026-12-09T11:24:38+00:00",
-      "summary": "Researchers are on the brink of revolutionizing medical diagnostics with robots designed to assist physicians in examining human tissue for abnormalities. Utilizing advanced sensors, these robots measure tissue stiffness and apply precise pressure during eval…",
-      "publisher": "Economictimes.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymakers-projections-6653891",
-      "source": "newsapi",
-      "source_id": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymakers-projections-6653891",
-      "title": "Fed poised to unveil rate hike, updated policymakers' projections",
-      "url": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymakers-projections-6653891",
-      "published_at": "2026-12-09T11:23:46+00:00",
-      "summary": "WASHINGTON, Dec 9 : The US central bank is expected to hike interest rates by a quarter of a percentage point on Wednesday, but new economic projections and Federal Reserve Chair Kevin Warsh's post-meeting press conference will show how much more officials ex…",
-      "publisher": "CNA",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
-      "source": "newsapi",
-      "source_id": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
-      "title": "Fed poised to unveil rate hike, updated policymaker projections",
-      "url": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
-      "published_at": "2026-12-09T11:23:46+00:00",
-      "summary": "WASHINGTON, Dec 9 : The US central bank is expected to hike interest rates by a quarter of a percentage point on Wednesday, but new economic projections and Federal Reserve Chair Kevin Warsh's post-meeting press conference will show how much more officials ex…",
-      "publisher": "CNA",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://en.protothema.gr/2026/12/09/harvard-announces-new-scholarships-and-educational-programmes-for-greeks-who-can-apply/",
-      "source": "newsapi",
-      "source_id": "https://en.protothema.gr/2026/12/09/harvard-announces-new-scholarships-and-educational-programmes-for-greeks-who-can-apply/",
-      "title": "Harvard announces new scholarships and educational programmes for Greeks: Who can apply",
-      "url": "https://en.protothema.gr/2026/12/09/harvard-announces-new-scholarships-and-educational-programmes-for-greeks-who-can-apply/",
-      "published_at": "2026-12-09T11:21:19+00:00",
-      "summary": "Opportunities for researchers, PhD candidates, medical students and secondary school pupils – Programmes in Greece and the US, covering everything from artificial intelligence to genomic medicine – Application deadlines run until January 2027 The post Harvard…",
-      "publisher": "Protothema.gr",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "source": "newsapi",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "published_at": "2026-12-09T11:21:14+00:00",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document…",
-      "publisher": "The Verge",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12",
-      "source": "newsapi",
-      "source_id": "https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12",
-      "title": "Elon Musk has a new slogan for his vision of an abundant future",
-      "url": "https://www.businessinsider.com/elon-musk-universal-epic-income-ai-future-age-of-abundance-2026-12",
-      "published_at": "2026-12-09T11:20:34+00:00",
-      "summary": "First it was \"universal basic income,\" then it was \"universal high income.\" Now, Elon Musk is forecasting \"universal epic income.\"",
-      "publisher": "Business Insider",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://m.economictimes.com/news/india/world-hindu-expo-to-bring-businesses-investors-and-diaspora-leaders-from-over-60-countries/articleshow/136590612.cms",
-      "source": "newsapi",
-      "source_id": "https://m.economictimes.com/news/india/world-hindu-expo-to-bring-businesses-investors-and-diaspora-leaders-from-over-60-countries/articleshow/136590612.cms",
-      "title": "World Hindu Expo to bring businesses, investors and diaspora leaders from over 60 countries",
-      "url": "https://m.economictimes.com/news/india/world-hindu-expo-to-bring-businesses-investors-and-diaspora-leaders-from-over-60-countries/articleshow/136590612.cms",
-      "published_at": "2026-12-09T11:20:00+00:00",
-      "summary": "Mumbai will host the World Hindu Expo from December 18 to 20, attracting over 5,000 visitors each day. The event will feature around 230 exhibitors and participation from diaspora organizations across 68 countries. Additionally, the expo coincides with the fo…",
-      "publisher": "Economictimes.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/city/chennai/chennai-man-buys-liquor-from-four-tasmac-shops-overcharged-everywhere-consumer-forum-rejects-tasmacs-arguments-directs-salespersons-to-pay-him-a-compensation-of-5000-each-and-litigation-costs/articleshow/136590307.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/city/chennai/chennai-man-buys-liquor-from-four-tasmac-shops-overcharged-everywhere-consumer-forum-rejects-tasmacs-arguments-directs-salespersons-to-pay-him-a-compensation-of-5000-each-and-litigation-costs/articleshow/136590307.cms",
-      "title": "Chennai man buys liquor from four Tasmac shops, overcharged everywhere; consumer forum rejects Tasmac’s arguments, directs salespersons to pay him a compensation 5,000 each and litigation costs",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-man-buys-liquor-from-four-tasmac-shops-overcharged-everywhere-consumer-forum-rejects-tasmacs-arguments-directs-salespersons-to-pay-him-a-compensation-of-5000-each-and-litigation-costs/articleshow/136590307.cms",
-      "published_at": "2026-12-09T11:19:14+00:00",
-      "summary": "The commission held the salespersons responsible for deficiency in service and unfair trade practice. It also observed that collecting more than the MRP and failing to issue receipts could not be justified.",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms",
-      "title": "AI data centers are competing with carmakers for the same memory chips, and a new industry estimate suggests that the race to build more powerful AI could add $300 to the cost of an average new car in 2027",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-data-centers-are-competing-with-carmakers-for-the-same-memory-chips-and-a-new-industry-estimate-suggests-that-the-race-to-build-more-powerful-ai-could-add-300-to-the-cost-of-an-average-new-car-in-2027/articleshow/136590306.cms",
-      "published_at": "2026-12-09T11:17:13+00:00",
-      "summary": "AI data centers are outbidding carmakers for DRAM memory chips, and automotive-data firm Mobility Global estimates the scramble will add about $300 to the price of an average new car in 2027. Subaru has already paused production at its Indiana plant, while GM…",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/world/us/obama-recalls-musks-2015-warning-at-the-white-house-that-ai-could-destroy-humanity/articleshow/136590280.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/world/us/obama-recalls-musks-2015-warning-at-the-white-house-that-ai-could-destroy-humanity/articleshow/136590280.cms",
-      "title": "Obama recalls Musk's 2015 warning at the White House that AI could destroy humanity",
-      "url": "https://timesofindia.indiatimes.com/world/us/obama-recalls-musks-2015-warning-at-the-white-house-that-ai-could-destroy-humanity/articleshow/136590280.cms",
-      "published_at": "2026-12-09T11:16:28+00:00",
-      "summary": "“In 2015, Elon Musk calls, and this is obviously pre-MAGA, pre-DOGE Elon. This is SpaceX and Tesla and clean energy Elon,” Obama said, referring to Musk's involvement with the Department of Government Efficiency during Donald Trump's second administration. Ob…",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://fontsinuse.com/uses/81666/summaery26",
-      "source": "newsapi",
-      "source_id": "https://fontsinuse.com/uses/81666/summaery26",
-      "title": "Summaery26",
-      "url": "https://fontsinuse.com/uses/81666/summaery26",
-      "published_at": "2026-12-09T11:15:30+00:00",
-      "summary": "Contributed by Ivo GabrowitschAngye Diener. License: All Rights Reserved. Bauhaus University Weimar is one of those places where design is not only taught but constantly called into question. This is especially true for Visual Communication. Concept, image, l…",
-      "publisher": "Fontsinuse.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/84daa42c1f4e0b03",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/84daa42c1f4e0b03",
-      "title": "Inside the Freakout Over Encryption",
-      "url": "https://biztoc.com/x/84daa42c1f4e0b03",
-      "published_at": "2026-12-09T11:14:22+00:00",
-      "summary": "Leading artificial intelligence models recently identified a weakness in a common encryption standard used widely on the internet, according to people with knowledge of the matter.",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
-      "title": "Amazon Robotics' chief technologist has a personal reason for wanting robots to move beyond warehouses: His 85-year-old father needs help getting into bed, and he wants technology that can assist him at home",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-robotics-chief-technologist-has-a-personal-reason-for-wanting-robots-to-move-beyond-warehouses-his-85-year-old-father-needs-help-getting-into-bed-and-he-wants-technology-that-can-assist-him-at-home/articleshow/136590207.cms",
-      "published_at": "2026-12-09T11:12:56+00:00",
-      "summary": "Tye Brady of Amazon Robotics envisions robots that can assist elderly individuals with mobility issues at home. Jonathan Hurst from Agility Robotics mentioned that effective assistance will require a significant amount of time and testing. While robots are cu…",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.thehindubusinessline.com/news/science/claude-helped-find-dwarf-planet-candidate-anthropic-says/article71794364.ece",
-      "source": "newsapi",
-      "source_id": "https://www.thehindubusinessline.com/news/science/claude-helped-find-dwarf-planet-candidate-anthropic-says/article71794364.ece",
-      "title": "Claude helped find dwarf planet candidate, Anthropic says",
-      "url": "https://www.thehindubusinessline.com/news/science/claude-helped-find-dwarf-planet-candidate-anthropic-says/article71794364.ece",
-      "published_at": "2026-12-09T11:11:38+00:00",
-      "summary": "Nolan Koblischke, a PhD student at the University of Toronto studying galaxies, used Claude to find a new dwarf planet candidate hidden in public telescope data",
-      "publisher": "BusinessLine",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/education/news/iit-delhi-placements-2026-27-over-1270-job-offers-recorded-1050-students-accept-offers-35-international-offers-secured/articleshow/136590162.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/education/news/iit-delhi-placements-2026-27-over-1270-job-offers-recorded-1050-students-accept-offers-35-international-offers-secured/articleshow/136590162.cms",
-      "title": "IIT Delhi placements 2026-27: Over 1,270 job offers recorded, 1,050 students accept offers; 35 international offers secured",
-      "url": "https://timesofindia.indiatimes.com/education/news/iit-delhi-placements-2026-27-over-1270-job-offers-recorded-1050-students-accept-offers-35-international-offers-secured/articleshow/136590162.cms",
-      "published_at": "2026-12-09T11:11:11+00:00",
-      "summary": "IIT Delhi has recorded over 1,270 job offers during its 2026-27 placement season as of December 5, with approximately 1,050 students accepting offers, including 315 pre-placement offers. Around 35 international offers have also been made. Recruitment spans te…",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/city/mangaluru/sports-tourney-organisers-booked-for-using-loudspeakers-beyond-permitted-hours/articleshow/136590293.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/city/mangaluru/sports-tourney-organisers-booked-for-using-loudspeakers-beyond-permitted-hours/articleshow/136590293.cms",
-      "title": "Sports tourney organisers booked for using loudspeakers beyond permitted hours",
-      "url": "https://timesofindia.indiatimes.com/city/mangaluru/sports-tourney-organisers-booked-for-using-loudspeakers-beyond-permitted-hours/articleshow/136590293.cms",
-      "published_at": "2026-12-09T11:08:50+00:00",
-      "summary": "Vittal police booked sports tournament organisers and a sound system owner for using loudspeakers past permitted hours, violating noise pollution rules in Mangaluru.",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-      "source": "newsapi",
-      "source_id": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-      "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-      "published_at": "2026-12-09T11:08:17+00:00",
-      "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
-      "publisher": "CNBC",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.thehindubusinessline.com/news/india-must-incentivise-buyers-of-homegrown-chips-says-ivp-semi-founder-raja-manickam/article71794623.ece",
-      "source": "newsapi",
-      "source_id": "https://www.thehindubusinessline.com/news/india-must-incentivise-buyers-of-homegrown-chips-says-ivp-semi-founder-raja-manickam/article71794623.ece",
-      "title": "India must incentivise buyers of homegrown chips, says iVP Semi Founder Raja Manickam",
-      "url": "https://www.thehindubusinessline.com/news/india-must-incentivise-buyers-of-homegrown-chips-says-ivp-semi-founder-raja-manickam/article71794623.ece",
-      "published_at": "2026-12-09T11:07:43+00:00",
-      "summary": "India should back homegrown chips with buyer incentives and a five-year auto-like protection runway, says iVP Semi founder.",
-      "publisher": "BusinessLine",
-      "delayed_hours": 24
     }
   ],
   "reddit": [],
-  "hn": [],
+  "hn": [
+    {
+      "id": "hackernews:50837761",
+      "source": "hackernews",
+      "source_id": "50837761",
+      "title": "Dario Amodei Is TIME's 2026 Person of the Year",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "published_at": "2026-12-10T13:11:53+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50837761",
+      "points": 23,
+      "comments": 10,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.99,
+        "recommended": false,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.28,
+          "2": 0.46,
+          "3": 0.24,
+          "4": 0.02
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.34,
+        "topic_probabilities": {
+          "ai_models_research": 0.29,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.24,
+          "other_technology": 0.47
+        }
+      }
+    }
+  ],
   "polymarket": []
 }
