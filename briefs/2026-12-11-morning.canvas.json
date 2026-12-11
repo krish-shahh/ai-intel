@@ -1,0 +1,48 @@
+{
+  "version": 2, "date": "2026-12-11", "session": "morning",
+  "tldr": "Data center financing is tightening: Nscale paused a build and forecasts were cut. AI attacks hit 17 states' unemployment systems.",
+  "stories": [
+    {
+      "id": "datacenter-financing", "scene": "chain", "confidence": "Reported",
+      "question": "Is the money for AI data centers running short?",
+      "sources": [
+        {"label": "CNA/Reuters", "url": "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581"},
+        {"label": "Digitimes", "url": "https://www.digitimes.com/news/a20261209VL241/forecast-bloomberg-financing-2030-capacity.html"},
+        {"label": "Digitimes", "url": "https://www.digitimes.com/news/a20261210VL209/broadcom-data-center-outlook-revenue-2028.html"}
+      ],
+      "actors": [
+        {"id": "nscale", "kind": "company", "label": "Nscale", "fact": "Said it is ramping down work on its West Virginia campus while it seeks financing (CNA/Reuters)."},
+        {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Talks with Nscale over a loan guarantee reportedly drag on (Economic Times)."},
+        {"id": "bi", "kind": "thing", "label": "Neocloud forecast", "fact": "Bloomberg Intelligence cut its 2027-2030 capex forecast by 41%, to about $754.8B (Digitimes)."},
+        {"id": "avgo", "kind": "company", "label": "Broadcom", "entity": "broadcom", "fact": "Assumes about 60% of roughly 40 customer sites come online in 2028 (Digitimes)."}
+      ],
+      "beats": [
+        {"say": "AI data centers cost enormous sums. What happens when the financing gets harder to find?"},
+        {"say": "Nscale says it is ramping down work on a West Virginia campus while it looks for financing (CNA/Reuters).",
+         "draw": [{"actor": "nscale"}, {"stamp": "Work paused", "on": "nscale"}]},
+        {"say": "Talks with Nvidia over a loan guarantee reportedly drag on (Economic Times).",
+         "draw": [{"actor": "nv"}, {"flow": ["nv", "nscale"], "label": "loan guarantee?"}]},
+        {"say": "Bloomberg Intelligence cut its neocloud spending forecast by 41%, to about $754.8 billion (Digitimes).",
+         "draw": [{"actor": "bi"}, {"flow": ["nscale", "bi"], "label": "forecast cut"}]},
+        {"say": "Broadcom now assumes only about six in ten customer sites will be ready in 2028 (Digitimes).",
+         "draw": [{"actor": "avgo"}, {"flow": ["bi", "avgo"], "label": "site delays"}]},
+        {"say": "The brief's own read: chip demand is still strong, but finishing the buildings now depends on lenders.",
+         "draw": [{"note": "demand is there; the financing is the bottleneck", "view": true}]},
+        {"say": "What would change this picture: whether Nvidia backs the loan, and whether work restarts."}
+      ],
+      "watch": [{"label": "Nvidia loan guarantee", "near": "nv"}, {"label": "work restarts", "near": "nscale"}]
+    },
+    {
+      "id": "unemployment-attacks", "scene": "text", "confidence": "Reported",
+      "question": "Who is attacking state unemployment systems?",
+      "sources": [{"label": "CNN/AP", "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk"}],
+      "beats": [
+        {"say": "Who is attacking state unemployment systems, and how?"},
+        {"say": "A government official told the AP that AI attacks hit at least 17 states' unemployment systems over six days (CNN/AP)."},
+        {"say": "At least seven states took their portals offline (CNN/AP)."},
+        {"say": "What would change this picture: who is behind it, and how much money moved."}
+      ],
+      "watch": []
+    }
+  ]
+}
