@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:46:58.809095+00:00",
+  "generated_at": "2026-12-11T13:20:27.832197+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -7,19 +7,51 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 0,
+    "hackernews": 3,
     "x": 0,
     "polymarket": 0,
-    "rss": 23,
+    "rss": 13,
     "arxiv": 0,
     "sec_edgar": 1,
     "github": 0,
-    "github_trending": 12,
+    "github_trending": 15,
     "gdelt": 0,
     "newsapi": 100,
     "mediastack": 0
   },
   "items": [
+    {
+      "id": "ieee-spectrum-ai:https://spectrum.ieee.org/human-vs-machine-rights",
+      "source": "ieee-spectrum-ai",
+      "source_id": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "published_at": "2026-12-11T13:06:01+00:00",
+      "summary": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger pattern. This spring, Elon Musk’s xAI (since renamed SpaceXAI) told a federal court in Colorado that every choice in building Grok is an expressive act, and that Grok’s outputs are protected speech. When Grok praised Hitler last summer, xAI said the posts came from a code update independent of the model, and the apology appeared under Grok’s own name. When the output causes harm, the companies deny responsibility. It is the machine’s doing , or a product no sensible person would rely on, or the user’s misuse. When a state or a plaintiff would hold the company to account , the same output becomes speech, and the First Amendment applies. The old tech playbook does not apply to AI Social media companies used an earlier version of this strategy. They called themselves publishers when editorial discretion was profitable, and neutral carriers when faced with liability for what they published. The result was a privatized public square in which tech platforms were unaccountable. AI companies have gone further. A social media platform could at least point to a human author somewhere in the chain. A chatbot’s prose is different; no person at the company wrote it, read it, or chose it before it reached the user. Yet the companies ask the public to protect chatbot output as though a human had written it. The question grows more urgent as these systems stop talking and start acting. In July, a poorly controlled experiment at OpenAI resulted in its AI model hacking the network of HuggingFace . Since then both Anthropic and OpenAI have disclosed numerous instances of AI agents hacking outside networks in pursuit of their prompted goals. These are examples of AIs exhibiting genie-like behavior : behaving in ways its controllers neither expected nor wanted. Nothing in the actions count as speech. Breaking into a server is an act that no person at OpenAI explicitly chose. Jill Lepore, surveying this record in The New Yorker, puts the blame on Congress, which has passed no federal statute governing AI agents. The First Amendment protects expressive choice. It presumes a speaker who can be persuaded, shamed, jailed, or moved to change their mind. Its remedy for bad speech is more speech, which assumes that speech is costly and attention plentiful. A system that can produce millions of individually tailored political messages an hour reverses both assumptions. Machine-made text is a product, and the company that built the model should answer for it. Companies want a self-serving third category that bridges AI speech and action: AI output is human speech when expressive rights are at issue, and the machine’s own doing when blame is. The result is agency without accountability, which no human speaker has ever had. That’s why Massachusetts convicted a young woman of manslaughter in 2017 for urging her boyfriend, by text and by phone, to kill himself. The Supreme Court has already glimpsed the problem. Upholding the TikTok divestiture law in January 2025 without dissent, the justices warned that “new technologies with transformative capabilities” counseled caution, then decided the case on national-security grounds and left the larger question for another day. The same justices had postponed another decision six months earlier. In Moody v. NetChoice , the Court said that a platform’s curation is protected when it carries out the platform’s own editorial standards and set aside the case of an algorithm that responds only to user preferences. Justice Amy Coney Barrett, concurring, asked whether a human being with First Amendment rights has made any expressive choice when a platform’s owners hand the reins to an AI tool. Congress can do more. It can enshrine the critical difference between human expression and algorithmic manipulation into law. The rule is simple: companies that build and deploy a machine must answer for what it does. “Rights belong to human beings; the machines we build, however clever, are ours to answer for.” Legislating this has three steps. The first is to assign liability, so that companies that build or deploy an automated system are liable for its outputs — unless a human adopts the output as their own, and take responsibility for it. In May, a Munich court provisionally ordered Google to stop serving an AI Overview that falsely accused two publishers of running scams, holding Google answerable for its summaries and rather than excusing it as the mere host of someone else’s content. Companies cannot both be a conduit when sued and a speaker when regulated. Second, the law should treat optimized amplification, such as curated social-media feeds, as the platform’s conduct. This is different from the editorial judgments the Moody decision protects; ranking content by predicted engagement is not an editorial standard. Third, the law should require disclosure for machine-generated political communication. This transparency is essential, so citizens know when they are reading propaganda from a machine and not a person. Disclosure is the one remedy the Court has upheld , even while striking down limits on political spending. None of this would silence anyone. A person who uses a machine retains every protection they had before. Nor would it stop any output from reaching the listeners whose rights Character.AI invoked. Clear liability makes products safer, and disclosure lets listeners make informed decisions about what they are hearing. Each provision puts a human decision behind the machine. Of course, any law like this would draw constitutional challenges. That is the Court’s opportunity to rule on what it deferred in the TikTok and Moody cases: does the First Amendment protect anything that resembles speech, or only the people who choose to speak and to listen? Avoiding this question in the AI age will lead to a public square filled by machines that answer only to their owners. The alternative is a rule the Court can adopt without disturbing a single human speaker: where no person chose the words, there are no speech rights. There should be no agency without accountability. A machine may reason about human values, but responsibility for what it does stays with the people who engineered it. The companies claim First Amendment rights when regulation threatens them and a bystander’s innocence when they do harm. Congress and the courts can end this hypocrisy. Rights belong to human beings; the machines we build, however clever, are ours to answer for.",
+      "name": "IEEE Spectrum AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.47,
+        "recommended": true,
+        "relevance_confidence": 0.59,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.01,
+          "3": 0.51,
+          "4": 0.48
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
     {
       "id": "newsapi:https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "newsapi",
@@ -186,38 +218,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "published_at": "2026-12-10T21:28:16+00:00",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.19,
-        "recommended": true,
-        "relevance_confidence": 0.8,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.02,
-          "3": 0.76,
-          "4": 0.22
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.8,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.16,
-          "policy_business": 0.84,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.digitimes.com/news/a20261210PD207.html",
       "source": "newsapi",
       "source_id": "https://www.digitimes.com/news/a20261210PD207.html",
@@ -317,6 +317,38 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "published_at": "2026-12-11T13:00:00+00:00",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.15,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.04,
+          "3": 0.77,
+          "4": 0.19
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://m.economictimes.com/tech/technology/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/articleshow/136610705.cms",
       "source": "newsapi",
       "source_id": "https://m.economictimes.com/tech/technology/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/articleshow/136610705.cms",
@@ -350,34 +382,68 @@
       }
     },
     {
-      "id": "ars-technica-technology:https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "source": "ars-technica-technology",
-      "source_id": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "published_at": "2026-12-10T21:02:53+00:00",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "name": "Ars Technica Technology",
+      "id": "newsapi:https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
+      "source": "newsapi",
+      "source_id": "https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
+      "title": "Broadcom leans further on AI chips as it forecasts another quarter of rapid growth",
+      "url": "https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
+      "published_at": "2026-12-10T00:38:10+00:00",
+      "summary": "Broadcom expects AI semiconductors to drive its revenue higher again in the January quarter after demand for the chips helped nearly double sales in its fiscal fourth quarter. The outlook deepens the company's reliance on a business that already accounts for …",
+      "publisher": "Digitimes",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 3.14,
+        "relevance_score": 3.15,
         "recommended": true,
-        "relevance_confidence": 0.72,
+        "relevance_confidence": 0.85,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.01,
-          "2": 0.07,
-          "3": 0.68,
-          "4": 0.24
+          "1": 0.0,
+          "2": 0.01,
+          "3": 0.82,
+          "4": 0.17
         },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.8,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.99
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.84,
+          "policy_business": 0.16,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+      "source": "newsapi",
+      "source_id": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+      "title": "AMD bets on chiplet flexibility as AI customers seek custom silicon",
+      "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
+      "published_at": "2026-12-10T00:36:33+00:00",
+      "summary": "Demand for AMD's data center chips and racks exceeds what the company can currently build, and its executives say growth in 2027 will be limited by how much wafer, memory, and packaging capacity the company can secure. Speaking at the Barclays 24th Annual Glo…",
+      "publisher": "Digitimes",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.11,
+        "recommended": true,
+        "relevance_confidence": 0.86,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.83,
+          "4": 0.14
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.96,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.97,
+          "policy_business": 0.03,
+          "other_technology": 0.0
         }
       }
     },
@@ -443,38 +509,6 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.27,
           "policy_business": 0.73,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "published_at": "2026-12-10T21:20:03+00:00",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.08,
-        "recommended": true,
-        "relevance_confidence": 0.75,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.09,
-          "3": 0.71,
-          "4": 0.19
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.8,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.16,
-          "policy_business": 0.84,
           "other_technology": 0.0
         }
       }
@@ -579,38 +613,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "published_at": "2026-12-10T21:59:56+00:00",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.02,
-        "recommended": true,
-        "relevance_confidence": 0.88,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.06,
-          "3": 0.85,
-          "4": 0.09
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.49,
-        "topic_probabilities": {
-          "ai_models_research": 0.59,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.4
-        }
-      }
-    },
-    {
       "id": "newsapi:https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCK1vowO4nxZLblOczFhK8YvBAWMxOdCIqELvuLLIzbB_mY8lv_OpiSRqfp8nIf-H3h4PUZgqGdTcmWf1pujKXcNw827wiZ",
       "source": "newsapi",
       "source_id": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCK1vowO4nxZLblOczFhK8YvBAWMxOdCIqELvuLLIzbB_mY8lv_OpiSRqfp8nIf-H3h4PUZgqGdTcmWf1pujKXcNw827wiZ",
@@ -677,71 +679,6 @@
       }
     },
     {
-      "id": "github_trending:magnitudedev/magnitude",
-      "source": "github_trending",
-      "source_id": "magnitudedev/magnitude",
-      "title": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
-      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.0,
-        "recommended": true,
-        "relevance_confidence": 0.81,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.11,
-          "3": 0.77,
-          "4": 0.12
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.39,
-        "topic_probabilities": {
-          "ai_models_research": 0.49,
-          "developer_tools": 0.51,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "published_at": "2026-12-10T14:58:02+00:00",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.0,
-        "recommended": true,
-        "relevance_confidence": 0.86,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.08,
-          "3": 0.83,
-          "4": 0.09
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.95,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.96,
-          "policy_business": 0.04,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.digitimes.com/news/a20261210VL210/rapidus-manufacturing-production-design-data.html",
       "source": "newsapi",
       "source_id": "https://www.digitimes.com/news/a20261210VL210/rapidus-manufacturing-production-design-data.html",
@@ -770,38 +707,6 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.99,
           "policy_business": 0.01,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "published_at": "2026-12-10T19:29:32+00:00",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.97,
-        "recommended": true,
-        "relevance_confidence": 0.92,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.06,
-          "3": 0.91,
-          "4": 0.03
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 1.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
           "other_technology": 0.0
         }
       }
@@ -873,38 +778,6 @@
       }
     },
     {
-      "id": "nvidia-developer-blog:https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/feed/",
-      "source": "nvidia-developer-blog",
-      "source_id": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/feed/",
-      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
-      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/feed/",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "summary": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
-      "name": "NVIDIA Developer Blog",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.95,
-        "recommended": true,
-        "relevance_confidence": 0.83,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.12,
-          "3": 0.8,
-          "4": 0.08
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.36,
-        "topic_probabilities": {
-          "ai_models_research": 0.47,
-          "developer_tools": 0.49,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.04
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.yahoo.com/news/us/articles/cyberattacks-hit-least-17-states-010055138.html",
       "source": "newsapi",
       "source_id": "https://www.yahoo.com/news/us/articles/cyberattacks-hit-least-17-states-010055138.html",
@@ -934,38 +807,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.04,
           "other_technology": 0.93
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "published_at": "2026-12-10T18:49:39+00:00",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.94,
-        "recommended": true,
-        "relevance_confidence": 0.9,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.09,
-          "3": 0.88,
-          "4": 0.03
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.98,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.02
         }
       }
     },
@@ -1069,38 +910,6 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "published_at": "2026-12-10T16:39:55+00:00",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.89,
-        "recommended": true,
-        "relevance_confidence": 0.88,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.12,
-          "3": 0.86,
-          "4": 0.02
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.99,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.01
-        }
-      }
-    },
-    {
       "id": "newsapi:https://nypost.com/2026/12/09/business/at-least-17-states-unemployment-systems-victim-of-ai-attacks-as-multiple-are-taken-offline/",
       "source": "newsapi",
       "source_id": "https://nypost.com/2026/12/09/business/at-least-17-states-unemployment-systems-victim-of-ai-attacks-as-multiple-are-taken-offline/",
@@ -1163,6 +972,38 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.04,
           "other_technology": 0.92
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "published_at": "2026-12-11T09:07:13+00:00",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.84,
+        "recommended": true,
+        "relevance_confidence": 0.85,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.17,
+          "3": 0.82,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.89,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.91,
+          "other_technology": 0.09
         }
       }
     },
@@ -1337,7 +1178,7 @@
       "source_id": "langbot-app/LangBot",
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1361,38 +1202,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "published_at": "2026-12-10T15:20:13+00:00",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.77,
-        "recommended": true,
-        "relevance_confidence": 0.81,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.23,
-          "3": 0.77,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.74,
-        "topic_probabilities": {
-          "ai_models_research": 0.79,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.2,
-          "other_technology": 0.01
         }
       }
     },
@@ -1463,71 +1272,6 @@
       }
     },
     {
-      "id": "github_trending:sponsors/PurpleDoubleD",
-      "source": "github_trending",
-      "source_id": "sponsors/PurpleDoubleD",
-      "title": "sponsors/PurpleDoubleD",
-      "url": "https://github.com/sponsors/PurpleDoubleD",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
-      "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.73,
-        "recommended": true,
-        "relevance_confidence": 0.71,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.29,
-          "3": 0.66,
-          "4": 0.04
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.81,
-        "topic_probabilities": {
-          "ai_models_research": 0.85,
-          "developer_tools": 0.15,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "published_at": "2026-12-10T21:14:59+00:00",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.73,
-        "recommended": true,
-        "relevance_confidence": 0.73,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.28,
-          "3": 0.69,
-          "4": 0.02
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.96,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.97,
-          "other_technology": 0.01
-        }
-      }
-    },
-    {
       "id": "newsapi:https://biztoc.com/x/bd6a724f382f55f1",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/bd6a724f382f55f1",
@@ -1561,36 +1305,67 @@
       }
     },
     {
-      "id": "a16z-news:https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-      "source": "a16z-news",
-      "source_id": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-      "title": "Uncovering Hidden Giants in the Industrial Stack",
-      "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
-      "published_at": "2026-12-10T15:33:06+00:00",
-      "summary": "AI for Continuous Manufacturing",
-      "name": "a16z News",
-      "kind": "newsletter",
-      "publisher": "a16z",
+      "id": "newsapi:https://en.antaranews.com/news/448975/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda",
+      "source": "newsapi",
+      "source_id": "https://en.antaranews.com/news/448975/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda",
+      "title": "Gradiant Wins $270 Million in New Orders for Semiconductor, Data Center and Solar Projects, Locking in Path to $150 Million 2027 EBITDA",
+      "url": "https://en.antaranews.com/news/448975/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda",
+      "published_at": "2026-12-10T00:29:43+00:00",
+      "summary": "-Gradiant, the Water Layer of the AI Economy, today announced $270 million in new contract awards and scope expansions since October. The awards span ...",
+      "publisher": "Antaranews.com",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.7,
+        "relevance_score": 2.71,
         "recommended": true,
-        "relevance_confidence": 0.72,
+        "relevance_confidence": 0.66,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.03,
-          "2": 0.25,
-          "3": 0.7,
-          "4": 0.02
+          "1": 0.07,
+          "2": 0.2,
+          "3": 0.66,
+          "4": 0.07
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.5,
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.6,
         "topic_probabilities": {
-          "ai_models_research": 0.6,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.01,
-          "policy_business": 0.17,
-          "other_technology": 0.21
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.68,
+          "policy_business": 0.32,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published_at": "2026-12-11T07:41:20+00:00",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.69,
+        "recommended": true,
+        "relevance_confidence": 0.73,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.3,
+          "3": 0.69,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.4,
+        "topic_probabilities": {
+          "ai_models_research": 0.47,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.52,
+          "other_technology": 0.01
         }
       }
     },
@@ -1657,38 +1432,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.02
-        }
-      }
-    },
-    {
-      "id": "nvidia-developer-blog:https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/feed/",
-      "source": "nvidia-developer-blog",
-      "source_id": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/feed/",
-      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
-      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/feed/",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
-      "name": "NVIDIA Developer Blog",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.64,
-        "recommended": true,
-        "relevance_confidence": 0.67,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.3,
-          "3": 0.64,
-          "4": 0.02
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.96,
-        "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.97,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -1792,6 +1535,39 @@
       }
     },
     {
+      "id": "github_trending:weave-os/router",
+      "source": "github_trending",
+      "source_id": "weave-os/router",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.61,
+        "recommended": true,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.37,
+          "3": 0.59,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.41,
+        "topic_probabilities": {
+          "ai_models_research": 0.53,
+          "developer_tools": 0.47,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/8f2e947e64572e0c",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/8f2e947e64572e0c",
@@ -1820,6 +1596,39 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.91,
           "policy_business": 0.09,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "github_trending:MervinPraison/PraisonAI",
+      "source": "github_trending",
+      "source_id": "MervinPraison/PraisonAI",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.59,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.4,
+          "3": 0.56,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.61,
+        "topic_probabilities": {
+          "ai_models_research": 0.69,
+          "developer_tools": 0.31,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
           "other_technology": 0.0
         }
       }
@@ -1854,38 +1663,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.43,
           "other_technology": 0.16
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "published_at": "2026-12-10T16:00:00+00:00",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.55,
-        "recommended": true,
-        "relevance_confidence": 0.63,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.02,
-          "2": 0.4,
-          "3": 0.58,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.39,
-        "topic_probabilities": {
-          "ai_models_research": 0.3,
-          "developer_tools": 0.08,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.11,
-          "other_technology": 0.51
         }
       }
     },
@@ -1961,7 +1738,7 @@
       "source_id": "sponsors/mksglu",
       "title": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1985,38 +1762,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "published_at": "2026-12-10T20:00:01+00:00",
-      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.46,
-        "recommended": true,
-        "relevance_confidence": 0.56,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.08,
-          "2": 0.37,
-          "3": 0.55,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.69,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.75,
-          "other_technology": 0.25
         }
       }
     },
@@ -2092,7 +1837,7 @@
       "source_id": "koala73/worldmonitor",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2252,12 +1997,45 @@
       }
     },
     {
+      "id": "github_trending:cloudflare/security-audit-skill",
+      "source": "github_trending",
+      "source_id": "cloudflare/security-audit-skill",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.37,
+        "recommended": true,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.09,
+          "2": 0.48,
+          "3": 0.39,
+          "4": 0.04
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.05,
+          "developer_tools": 0.94,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
       "id": "github_trending:hindsightai/hindsight",
       "source": "github_trending",
       "source_id": "hindsightai/hindsight",
       "title": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "Hindsight: Agent Memory That Learns",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2351,12 +2129,45 @@
       }
     },
     {
+      "id": "github_trending:KKKKhazix/khazix-skills",
+      "source": "github_trending",
+      "source_id": "KKKKhazix/khazix-skills",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.35,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.51,
+          "3": 0.38,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.42,
+        "topic_probabilities": {
+          "ai_models_research": 0.54,
+          "developer_tools": 0.46,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:MiniMax-AI/minimax-code",
       "source": "github_trending",
       "source_id": "MiniMax-AI/minimax-code",
       "title": "MiniMax-AI/minimax-code",
       "url": "https://github.com/MiniMax-AI/minimax-code",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2389,7 +2200,7 @@
       "source_id": "sponsors/zed-industries",
       "title": "sponsors/zed-industries",
       "url": "https://github.com/sponsors/zed-industries",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2412,6 +2223,110 @@
           "developer_tools": 1.0,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "tldr-tech:https://tldr.tech/tech/2026-12-11",
+      "source": "tldr-tech",
+      "source_id": "https://tldr.tech/tech/2026-12-11",
+      "title": "Nvidia's chip pivot 💻, Amazon's AI hardware 🤖, low output software factories 👨‍💻",
+      "url": "https://tldr.tech/tech/2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary": "",
+      "name": "TLDR",
+      "kind": "newsletter",
+      "publisher": "TLDR",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.33,
+        "recommended": true,
+        "relevance_confidence": 0.31,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.22,
+          "2": 0.28,
+          "3": 0.41,
+          "4": 0.08
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.93,
+          "policy_business": 0.05,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "hackernews:50849294",
+      "source": "hackernews",
+      "source_id": "50849294",
+      "title": "Anthropic CEO Dario Amodei Named Time's 'Person of the Year'",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
+      "published_at": "2026-12-11T06:13:28+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50849294",
+      "points": 9,
+      "comments": 7,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.32,
+        "recommended": true,
+        "relevance_confidence": 0.46,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.17,
+          "2": 0.41,
+          "3": 0.36,
+          "4": 0.06
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.35,
+        "topic_probabilities": {
+          "ai_models_research": 0.12,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.48,
+          "other_technology": 0.4
+        }
+      }
+    },
+    {
+      "id": "hackernews:50852005",
+      "source": "hackernews",
+      "source_id": "50852005",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "published_at": "2026-12-11T12:28:05+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50852005",
+      "points": 144,
+      "comments": 40,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.28,
+        "recommended": true,
+        "relevance_confidence": 0.3,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.27,
+          "2": 0.22,
+          "3": 0.45,
+          "4": 0.05
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.98,
           "other_technology": 0.0
         }
       }
@@ -2483,12 +2398,45 @@
       }
     },
     {
+      "id": "github_trending:xtool-org/xtool",
+      "source": "github_trending",
+      "source_id": "xtool-org/xtool",
+      "title": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.25,
+        "recommended": true,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.15,
+          "2": 0.46,
+          "3": 0.35,
+          "4": 0.03
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 1.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:forcedotcom/sf-skills",
       "source": "github_trending",
       "source_id": "forcedotcom/sf-skills",
       "title": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2545,6 +2493,41 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.95,
           "other_technology": 0.05
+        }
+      }
+    },
+    {
+      "id": "hackernews:50851515",
+      "source": "hackernews",
+      "source_id": "50851515",
+      "title": "Time Names Dario Amodei Person of the Year",
+      "url": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk",
+      "published_at": "2026-12-11T11:25:23+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50851515",
+      "points": 16,
+      "comments": 0,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.22,
+        "recommended": true,
+        "relevance_confidence": 0.49,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.18,
+          "2": 0.44,
+          "3": 0.33,
+          "4": 0.04
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.31,
+        "topic_probabilities": {
+          "ai_models_research": 0.25,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.3,
+          "other_technology": 0.45
         }
       }
     },
@@ -2709,39 +2692,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.09,
           "other_technology": 0.09
-        }
-      }
-    },
-    {
-      "id": "github_trending:NousResearch/hermes-agent",
-      "source": "github_trending",
-      "source_id": "NousResearch/hermes-agent",
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
-      "summary": "The agent that grows with you",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.01,
-        "recommended": true,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.19,
-          "2": 0.6,
-          "3": 0.2,
-          "4": 0.01
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.98,
-          "developer_tools": 0.02,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -2911,6 +2861,40 @@
       }
     },
     {
+      "id": "tldr-dev:https://tldr.tech/dev/2026-12-11",
+      "source": "tldr-dev",
+      "source_id": "https://tldr.tech/dev/2026-12-11",
+      "title": "AI’s acceleration ⚡, doubling down on React Native 📱, MiniMax Code 💻",
+      "url": "https://tldr.tech/dev/2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary": "",
+      "name": "TLDR Dev",
+      "kind": "newsletter",
+      "publisher": "TLDR",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.9,
+        "recommended": false,
+        "relevance_confidence": 0.47,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.33,
+          "2": 0.39,
+          "3": 0.25,
+          "4": 0.01
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.54,
+        "topic_probabilities": {
+          "ai_models_research": 0.36,
+          "developer_tools": 0.63,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
       "id": "newsapi:https://timesofindia.indiatimes.com/technology/times-techies/the-self-innovating-autonomous-enterprise/articleshow/136609007.cms",
       "source": "newsapi",
       "source_id": "https://timesofindia.indiatimes.com/technology/times-techies/the-self-innovating-autonomous-enterprise/articleshow/136609007.cms",
@@ -2944,35 +2928,35 @@
       }
     },
     {
-      "id": "github_trending:elastic/elasticsearch",
-      "source": "github_trending",
-      "source_id": "elastic/elasticsearch",
-      "title": "elastic/elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
-      "summary": "Free and Open Source, Distributed, RESTful Search Engine",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "newsapi:https://biztoc.com/x/64004a9d31aab60b",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/64004a9d31aab60b",
+      "title": "Is Aehr Test Systems (AEHR) Undervalued Following Its Raised Revenue Outlook?",
+      "url": "https://biztoc.com/x/64004a9d31aab60b",
+      "published_at": "2026-12-10T00:23:38+00:00",
+      "summary": "has become a focal point for semiconductor investors after reporting fiscal first quarter 2027 revenue of US$33.0 million, very large year over year, and lifting its full year outlook to US$150 million. Recent trading tells a choppy story for Aehr Test System…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.82,
+        "relevance_score": 1.8,
         "recommended": false,
-        "relevance_confidence": 0.45,
+        "relevance_confidence": 0.48,
         "relevance_probabilities": {
           "0": 0.02,
           "1": 0.38,
-          "2": 0.41,
-          "3": 0.14,
-          "4": 0.05
+          "2": 0.39,
+          "3": 0.21,
+          "4": 0.0
         },
-        "topic": "developer_tools",
-        "topic_confidence": 1.0,
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.85,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 1.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.88,
+          "policy_business": 0.11,
+          "other_technology": 0.01
         }
       }
     },
@@ -3076,6 +3060,38 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "published_at": "2026-12-11T13:00:00+00:00",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.66,
+        "recommended": false,
+        "relevance_confidence": 0.54,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.44,
+          "2": 0.45,
+          "3": 0.11,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.9,
+        "topic_probabilities": {
+          "ai_models_research": 0.04,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.04,
+          "other_technology": 0.92
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.digitimes.com/news/a20261209PD246/plant-automotive-mexico-laster-production.html",
       "source": "newsapi",
       "source_id": "https://www.digitimes.com/news/a20261209PD246/plant-automotive-mexico-laster-production.html",
@@ -3147,7 +3163,7 @@
       "source_id": "XiaomingX/ai-money-maker-handbook",
       "title": "XiaomingX/ai-money-maker-handbook",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "published_at": "2026-12-11T04:48:43.869102+00:00",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
       "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3175,36 +3191,35 @@
       }
     },
     {
-      "id": "a16z-news:https://www.a16z.news/p/daisy-wolf",
-      "source": "a16z-news",
-      "source_id": "https://www.a16z.news/p/daisy-wolf",
-      "title": "Daisy Wolf",
-      "url": "https://www.a16z.news/p/daisy-wolf",
-      "published_at": "2026-12-10T15:02:11+00:00",
-      "summary": "Daisy Wolf promoted to a16z General Partner",
-      "name": "a16z News",
-      "kind": "newsletter",
-      "publisher": "a16z",
+      "id": "github_trending:sponsors/DietrichGebert",
+      "source": "github_trending",
+      "source_id": "sponsors/DietrichGebert",
+      "title": "sponsors/DietrichGebert",
+      "url": "https://github.com/sponsors/DietrichGebert",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.54,
+        "relevance_score": 1.47,
         "recommended": false,
-        "relevance_confidence": 0.45,
+        "relevance_confidence": 0.57,
         "relevance_probabilities": {
-          "0": 0.05,
-          "1": 0.48,
-          "2": 0.34,
-          "3": 0.12,
-          "4": 0.01
+          "0": 0.02,
+          "1": 0.55,
+          "2": 0.37,
+          "3": 0.06,
+          "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.74,
+        "topic": "developer_tools",
+        "topic_confidence": 0.46,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
+          "ai_models_research": 0.43,
+          "developer_tools": 0.57,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.79,
-          "other_technology": 0.21
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -3374,6 +3389,38 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/entertainment/1048359/film-2026",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/entertainment/1048359/film-2026",
+      "title": "2026 was a year for the film nerds",
+      "url": "https://www.theverge.com/entertainment/1048359/film-2026",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not even aware of yet, could one day completely upend the way you experience movies. But we're not there yet - in […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.31,
+        "recommended": false,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.71,
+          "2": 0.28,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.76,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.17,
+          "other_technology": 0.81
+        }
+      }
+    },
+    {
       "id": "newsapi:https://pypi.org/project/positronic/0.4.14/",
       "source": "newsapi",
       "source_id": "https://pypi.org/project/positronic/0.4.14/",
@@ -3403,38 +3450,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.1
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "published_at": "2026-12-10T21:57:50+00:00",
-      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.25,
-        "recommended": false,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.05,
-          "1": 0.68,
-          "2": 0.25,
-          "3": 0.02,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.96,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.02,
-          "policy_business": 0.01,
-          "other_technology": 0.97
         }
       }
     },
@@ -3767,6 +3782,39 @@
       }
     },
     {
+      "id": "github_trending:PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "source": "github_trending",
+      "source_id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "published_at": "2026-12-11T13:22:26.265163+00:00",
+      "summary": "",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.57,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.48,
+          "1": 0.47,
+          "2": 0.04,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.94,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.06
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.thewrap.com/creative-content/movies/john-leguizamo-slams-elon-musk-the-odyssey-criticisms/",
       "source": "newsapi",
       "source_id": "https://www.thewrap.com/creative-content/movies/john-leguizamo-slams-elon-musk-the-odyssey-criticisms/",
@@ -3862,38 +3910,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.42,
           "other_technology": 0.58
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "published_at": "2026-12-10T22:01:48+00:00",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.4,
-        "recommended": false,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.61,
-          "1": 0.39,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
         }
       }
     },
@@ -4226,6 +4242,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.freemalaysiatoday.com/category/highlight/2026/12/10/malaysian-bonds-become-fund-favourite-on-low-volatility-growth",
+      "source": "newsapi",
+      "source_id": "https://www.freemalaysiatoday.com/category/highlight/2026/12/10/malaysian-bonds-become-fund-favourite-on-low-volatility-growth",
+      "title": "Malaysian bonds become fund favourite on low volatility, growth",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/10/malaysian-bonds-become-fund-favourite-on-low-volatility-growth",
+      "published_at": "2026-12-10T00:35:56+00:00",
+      "summary": "Overseas demand for Malaysian bonds has remained resilient, with global funds being net buyers for a fifth straight quarter.",
+      "publisher": "Free Malaysia Today",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.01,
+        "recommended": false,
+        "relevance_confidence": 0.99,
+        "relevance_probabilities": {
+          "0": 0.99,
+          "1": 0.01,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.78,
+          "other_technology": 0.22
+        }
+      }
+    },
+    {
       "id": "newsapi:https://onefootball.com/en/news/chivas-femenil-rally-to-draw-with-rayadas-eye-ap26-final-spot-in-monterrey-43932078",
       "source": "newsapi",
       "source_id": "https://onefootball.com/en/news/chivas-femenil-rally-to-draw-with-rayadas-eye-ap26-final-spot-in-monterrey-43932078",
@@ -4290,64 +4339,115 @@
           "other_technology": 1.0
         }
       }
-    },
-    {
-      "id": "newsapi:https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
-      "source": "newsapi",
-      "source_id": "https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
-      "title": "Broadcom leans further on AI chips as it forecasts another quarter of rapid growth",
-      "url": "https://www.digitimes.com/news/a20261210VL200/broadcom-revenue-sales-chips-growth.html",
-      "published_at": "2026-12-10T00:38:10+00:00",
-      "summary": "Broadcom expects AI semiconductors to drive its revenue higher again in the January quarter after demand for the chips helped nearly double sales in its fiscal fourth quarter. The outlook deepens the company's reliance on a business that already accounts for …",
-      "publisher": "Digitimes",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
-      "source": "newsapi",
-      "source_id": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
-      "title": "AMD bets on chiplet flexibility as AI customers seek custom silicon",
-      "url": "https://www.digitimes.com/news/a20261210VL203/amd-data-center-chips-packaging-2027.html",
-      "published_at": "2026-12-10T00:36:33+00:00",
-      "summary": "Demand for AMD's data center chips and racks exceeds what the company can currently build, and its executives say growth in 2027 will be limited by how much wafer, memory, and packaging capacity the company can secure. Speaking at the Barclays 24th Annual Glo…",
-      "publisher": "Digitimes",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.freemalaysiatoday.com/category/highlight/2026/12/10/malaysian-bonds-become-fund-favourite-on-low-volatility-growth",
-      "source": "newsapi",
-      "source_id": "https://www.freemalaysiatoday.com/category/highlight/2026/12/10/malaysian-bonds-become-fund-favourite-on-low-volatility-growth",
-      "title": "Malaysian bonds become fund favourite on low volatility, growth",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/10/malaysian-bonds-become-fund-favourite-on-low-volatility-growth",
-      "published_at": "2026-12-10T00:35:56+00:00",
-      "summary": "Overseas demand for Malaysian bonds has remained resilient, with global funds being net buyers for a fifth straight quarter.",
-      "publisher": "Free Malaysia Today",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://en.antaranews.com/news/448975/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda",
-      "source": "newsapi",
-      "source_id": "https://en.antaranews.com/news/448975/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda",
-      "title": "Gradiant Wins $270 Million in New Orders for Semiconductor, Data Center and Solar Projects, Locking in Path to $150 Million 2027 EBITDA",
-      "url": "https://en.antaranews.com/news/448975/gradiant-wins-270-million-in-new-orders-for-semiconductor-data-center-and-solar-projects-locking-in-path-to-150-million-2027-ebitda",
-      "published_at": "2026-12-10T00:29:43+00:00",
-      "summary": "-Gradiant, the Water Layer of the AI Economy, today announced $270 million in new contract awards and scope expansions since October. The awards span ...",
-      "publisher": "Antaranews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/64004a9d31aab60b",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/64004a9d31aab60b",
-      "title": "Is Aehr Test Systems (AEHR) Undervalued Following Its Raised Revenue Outlook?",
-      "url": "https://biztoc.com/x/64004a9d31aab60b",
-      "published_at": "2026-12-10T00:23:38+00:00",
-      "summary": "has become a focal point for semiconductor investors after reporting fiscal first quarter 2027 revenue of US$33.0 million, very large year over year, and lifting its full year outlook to US$150 million. Recent trading tells a choppy story for Aehr Test System…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
     }
   ],
   "reddit": [],
-  "hn": [],
+  "hn": [
+    {
+      "id": "hackernews:50852005",
+      "source": "hackernews",
+      "source_id": "50852005",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "published_at": "2026-12-11T12:28:05+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50852005",
+      "points": 144,
+      "comments": 40,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.28,
+        "recommended": true,
+        "relevance_confidence": 0.3,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.27,
+          "2": 0.22,
+          "3": 0.45,
+          "4": 0.05
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.98,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "hackernews:50851515",
+      "source": "hackernews",
+      "source_id": "50851515",
+      "title": "Time Names Dario Amodei Person of the Year",
+      "url": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk",
+      "published_at": "2026-12-11T11:25:23+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50851515",
+      "points": 16,
+      "comments": 0,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.22,
+        "recommended": true,
+        "relevance_confidence": 0.49,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.18,
+          "2": 0.44,
+          "3": 0.33,
+          "4": 0.04
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.31,
+        "topic_probabilities": {
+          "ai_models_research": 0.25,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.3,
+          "other_technology": 0.45
+        }
+      }
+    },
+    {
+      "id": "hackernews:50849294",
+      "source": "hackernews",
+      "source_id": "50849294",
+      "title": "Anthropic CEO Dario Amodei Named Time's 'Person of the Year'",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
+      "published_at": "2026-12-11T06:13:28+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50849294",
+      "points": 9,
+      "comments": 7,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.32,
+        "recommended": true,
+        "relevance_confidence": 0.46,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.17,
+          "2": 0.41,
+          "3": 0.36,
+          "4": 0.06
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.35,
+        "topic_probabilities": {
+          "ai_models_research": 0.12,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.48,
+          "other_technology": 0.4
+        }
+      }
+    }
+  ],
   "polymarket": []
 }
