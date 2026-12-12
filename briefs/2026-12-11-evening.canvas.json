@@ -1,0 +1,51 @@
+{
+  "version": 2, "date": "2026-12-11", "session": "evening",
+  "tldr": "Huang says Nvidia will keep ownership of chips sent to regional clouds. OpenAI's GPT-6.3 Astra takes in video and audio directly.",
+  "stories": [
+    {
+      "id": "nvidia-ownership", "scene": "flow", "confidence": "Reported",
+      "question": "How does Nvidia plan to stop its chips being smuggled?",
+      "sources": [
+        {"label": "Slashdot", "url": "https://yro.slashdot.org/story/26/12/10/2333224/jensen-huang-pledges-to-remake-chip-business-to-prevent-smuggling"},
+        {"label": "Digitimes", "url": "https://www.digitimes.com/news/a20261211VL200/nvidia-hardware-revenue-data-center-chips.html"},
+        {"label": "CNA", "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-hearing-counterintelligence-catastrophe-6708986"}
+      ],
+      "actors": [
+        {"id": "nv", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Plans to overhaul its overseas business model to prevent chip smuggling (Slashdot)."},
+        {"id": "mid", "kind": "company", "label": "Server makers", "fact": "Today the regional clouds buy Nvidia hardware through server makers (Digitimes)."},
+        {"id": "cloud", "kind": "company", "label": "Regional clouds", "fact": "Overseas data center operators that would use the systems without owning them (Digitimes)."},
+        {"id": "house", "kind": "gov", "label": "House Intelligence", "fact": "Heard Huang in a closed-door session Thursday (SiliconANGLE)."}
+      ],
+      "beats": [
+        {"say": "Powerful AI chips keep ending up in China. What can the company that makes them do about it?"},
+        {"say": "Today Nvidia sells to intermediaries, and server makers pass the hardware on to regional cloud providers (Digitimes).",
+         "draw": [{"actor": "nv"}, {"actor": "mid"}, {"actor": "cloud"}, {"flow": ["nv", "mid"], "label": "sells chips"}, {"flow": ["mid", "cloud"], "label": "resells"}]},
+        {"say": "Jensen Huang told the House Intelligence Committee that Nvidia will change this, replacing outright sales with a system where it keeps ownership (Slashdot).",
+         "draw": [{"actor": "house"}, {"stamp": "Apologized", "on": "nv"}]},
+        {"say": "Nvidia would own the systems and monitor how they are used and where they are (Free Malaysia Today).",
+         "draw": [{"block": "nv", "on": ["mid", "cloud"]}]},
+        {"say": "Lawmakers were not satisfied. Rep. Jim Himes called it a massive failure by the government to protect sensitive assets (CNA).",
+         "draw": [{"flow": ["house", "nv"], "label": "grilled"}]},
+        {"say": "The brief's own read: owning the hardware makes tracking easier, but the records give no enforcement detail.",
+         "draw": [{"note": "ownership helps tracking; the how is unstated", "view": true}]},
+        {"say": "Watch for enforcement details and whether server makers push back."}
+      ],
+      "watch": [{"label": "enforcement details", "near": "nv"}, {"label": "server-maker response", "near": "mid"}]
+    },
+    {
+      "id": "gpt-63-astra", "scene": "before_after", "confidence": "Reported",
+      "question": "What changes when an AI model can watch and listen?",
+      "sources": [{"label": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"}],
+      "actors": [],
+      "beats": [
+        {"say": "OpenAI just released a new flagship model. What is different about how it takes in the world?"},
+        {"say": "Before, tools had to turn video into still images and sound into text transcripts first (The Verge).",
+         "draw": [{"panel": "before", "title": "Before", "lines": ["Video becomes still images", "Audio becomes a transcript", "The model reads the result"]}]},
+        {"say": "GPT-6.3 Astra processes audio and video directly, a first for OpenAI's flagship, and OpenAI says it is more efficient (The Verge).",
+         "draw": [{"panel": "after", "title": "GPT-6.3 Astra", "lines": ["Video goes in directly", "Audio goes in directly", "More efficient"]}]},
+        {"say": "The record has no benchmarks or prices yet, so how big the gain is stays open."}
+      ],
+      "watch": []
+    }
+  ]
+}
