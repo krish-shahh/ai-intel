@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "date": "2026-12-12",
+ "session": "morning",
+ "tldr": "AI-fueled cyberattacks are pushing governments to act; Nscale's financing pause keeps shaking AI infrastructure.",
+ "stories": [
+  {
+   "id": "ai-cyber-response",
+   "scene": "freeform",
+   "confidence": "Reported",
+   "question": "Why are governments suddenly meeting about AI hacking?",
+   "sources": [
+    {
+     "label": "CityNews",
+     "url": "https://toronto.citynews.ca/2026/12/11/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+    },
+    {
+     "label": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/11/895518.htm"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Attackers are now using AI models to break into systems. How are governments reacting?"
+    },
+    {
+     "say": "Officials say AI-fueled attacks have hit US states (CityNews).",
+     "draw": [
+      {
+       "box": {
+        "id": "attacks",
+        "x": 380,
+        "y": 170,
+        "w": 240,
+        "h": 90,
+        "label": "AI-fueled attacks",
+        "kind": "thing",
+        "fact": "Attacks on US states described as AI-fueled in the wire headline (CityNews)."
+       }
+      }
+     ]
+    },
+    {
+     "say": "President Trump ordered a federal review of the country's cybersecurity posture (CityNews).",
+     "draw": [
+      {
+       "box": {
+        "id": "trump",
+        "x": 40,
+        "y": 400,
+        "w": 260,
+        "h": 100,
+        "label": "Trump: federal review",
+        "kind": "gov",
+        "fact": "Ordered a federal cybersecurity review; scope not in the record (CityNews)."
+       }
+      },
+      {
+       "arrow": {
+        "from": "attacks",
+        "to": "trump",
+        "label": "review"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Australia's prime minister will meet the leaders of major AI companies about a wave of attacks he calls global (Insurance Journal).",
+     "draw": [
+      {
+       "box": {
+        "id": "aus",
+        "x": 370,
+        "y": 400,
+        "w": 260,
+        "h": 100,
+        "label": "Australia PM meets AI CEOs",
+        "kind": "gov",
+        "fact": "Albanese says the attacks are part of a global trend fueled by AI (Insurance Journal)."
+       }
+      },
+      {
+       "arrow": {
+        "from": "attacks",
+        "to": "aus",
+        "label": "meeting"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Bill Gates says attacks will happen every week within a year as models improve (CNBC).",
+     "draw": [
+      {
+       "box": {
+        "id": "gates",
+        "x": 700,
+        "y": 400,
+        "w": 260,
+        "h": 100,
+        "label": "Gates: weekly attacks",
+        "kind": "people",
+        "fact": "Told CNBC attacks will become weekly as hackers use stronger models (CNBC)."
+       }
+      },
+      {
+       "arrow": {
+        "from": "attacks",
+        "to": "gates",
+        "label": "forecast"
+       }
+      }
+     ]
+    },
+    {
+     "say": "The brief's own read: governments are responding faster than anyone has explained who is behind the attacks.",
+     "draw": [
+      {
+       "box": {
+        "id": "read",
+        "x": 760,
+        "y": 170,
+        "w": 220,
+        "h": 90,
+        "label": "Response ahead of answers",
+        "kind": "thing",
+        "dashed": true,
+        "view": true
+       }
+      },
+      {
+       "arrow": {
+        "from": "attacks",
+        "to": "read",
+        "label": "so far"
+       }
+      }
+     ]
+    },
+    {
+     "say": "Watch what the federal review covers and what comes out of the Australian meeting."
+    }
+   ],
+   "watch": []
+  },
+  {
+   "id": "nscale-financing",
+   "scene": "chain",
+   "confidence": "Reported",
+   "question": "Why did a giant AI data center stop mid-build?",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+    },
+    {
+     "label": "Digital Journal",
+     "url": "https://www.digitaljournal.com/article/nscale-funding-squeeze-halts-work-on-giant-us-data-center/"
+    }
+   ],
+   "actors": [
+    {
+     "id": "deals",
+     "kind": "thing",
+     "label": "$100B deals",
+     "fact": "Nscale signed about $100 billion in AI deals (CNBC)."
+    },
+    {
+     "id": "nscale",
+     "kind": "company",
+     "label": "Nscale",
+     "fact": "Builds data centers and rents the computing capacity to AI companies; Nvidia is an investor (Digital Journal)."
+    },
+    {
+     "id": "wv",
+     "kind": "thing",
+     "label": "West Virginia campus",
+     "fact": "Nscale's flagship AI campus, where construction is paused (CNBC)."
+    },
+    {
+     "id": "money",
+     "kind": "unknown",
+     "label": "Financing ?",
+     "fact": "Nscale is seeking financing; none announced in the record (CNBC)."
+    }
+   ],
+   "beats": [
+    {
+     "say": "A company signs $100 billion of AI deals, then stops building. What went wrong?"
+    },
+    {
+     "say": "Nscale builds data centers and rents the computing power to AI companies. Nvidia is among its investors (Digital Journal).",
+     "draw": [
+      {
+       "actor": "nscale"
+      }
+     ]
+    },
+    {
+     "say": "It signed about $100 billion in deals (CNBC).",
+     "draw": [
+      {
+       "actor": "deals"
+      },
+      {
+       "flow": [
+        "deals",
+        "nscale"
+       ],
+       "label": "signed"
+      }
+     ]
+    },
+    {
+     "say": "Now it has paused construction at its flagship West Virginia campus (CNBC).",
+     "draw": [
+      {
+       "actor": "wv"
+      },
+      {
+       "stamp": "Paused",
+       "on": "wv"
+      }
+     ]
+    },
+    {
+     "say": "It is looking for financing to continue. Investors are growing doubtful the building boom can last (Digital Journal).",
+     "draw": [
+      {
+       "actor": "money"
+      },
+      {
+       "flow": [
+        "money",
+        "wv"
+       ],
+       "label": "needed"
+      }
+     ]
+    },
+    {
+     "say": "Watch whether financing arrives and whether other builders show the same strain."
+    }
+   ],
+   "watch": [
+    {
+     "label": "financing",
+     "near": "money"
+    },
+    {
+     "label": "restart",
+     "near": "wv"
+    }
+   ]
+  }
+ ]
+}

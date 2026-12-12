@@ -144,3 +144,5 @@ Dario Amodei is co-founder and CEO of Anthropic, the AI safety company behind th
 - **2026-12-10 (evening)** Hacker News (23 points) links TIME naming him its 2026 Person of the Year; headline only, no article text in the record. [TIME](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) · [HN](https://news.ycombinator.com/item?id=50837761)
 
 - **2026-12-11** Hacker News (144 points) links a Substack post claiming he wants to "destroy open LLMs" through a TRACE Act; opinion, no bill text in the record. Reuters confirms TIME's Person of the Year pick. [Substack](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · [Reuters](https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/)
+
+- **2026-12-12** Hacker News (23 points) links an X post titled "Hello, I am Dario Amodei's horse"; headline only. CNA (yesterday): Anthropic and OpenAI filed replies to the EU AI Office's information requests. [HN](https://news.ycombinator.com/item?id=50861246) · [CNA](https://www.channelnewsasia.com/business/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-6710506)

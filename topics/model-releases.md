@@ -243,3 +243,5 @@ Model releases tracks new frontier and open models as they ship, along with thei
 - **2026-12-08** Google released Nano Banana 3: object isolation and editing, transparent exports, hex-color control, character consistency across turns, and editable layers in Flow and the API; rolling out in Gemini app and Search. [TechCrunch](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/) · [X](https://x.com/sundarpichai/status/2130354457565421885)
 
 - **2026-12-11 (evening)** OpenAI is rolling out GPT-6.3 Astra, a more efficient flagship that it says handles audio and video natively instead of via stills and transcripts (The Verge); no benchmarks in the excerpt. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
+
+- **2026-12-12** Türkiye released its BİLGE family of Turkish-language models on Dec. 11, built to run on developers' own systems (Hürriyet Daily News, yesterday); no sizes or benchmarks in the excerpt. [Hürriyet](https://www.hurriyetdailynews.com/turkiye-releases-bilge-models-for-turkish-language-ai-230443)
