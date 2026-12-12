@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:20:25.058695+00:00",
+  "generated_at": "2026-12-12T04:31:19.265421+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -7,10 +7,10 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 2,
+    "hackernews": 1,
     "x": 0,
     "polymarket": 0,
-    "rss": 20,
+    "rss": 19,
     "arxiv": 0,
     "sec_edgar": 0,
     "github": 1,
@@ -86,33 +86,67 @@
       }
     },
     {
-      "id": "ieee-spectrum-ai:https://spectrum.ieee.org/human-vs-machine-rights",
-      "source": "ieee-spectrum-ai",
-      "source_id": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "title": "Humans Have Rights. Machines Do Not",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "published_at": "2026-12-11T13:06:01+00:00",
-      "summary": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger pattern. This spring, Elon Musk’s xAI (since renamed SpaceXAI) told a federal court in Colorado that every choice in building Grok is an expressive act, and that Grok’s outputs are protected speech. When Grok praised Hitler last summer, xAI said the posts came from a code update independent of the model, and the apology appeared under Grok’s own name. When the output causes harm, the companies deny responsibility. It is the machine’s doing , or a product no sensible person would rely on, or the user’s misuse. When a state or a plaintiff would hold the company to account , the same output becomes speech, and the First Amendment applies. The old tech playbook does not apply to AI Social media companies used an earlier version of this strategy. They called themselves publishers when editorial discretion was profitable, and neutral carriers when faced with liability for what they published. The result was a privatized public square in which tech platforms were unaccountable. AI companies have gone further. A social media platform could at least point to a human author somewhere in the chain. A chatbot’s prose is different; no person at the company wrote it, read it, or chose it before it reached the user. Yet the companies ask the public to protect chatbot output as though a human had written it. The question grows more urgent as these systems stop talking and start acting. In July, a poorly controlled experiment at OpenAI resulted in its AI model hacking the network of HuggingFace . Since then both Anthropic and OpenAI have disclosed numerous instances of AI agents hacking outside networks in pursuit of their prompted goals. These are examples of AIs exhibiting genie-like behavior : behaving in ways its controllers neither expected nor wanted. Nothing in the actions count as speech. Breaking into a server is an act that no person at OpenAI explicitly chose. Jill Lepore, surveying this record in The New Yorker, puts the blame on Congress, which has passed no federal statute governing AI agents. The First Amendment protects expressive choice. It presumes a speaker who can be persuaded, shamed, jailed, or moved to change their mind. Its remedy for bad speech is more speech, which assumes that speech is costly and attention plentiful. A system that can produce millions of individually tailored political messages an hour reverses both assumptions. Machine-made text is a product, and the company that built the model should answer for it. Companies want a self-serving third category that bridges AI speech and action: AI output is human speech when expressive rights are at issue, and the machine’s own doing when blame is. The result is agency without accountability, which no human speaker has ever had. That’s why Massachusetts convicted a young woman of manslaughter in 2017 for urging her boyfriend, by text and by phone, to kill himself. The Supreme Court has already glimpsed the problem. Upholding the TikTok divestiture law in January 2025 without dissent, the justices warned that “new technologies with transformative capabilities” counseled caution, then decided the case on national-security grounds and left the larger question for another day. The same justices had postponed another decision six months earlier. In Moody v. NetChoice , the Court said that a platform’s curation is protected when it carries out the platform’s own editorial standards and set aside the case of an algorithm that responds only to user preferences. Justice Amy Coney Barrett, concurring, asked whether a human being with First Amendment rights has made any expressive choice when a platform’s owners hand the reins to an AI tool. Congress can do more. It can enshrine the critical difference between human expression and algorithmic manipulation into law. The rule is simple: companies that build and deploy a machine must answer for what it does. “Rights belong to human beings; the machines we build, however clever, are ours to answer for.” Legislating this has three steps. The first is to assign liability, so that companies that build or deploy an automated system are liable for its outputs — unless a human adopts the output as their own, and take responsibility for it. In May, a Munich court provisionally ordered Google to stop serving an AI Overview that falsely accused two publishers of running scams, holding Google answerable for its summaries and rather than excusing it as the mere host of someone else’s content. Companies cannot both be a conduit when sued and a speaker when regulated. Second, the law should treat optimized amplification, such as curated social-media feeds, as the platform’s conduct. This is different from the editorial judgments the Moody decision protects; ranking content by predicted engagement is not an editorial standard. Third, the law should require disclosure for machine-generated political communication. This transparency is essential, so citizens know when they are reading propaganda from a machine and not a person. Disclosure is the one remedy the Court has upheld , even while striking down limits on political spending. None of this would silence anyone. A person who uses a machine retains every protection they had before. Nor would it stop any output from reaching the listeners whose rights Character.AI invoked. Clear liability makes products safer, and disclosure lets listeners make informed decisions about what they are hearing. Each provision puts a human decision behind the machine. Of course, any law like this would draw constitutional challenges. That is the Court’s opportunity to rule on what it deferred in the TikTok and Moody cases: does the First Amendment protect anything that resembles speech, or only the people who choose to speak and to listen? Avoiding this question in the AI age will lead to a public square filled by machines that answer only to their owners. The alternative is a rule the Court can adopt without disturbing a single human speaker: where no person chose the words, there are no speech rights. There should be no agency without accountability. A machine may reason about human values, but responsibility for what it does stays with the people who engineered it. The companies claim First Amendment rights when regulation threatens them and a bystander’s innocence when they do harm. Congress and the courts can end this hypocrisy. Rights belong to human beings; the machines we build, however clever, are ours to answer for.",
-      "name": "IEEE Spectrum AI",
+      "id": "newsapi:https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
+      "source": "newsapi",
+      "source_id": "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
+      "title": "AI Agents On Eindhoven University’s Supercomputer Now Verify A ‘Notoriously Hard’ Chip Design In Under 3 Hours, Smashing A Job That Takes Human Specialists Months",
+      "url": "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
+      "published_at": "2026-12-10T21:27:51+00:00",
+      "summary": "AI agents appear primed to grab EDA engineers' lunch. Eindhoven University of Technology (TU/e) has just demonstrated that iterating the design of a very complex chip is no longer a task that spans months. Instead, a group of AI agents running on the universi…",
+      "publisher": "Wccftech",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 3.47,
+        "relevance_score": 3.37,
         "recommended": true,
-        "relevance_confidence": 0.59,
+        "relevance_confidence": 0.68,
         "relevance_probabilities": {
           "0": 0.0,
           "1": 0.0,
           "2": 0.01,
-          "3": 0.51,
-          "4": 0.48
+          "3": 0.61,
+          "4": 0.38
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.58,
+          "developer_tools": 0.02,
+          "hardware_datacenters": 0.39,
+          "policy_business": 0.0,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "newsapi",
+      "source_id": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published_at": "2026-12-10T21:20:03+00:00",
+      "summary": "Here is Jensen Huang's plan to stop Nvidia chip diversion | TechCrunchtechcrunch.com",
+      "publisher": "TechCrunch",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.22,
+        "recommended": true,
+        "relevance_confidence": 0.74,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.04,
+          "3": 0.69,
+          "4": 0.27
         },
         "topic": "policy_business",
-        "topic_confidence": 1.0,
+        "topic_confidence": 0.39,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 1.0,
+          "hardware_datacenters": 0.49,
+          "policy_business": 0.51,
           "other_technology": 0.0
         }
       }
@@ -678,6 +712,72 @@
       }
     },
     {
+      "id": "newsapi:https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html",
+      "source": "newsapi",
+      "source_id": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html",
+      "title": "Tesla Has 2547 Unsupervised Robotaxi",
+      "url": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html",
+      "published_at": "2026-12-10T21:39:19+00:00",
+      "summary": "Tesla has now registered over 2,547 unsupervised robotaxis across Texas and Florida. Florida does not publish a searchable public automated-vehicle / motor-carrier roster the way Texas does. Trackers therefore rely on public records requests to the state moto…",
+      "publisher": "Next Big Future",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.87,
+        "recommended": true,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.15,
+          "3": 0.8,
+          "4": 0.04
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.82,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.86,
+          "other_technology": 0.12
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/1af73991def18758",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/1af73991def18758",
+      "title": "Microsoft Pushes to Keep AI Agents’ Conversations Readable",
+      "url": "https://biztoc.com/x/1af73991def18758",
+      "published_at": "2026-12-10T21:45:04+00:00",
+      "summary": "Artificial intelligence agents may no longer need human language to communicate with one another. Instead of exchanging words and sentences, they can exchange mathematical representations of information, potentially conducting entire conversations that humans…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.86,
+        "recommended": true,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.17,
+          "3": 0.78,
+          "4": 0.04
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.99,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://wattlas.io/reports/phantom-mw-2026/",
       "source": "newsapi",
       "source_id": "https://wattlas.io/reports/phantom-mw-2026/",
@@ -813,7 +913,7 @@
       "source_id": "langbot-app/LangBot",
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -836,6 +936,39 @@
           "developer_tools": 0.6,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "source": "newsapi",
+      "source_id": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "published_at": "2026-12-10T21:27:17+00:00",
+      "summary": "Developer tooling startup Conduct AI Ltd. today announced that it has raised $100 million in funding at a $1.35 billion valuation. Returning backer ICONIQ led the Series B round. It co-led Conduct’s previous $60 million raise in June. Two of the other partici…",
+      "publisher": "SiliconANGLE News",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.77,
+        "recommended": true,
+        "relevance_confidence": 0.79,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.22,
+          "3": 0.76,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.57,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.33,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.66,
           "other_technology": 0.0
         }
       }
@@ -1043,7 +1176,7 @@
       "source_id": "weave-os/router",
       "title": "weave-os/router",
       "url": "https://github.com/weave-os/router",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1109,7 +1242,7 @@
       "source_id": "MervinPraison/PraisonAI",
       "title": "MervinPraison/PraisonAI",
       "url": "https://github.com/MervinPraison/PraisonAI",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1302,6 +1435,72 @@
       }
     },
     {
+      "id": "newsapi:https://biztoc.com/x/4e8180f1ac21b8dc",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/4e8180f1ac21b8dc",
+      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+      "url": "https://biztoc.com/x/4e8180f1ac21b8dc",
+      "published_at": "2026-12-10T21:29:25+00:00",
+      "summary": "Plus, inflation eases and stocks fall.",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.57,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.31,
+          "3": 0.57,
+          "4": 0.04
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.39,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.51,
+          "policy_business": 0.49,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+      "source": "newsapi",
+      "source_id": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+      "published_at": "2026-12-10T21:29:16+00:00",
+      "summary": "Coinbase plans to migrate customer crypto holdings to more secure wallets as major exchanges accelerate preparations for potential quantum computing threats.",
+      "publisher": "Cointelegraph",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.57,
+        "recommended": true,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.07,
+          "2": 0.31,
+          "3": 0.6,
+          "4": 0.02
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.39,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.01,
+          "policy_business": 0.51,
+          "other_technology": 0.47
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/a7086ae1e61d6d59",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/a7086ae1e61d6d59",
@@ -1340,7 +1539,7 @@
       "source_id": "sponsors/mksglu",
       "title": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1471,7 +1670,7 @@
       "source_id": "koala73/worldmonitor",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1537,7 +1736,7 @@
       "source_id": "cloudflare/security-audit-skill",
       "title": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1570,7 +1769,7 @@
       "source_id": "hindsightai/hindsight",
       "title": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Hindsight: Agent Memory That Learns",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1603,7 +1802,7 @@
       "source_id": "KKKKhazix/khazix-skills",
       "title": "KKKKhazix/khazix-skills",
       "url": "https://github.com/KKKKhazix/khazix-skills",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1636,7 +1835,7 @@
       "source_id": "MiniMax-AI/minimax-code",
       "title": "MiniMax-AI/minimax-code",
       "url": "https://github.com/MiniMax-AI/minimax-code",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1669,7 +1868,7 @@
       "source_id": "sponsors/zed-industries",
       "title": "sponsors/zed-industries",
       "url": "https://github.com/sponsors/zed-industries",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1825,41 +2024,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.12,
           "other_technology": 0.86
-        }
-      }
-    },
-    {
-      "id": "hackernews:50852005",
-      "source": "hackernews",
-      "source_id": "50852005",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "published_at": "2026-12-11T12:28:05+00:00",
-      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-      "thread_url": "https://news.ycombinator.com/item?id=50852005",
-      "points": 1777,
-      "comments": 873,
-      "matched_term": "LLM",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.28,
-        "recommended": true,
-        "relevance_confidence": 0.3,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.27,
-          "2": 0.22,
-          "3": 0.45,
-          "4": 0.05
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.98,
-          "other_technology": 0.0
         }
       }
     },
@@ -2056,7 +2220,7 @@
       "source_id": "xtool-org/xtool",
       "title": "xtool-org/xtool",
       "url": "https://github.com/xtool-org/xtool",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2155,7 +2319,7 @@
       "source_id": "forcedotcom/sf-skills",
       "title": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2183,37 +2347,35 @@
       }
     },
     {
-      "id": "hackernews:50851515",
-      "source": "hackernews",
-      "source_id": "50851515",
-      "title": "Time Names Dario Amodei Person of the Year",
-      "url": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk",
-      "published_at": "2026-12-11T11:25:23+00:00",
-      "summary": "",
-      "thread_url": "https://news.ycombinator.com/item?id=50851515",
-      "points": 17,
-      "comments": 0,
-      "matched_term": "Dario Amodei",
+      "id": "newsapi:https://nypost.com/2026/12/10/real-estate/launch-of-chatgpt-for-real-estate-fuels-fears-of-takeover/",
+      "source": "newsapi",
+      "source_id": "https://nypost.com/2026/12/10/real-estate/launch-of-chatgpt-for-real-estate-fuels-fears-of-takeover/",
+      "title": "Launch of ‘ChatGPT for Real Estate’ fuels fears of realtor replacement",
+      "url": "https://nypost.com/2026/12/10/real-estate/launch-of-chatgpt-for-real-estate-fuels-fears-of-takeover/",
+      "published_at": "2026-12-10T21:17:39+00:00",
+      "summary": "OpenAI’s new tool takes over the grunt work, and cost-conscious buyers may be next to cut agents loose.",
+      "publisher": "New York Post",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.22,
+        "relevance_score": 2.23,
         "recommended": true,
-        "relevance_confidence": 0.49,
+        "relevance_confidence": 0.62,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.18,
-          "2": 0.44,
-          "3": 0.33,
-          "4": 0.04
+          "0": 0.0,
+          "1": 0.11,
+          "2": 0.55,
+          "3": 0.34,
+          "4": 0.0
         },
-        "topic": "other_technology",
-        "topic_confidence": 0.31,
+        "topic": "ai_models_research",
+        "topic_confidence": 0.68,
         "topic_probabilities": {
-          "ai_models_research": 0.25,
+          "ai_models_research": 0.74,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.3,
-          "other_technology": 0.45
+          "policy_business": 0.25,
+          "other_technology": 0.01
         }
       }
     },
@@ -2246,6 +2408,39 @@
           "hardware_datacenters": 0.02,
           "policy_business": 0.3,
           "other_technology": 0.67
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
+      "source": "newsapi",
+      "source_id": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
+      "title": "Fixing a Data Pipeline Network Bottleneck Before Scaling Compute",
+      "url": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
+      "published_at": "2026-12-10T21:20:19+00:00",
+      "summary": "Before you buy more compute, check the link that keeps it waiting.",
+      "publisher": "Smartdatacollective.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.21,
+        "recommended": true,
+        "relevance_confidence": 0.69,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.63,
+          "3": 0.29,
+          "4": 0.0
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.91,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.04,
+          "hardware_datacenters": 0.93,
+          "policy_business": 0.0,
+          "other_technology": 0.03
         }
       }
     },
@@ -2381,6 +2576,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
+      "source": "newsapi",
+      "source_id": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
+      "title": "Robotics industry must take bigger role in countering China, lawmakers say",
+      "url": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
+      "published_at": "2026-12-10T21:47:00+00:00",
+      "summary": "“If you're waiting for government to figure it out, you're going to be waiting a hell of a long time,” Rep. Bill Huizenga, R-Mich., said.",
+      "publisher": "Nextgov",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.12,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.2,
+          "2": 0.49,
+          "3": 0.31,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.87,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.9,
+          "other_technology": 0.1
+        }
+      }
+    },
+    {
       "id": "newsapi:https://punchng.com/immigration-confirms-2025-border-system-cyberattack-says-security-strengthened/",
       "source": "newsapi",
       "source_id": "https://punchng.com/immigration-confirms-2025-border-system-cyberattack-says-security-strengthened/",
@@ -2509,6 +2737,72 @@
           "hardware_datacenters": 0.06,
           "policy_business": 0.92,
           "other_technology": 0.02
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/",
+      "source": "newsapi",
+      "source_id": "https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/",
+      "title": "Bill Gates, presidents’ passports exposed via Nigeria’s immigration system — Report",
+      "url": "https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/",
+      "published_at": "2026-12-10T21:20:27+00:00",
+      "summary": "Security flaws in Nigeria’s immigration systems exposed passports of Bill Gates and world leaders, a Black Hat Europe 2026 report by Eaton Zveare says. Read More: https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-rep…",
+      "publisher": "The Punch",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.99,
+        "recommended": false,
+        "relevance_confidence": 0.51,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.28,
+          "2": 0.42,
+          "3": 0.29,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
+      "source": "newsapi",
+      "source_id": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
+      "title": "Australian government says wave of cyberattacks to weigh on sentiment and economy",
+      "url": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
+      "published_at": "2026-12-10T21:45:04+00:00",
+      "summary": "SYDNEY, Dec 11 : A wave of cyberattacks across retail, banking and service sectors will hurt Australia's economy, the government said on Friday, as the country's biggest grocer remained offline for a fourth day during the key pre-Christmas shopping period.In …",
+      "publisher": "CNA",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.93,
+        "recommended": false,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.24,
+          "2": 0.57,
+          "3": 0.18,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.16,
+          "other_technology": 0.84
         }
       }
     },
@@ -2813,7 +3107,7 @@
       "source_id": "XiaomingX/ai-money-maker-handbook",
       "title": "XiaomingX/ai-money-maker-handbook",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2906,6 +3200,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+      "source": "newsapi",
+      "source_id": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+      "title": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
+      "url": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+      "published_at": "2026-12-10T21:31:00+00:00",
+      "summary": "On Thursday, Lt. General Matthew Jones said the MOD has a \"pigeon gap\" as Russia's cyberattacks hit European routers and Starlink facilities.",
+      "publisher": "Fox News",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.51,
+        "recommended": false,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.54,
+          "2": 0.4,
+          "3": 0.05,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.86,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.1,
+          "policy_business": 0.01,
+          "other_technology": 0.89
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/3daf9111e74856aa",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/3daf9111e74856aa",
@@ -2944,7 +3271,7 @@
       "source_id": "sponsors/DietrichGebert",
       "title": "sponsors/DietrichGebert",
       "url": "https://github.com/sponsors/DietrichGebert",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2968,6 +3295,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.nextbigfuture.com/2026/12/spacex-company-town-starbase-texas-will-have-no-property-taxes.html",
+      "source": "newsapi",
+      "source_id": "https://www.nextbigfuture.com/2026/12/spacex-company-town-starbase-texas-will-have-no-property-taxes.html",
+      "title": "SpaceX Company Town Starbase Texas Will Have No Property Taxes",
+      "url": "https://www.nextbigfuture.com/2026/12/spacex-company-town-starbase-texas-will-have-no-property-taxes.html",
+      "published_at": "2026-12-10T21:41:36+00:00",
+      "summary": "Starbase, Texas just approved a deal with Elon’s SpaceX that guarantees the city over $556 million in payments through 2051. The city commission also passed a resolution to eliminate city property taxes in 2027. SpaceX will invest at least $5 billion in a new…",
+      "publisher": "Next Big Future",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.37,
+        "recommended": false,
+        "relevance_confidence": 0.59,
+        "relevance_probabilities": {
+          "0": 0.07,
+          "1": 0.59,
+          "2": 0.26,
+          "3": 0.08,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.75,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.8,
+          "other_technology": 0.2
         }
       }
     },
@@ -3163,6 +3523,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.9,
           "other_technology": 0.1
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://biztoc.com/x/b499d0f214ebffb6",
+      "source": "newsapi",
+      "source_id": "https://biztoc.com/x/b499d0f214ebffb6",
+      "title": "Marco Rubio Corrects Reporter for Saying ‘AI’—Then Says It Himself",
+      "url": "https://biztoc.com/x/b499d0f214ebffb6",
+      "published_at": "2026-12-10T21:30:52+00:00",
+      "summary": "Secretary of State Marco Rubio corrected a reporter for using the term artificial intelligence (AI) during a news conference on Wednesday, saying, “You have to adhere to the law,” before using the term himself later in the briefing. The exchanges drew critici…",
+      "publisher": "Biztoc.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.03,
+        "recommended": false,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.06,
+          "1": 0.86,
+          "2": 0.07,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.88,
+          "other_technology": 0.12
         }
       }
     },
@@ -3369,7 +3762,7 @@
       "source_id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "published_at": "2026-12-12T00:22:11.189999+00:00",
+      "published_at": "2026-12-12T04:33:32.933445+00:00",
       "summary": "",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3430,6 +3823,41 @@
       }
     },
     {
+      "id": "hackernews:50861246",
+      "source": "hackernews",
+      "source_id": "50861246",
+      "title": "Hello, I am Dario Amodei's horse",
+      "url": "https://twitter.com/claudeligula/status/2131458547317604808",
+      "published_at": "2026-12-12T00:32:25+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50861246",
+      "points": 20,
+      "comments": 4,
+      "matched_term": "Dario Amodei",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.48,
+        "recommended": false,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.53,
+          "1": 0.47,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.35,
+        "topic_probabilities": {
+          "ai_models_research": 0.43,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.08,
+          "other_technology": 0.48
+        }
+      }
+    },
+    {
       "id": "the-verge:https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
       "source": "the-verge",
       "source_id": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
@@ -3458,6 +3886,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.01,
           "other_technology": 0.99
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
+      "source": "newsapi",
+      "source_id": "https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
+      "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets",
+      "url": "https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
+      "published_at": "2026-12-10T21:45:06+00:00",
+      "summary": "NEW YORK: Stocks fell sharply Thursday (Dec 10) and the dollar climbed after US inflation data bolstered expectations of further Federal Reserve rate hikes that could threaten growth in the wo",
+      "publisher": "CNA",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.36,
+        "recommended": false,
+        "relevance_confidence": 0.7,
+        "relevance_probabilities": {
+          "0": 0.66,
+          "1": 0.32,
+          "2": 0.02,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.78,
+          "other_technology": 0.22
         }
       }
     },
@@ -3627,6 +4088,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.thegatewaypundit.com/2026/12/so-much-affordability-democrat-rep-ayanna-pressley-pushes/",
+      "source": "newsapi",
+      "source_id": "https://www.thegatewaypundit.com/2026/12/so-much-affordability-democrat-rep-ayanna-pressley-pushes/",
+      "title": "SO MUCH FOR AFFORDABILITY? Democrat Rep. Ayanna Pressley Pushes to Abolish ICE, End Qualified Immunity, and Advance Reparations",
+      "url": "https://www.thegatewaypundit.com/2026/12/so-much-affordability-democrat-rep-ayanna-pressley-pushes/",
+      "published_at": "2026-12-10T21:40:42+00:00",
+      "summary": "Massachusetts Democrat Rep. The post SO MUCH FOR AFFORDABILITY? Democrat Rep. Ayanna Pressley Pushes to Abolish ICE, End Qualified Immunity, and Advance Reparations appeared first on The Gateway Pundit.",
+      "publisher": "Thegatewaypundit.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.05,
+        "recommended": false,
+        "relevance_confidence": 0.97,
+        "relevance_probabilities": {
+          "0": 0.96,
+          "1": 0.04,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.22,
+          "other_technology": 0.78
+        }
+      }
+    },
+    {
       "id": "newsapi:https://punchng.com/13-journalists-win-soyinka-investigative-reporting-awards/",
       "source": "newsapi",
       "source_id": "https://punchng.com/13-journalists-win-soyinka-investigative-reporting-awards/",
@@ -3677,6 +4171,39 @@
         "relevance_probabilities": {
           "0": 0.96,
           "1": 0.04,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.84,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.13,
+          "other_technology": 0.87
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://radaronline.com/p/trump-demands-answers-from-rupert-murdoch-over-1-million-legal-bill-after-epstein-birthday-letter-lawsuit-backfires/",
+      "source": "newsapi",
+      "source_id": "https://radaronline.com/p/trump-demands-answers-from-rupert-murdoch-over-1-million-legal-bill-after-epstein-birthday-letter-lawsuit-backfires/",
+      "title": "Trump Demands Answers From Rupert Murdoch After Epstein Birthday Letter Lawsuit Backfires, Then Faces $1Million Legal Bill Tied to the Case",
+      "url": "https://radaronline.com/p/trump-demands-answers-from-rupert-murdoch-over-1-million-legal-bill-after-epstein-birthday-letter-lawsuit-backfires/",
+      "published_at": "2026-12-10T21:36:42+00:00",
+      "summary": "Trump's lawyers challenged a $1,011,996.13 legal-fee request from Murdoch, Dow Jones and other defendants",
+      "publisher": "Radaronline.com",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.03,
+        "recommended": false,
+        "relevance_confidence": 0.98,
+        "relevance_probabilities": {
+          "0": 0.97,
+          "1": 0.03,
           "2": 0.0,
           "3": 0.0,
           "4": 0.0
@@ -3891,6 +4418,39 @@
       }
     },
     {
+      "id": "newsapi:https://www.commondreams.org/newswire/moveon-calls-on-senate-democrats-to-eliminate-the-filibuster-and-deliver-on-the-american-peoples-mandate",
+      "source": "newsapi",
+      "source_id": "https://www.commondreams.org/newswire/moveon-calls-on-senate-democrats-to-eliminate-the-filibuster-and-deliver-on-the-american-peoples-mandate",
+      "title": "MoveOn Calls on Senate Democrats to Eliminate the Filibuster and Deliver on the American People’s Mandate",
+      "url": "https://www.commondreams.org/newswire/moveon-calls-on-senate-democrats-to-eliminate-the-filibuster-and-deliver-on-the-american-peoples-mandate",
+      "published_at": "2026-12-10T21:31:44+00:00",
+      "summary": "In response to President Barack Obama’s call to eliminate the Senate filibuster in an interview with The New York Times, MoveOn Political Action Committee Executive Director Joel Payne released the following statement:“President Obama is right: It is long pas…",
+      "publisher": "Common Dreams",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.01,
+        "recommended": false,
+        "relevance_confidence": 1.0,
+        "relevance_probabilities": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.55,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.36,
+          "other_technology": 0.64
+        }
+      }
+    },
+    {
       "id": "newsapi:https://onefootball.com/en/news/english-footballs-week-of-shame-in-champions-league-uel-and-conference-43938408",
       "source": "newsapi",
       "source_id": "https://onefootball.com/en/news/english-footballs-week-of-shame-in-champions-league-uel-and-conference-43938408",
@@ -3922,286 +4482,42 @@
           "other_technology": 1.0
         }
       }
-    },
-    {
-      "id": "newsapi:https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
-      "source": "newsapi",
-      "source_id": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
-      "title": "Robotics industry must take bigger role in countering China, lawmakers say",
-      "url": "https://www.nextgov.com/emerging-tech/2026/12/robotics-industry-must-take-bigger-role-countering-china-lawmakers-say/417718/",
-      "published_at": "2026-12-10T21:47:00+00:00",
-      "summary": "“If you're waiting for government to figure it out, you're going to be waiting a hell of a long time,” Rep. Bill Huizenga, R-Mich., said.",
-      "publisher": "Nextgov",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
-      "source": "newsapi",
-      "source_id": "https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
-      "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets",
-      "url": "https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891",
-      "published_at": "2026-12-10T21:45:06+00:00",
-      "summary": "NEW YORK: Stocks fell sharply Thursday (Dec 10) and the dollar climbed after US inflation data bolstered expectations of further Federal Reserve rate hikes that could threaten growth in the wo",
-      "publisher": "CNA",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/1af73991def18758",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/1af73991def18758",
-      "title": "Microsoft Pushes to Keep AI Agents’ Conversations Readable",
-      "url": "https://biztoc.com/x/1af73991def18758",
-      "published_at": "2026-12-10T21:45:04+00:00",
-      "summary": "Artificial intelligence agents may no longer need human language to communicate with one another. Instead of exchanging words and sentences, they can exchange mathematical representations of information, potentially conducting entire conversations that humans…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
-      "source": "newsapi",
-      "source_id": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
-      "title": "Australian government says wave of cyberattacks to weigh on sentiment and economy",
-      "url": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
-      "published_at": "2026-12-10T21:45:04+00:00",
-      "summary": "SYDNEY, Dec 11 : A wave of cyberattacks across retail, banking and service sectors will hurt Australia's economy, the government said on Friday, as the country's biggest grocer remained offline for a fourth day during the key pre-Christmas shopping period.In …",
-      "publisher": "CNA",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.nextbigfuture.com/2026/12/spacex-company-town-starbase-texas-will-have-no-property-taxes.html",
-      "source": "newsapi",
-      "source_id": "https://www.nextbigfuture.com/2026/12/spacex-company-town-starbase-texas-will-have-no-property-taxes.html",
-      "title": "SpaceX Company Town Starbase Texas Will Have No Property Taxes",
-      "url": "https://www.nextbigfuture.com/2026/12/spacex-company-town-starbase-texas-will-have-no-property-taxes.html",
-      "published_at": "2026-12-10T21:41:36+00:00",
-      "summary": "Starbase, Texas just approved a deal with Elon’s SpaceX that guarantees the city over $556 million in payments through 2051. The city commission also passed a resolution to eliminate city property taxes in 2027. SpaceX will invest at least $5 billion in a new…",
-      "publisher": "Next Big Future",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.thegatewaypundit.com/2026/12/so-much-affordability-democrat-rep-ayanna-pressley-pushes/",
-      "source": "newsapi",
-      "source_id": "https://www.thegatewaypundit.com/2026/12/so-much-affordability-democrat-rep-ayanna-pressley-pushes/",
-      "title": "SO MUCH FOR AFFORDABILITY? Democrat Rep. Ayanna Pressley Pushes to Abolish ICE, End Qualified Immunity, and Advance Reparations",
-      "url": "https://www.thegatewaypundit.com/2026/12/so-much-affordability-democrat-rep-ayanna-pressley-pushes/",
-      "published_at": "2026-12-10T21:40:42+00:00",
-      "summary": "Massachusetts Democrat Rep. The post SO MUCH FOR AFFORDABILITY? Democrat Rep. Ayanna Pressley Pushes to Abolish ICE, End Qualified Immunity, and Advance Reparations appeared first on The Gateway Pundit.",
-      "publisher": "Thegatewaypundit.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html",
-      "source": "newsapi",
-      "source_id": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html",
-      "title": "Tesla Has 2547 Unsupervised Robotaxi",
-      "url": "https://www.nextbigfuture.com/2026/12/tesla-has-2547-unsupervised-robotaxi.html",
-      "published_at": "2026-12-10T21:39:19+00:00",
-      "summary": "Tesla has now registered over 2,547 unsupervised robotaxis across Texas and Florida. Florida does not publish a searchable public automated-vehicle / motor-carrier roster the way Texas does. Trackers therefore rely on public records requests to the state moto…",
-      "publisher": "Next Big Future",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://radaronline.com/p/trump-demands-answers-from-rupert-murdoch-over-1-million-legal-bill-after-epstein-birthday-letter-lawsuit-backfires/",
-      "source": "newsapi",
-      "source_id": "https://radaronline.com/p/trump-demands-answers-from-rupert-murdoch-over-1-million-legal-bill-after-epstein-birthday-letter-lawsuit-backfires/",
-      "title": "Trump Demands Answers From Rupert Murdoch After Epstein Birthday Letter Lawsuit Backfires, Then Faces $1Million Legal Bill Tied to the Case",
-      "url": "https://radaronline.com/p/trump-demands-answers-from-rupert-murdoch-over-1-million-legal-bill-after-epstein-birthday-letter-lawsuit-backfires/",
-      "published_at": "2026-12-10T21:36:42+00:00",
-      "summary": "Trump's lawyers challenged a $1,011,996.13 legal-fee request from Murdoch, Dow Jones and other defendants",
-      "publisher": "Radaronline.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.commondreams.org/newswire/moveon-calls-on-senate-democrats-to-eliminate-the-filibuster-and-deliver-on-the-american-peoples-mandate",
-      "source": "newsapi",
-      "source_id": "https://www.commondreams.org/newswire/moveon-calls-on-senate-democrats-to-eliminate-the-filibuster-and-deliver-on-the-american-peoples-mandate",
-      "title": "MoveOn Calls on Senate Democrats to Eliminate the Filibuster and Deliver on the American People’s Mandate",
-      "url": "https://www.commondreams.org/newswire/moveon-calls-on-senate-democrats-to-eliminate-the-filibuster-and-deliver-on-the-american-peoples-mandate",
-      "published_at": "2026-12-10T21:31:44+00:00",
-      "summary": "In response to President Barack Obama’s call to eliminate the Senate filibuster in an interview with The New York Times, MoveOn Political Action Committee Executive Director Joel Payne released the following statement:“President Obama is right: It is long pas…",
-      "publisher": "Common Dreams",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
-      "source": "newsapi",
-      "source_id": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
-      "title": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
-      "url": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
-      "published_at": "2026-12-10T21:31:00+00:00",
-      "summary": "On Thursday, Lt. General Matthew Jones said the MOD has a \"pigeon gap\" as Russia's cyberattacks hit European routers and Starlink facilities.",
-      "publisher": "Fox News",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/b499d0f214ebffb6",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/b499d0f214ebffb6",
-      "title": "Marco Rubio Corrects Reporter for Saying ‘AI’—Then Says It Himself",
-      "url": "https://biztoc.com/x/b499d0f214ebffb6",
-      "published_at": "2026-12-10T21:30:52+00:00",
-      "summary": "Secretary of State Marco Rubio corrected a reporter for using the term artificial intelligence (AI) during a news conference on Wednesday, saying, “You have to adhere to the law,” before using the term himself later in the briefing. The exchanges drew critici…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/4e8180f1ac21b8dc",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/4e8180f1ac21b8dc",
-      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
-      "url": "https://biztoc.com/x/4e8180f1ac21b8dc",
-      "published_at": "2026-12-10T21:29:25+00:00",
-      "summary": "Plus, inflation eases and stocks fall.",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-      "source": "newsapi",
-      "source_id": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-      "published_at": "2026-12-10T21:29:16+00:00",
-      "summary": "Coinbase plans to migrate customer crypto holdings to more secure wallets as major exchanges accelerate preparations for potential quantum computing threats.",
-      "publisher": "Cointelegraph",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
-      "source": "newsapi",
-      "source_id": "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
-      "title": "AI Agents On Eindhoven University’s Supercomputer Now Verify A ‘Notoriously Hard’ Chip Design In Under 3 Hours, Smashing A Job That Takes Human Specialists Months",
-      "url": "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/",
-      "published_at": "2026-12-10T21:27:51+00:00",
-      "summary": "AI agents appear primed to grab EDA engineers' lunch. Eindhoven University of Technology (TU/e) has just demonstrated that iterating the design of a very complex chip is no longer a task that spans months. Instead, a group of AI agents running on the universi…",
-      "publisher": "Wccftech",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
-      "source": "newsapi",
-      "source_id": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
-      "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
-      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
-      "published_at": "2026-12-10T21:27:17+00:00",
-      "summary": "Developer tooling startup Conduct AI Ltd. today announced that it has raised $100 million in funding at a $1.35 billion valuation. Returning backer ICONIQ led the Series B round. It co-led Conduct’s previous $60 million raise in June. Two of the other partici…",
-      "publisher": "SiliconANGLE News",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/",
-      "source": "newsapi",
-      "source_id": "https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/",
-      "title": "Bill Gates, presidents’ passports exposed via Nigeria’s immigration system — Report",
-      "url": "https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report/",
-      "published_at": "2026-12-10T21:20:27+00:00",
-      "summary": "Security flaws in Nigeria’s immigration systems exposed passports of Bill Gates and world leaders, a Black Hat Europe 2026 report by Eaton Zveare says. Read More: https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-rep…",
-      "publisher": "The Punch",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
-      "source": "newsapi",
-      "source_id": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
-      "title": "Fixing a Data Pipeline Network Bottleneck Before Scaling Compute",
-      "url": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
-      "published_at": "2026-12-10T21:20:19+00:00",
-      "summary": "Before you buy more compute, check the link that keeps it waiting.",
-      "publisher": "Smartdatacollective.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "newsapi",
-      "source_id": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "published_at": "2026-12-10T21:20:03+00:00",
-      "summary": "Here is Jensen Huang's plan to stop Nvidia chip diversion | TechCrunchtechcrunch.com",
-      "publisher": "TechCrunch",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://nypost.com/2026/12/10/real-estate/launch-of-chatgpt-for-real-estate-fuels-fears-of-takeover/",
-      "source": "newsapi",
-      "source_id": "https://nypost.com/2026/12/10/real-estate/launch-of-chatgpt-for-real-estate-fuels-fears-of-takeover/",
-      "title": "Launch of ‘ChatGPT for Real Estate’ fuels fears of realtor replacement",
-      "url": "https://nypost.com/2026/12/10/real-estate/launch-of-chatgpt-for-real-estate-fuels-fears-of-takeover/",
-      "published_at": "2026-12-10T21:17:39+00:00",
-      "summary": "OpenAI’s new tool takes over the grunt work, and cost-conscious buyers may be next to cut agents loose.",
-      "publisher": "New York Post",
-      "delayed_hours": 24
     }
   ],
   "reddit": [],
   "hn": [
     {
-      "id": "hackernews:50852005",
+      "id": "hackernews:50861246",
       "source": "hackernews",
-      "source_id": "50852005",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "published_at": "2026-12-11T12:28:05+00:00",
-      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-      "thread_url": "https://news.ycombinator.com/item?id=50852005",
-      "points": 1777,
-      "comments": 873,
-      "matched_term": "LLM",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.28,
-        "recommended": true,
-        "relevance_confidence": 0.3,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.27,
-          "2": 0.22,
-          "3": 0.45,
-          "4": 0.05
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.98,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "hackernews:50851515",
-      "source": "hackernews",
-      "source_id": "50851515",
-      "title": "Time Names Dario Amodei Person of the Year",
-      "url": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk",
-      "published_at": "2026-12-11T11:25:23+00:00",
+      "source_id": "50861246",
+      "title": "Hello, I am Dario Amodei's horse",
+      "url": "https://twitter.com/claudeligula/status/2131458547317604808",
+      "published_at": "2026-12-12T00:32:25+00:00",
       "summary": "",
-      "thread_url": "https://news.ycombinator.com/item?id=50851515",
-      "points": 17,
-      "comments": 0,
+      "thread_url": "https://news.ycombinator.com/item?id=50861246",
+      "points": 20,
+      "comments": 4,
       "matched_term": "Dario Amodei",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.22,
-        "recommended": true,
-        "relevance_confidence": 0.49,
+        "relevance_score": 0.48,
+        "recommended": false,
+        "relevance_confidence": 0.61,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.18,
-          "2": 0.44,
-          "3": 0.33,
-          "4": 0.04
+          "0": 0.53,
+          "1": 0.47,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.31,
+        "topic_confidence": 0.35,
         "topic_probabilities": {
-          "ai_models_research": 0.25,
-          "developer_tools": 0.0,
+          "ai_models_research": 0.43,
+          "developer_tools": 0.01,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.3,
-          "other_technology": 0.45
+          "policy_business": 0.08,
+          "other_technology": 0.48
         }
       }
     }
