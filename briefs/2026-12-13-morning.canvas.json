@@ -1,0 +1,47 @@
+{
+  "version": 2, "date": "2026-12-13", "session": "morning",
+  "tldr": "Ex-Commerce officials say Huang's clout slowed Nvidia probes; Nscale winds down Anthropic's West Virginia site.",
+  "stories": [
+    {
+      "id": "nvidia-probes-slowed", "scene": "chain", "confidence": "Reported",
+      "question": "Did Nvidia's size slow the chip-smuggling probes?",
+      "sources": [
+        { "label": "CBS News", "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/" },
+        { "label": "The Star", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case" }
+      ],
+      "actors": [
+        { "id": "nvidia", "kind": "company", "label": "Nvidia", "entity": "nvidia", "fact": "Chipmaker whose stock has fallen about 32% amid scrutiny (Livemint)." },
+        { "id": "commerce", "kind": "gov", "label": "Commerce Dept", "fact": "Officials told CBS News the probes of Nvidia were slowed (CBS News)." },
+        { "id": "case", "kind": "thing", "label": "Smuggling case", "fact": "A Megaspeed-linked executive was reportedly indicted in a $2.5 billion Nvidia chip-smuggling case (The Star)." }
+      ],
+      "beats": [
+        { "say": "Nvidia chips were allegedly smuggled at huge scale. Why did the government move so slowly?" },
+        { "say": "Nvidia is about a tenth of the S&P 500, the index of America's biggest companies (CBS News).", "draw": [{ "actor": "nvidia" }] },
+        { "say": "Former Commerce officials say a decision was made not to shine a bad light on a company that big (CBS News).", "draw": [{ "actor": "commerce" }, { "flow": ["nvidia", "commerce"], "label": "clout" }] },
+        { "say": "Meanwhile a Megaspeed-linked executive was reportedly indicted in a $2.5 billion smuggling case (The Star).", "draw": [{ "actor": "case" }, { "flow": ["commerce", "case"], "label": "indictment" }] },
+        { "say": "The brief's own read: this is one anonymous account, and no response from Nvidia or the White House is in the record.", "draw": [{ "note": "one account, no reply yet", "view": true }] },
+        { "say": "Two things would sharpen this: a response from Nvidia or the White House, and the court filing behind the indictment." }
+      ],
+      "watch": [{ "label": "Nvidia or White House reply", "near": "nvidia" }, { "label": "indictment details", "near": "case" }]
+    },
+    {
+      "id": "nscale-anthropic-site", "scene": "chain", "confidence": "Reported",
+      "question": "Why did a data center for Anthropic stop being built?",
+      "sources": [{ "label": "Biztoc", "url": "https://biztoc.com/x/fe3aecfbc46df735" }],
+      "actors": [
+        { "id": "nscale", "kind": "company", "label": "Nscale", "fact": "Nvidia-backed firm building a West Virginia data center for Anthropic (Biztoc)." },
+        { "id": "deal", "kind": "thing", "label": "$1.65B deal", "fact": "A key acquisition meant to protect the project, which Nscale scrapped (Biztoc)." },
+        { "id": "site", "kind": "thing", "label": "WV data center", "fact": "Work is being wound down at the site built for Anthropic (Biztoc)." }
+      ],
+      "beats": [
+        { "say": "Why would a data center for one of the biggest AI labs stop mid-build?" },
+        { "say": "Nscale, a firm backed by Nvidia, was building a data center in West Virginia for Anthropic (Biztoc).", "draw": [{ "actor": "nscale" }, { "actor": "site" }, { "flow": ["nscale", "site"], "label": "building" }] },
+        { "say": "It scrapped a $1.65 billion acquisition that was meant to protect the project (Biztoc).", "draw": [{ "actor": "deal" }, { "stamp": "Scrapped", "on": "deal" }] },
+        { "say": "Within a day it also began winding down work at the site (Biztoc).", "draw": [{ "stamp": "Winding down", "on": "site" }] },
+        { "say": "The brief's own read: neoclouds, rented-compute firms, depend on cheap debt, and Elon Musk says that debt is already stressed.", "draw": [{ "note": "builders run out of money before buildings run out of demand", "view": true }] },
+        { "say": "Watch for any statement from Anthropic or Nscale, and whether Nvidia's loan-guarantee talks conclude." }
+      ],
+      "watch": [{ "label": "Anthropic or Nscale statement", "near": "site" }, { "label": "Nvidia guarantee talks", "near": "nscale" }]
+    }
+  ]
+}
