@@ -1,0 +1,56 @@
+{
+ "version": 2,
+ "date": "2026-12-12",
+ "session": "evening",
+ "tldr": "Random numbers hidden in open model weights reveal which Nvidia chips trained four Chinese models.",
+ "stories": [
+  {
+   "id": "weights-chip-forensics",
+   "scene": "freeform",
+   "confidence": "Reported",
+   "question": "Can a model's weights show which chip trained it?",
+   "sources": [{ "label": "IEEE Spectrum", "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins" }],
+   "beats": [
+    { "say": "Chips are hard to track once they ship. Could the AI models trained on them give the chips away?" },
+    { "say": "Training starts from random numbers made from a seed. Each GPU hands those numbers to memory through many parallel threads (IEEE Spectrum).",
+      "draw": [
+       { "box": { "id": "seed", "x": 40, "y": 200, "w": 220, "h": 90, "label": "PyTorch seed", "kind": "thing", "fact": "A starting number that generates the model's initial random weights (IEEE Spectrum)." } },
+       { "box": { "id": "gpu", "x": 390, "y": 200, "w": 220, "h": 90, "label": "Nvidia GPU", "kind": "company", "fact": "Blackwell chips can have up to 148 processing units and 2,048 threads each (IEEE Spectrum)." } },
+       { "arrow": { "from": "seed", "to": "gpu", "label": "same seed" } }
+      ] },
+    { "say": "Chips with different thread counts spread the same seed differently. So the starting weights carry a signature of the chip class (IEEE Spectrum).",
+      "draw": [
+       { "box": { "id": "weights", "x": 740, "y": 200, "w": 220, "h": 90, "label": "Starting weights", "kind": "thing", "fact": "Some initial values survive training unchanged, so they can be matched (IEEE Spectrum)." } },
+       { "arrow": { "from": "gpu", "to": "weights", "label": "chip pattern" } }
+      ] },
+    { "say": "Researcher Will DePue matched seeds and thread layouts for four of six Chinese open models: DeepSeek, Moonshot AI, MiniMax and Ant Group (IEEE Spectrum).",
+      "draw": [
+       { "box": { "id": "four", "x": 390, "y": 400, "w": 220, "h": 90, "label": "4 of 6 models matched", "kind": "company", "fact": "DeepSeek, Moonshot AI, MiniMax and Ant Group, per DePue's analysis; verified by IFP and one other researcher (IEEE Spectrum)." } },
+       { "arrow": { "from": "weights", "to": "four", "label": "match" } }
+      ] },
+    { "say": "That is not proof of wrongdoing. Remote access to those chips was legal until Commerce's November restriction (IEEE Spectrum).",
+      "draw": [
+       { "box": { "id": "legal", "x": 740, "y": 400, "w": 220, "h": 90, "label": "Legal until Nov", "kind": "gov", "fact": "Commerce restricted remote access to advanced AI chips in November (IEEE Spectrum)." } },
+       { "arrow": { "from": "four", "to": "legal", "label": "context" } }
+      ] },
+    { "say": "Now that the method is public, labs could alter weights to hide it. Researchers say real tracking needs trade data and satellite imagery too (IEEE Spectrum)." },
+    { "say": "Two things would change this picture: whether labs start masking their weights, and whether regulators use the method." }
+   ],
+   "watch": [ { "label": "labs mask weights", "near": "weights" }, { "label": "regulators use it", "near": "legal" } ]
+  },
+  {
+   "id": "safety-insiders-lobby",
+   "scene": "text",
+   "confidence": "Reported",
+   "question": "Why are ex-lab safety staff talking to lawmakers?",
+   "sources": [{ "label": "TechCrunch", "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" }],
+   "beats": [
+    { "say": "Why are former AI safety staff going to lawmakers instead of their old bosses?" },
+    { "say": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development (TechCrunch)." },
+    { "say": "They say competition between the labs has undermined efforts to keep AI safe (TechCrunch)." },
+    { "say": "The collected summary names no people and no bill, so the details are still unknown." }
+   ],
+   "watch": []
+  }
+ ]
+}
