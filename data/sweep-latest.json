@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:19:11.391421+00:00",
+  "generated_at": "2026-12-13T13:20:25.980067+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
@@ -7,10 +7,10 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 1,
-    "x": 14,
+    "hackernews": 0,
+    "x": 0,
     "polymarket": 0,
-    "rss": 11,
+    "rss": 1,
     "arxiv": 0,
     "sec_edgar": 0,
     "github": 0,
@@ -20,38 +20,6 @@
     "mediastack": 0
   },
   "items": [
-    {
-      "id": "ieee-spectrum-ai:https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "source": "ieee-spectrum-ai",
-      "source_id": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "published_at": "2026-12-12T14:00:01+00:00",
-      "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal to trusted servers, or physically inspecting chips. A November forensic analysis by Sora co-creator and independent AI researcher Will DePue shows a new avenue for investigating from afar: DePue used the parameter weights of several open-weight AI models to infer which chips they were trained on. He concluded that four Chinese companies—DeepSeek, Moonshot AI, MiniMax, and Ant Group—used advanced Nvidia chips to train their models. Remote access to those chips was legal until the recent restrictions, and the labs could have trained their models in one of the countries where those chips were legal, so the finding is not about wrongdoing. But it does interest those who follow the great game China and the United States are playing with strategic technologies including AI chips. “I think it’s an interesting result, a robust result,” says Tim Fist , president of the Institute for Progress (IFP), a Washington, D.C. think tank. “It’s useful to have multiple lines of evidence,” of how Chinese companies have trained and built their prominent open-weight AI models on U.S. hardware, he says. The IFP and at least one other independent researcher have verified DePue’s results. Finding patterns in random numbers DePue’s work was possible because most AI model designers use software called PyTorch to set initial values for the model’s weights, or parameters. PyTorch takes a starting number called a seed and generates a sequence of random numbers. It assigns each of those numbers to be the initial value of one parameter in the future AI model. Later, the training changes many values of the initial data. Some values remain unchanged, for example if they aren’t used in training. The GPU processes the values using a team of sub-units called threads, which are arranged into components called streaming multiprocessors (SM). One type of Nvidia chip DePue analyzed (Blackwell) can have up to 148 SMs. Each SM hosts a fixed number of threads, up to 2,048 on Blackwell chips . After each thread has done its calculation, it hands the values it has generated to the GPU’s memory for use as parameter weights. But because the threads work in parallel, they insert their numbers into the memory in an interleaving fashion, spaced apart by the total thread count. Running the process again with the same seed would give the same numbers. But because some chip classes have different thread counts, starting with the same seed on a different chip class yields a different distribution of the same initial values. That means the model weights themselves carry a signature of the chip class with which they were trained. (It would technically be possible for, say, AMD and Nvidia chips that shared a layout to produce similar distributions of initial values, but other minor differences in how they calculate might distinguish them.) Both the seed and chip structure affect the distribution of initial values, so DePue searched for them at the same time. He tested a long sequence of potential seeds against the thread layout of two recent Nvidia chip classes to see if he could reproduce the unchanged initial values in the published model weights. Treating AI chips like arms In his study, DePue examined six leading Chinese open-weight AI models and found matching seeds and thread counts for four of those models and restricted chips. “It’s surprising that random initial training survives and can be recognized so reliably,” he says. The method helps confirm suspicions that open-weight models derive some of their power from the latest-generation AI chips. But now that the method is public, AI labs could change their weights to hide signs of their initial training. Fist says that similar analyses of model weights might be useful for revealing other things about the models, such as whether they were distilled from another AI model. That would require access to the weights in the original model. But both DePue and Fist say that more advanced independent chip tracking will require arms control-type monitoring, such as following trade data and satellite analysis of data centers. “The nuclear arms control world has a lot of parables here,” DePue says.",
-      "name": "IEEE Spectrum AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.33,
-        "recommended": true,
-        "relevance_confidence": 0.71,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.01,
-          "3": 0.65,
-          "4": 0.34
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.34,
-        "topic_probabilities": {
-          "ai_models_research": 0.47,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.43,
-          "policy_business": 0.09,
-          "other_technology": 0.01
-        }
-      }
-    },
     {
       "id": "newsapi:https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks",
       "source": "newsapi",
@@ -114,38 +82,6 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
           "policy_business": 0.32,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.18,
-        "recommended": true,
-        "relevance_confidence": 0.83,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.01,
-          "3": 0.8,
-          "4": 0.19
-        },
-        "topic": "policy_business",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 1.0,
           "other_technology": 0.0
         }
       }
@@ -416,41 +352,6 @@
       }
     },
     {
-      "id": "hackernews:50867581",
-      "source": "hackernews",
-      "source_id": "50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "published_at": "2026-12-12T17:42:47+00:00",
-      "summary": "",
-      "thread_url": "https://news.ycombinator.com/item?id=50867581",
-      "points": 287,
-      "comments": 87,
-      "matched_term": "MediaTek",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.9,
-        "recommended": true,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.17,
-          "3": 0.63,
-          "4": 0.16
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.36,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.03,
-          "hardware_datacenters": 0.48,
-          "policy_business": 0.0,
-          "other_technology": 0.49
-        }
-      }
-    },
-    {
       "id": "newsapi:https://biztoc.com/x/aeb06da1ea13002f",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/aeb06da1ea13002f",
@@ -484,70 +385,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "published_at": "2026-12-12T17:24:57+00:00",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.87,
-        "recommended": true,
-        "relevance_confidence": 0.85,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.15,
-          "3": 0.82,
-          "4": 0.03
-        },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.96,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.97,
-          "policy_business": 0.02,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "published_at": "2026-12-12T17:27:55+00:00",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.81,
-        "recommended": true,
-        "relevance_confidence": 0.79,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.2,
-          "3": 0.76,
-          "4": 0.03
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.99,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
       "source": "newsapi",
       "source_id": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
@@ -577,72 +414,6 @@
           "hardware_datacenters": 0.05,
           "policy_business": 0.94,
           "other_technology": 0.01
-        }
-      }
-    },
-    {
-      "id": "github_trending:CopilotKit/OpenBot",
-      "source": "github_trending",
-      "source_id": "CopilotKit/OpenBot",
-      "title": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
-      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.78,
-        "recommended": true,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.28,
-          "3": 0.62,
-          "4": 0.09
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.49,
-        "topic_probabilities": {
-          "ai_models_research": 0.59,
-          "developer_tools": 0.41,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "github_trending:langbot-app/LangBot",
-      "source": "github_trending",
-      "source_id": "langbot-app/LangBot",
-      "title": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
-      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.77,
-        "recommended": true,
-        "relevance_confidence": 0.65,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.02,
-          "2": 0.28,
-          "3": 0.6,
-          "4": 0.1
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.5,
-        "topic_probabilities": {
-          "ai_models_research": 0.4,
-          "developer_tools": 0.6,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.0
         }
       }
     },
@@ -747,6 +518,39 @@
       }
     },
     {
+      "id": "github_trending:shiyu-coder/Kronos",
+      "source": "github_trending",
+      "source_id": "shiyu-coder/Kronos",
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.65,
+        "recommended": true,
+        "relevance_confidence": 0.66,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.32,
+          "3": 0.62,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.99,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/5876d476c1d981a5",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/5876d476c1d981a5",
@@ -780,68 +584,35 @@
       }
     },
     {
-      "id": "github_trending:weave-os/router",
+      "id": "github_trending:MervinPraison/PraisonAI",
       "source": "github_trending",
-      "source_id": "weave-os/router",
-      "title": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
-      "summary": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "source_id": "MervinPraison/PraisonAI",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.61,
+        "relevance_score": 2.56,
         "recommended": true,
-        "relevance_confidence": 0.64,
+        "relevance_confidence": 0.6,
         "relevance_probabilities": {
           "0": 0.0,
           "1": 0.02,
-          "2": 0.37,
-          "3": 0.59,
+          "2": 0.42,
+          "3": 0.54,
           "4": 0.02
         },
         "topic": "ai_models_research",
-        "topic_confidence": 0.41,
+        "topic_confidence": 0.57,
         "topic_probabilities": {
-          "ai_models_research": 0.53,
-          "developer_tools": 0.47,
+          "ai_models_research": 0.66,
+          "developer_tools": 0.34,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "github_trending:BaaRai/ARTEX",
-      "source": "github_trending",
-      "source_id": "BaaRai/ARTEX",
-      "title": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
-      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.6,
-        "recommended": true,
-        "relevance_confidence": 0.66,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.38,
-          "3": 0.6,
-          "4": 0.01
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 0.44,
-        "topic_probabilities": {
-          "ai_models_research": 0.44,
-          "developer_tools": 0.55,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.01
         }
       }
     },
@@ -880,38 +651,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "published_at": "2026-12-12T19:13:02+00:00",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.55,
-        "recommended": true,
-        "relevance_confidence": 0.62,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.02,
-          "2": 0.41,
-          "3": 0.57,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.98,
-        "topic_probabilities": {
-          "ai_models_research": 0.98,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.02
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
       "source": "newsapi",
       "source_id": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
@@ -941,38 +680,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.22,
           "other_technology": 0.77
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "title": "Ledger tells Taproot users to move funds",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "published_at": "2026-12-12T17:20:14+00:00",
-      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.5,
-        "recommended": true,
-        "relevance_confidence": 0.52,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.12,
-          "2": 0.26,
-          "3": 0.56,
-          "4": 0.05
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.92,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.05,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.94
         }
       }
     },
@@ -1082,7 +789,7 @@
       "source_id": "sponsors/mksglu",
       "title": "sponsors/mksglu",
       "url": "https://github.com/sponsors/mksglu",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1110,33 +817,34 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "published_at": "2026-12-12T20:50:56+00:00",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "name": "TechCrunch AI",
+      "id": "github_trending:KeygraphHQ/shannon",
+      "source": "github_trending",
+      "source_id": "KeygraphHQ/shannon",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.45,
+        "relevance_score": 2.46,
         "recommended": true,
-        "relevance_confidence": 0.54,
+        "relevance_confidence": 0.57,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.07,
-          "2": 0.41,
-          "3": 0.52,
-          "4": 0.0
+          "1": 0.03,
+          "2": 0.49,
+          "3": 0.47,
+          "4": 0.01
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.95,
+        "topic": "developer_tools",
+        "topic_confidence": 0.52,
         "topic_probabilities": {
-          "ai_models_research": 0.04,
-          "developer_tools": 0.0,
+          "ai_models_research": 0.38,
+          "developer_tools": 0.62,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.96,
+          "policy_business": 0.0,
           "other_technology": 0.0
         }
       }
@@ -1246,7 +954,7 @@
       "source_id": "koala73/worldmonitor",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1279,7 +987,7 @@
       "source_id": "cloudflare/security-audit-skill",
       "title": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1335,39 +1043,6 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.98,
           "policy_business": 0.02,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "github_trending:sponsors/zed-industries",
-      "source": "github_trending",
-      "source_id": "sponsors/zed-industries",
-      "title": "sponsors/zed-industries",
-      "url": "https://github.com/sponsors/zed-industries",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
-      "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.34,
-        "recommended": true,
-        "relevance_confidence": 0.53,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.11,
-          "2": 0.47,
-          "3": 0.39,
-          "4": 0.03
-        },
-        "topic": "developer_tools",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 1.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
           "other_technology": 0.0
         }
       }
@@ -1501,6 +1176,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.27,
           "other_technology": 0.13
+        }
+      }
+    },
+    {
+      "id": "github_trending:sponsors/AlexsJones",
+      "source": "github_trending",
+      "source_id": "sponsors/AlexsJones",
+      "title": "sponsors/AlexsJones",
+      "url": "https://github.com/sponsors/AlexsJones",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
+      "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.25,
+        "recommended": true,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.13,
+          "2": 0.48,
+          "3": 0.35,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.55,
+          "developer_tools": 0.45,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -1709,7 +1417,7 @@
       "source_id": "NousResearch/hermes-agent",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
       "summary": "The agent that grows with you",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1970,6 +1678,39 @@
       }
     },
     {
+      "id": "github_trending:sponsors/abhinavxd",
+      "source": "github_trending",
+      "source_id": "sponsors/abhinavxd",
+      "title": "sponsors/abhinavxd",
+      "url": "https://github.com/sponsors/abhinavxd",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
+      "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.89,
+        "recommended": false,
+        "relevance_confidence": 0.64,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.25,
+          "2": 0.58,
+          "3": 0.16,
+          "4": 0.0
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.98,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/43ac8e150b630847",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/43ac8e150b630847",
@@ -1999,38 +1740,6 @@
           "hardware_datacenters": 0.44,
           "policy_business": 0.55,
           "other_technology": 0.01
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "published_at": "2026-12-12T15:00:00+00:00",
-      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.87,
-        "recommended": false,
-        "relevance_confidence": 0.24,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.39,
-          "2": 0.3,
-          "3": 0.28,
-          "4": 0.01
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.79,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.83,
-          "other_technology": 0.17
         }
       }
     },
@@ -2068,42 +1777,35 @@
       }
     },
     {
-      "id": "x:2131906943253959005",
-      "source": "x",
-      "source_id": "2131906943253959005",
-      "title": "“Just in the last five years, by one estimate, Musk has directly injected close to $340 billion into the US economy — jobs employing America",
-      "url": "https://x.com/KatieMiller/status/2131906943253959005",
-      "published_at": "2026-12-13T00:19:58+00:00",
-      "summary": "“Just in the last five years, by one estimate, Musk has directly injected close to $340 billion into the US economy — jobs employing Americans, like Tesla’s $16.5 billion deal this July with Samsung to build chips in Texas.”",
-      "author": "KatieMiller",
-      "engagement": {
-        "likes": 5726,
-        "reposts": 1077,
-        "replies": 325,
-        "quotes": 41,
-        "views": 250674
-      },
-      "reposted_by": "elonmusk",
+      "id": "github_trending:antoniaci/blackbird",
+      "source": "github_trending",
+      "source_id": "antoniaci/blackbird",
+      "title": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "trending_period": "daily",
+      "trending_page": "https://github.com/trending",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.81,
+        "relevance_score": 1.84,
         "recommended": false,
-        "relevance_confidence": 0.32,
+        "relevance_confidence": 0.67,
         "relevance_probabilities": {
           "0": 0.01,
-          "1": 0.4,
-          "2": 0.39,
-          "3": 0.19,
-          "4": 0.01
+          "1": 0.26,
+          "2": 0.61,
+          "3": 0.12,
+          "4": 0.0
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.68,
+        "topic": "developer_tools",
+        "topic_confidence": 0.94,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.2,
-          "policy_business": 0.74,
-          "other_technology": 0.06
+          "developer_tools": 0.95,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.05
         }
       }
     },
@@ -2204,6 +1906,39 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.02,
           "other_technology": 0.94
+        }
+      }
+    },
+    {
+      "id": "newsapi:https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
+      "source": "newsapi",
+      "source_id": "https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
+      "title": "Passport scandal: UK, Sri Lanka launch probes",
+      "url": "https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
+      "published_at": "2026-12-11T23:23:50+00:00",
+      "summary": "UK and Sri Lanka launch probes into a passport data breach exposing records of millions across six countries, with Nigeria reportedly the worst hit. Read More: https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
+      "publisher": "The Punch",
+      "delayed_hours": 24,
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.74,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.03,
+          "1": 0.36,
+          "2": 0.45,
+          "3": 0.16,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.94,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.05,
+          "other_technology": 0.95
         }
       }
     },
@@ -2413,7 +2148,7 @@
       "source_id": "sponsors/DietrichGebert",
       "title": "sponsors/DietrichGebert",
       "url": "https://github.com/sponsors/DietrichGebert",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2437,46 +2172,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "x:2131803632500891660",
-      "source": "x",
-      "source_id": "2131803632500891660",
-      "title": "No one else has ever been allowed to film inside of @neuralink before. Here's some BTS of the last two years of filming at the company and",
-      "url": "https://x.com/ashleevance/status/2131803632500891660",
-      "published_at": "2026-12-12T17:29:27+00:00",
-      "summary": "No one else has ever been allowed to film inside of @neuralink before. Here's some BTS of the last two years of filming at the company and with its patients as part of our exclusive film series. All done in partnership with @LIFE and presented by @figma. Come see the first episode of The Merge right here - https://www.youtube.com/watch?v=1v21azjM9Gg",
-      "author": "ashleevance",
-      "engagement": {
-        "likes": 1932,
-        "reposts": 265,
-        "replies": 74,
-        "quotes": 12,
-        "views": 311903
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.3,
-        "recommended": false,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.7,
-          "2": 0.25,
-          "3": 0.03,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.01,
-          "other_technology": 0.99
         }
       }
     },
@@ -2510,46 +2205,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.08,
           "other_technology": 0.67
-        }
-      }
-    },
-    {
-      "id": "x:2131851801020236236",
-      "source": "x",
-      "source_id": "2131851801020236236",
-      "title": "hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back",
-      "url": "https://x.com/mindfullmoods24/status/2131851801020236236",
-      "published_at": "2026-12-12T20:40:51+00:00",
-      "summary": "hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back. Thank you, Elon and everyone at Tesla for this amazing technology. You are truly making a difference.",
-      "author": "mindfullmoods24",
-      "engagement": {
-        "likes": 4146,
-        "reposts": 526,
-        "replies": 166,
-        "quotes": 69,
-        "views": 388238
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.25,
-        "recommended": false,
-        "relevance_confidence": 0.77,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.74,
-          "2": 0.24,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.96,
-        "topic_probabilities": {
-          "ai_models_research": 0.03,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.97
         }
       }
     },
@@ -2588,86 +2243,6 @@
       }
     },
     {
-      "id": "x:2131845944253743297",
-      "source": "x",
-      "source_id": "2131845944253743297",
-      "title": "Tesla FSD V15 is next level. Next. Level.",
-      "url": "https://x.com/kimbal/status/2131845944253743297",
-      "published_at": "2026-12-12T20:17:35+00:00",
-      "summary": "Tesla FSD V15 is next level. Next. Level.",
-      "author": "kimbal",
-      "engagement": {
-        "likes": 2899,
-        "reposts": 255,
-        "replies": 167,
-        "quotes": 11,
-        "views": 305278
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.13,
-        "recommended": false,
-        "relevance_confidence": 0.88,
-        "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.86,
-          "2": 0.12,
-          "3": 0.01,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.41,
-        "topic_probabilities": {
-          "ai_models_research": 0.53,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.47
-        }
-      }
-    },
-    {
-      "id": "x:2131801303278129202",
-      "source": "x",
-      "source_id": "2131801303278129202",
-      "title": "BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in annually through",
-      "url": "https://x.com/cb_doge/status/2131801303278129202",
-      "published_at": "2026-12-12T17:20:12+00:00",
-      "summary": "BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in annually through property taxes. • $820+ million committed through 2050 • $20 million already paid in November • $25 million due December 31 Local schools alone are set to receive $17.58 million this year. SpaceX is already making a huge difference in rural Louisiana.",
-      "author": "cb_doge",
-      "engagement": {
-        "likes": 2699,
-        "reposts": 462,
-        "replies": 118,
-        "quotes": 27,
-        "views": 300537
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.1,
-        "recommended": false,
-        "relevance_confidence": 0.61,
-        "relevance_probabilities": {
-          "0": 0.18,
-          "1": 0.59,
-          "2": 0.17,
-          "3": 0.06,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.7,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.76,
-          "other_technology": 0.24
-        }
-      }
-    },
-    {
       "id": "gdelt:https://www.wdel.com/news/beebe-healthcare-reports-no-evidence-of-data-theft-after-potential-cyberattack/article_b5689370-0961-52e9-b41f-8c00c6153104.html",
       "source": "gdelt",
       "source_id": "https://www.wdel.com/news/beebe-healthcare-reports-no-evidence-of-data-theft-after-potential-cyberattack/article_b5689370-0961-52e9-b41f-8c00c6153104.html",
@@ -2702,110 +2277,6 @@
       }
     },
     {
-      "id": "x:2131743222972203342",
-      "source": "x",
-      "source_id": "2131743222972203342",
-      "title": "Camp Mode turns your Tesla into a hotel on wheels 🏕️",
-      "url": "https://x.com/Tesla_India/status/2131743222972203342",
-      "published_at": "2026-12-12T13:29:24+00:00",
-      "summary": "Camp Mode turns your Tesla into a hotel on wheels 🏕️",
-      "author": "Tesla_India",
-      "engagement": {
-        "likes": 2114,
-        "reposts": 214,
-        "replies": 107,
-        "quotes": 15,
-        "views": 318723
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.07,
-        "recommended": false,
-        "relevance_confidence": 0.82,
-        "relevance_probabilities": {
-          "0": 0.07,
-          "1": 0.79,
-          "2": 0.14,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "published_at": "2026-12-12T14:00:00+00:00",
-      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 1.01,
-        "recommended": false,
-        "relevance_confidence": 0.85,
-        "relevance_probabilities": {
-          "0": 0.09,
-          "1": 0.82,
-          "2": 0.09,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.97,
-        "recommended": false,
-        "relevance_confidence": 0.84,
-        "relevance_probabilities": {
-          "0": 0.11,
-          "1": 0.81,
-          "2": 0.08,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/",
       "source": "newsapi",
       "source_id": "https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/",
@@ -2835,46 +2306,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.87,
           "other_technology": 0.13
-        }
-      }
-    },
-    {
-      "id": "x:2131794819584491979",
-      "source": "x",
-      "source_id": "2131794819584491979",
-      "title": "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16",
-      "url": "https://x.com/SpaceX/status/2131794819584491979",
-      "published_at": "2026-12-12T16:54:26+00:00",
-      "summary": "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16",
-      "author": "SpaceX",
-      "engagement": {
-        "likes": 11606,
-        "reposts": 1460,
-        "replies": 466,
-        "quotes": 261,
-        "views": 1412586
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.96,
-        "recommended": false,
-        "relevance_confidence": 0.58,
-        "relevance_probabilities": {
-          "0": 0.28,
-          "1": 0.54,
-          "2": 0.14,
-          "3": 0.04,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
         }
       }
     },
@@ -2984,7 +2415,7 @@
       "source_id": "twobirdsfly/Hentai-Park",
       "title": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
+      "published_at": "2026-12-13T13:22:20.839407+00:00",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -3008,126 +2439,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.2
-        }
-      }
-    },
-    {
-      "id": "x:2131887744930427029",
-      "source": "x",
-      "source_id": "2131887744930427029",
-      "title": "ok it makes sense to be a doomer. they've always lied to us, nothing ever works out.. but what if.. just this one time.. everything just...",
-      "url": "https://x.com/anabology/status/2131887744930427029",
-      "published_at": "2026-12-12T23:03:41+00:00",
-      "summary": "ok it makes sense to be a doomer. they've always lied to us, nothing ever works out.. but what if.. just this one time.. everything just... works out? Presenting: \"WHAT COULD GO RIGHT\" (made w/ claude fable 5.2)",
-      "author": "anabology",
-      "engagement": {
-        "likes": 881,
-        "reposts": 170,
-        "replies": 93,
-        "quotes": 37,
-        "views": 116909
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.7,
-        "recommended": false,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.32,
-          "1": 0.67,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.69,
-        "topic_probabilities": {
-          "ai_models_research": 0.75,
-          "developer_tools": 0.01,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.24
-        }
-      }
-    },
-    {
-      "id": "x:2131767880819904558",
-      "source": "x",
-      "source_id": "2131767880819904558",
-      "title": "\"Tax the rich\" somehow only ever means Elon Musk Never George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloomberg Fund th",
-      "url": "https://x.com/XFreeze/status/2131767880819904558",
-      "published_at": "2026-12-12T15:07:23+00:00",
-      "summary": "\"Tax the rich\" somehow only ever means Elon Musk Never George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloomberg Fund the right machine and your net worth magically turns invisible",
-      "author": "XFreeze",
-      "engagement": {
-        "likes": 11700,
-        "reposts": 1320,
-        "replies": 469,
-        "quotes": 68,
-        "views": 473100
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.7,
-        "recommended": false,
-        "relevance_confidence": 0.73,
-        "relevance_probabilities": {
-          "0": 0.31,
-          "1": 0.68,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.69,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.75,
-          "other_technology": 0.25
-        }
-      }
-    },
-    {
-      "id": "x:2131788958728335839",
-      "source": "x",
-      "source_id": "2131788958728335839",
-      "title": "How many doors is AI going to find?",
-      "url": "https://x.com/SwiftOnSecurity/status/2131788958728335839",
-      "published_at": "2026-12-12T16:31:09+00:00",
-      "summary": "How many doors is AI going to find?",
-      "author": "SwiftOnSecurity",
-      "engagement": {
-        "likes": 4503,
-        "reposts": 233,
-        "replies": 126,
-        "quotes": 20,
-        "views": 485008
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.67,
-        "recommended": false,
-        "relevance_confidence": 0.72,
-        "relevance_probabilities": {
-          "0": 0.34,
-          "1": 0.66,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.71,
-        "topic_probabilities": {
-          "ai_models_research": 0.77,
-          "developer_tools": 0.02,
-          "hardware_datacenters": 0.01,
-          "policy_business": 0.01,
-          "other_technology": 0.19
         }
       }
     },
@@ -3166,35 +2477,34 @@
       }
     },
     {
-      "id": "github_trending:PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "source": "github_trending",
-      "source_id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "published_at": "2026-12-13T03:20:59.729869+00:00",
-      "summary": "",
-      "trending_period": "daily",
-      "trending_page": "https://github.com/trending",
+      "id": "the-verge:https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "published_at": "2026-12-13T13:00:00+00:00",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]",
+      "name": "The Verge",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 0.57,
+        "relevance_score": 0.49,
         "recommended": false,
-        "relevance_confidence": 0.52,
+        "relevance_confidence": 0.6,
         "relevance_probabilities": {
-          "0": 0.48,
-          "1": 0.47,
-          "2": 0.04,
-          "3": 0.01,
+          "0": 0.54,
+          "1": 0.44,
+          "2": 0.02,
+          "3": 0.0,
           "4": 0.0
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.92,
+        "topic": "other_technology",
+        "topic_confidence": 0.94,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.94,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.06
+          "policy_business": 0.05,
+          "other_technology": 0.95
         }
       }
     },
@@ -3266,77 +2576,6 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "published_at": "2026-12-12T16:00:00+00:00",
-      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.39,
-        "recommended": false,
-        "relevance_confidence": 0.68,
-        "relevance_probabilities": {
-          "0": 0.62,
-          "1": 0.38,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
-        }
-      }
-    },
-    {
-      "id": "x:2131816697417924914",
-      "source": "x",
-      "source_id": "2131816697417924914",
-      "title": "Most powerful vehicle of any kind ever made by humans",
-      "url": "https://x.com/elonmusk/status/2131816697417924914",
-      "published_at": "2026-12-12T18:21:22+00:00",
-      "summary": "Most powerful vehicle of any kind ever made by humans",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 24673,
-        "reposts": 2441,
-        "replies": 1643,
-        "quotes": 159,
-        "views": 1434287
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.36,
-        "recommended": false,
-        "relevance_confidence": 0.7,
-        "relevance_probabilities": {
-          "0": 0.65,
-          "1": 0.34,
-          "2": 0.01,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.99,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.01,
-          "policy_business": 0.0,
-          "other_technology": 0.99
-        }
-      }
-    },
-    {
       "id": "newsapi:https://activistpost.com/quantum-humanity-or-cybernetic-slave-race/",
       "source": "newsapi",
       "source_id": "https://activistpost.com/quantum-humanity-or-cybernetic-slave-race/",
@@ -3400,46 +2639,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.82,
           "other_technology": 0.18
-        }
-      }
-    },
-    {
-      "id": "x:2131841817910079980",
-      "source": "x",
-      "source_id": "2131841817910079980",
-      "title": "If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of his own to repla",
-      "url": "https://x.com/cb_doge/status/2131841817910079980",
-      "published_at": "2026-12-12T20:01:11+00:00",
-      "summary": "If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of his own to replace the money?",
-      "author": "cb_doge",
-      "engagement": {
-        "likes": 10812,
-        "reposts": 1034,
-        "replies": 330,
-        "quotes": 34,
-        "views": 392038
-      },
-      "reposted_by": "elonmusk",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.27,
-        "recommended": false,
-        "relevance_confidence": 0.78,
-        "relevance_probabilities": {
-          "0": 0.74,
-          "1": 0.26,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.69,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.75,
-          "other_technology": 0.25
         }
       }
     },
@@ -3952,45 +3151,6 @@
       }
     },
     {
-      "id": "x:2131817049139638447",
-      "source": "x",
-      "source_id": "2131817049139638447",
-      "title": "@peterrhague Interviewers like this are just actors on a stage. Their questions were written by others and they just read off the teleprompt",
-      "url": "https://x.com/elonmusk/status/2131817049139638447",
-      "published_at": "2026-12-12T18:22:46+00:00",
-      "summary": "@peterrhague Interviewers like this are just actors on a stage. Their questions were written by others and they just read off the teleprompter like Anchorman 😂",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 10040,
-        "reposts": 557,
-        "replies": 469,
-        "quotes": 38,
-        "views": 939017
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.05,
-        "recommended": false,
-        "relevance_confidence": 0.96,
-        "relevance_probabilities": {
-          "0": 0.95,
-          "1": 0.05,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 0.95,
-        "topic_probabilities": {
-          "ai_models_research": 0.01,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.03,
-          "other_technology": 0.96
-        }
-      }
-    },
-    {
       "id": "newsapi:https://www.dailymail.com/media/article-16363723/NYCs-NPR-boss-enraged-staff-telling-listened-shows-fast-forward-hiring-former-FBI-fugitive-consultant.html",
       "source": "newsapi",
       "source_id": "https://www.dailymail.com/media/article-16363723/NYCs-NPR-boss-enraged-staff-telling-listened-shows-fast-forward-hiring-former-FBI-fugitive-consultant.html",
@@ -4053,45 +3213,6 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.08,
           "other_technology": 0.92
-        }
-      }
-    },
-    {
-      "id": "x:2131818281640001606",
-      "source": "x",
-      "source_id": "2131818281640001606",
-      "title": "Funny 😂",
-      "url": "https://x.com/elonmusk/status/2131818281640001606",
-      "published_at": "2026-12-12T18:27:40+00:00",
-      "summary": "Funny 😂",
-      "author": "elonmusk",
-      "engagement": {
-        "likes": 29471,
-        "reposts": 3511,
-        "replies": 1537,
-        "quotes": 106,
-        "views": 1790395
-      },
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 0.0,
-        "recommended": false,
-        "relevance_confidence": 1.0,
-        "relevance_probabilities": {
-          "0": 1.0,
-          "1": 0.0,
-          "2": 0.0,
-          "3": 0.0,
-          "4": 0.0
-        },
-        "topic": "other_technology",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 1.0
         }
       }
     },
@@ -4236,497 +3357,32 @@
       "published_at": "2026-12-11T23:25:05+00:00",
       "summary": "In his book, \"The Rush,\" National Book Award-winning author Nathaniel Philbrick traces how the discovery of gold in California transformed the country and helped propel it toward the Civil War. Geoff Bennett spoke with Philbrick about the Gold Rush's legacy a…",
       "publisher": "PBS",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
-      "source": "newsapi",
-      "source_id": "https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
-      "title": "Passport scandal: UK, Sri Lanka launch probes",
-      "url": "https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
-      "published_at": "2026-12-11T23:23:50+00:00",
-      "summary": "UK and Sri Lanka launch probes into a passport data breach exposing records of millions across six countries, with Nigeria reportedly the worst hit. Read More: https://punchng.com/passport-scandal-uk-sri-lanka-launch-probes/",
-      "publisher": "The Punch",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitaljournal.com/article/ais-next-infrastructure-battle-is-over-access-to-the-open-web-2/",
-      "source": "newsapi",
-      "source_id": "https://www.digitaljournal.com/article/ais-next-infrastructure-battle-is-over-access-to-the-open-web-2/",
-      "title": "AI’s next infrastructure battle is over access to the open web",
-      "url": "https://www.digitaljournal.com/article/ais-next-infrastructure-battle-is-over-access-to-the-open-web-2/",
-      "published_at": "2026-12-11T23:15:38+00:00",
-      "summary": "As artificial intelligence moves from models trained on historical datasets towards agents seeking information in real time, web data infrastructure is becoming an increasingly important, and contested, part of the AI economy. The post AI’s next infrastructur…",
-      "publisher": "Digital Journal",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
-      "source": "newsapi",
-      "source_id": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
-      "title": "Trump gives civilian agencies 90 days to assess cyber risks on internet-facing systems",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
-      "published_at": "2026-12-11T23:03:00+00:00",
-      "summary": "The memo directs agencies to use AI in their reviews and gives regulators 60 days to set terms for penalty relief when companies promptly disclose and fix security flaws.",
-      "publisher": "Nextgov",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://nypost.com/tech/best-ai-laptops/",
-      "source": "newsapi",
-      "source_id": "https://nypost.com/tech/best-ai-laptops/",
-      "title": "The 6 best AI laptops of 2026 that make your old computer feel outdated",
-      "url": "https://nypost.com/tech/best-ai-laptops/",
-      "published_at": "2026-12-11T23:00:00+00:00",
-      "summary": "Laptops in the day and age of AI feel like brand-new tech, and this is coming from someone who started fiddling with laptops at age 8. Now, laptops can work more efficiently, conserve battery power and don’t always have those large, loud fans that make you fe…",
-      "publisher": "New York Post",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://abcnews.com/Technology/wireStory/trump-orders-federal-cybersecurity-review-ai-fueled-attacks-138860526",
-      "source": "newsapi",
-      "source_id": "https://abcnews.com/Technology/wireStory/trump-orders-federal-cybersecurity-review-ai-fueled-attacks-138860526",
-      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
-      "url": "https://abcnews.com/Technology/wireStory/trump-orders-federal-cybersecurity-review-ai-fueled-attacks-138860526",
-      "published_at": "2026-12-11T22:59:06+00:00",
-      "summary": "President Donald Trump is directing his administration to tie some state government grants to security protocols",
-      "publisher": "Abcnews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://abcnews.com/US/wireStory/cisa-failed-fully-test-cybersecurity-tools-inspector-general-138860796",
-      "source": "newsapi",
-      "source_id": "https://abcnews.com/US/wireStory/cisa-failed-fully-test-cybersecurity-tools-inspector-general-138860796",
-      "title": "CISA failed to fully test cybersecurity tools, Inspector General says",
-      "url": "https://abcnews.com/US/wireStory/cisa-failed-fully-test-cybersecurity-tools-inspector-general-138860796",
-      "published_at": "2026-12-11T22:59:04+00:00",
-      "summary": "A new federal watchdog report says that the agency charged with protecting the nation’s critical infrastructure failed to test cybersecurity tools before deploying them across the federal government",
-      "publisher": "Abcnews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitaljournal.com/article/ai-networking-enters-a-new-era-as-ethernet-switch-sales-more-than-double/",
-      "source": "newsapi",
-      "source_id": "https://www.digitaljournal.com/article/ai-networking-enters-a-new-era-as-ethernet-switch-sales-more-than-double/",
-      "title": "AI networking enters a new era as Ethernet switch sales more than double",
-      "url": "https://www.digitaljournal.com/article/ai-networking-enters-a-new-era-as-ethernet-switch-sales-more-than-double/",
-      "published_at": "2026-12-11T22:56:33+00:00",
-      "summary": "Artificial intelligence is driving a major transformation in data centre networking, with Ethernet switch sales surging and 1.6 terabit technology achieving unprecedented adoption. New research suggests the infrastructure supporting AI is entering a decisive …",
-      "publisher": "Digital Journal",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/bbe30ac53384d202",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/bbe30ac53384d202",
-      "title": "Data center cooling startup Karman Industries raises $320M, reaching $1.6B valuatio",
-      "url": "https://biztoc.com/x/bbe30ac53384d202",
-      "published_at": "2026-12-11T22:56:26+00:00",
-      "summary": "The two-year-old company swaps water for carbon dioxide and plans a 150,000-square-foot factory. Google, Microsoft and Jane Street are among its backers.",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://onefootball.com/en/news/promoted-club-changes-colour-after-new-sponsorship-deal-43945125",
-      "source": "newsapi",
-      "source_id": "https://onefootball.com/en/news/promoted-club-changes-colour-after-new-sponsorship-deal-43945125",
-      "title": "Promoted club 'changes colour' after new sponsorship deal",
-      "url": "https://onefootball.com/en/news/promoted-club-changes-colour-after-new-sponsorship-deal-43945125",
-      "published_at": "2026-12-11T22:52:00+00:00",
-      "summary": "Goiatuba, who will compete in Série C in 2027 after earning promotion this season, are known by the nickname Azulão (Big Blue).But they have just added a new color: pink.The change comes thanks to a...",
-      "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips",
-      "source": "newsapi",
-      "source_id": "https://www.cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips",
-      "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent | CNN Politics",
-      "url": "https://www.cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips",
-      "published_at": "2026-12-11T22:50:36+00:00",
-      "summary": "Preparing to face angry lawmakers next week seeking answers on the administrations’s handling of chip export rules, Commerce Secretary Howard Lutnick has looked to preempt reproach by blaming someone else: Treasury Secretary Scott Bessent.",
-      "publisher": "CNN",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://pypi.org/project/periastra-coolops/0.5.0/",
-      "source": "newsapi",
-      "source_id": "https://pypi.org/project/periastra-coolops/0.5.0/",
-      "title": "periastra-coolops 0.5.0",
-      "url": "https://pypi.org/project/periastra-coolops/0.5.0/",
-      "published_at": "2026-12-11T22:47:26+00:00",
-      "summary": "Physics-Verified AI Data-Center Liquid-Cooling Digital Twin, Uncertainty/OOD Abstention, 11-Mode Industrial Safety Guard, IPMVP M&V & 3D CAD/NS-CFD Suite.",
-      "publisher": "Pypi.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://pypi.org/project/periastra-coolops/",
-      "source": "newsapi",
-      "source_id": "https://pypi.org/project/periastra-coolops/",
-      "title": "periastra-coolops added to PyPI",
-      "url": "https://pypi.org/project/periastra-coolops/",
-      "published_at": "2026-12-11T22:47:22+00:00",
-      "summary": "Physics-Verified AI Data-Center Liquid-Cooling Digital Twin, Uncertainty/OOD Abstention, 11-Mode Industrial Safety Guard, IPMVP M&V & 3D CAD/NS-CFD Suite.",
-      "publisher": "Pypi.org",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://onefootball.com/en/news/together-for-121-join-chivas-ap26-final-2nd-leg-training-this-saturday-43945097",
-      "source": "newsapi",
-      "source_id": "https://onefootball.com/en/news/together-for-121-join-chivas-ap26-final-2nd-leg-training-this-saturday-43945097",
-      "title": "¡Together for 12+1! Join Chivas' AP26 final 2nd-leg training this Saturday",
-      "url": "https://onefootball.com/en/news/together-for-121-join-chivas-ap26-final-2nd-leg-training-this-saturday-43945097",
-      "published_at": "2026-12-11T22:41:00+00:00",
-      "summary": "There’s no tomorrow without our fans, Chivahermanos! We’re on the verge of the final 90 minutes of the Apertura 2026, and we want the support of the Red-and-White Nation to be felt even before the...",
-      "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.nextgov.com/defense/2026/12/pentagon-has-approved-classified-version-long-awaited-cyber-strategy-sources-say/417747/",
-      "source": "newsapi",
-      "source_id": "https://www.nextgov.com/defense/2026/12/pentagon-has-approved-classified-version-long-awaited-cyber-strategy-sources-say/417747/",
-      "title": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
-      "url": "https://www.nextgov.com/defense/2026/12/pentagon-has-approved-classified-version-long-awaited-cyber-strategy-sources-say/417747/",
-      "published_at": "2026-12-11T22:27:00+00:00",
-      "summary": "It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.",
-      "publisher": "Nextgov",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.commondreams.org/news/kids-ai-chatbot-ads",
-      "source": "newsapi",
-      "source_id": "https://www.commondreams.org/news/kids-ai-chatbot-ads",
-      "title": "‘Devastating’ Ad Campaign Puts AI Chatbots’ Advice to Kids Into Parents’ Mouths",
-      "url": "https://www.commondreams.org/news/kids-ai-chatbot-ads",
-      "published_at": "2026-12-11T22:11:45+00:00",
-      "summary": "A new ad campaign from a child safety advocacy group is calling attention to the potentially deadly consequences of allowing children to talk with artificial intelligence chatbots.In a series of three different advertisements produced by the ad agency BBH USA…",
-      "publisher": "Common Dreams",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/cf8c3ffb8b8fae69",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/cf8c3ffb8b8fae69",
-      "title": "Meta Boots $10 Billion Instinct From WhatsApp",
-      "url": "https://biztoc.com/x/cf8c3ffb8b8fae69",
-      "published_at": "2026-12-11T22:11:12+00:00",
-      "summary": "Anyone who texts Instinct on WhatsApp to rebook a flight or find a dinner table will get no reply after Monday (Dec. 14). Meta is removing Instinct, a personal artificial intelligence agent that people text or call to handle bookings and other personal tasks,…",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.motherjones.com/politics/2026/12/flock-ice-surveillance-dhs-corca-retail-crime-ndaa/",
-      "source": "newsapi",
-      "source_id": "https://www.motherjones.com/politics/2026/12/flock-ice-surveillance-dhs-corca-retail-crime-ndaa/",
-      "title": "“Must-Pass” Defense Bill Could Hand ICE New Surveillance Powers",
-      "url": "https://www.motherjones.com/politics/2026/12/flock-ice-surveillance-dhs-corca-retail-crime-ndaa/",
-      "published_at": "2026-12-11T22:10:36+00:00",
-      "summary": "As Congress scrambles to pass its annual defense spending bill, lawmakers have quietly slipped in a provision that would supercharge Immigration and Customs Enforcement’s mass surveillance powers. The latest House draft of the 2027 National Defense Authorizat…",
-      "publisher": "Mother Jones",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.dailymail.com/news/article-16363341/Dodgy-visa-exposed-private-details-NHS-clients.html",
-      "source": "newsapi",
-      "source_id": "https://www.dailymail.com/news/article-16363341/Dodgy-visa-exposed-private-details-NHS-clients.html",
-      "title": "Dodgy visa system that exposed the private details of 1.5 million travellers was built by an East London firm that lists the NHS among its clients",
-      "url": "https://www.dailymail.com/news/article-16363341/Dodgy-visa-exposed-private-details-NHS-clients.html",
-      "published_at": "2026-12-11T22:05:30+00:00",
-      "summary": "Eagle London, based in Stratford, east London, developed Ghana's visa processing software, but basic security holes meant hackers could easily access applicants' personal data.",
-      "publisher": "Dailymail.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://futurism.com/science-energy/data-centers-air-pollution-satellite-orbit-mit",
-      "source": "newsapi",
-      "source_id": "https://futurism.com/science-energy/data-centers-air-pollution-satellite-orbit-mit",
-      "title": "Data Centers Are So Bad for the Environment You Can See Their Pollution From Orbit",
-      "url": "https://futurism.com/science-energy/data-centers-air-pollution-satellite-orbit-mit",
-      "published_at": "2026-12-11T22:05:09+00:00",
-      "summary": "\"The power generation of Colossus is very high.\" The post Data Centers Are So Bad for the Environment You Can See Their Pollution From Orbit appeared first on Futurism.",
-      "publisher": "Futurism",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
-      "source": "newsapi",
-      "source_id": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
-      "title": "Federal agencies face new challenges as AI pricing shifts to tokens",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/federal-agencies-face-new-challenges-ai-pricing-shifts-tokens/417745/",
-      "published_at": "2026-12-11T22:04:00+00:00",
-      "summary": "Federal officials said agencies need to better plan for token consumption and ensure AI tools translate into mission value.",
-      "publisher": "Nextgov",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://fstoppers.com/historical/skylab-inadvertently-photographed-area-51-and-defense-department-and-nasa-split-905350",
-      "source": "newsapi",
-      "source_id": "https://fstoppers.com/historical/skylab-inadvertently-photographed-area-51-and-defense-department-and-nasa-split-905350",
-      "title": "Skylab Inadvertently Photographed Area 51, and the Defense Department and NASA Split Over Releasing It",
-      "url": "https://fstoppers.com/historical/skylab-inadvertently-photographed-area-51-and-defense-department-and-nasa-split-905350",
-      "published_at": "2026-12-11T22:03:01+00:00",
-      "summary": "On April 19, 1974, an unnamed official sent Director of Central Intelligence William Colby a short warning before lunch. \"The issue arises from the fact that the recent SKYLAB mission inadvertently photographed,\" the memo reads, and the rest of the line is re…",
-      "publisher": "Fstoppers",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
-      "source": "newsapi",
-      "source_id": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
-      "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
-      "url": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
-      "published_at": "2026-12-11T22:00:00+00:00",
-      "summary": "The United States has just enacted a major permitting reform law designed to cut the red tape and speed up energy project development around the country. The bipartisan bill aims to address problematically long and complex bureaucratic processings, lowering c…",
-      "publisher": "OilPrice.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
-      "source": "newsapi",
-      "source_id": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
-      "title": "Rakuten Securities to Pay $12 Each to 2.7 Million Clients After Data Breach",
-      "url": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
-      "published_at": "2026-12-11T21:57:51+00:00",
-      "summary": "Japanese online brokerage Rakuten Securities will make a one-time payment of 2,000 yen (about $12) each to 2.7 million clients who were impacted by a November data breach, Bloomberg reported Friday (Dec. 11). Rakuten Securities will also consider on a case-by…",
-      "publisher": "pymnts.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://biztoc.com/x/b3746fbbe5edcc85",
-      "source": "newsapi",
-      "source_id": "https://biztoc.com/x/b3746fbbe5edcc85",
-      "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-      "url": "https://biztoc.com/x/b3746fbbe5edcc85",
-      "published_at": "2026-12-11T21:56:18+00:00",
-      "summary": "Maryland's unemployment insurance portal was taken down in response to the attacks, which are believed to have been assisted by artificial intelligence tools.",
-      "publisher": "Biztoc.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.ubergizmo.com/2026/12/samsung-intelligent-eyewear-gemini-ai-smart-glasses/",
-      "source": "newsapi",
-      "source_id": "https://www.ubergizmo.com/2026/12/samsung-intelligent-eyewear-gemini-ai-smart-glasses/",
-      "title": "Samsung’s AI Glasses That Translate, Take Photos and Give Directions Go on Sale",
-      "url": "https://www.ubergizmo.com/2026/12/samsung-intelligent-eyewear-gemini-ai-smart-glasses/",
-      "published_at": "2026-12-11T21:53:12+00:00",
-      "summary": "Samsung's Gemini glasses are on sale in the US from Warby Parker ($395) and Gentle Monster ($449 to $489). Phones supported, features and stock.",
-      "publisher": "Ubergizmo",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.newsday.com/news/nation/unemployment-systems-offline-cyberattacks-ai-states-r06299",
-      "source": "newsapi",
-      "source_id": "https://www.newsday.com/news/nation/unemployment-systems-offline-cyberattacks-ai-states-r06299",
-      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies - Newsday",
-      "url": "https://www.newsday.com/news/nation/unemployment-systems-offline-cyberattacks-ai-states-r06299",
-      "published_at": "2026-12-11T21:52:29+00:00",
-      "summary": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in multiple states over the past week.",
-      "publisher": "Newsday",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.digitaljournal.com/article/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks/",
-      "source": "newsapi",
-      "source_id": "https://www.digitaljournal.com/article/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks/",
-      "title": "Australia says cyber threats ‘accelerated’ by AI after major hacks",
-      "url": "https://www.digitaljournal.com/article/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks/",
-      "published_at": "2026-12-11T21:46:26+00:00",
-      "summary": "Australia warned Friday that artificial intelligence was accelerating cybersecurity threats after millions were affected by high-profile hacks of companies and even government departments. The post Australia says cyber threats ‘accelerated’ by AI after major …",
-      "publisher": "Digital Journal",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://nypost.com/2026/12/11/us-news/ai-boom-wall-st-boost-nyc-tax-revenue-by-7-5b-more-than-mamdani-estimates-as-he-pleads-to-tax-the-rich/",
-      "source": "newsapi",
-      "source_id": "https://nypost.com/2026/12/11/us-news/ai-boom-wall-st-boost-nyc-tax-revenue-by-7-5b-more-than-mamdani-estimates-as-he-pleads-to-tax-the-rich/",
-      "title": "AI boom, Wall St. boost NYC tax revenue by $7.5B more than Mamdani estimates as he pleads to ‘tax the rich’",
-      "url": "https://nypost.com/2026/12/11/us-news/ai-boom-wall-st-boost-nyc-tax-revenue-by-7-5b-more-than-mamdani-estimates-as-he-pleads-to-tax-the-rich/",
-      "published_at": "2026-12-11T21:43:13+00:00",
-      "summary": "The New York City Council's new analysis found Friday that the additional funds, driven by an AI boom and other financial windfalls from Wall Street, would allow the city to balance its budget without any of the tax increases pushed by the mayor.",
-      "publisher": "New York Post",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.mediaite.com/media/news/architectural-firms-flee-trumps-lincoln-memorial-promenade-project-holy-shtits-so-overwrought-and-unthoughtful/",
-      "source": "newsapi",
-      "source_id": "https://www.mediaite.com/media/news/architectural-firms-flee-trumps-lincoln-memorial-promenade-project-holy-shtits-so-overwrought-and-unthoughtful/",
-      "title": "Architectural Firms Flee Trump’s Lincoln Memorial Promenade Project: ‘Holy Sh*t…It’s So Overwrought and Unthoughtful’",
-      "url": "https://www.mediaite.com/media/news/architectural-firms-flee-trumps-lincoln-memorial-promenade-project-holy-shtits-so-overwrought-and-unthoughtful/",
-      "published_at": "2026-12-11T21:39:51+00:00",
-      "summary": "President Donald Trump's latest pet project — this time, involving the Lincoln Memorial — has architectural firms heading for the hills, according to CNN. The post Architectural Firms Flee Trump’s Lincoln Memorial Promenade Project: ‘Holy Sh*t…It’s So Overwro…",
-      "publisher": "Mediaite",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://wccftech.com/mark-zuckerbergs-estimated-80-billion-metaverse-bet-draws-mockery-from-spacex-investor-steve-jurvetson-who-says-meta-loses-talent-like-crazy/",
-      "source": "newsapi",
-      "source_id": "https://wccftech.com/mark-zuckerbergs-estimated-80-billion-metaverse-bet-draws-mockery-from-spacex-investor-steve-jurvetson-who-says-meta-loses-talent-like-crazy/",
-      "title": "Mark Zuckerberg’s Estimated $80 Billion Metaverse Bet Draws Mockery From SpaceX Investor Steve Jurvetson, Who Says Meta Loses Talent Like Crazy",
-      "url": "https://wccftech.com/mark-zuckerbergs-estimated-80-billion-metaverse-bet-draws-mockery-from-spacex-investor-steve-jurvetson-who-says-meta-loses-talent-like-crazy/",
-      "published_at": "2026-12-11T21:39:34+00:00",
-      "summary": "Long-time SpaceX investor Steve Jurvetson believes that Facebook-parent Meta is losing out on talent to Google. Jurvetson discussed Meta and compared the firm to SpaceX in an interview with 20VC, where he opined that while SpaceX had aspirational goals such a…",
-      "publisher": "Wccftech",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-      "source": "newsapi",
-      "source_id": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-      "title": "Meta Boots $10 Billion Instinct From WhatsApp",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-      "published_at": "2026-12-11T21:39:08+00:00",
-      "summary": "Anyone who texts Instinct on WhatsApp to rebook a flight or find a dinner table will get no reply after Monday (Dec. 14). Meta is removing Instinct, a personal artificial intelligence agent that people text or call to handle bookings and other personal tasks,…",
-      "publisher": "pymnts.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.vox.com/technology/514184/nvidia-jensen-huang-ai-stock-market-crash",
-      "source": "newsapi",
-      "source_id": "https://www.vox.com/technology/514184/nvidia-jensen-huang-ai-stock-market-crash",
-      "title": "Here’s how bad the Nvidia scandal could get",
-      "url": "https://www.vox.com/technology/514184/nvidia-jensen-huang-ai-stock-market-crash",
-      "published_at": "2026-12-11T21:36:02+00:00",
-      "summary": "Jensen Huang arrived at his closed-door hearing on Capitol Hill on Thursday flanked by police and an entourage of sober-looking men wearing suits. He did not look like the rock star Nvidia CEO famous for his leather jackets and his aggressive global dealmakin…",
-      "publisher": "Vox",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
-      "source": "newsapi",
-      "source_id": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
-      "title": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
-      "url": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
-      "published_at": "2026-12-11T21:35:18+00:00",
-      "summary": "The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.",
-      "publisher": "Foreign Policy",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
-      "source": "newsapi",
-      "source_id": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
-      "title": "Principal 401(k)s remain inaccessible. Customers are suing.",
-      "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
-      "published_at": "2026-12-11T21:35:02+00:00",
-      "summary": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
-      "publisher": "CBS News",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.newser.com/story/401545/airlines-help-steady-indexes-after-sell-off.html",
-      "source": "newsapi",
-      "source_id": "https://www.newser.com/story/401545/airlines-help-steady-indexes-after-sell-off.html",
-      "title": "Airlines Help Steady Indexes After Sell-Off",
-      "url": "https://www.newser.com/story/401545/airlines-help-steady-indexes-after-sell-off.html",
-      "published_at": "2026-12-11T21:35:00+00:00",
-      "summary": "The US stock market held firmer Friday following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence data centers. The Dow fell 154.71 points, or 0.3%, to 48,9…",
-      "publisher": "Newser",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
-      "source": "newsapi",
-      "source_id": "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
-      "title": "China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data",
-      "url": "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
-      "published_at": "2026-12-11T21:34:02+00:00",
-      "summary": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting on a fundamentally different approach to memory technology that could eventually challenge both conventional DRAM and NAND flash storage. …",
-      "publisher": "Wccftech",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://timesofindia.indiatimes.com/india/in-win-for-govt-delhi-high-court-junks-part-of-vedanta-arbitration-award/articleshow/136666958.cms",
-      "source": "newsapi",
-      "source_id": "https://timesofindia.indiatimes.com/india/in-win-for-govt-delhi-high-court-junks-part-of-vedanta-arbitration-award/articleshow/136666958.cms",
-      "title": "In win for govt, Delhi high court junks part of Vedanta arbitration award",
-      "url": "https://timesofindia.indiatimes.com/india/in-win-for-govt-delhi-high-court-junks-part-of-vedanta-arbitration-award/articleshow/136666958.cms",
-      "published_at": "2026-12-11T21:31:09+00:00",
-      "summary": "NEW DELHI: In a major victory for central govt, Delhi HC has set aside a key part of an international arbitration award that favoured Vedanta Ltd, ruling",
-      "publisher": "The Times of India",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-      "source": "newsapi",
-      "source_id": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-      "title": "5 Questions About The Economy & The Fed",
-      "url": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-      "published_at": "2026-12-11T21:30:14+00:00",
-      "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
-      "publisher": "Awealthofcommonsense.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://onefootball.com/en/news/arthur-elias-assesses-brazils-path-at-the-2027-womens-world-cup-43944787",
-      "source": "newsapi",
-      "source_id": "https://onefootball.com/en/news/arthur-elias-assesses-brazils-path-at-the-2027-womens-world-cup-43944787",
-      "title": "Arthur Elias assesses Brazil's path at the 2027 Women's World Cup",
-      "url": "https://onefootball.com/en/news/arthur-elias-assesses-brazils-path-at-the-2027-womens-world-cup-43944787",
-      "published_at": "2026-12-11T21:28:00+00:00",
-      "summary": "Arthur Elias assesses Brazil's World Cup opponentsCredits: Lívia Villas Boas/CBFCoach Arthur Elias analyzed Brazil's group for the opening stage of the FIFA Women's World Cup 2027, which will be held...",
-      "publisher": "Onefootball.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://abcnews.com/US/wireStory/student-charged-posting-fake-photo-gunman-swatting-call-138857099",
-      "source": "newsapi",
-      "source_id": "https://abcnews.com/US/wireStory/student-charged-posting-fake-photo-gunman-swatting-call-138857099",
-      "title": "Ex-student charged with posting fake photo of gunman during swatting call at Quinnipiac University",
-      "url": "https://abcnews.com/US/wireStory/student-charged-posting-fake-photo-gunman-swatting-call-138857099",
-      "published_at": "2026-12-11T21:24:56+00:00",
-      "summary": "A former Quinnipiac University student has been charged with posting a fake social media photo of a gunman during a swatting incident at the Connecticut school last month",
-      "publisher": "Abcnews.com",
-      "delayed_hours": 24
-    },
-    {
-      "id": "newsapi:https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-      "source": "newsapi",
-      "source_id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-      "title": "Ryanair report data breach, affecting half a million passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-      "published_at": "2026-12-11T21:22:27+00:00",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "publisher": "BBC News",
-      "delayed_hours": 24
-    }
-  ],
-  "reddit": [],
-  "hn": [
-    {
-      "id": "hackernews:50867581",
-      "source": "hackernews",
-      "source_id": "50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "published_at": "2026-12-12T17:42:47+00:00",
-      "summary": "",
-      "thread_url": "https://news.ycombinator.com/item?id=50867581",
-      "points": 287,
-      "comments": 87,
-      "matched_term": "MediaTek",
+      "delayed_hours": 24,
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.9,
-        "recommended": true,
-        "relevance_confidence": 0.66,
+        "relevance_score": 0.0,
+        "recommended": false,
+        "relevance_confidence": 1.0,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.04,
-          "2": 0.17,
-          "3": 0.63,
-          "4": 0.16
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
         },
         "topic": "other_technology",
-        "topic_confidence": 0.36,
+        "topic_confidence": 0.99,
         "topic_probabilities": {
           "ai_models_research": 0.0,
-          "developer_tools": 0.03,
-          "hardware_datacenters": 0.48,
-          "policy_business": 0.0,
-          "other_technology": 0.49
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.99
         }
       }
     }
   ],
+  "reddit": [],
+  "hn": [],
   "polymarket": []
 }
