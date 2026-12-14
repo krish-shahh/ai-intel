@@ -1,0 +1,44 @@
+{
+  "version": 2, "date": "2026-12-14", "session": "morning",
+  "tldr": "Deleted posts suggest Baidu trained on banned Nvidia B300-class chips. Bernstein says memory prices may be peaking.",
+  "stories": [
+    {
+      "id": "baidu-banned-b300", "scene": "freeform", "confidence": "Reported",
+      "question": "Did a Chinese lab train on chips it isn't allowed to buy?",
+      "sources": [
+        { "label": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3" }
+      ],
+      "beats": [
+        { "say": "The US bans its most advanced Nvidia chips from going to China. So how did a Chinese model get trained on them?" },
+        { "say": "Someone posted bug reports on GitHub, then deleted lines from them. Tom's Hardware read what was left (Tom's Hardware).",
+          "draw": [
+            { "box": { "id": "posts", "x": 60, "y": 200, "w": 280, "h": 100, "label": "Deleted GitHub posts", "kind": "thing", "fact": "Bug-report posts with lines later deleted (Tom's Hardware)." } } ] },
+        { "say": "The deleted lines say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class chips, labelled B30Z (Tom's Hardware).",
+          "draw": [
+            { "box": { "id": "baidu", "x": 460, "y": 200, "w": 280, "h": 100, "label": "Baidu ERNIE", "kind": "company", "fact": "Baidu's ERNIE-5.5-Omni-Flash model (Tom's Hardware)." } },
+            { "arrow": { "from": "posts", "to": "baidu", "label": "point to" } } ] },
+        { "say": "The headline puts the cluster at 6,144 banned B300 chips. Neither Baidu nor Nvidia has answered in the record (Tom's Hardware).",
+          "draw": [
+            { "box": { "id": "nv", "x": 460, "y": 400, "w": 280, "h": 100, "label": "Nvidia B300", "kind": "company", "entity": "nvidia", "fact": "Nvidia chips banned for export to China; the headline says 6,144 were used (Tom's Hardware)." } },
+            { "arrow": { "from": "nv", "to": "baidu", "label": "trained on", "dashed": true } } ] },
+        { "say": "This is inference from deleted posts, not an admission. It lands as Nvidia already faces smuggling questions in Congress.",
+          "draw": [
+            { "box": { "id": "cong", "x": 60, "y": 400, "w": 280, "h": 100, "label": "Congress", "kind": "gov", "fact": "Nvidia chip-smuggling questions are an open thread in earlier briefs." } } ] },
+        { "say": "Three things would change this picture: a response from Baidu, a check from Nvidia, and any action from regulators." }
+      ],
+      "watch": [ { "label": "Baidu response", "near": "baidu" }, { "label": "regulator action", "near": "cong" } ]
+    },
+    {
+      "id": "micron-memory-peak", "scene": "text", "confidence": "Reported",
+      "question": "Have memory prices hit their peak?",
+      "sources": [ { "label": "Investing.com via Biztoc", "url": "https://biztoc.com/x/542ad1ac21108f6b" } ],
+      "beats": [
+        { "say": "AI demand has pushed memory prices up. Have they topped out?" },
+        { "say": "Bernstein cut Micron to Market-Perform from Outperform, because it sees memory prices peaking (Investing.com via Biztoc)." },
+        { "say": "Only an excerpt is in the records. The new price target and Bernstein's reasoning are not." },
+        { "say": "Three things would change this picture: Micron's earnings this week, Bernstein's full note, and what other analysts say." }
+      ],
+      "watch": []
+    }
+  ]
+}
