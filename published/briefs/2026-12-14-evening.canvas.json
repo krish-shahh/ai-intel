@@ -1,0 +1,40 @@
+{
+  "version": 2, "date": "2026-12-14", "session": "evening",
+  "tldr": "OpenAI's Skydive lets ChatGPT drive your Mac. David Sacks says Anthropic pitches self-improvement two ways.",
+  "stories": [
+    {
+      "id": "sacks-anthropic-rsi", "scene": "freeform", "confidence": "Reported",
+      "question": "Does Anthropic pitch AI self-improvement two ways?",
+      "sources": [ { "label": "X: David Sacks", "url": "https://x.com/DavidSacks/status/2132598054641705316" } ],
+      "beats": [
+        { "say": "Can the same technology be a danger to regulate and a selling point for investors?" },
+        { "say": "Dario Amodei runs Anthropic. On 60 Minutes he called recursive self-improvement, AI helping build better AI, a civilizational risk (David Sacks on X).",
+          "draw": [
+            { "person": { "id": "dario", "x": 500, "y": 390, "label": "Dario Amodei", "kind": "people", "fact": "Anthropic CEO; Sacks says he presented self-improvement as a risk on 60 Minutes (X)." } },
+            { "box": { "id": "reg", "x": 90, "y": 190, "w": 280, "h": 100, "label": "Regulators and media", "kind": "gov", "fact": "Audience for the risk framing, per Sacks (X)." } },
+            { "arrow": { "from": "dario", "to": "reg", "label": "a hazard" } } ] },
+        { "say": "Sacks says Anthropic's S-1 called the same loop one of the most significant structural advantages in frontier AI (X).",
+          "draw": [
+            { "box": { "id": "inv", "x": 630, "y": 190, "w": 280, "h": 100, "label": "Investors", "kind": "company", "fact": "Audience for the advantage framing, per Sacks quoting the S-1 (X)." } },
+            { "arrow": { "from": "dario", "to": "inv", "label": "a moat" } } ] },
+        { "say": "He adds that thresholds like 10 to the 25 FLOPs would sweep in companies far from the frontier (X).",
+          "draw": [
+            { "box": { "id": "small", "x": 360, "y": 520, "w": 280, "h": 60, "label": "Many smaller firms", "kind": "unknown", "fact": "Sacks says the 10^25 FLOPs line would catch companies nowhere near the frontier (X)." } } ] },
+        { "say": "This is one critic's reading. Anthropic has not replied in the record, and the S-1 text is not in it." }
+      ],
+      "watch": [ { "label": "Anthropic reply", "near": "dario" }, { "label": "draft bill text", "near": "reg" } ]
+    },
+    {
+      "id": "openai-skydive", "scene": "text", "confidence": "Reported",
+      "question": "Can ChatGPT now run your Mac faster than you?",
+      "sources": [ { "label": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use" } ],
+      "beats": [
+        { "say": "Can ChatGPT now use your computer faster than you can?" },
+        { "say": "OpenAI is rolling out Skydive, an upgrade to ChatGPT's Mac app. It says the app can control your computer in a fraction of the time a human needs (The Verge)." },
+        { "say": "The Verge says it runs on OpenAI's new GPT-6.1 Terra model and can click through apps. TechCrunch says you can also control it by voice (The Verge, TechCrunch)." },
+        { "say": "The speed claim is OpenAI's. The records have no benchmarks, pricing or rollout dates." }
+      ],
+      "watch": [ ]
+    }
+  ]
+}
