@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-12-15T13:20:30.978241+00:00",
+  "tldr": "The UK ordered Meta to let rival agents onto WhatsApp during an investigation. Claude users can now create phone widgets without an app store submission. Neuralwatt claims it can double inference capacity on the same power budget.",
+  "stories": [
+    {
+      "heading": "UK orders WhatsApp to admit rival agents",
+      "text": "After WhatsApp blocked Instinct, the UK Competition and Markets Authority ordered Meta to allow competing AI agents on WhatsApp while it investigates, TechCrunch reports. For teams building messaging assistants, the order leaves one key question open. What access will rivals retain after the investigation ends?",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Claude can build a widget for your phone",
+      "text": "TechCrunch reports that Claude users can create custom widgets for iOS and Android. These mini-apps run on the device, and the creator can skip app store submission. For developers comparing [[dev-tools]], a useful first test would be a personal dashboard. Can it refresh the data you need, and what permissions does it require? The report leaves both questions open.",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Neuralwatt claims twice the inference capacity on the same power",
+      "text": "Neuralwatt says its software lets existing data centers handle twice as much inference, the work of running trained models, without drawing additional power. TechCrunch attributes that figure to the company. To assess the claim in practice, compare completed requests per second on identical hardware with the same model, request mix and power limit. Check response times for the slowest users, too. A throughput gain loses value if more requests miss their deadlines.",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "Tiny models target 2G phones and small robots",
+      "text": "IEEE Spectrum reports that a Chinese startup is building small AI models for 2G phones and compact robots. It cites a GSM Association estimate that 3.4 billion people lacked mobile internet access in 2025. Stanford’s Thomas Kenny points to medication reminders and navigation as everyday tasks that can use smaller models. One useful test would measure how reliably a low-cost phone completes one such task offline. The report gives no device benchmarks.",
+      "urls": [
+        "https://spectrum.ieee.org/tiny-ai-models-china-startup"
+      ],
+      "entities": [
+        "topics/ai-research"
+      ]
+    },
+    {
+      "heading": "Datasette can split repeated values into a linked table",
+      "text": "In a December 14 post, [[simonw]] introduced Datasette’s extract columns tool. It moves one or more columns into a separate table and links the original rows to it with a foreign key. Imagine a trade log that repeats a broker’s name and address on every row. A separate broker table gives you one place to correct an address. Before applying that change, decide whether the log should preserve the address as it appeared on the trade date.",
+      "urls": [
+        "https://x.com/simonw/status/2132631889890713613"
+      ],
+      "entities": [
+        "people/simonw",
+        "topics/dev-tools"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/agentic-ai",
+      "text": "TechCrunch reports that the UK competition regulator ordered Meta to allow rival agents on WhatsApp during its investigation after WhatsApp blocked Instinct.",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "TechCrunch reports that Claude users can create custom iOS and Android widgets without submitting them to an app store.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Neuralwatt says its software can double inference capacity in existing data centers without additional power, according to TechCrunch.",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "IEEE Spectrum reports that a Chinese startup is building small models for 2G phones and compact robots.",
+      "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup"
+    },
+    {
+      "entity": "people/simonw",
+      "text": "Simon Willison announced a Datasette tool that extracts columns into a separate table linked by a foreign key.",
+      "url": "https://x.com/simonw/status/2132631889890713613"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-15",
+    "session": "morning",
+    "tldr": "Claude can turn a personal idea into a phone widget without an app store submission.",
+    "stories": [
+      {
+        "id": "claude-widgets",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How does a Claude widget get onto your phone?",
+        "sources": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+          }
+        ],
+        "actors": [
+          {
+            "id": "claude",
+            "kind": "thing",
+            "label": "Claude",
+            "fact": "Claude lets users create custom widgets."
+          },
+          {
+            "id": "widget",
+            "kind": "thing",
+            "label": "Custom widget",
+            "fact": "TechCrunch describes the widgets as mini-apps."
+          },
+          {
+            "id": "phone",
+            "kind": "thing",
+            "label": "Your phone",
+            "fact": "The widgets run on iOS and Android devices."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How does a Claude widget get onto your phone?"
+          },
+          {
+            "say": "You can use Claude to create a custom widget. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "claude"
+              },
+              {
+                "actor": "widget"
+              },
+              {
+                "flow": [
+                  "claude",
+                  "widget"
+                ],
+                "label": "creates"
+              }
+            ]
+          },
+          {
+            "say": "That widget is a small app that runs on your iPhone or Android phone. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "phone"
+              },
+              {
+                "flow": [
+                  "widget",
+                  "phone"
+                ],
+                "label": "runs on"
+              }
+            ]
+          },
+          {
+            "say": "You can use it without submitting it to an app store. (TechCrunch)",
+            "draw": [
+              {
+                "stamp": "No submission",
+                "on": "widget"
+              }
+            ]
+          },
+          {
+            "say": "For a personal dashboard, how often can the widget refresh, and what access would it need on your phone?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Refresh frequency",
+            "near": "widget"
+          },
+          {
+            "label": "Required permissions",
+            "near": "phone"
+          }
+        ]
+      }
+    ]
+  }
+}
