@@ -123,11 +123,20 @@ def main():
     state = store / f"state/{base}.json"
     meta = json.loads(state.read_text()) if state.exists() else {}
     deploy = False
+    retry = inbox.with_suffix(".retry.json")
+    if meta.get("validation_error") and retry.exists():
+        inbox = retry
     if not brief.exists() and not (published / brief).exists() and inbox.exists():
-        require(inbox.stat().st_size < 150000, "Oversize submission")
-        data = json.loads(inbox.read_text())
         packet = json.loads((store / "data/packet.json").read_text())
-        files = render(base, data, packet, Path("."), published)
+        try:
+            require(inbox.stat().st_size < 150000, "Oversize submission")
+            data = json.loads(inbox.read_text())
+            files = render(base, data, packet, Path("."), published)
+        except (ValueError, AttributeError, TypeError, KeyError, IndexError) as exc:
+            meta["validation_error"] = str(exc)[:200] if type(exc) is ValueError else type(exc).__name__
+            save_state(state, meta)
+            raise
+        meta.pop("validation_error", None)
         for name, text in files.items():
             dest = published / name
             dest.parent.mkdir(parents=True, exist_ok=True)
@@ -137,6 +146,8 @@ def main():
         save_state(store / "data/context.json", context)
         meta.update(generated_at=packet["generated_at"], published_at=datetime.now(NY).isoformat())
         save_state(state, meta)
+        with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+            print("new=true", file=out)
         deploy = True
     elif (published / brief).exists() and not meta.get("notification_id"):
         # A failed hook or deployment can be retried without regenerating the brief.

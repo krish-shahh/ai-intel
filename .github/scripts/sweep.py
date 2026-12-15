@@ -168,6 +168,10 @@ def fetch_reddit(cutoff_ts):
     for sub in SUBREDDITS:
         for endpoint in (f"r/{sub}/new{suffix}?limit=50", f"r/{sub}/top{suffix}?t=day&limit=25"):
             data = fetch_json(f"{base}/{endpoint}", headers)
+            if not token and len(_failures) >= 3 and all(
+                    error == "www.reddit.com: HTTP 403" for error in _failures[-3:]):
+                print("  Reddit is denying public requests. Skipping remaining communities.")
+                return items
             time.sleep(.4 if token else 1)
             for child in (data or {}).get("data", {}).get("children", []):
                 d = child.get("data", {})
@@ -705,7 +709,7 @@ def main():
         "x": lambda: fetch_x(cutoff),
         "polymarket": fetch_polymarket,
         "rss": lambda: fetch_rss(cutoff),
-        "arxiv": fetch_arxiv,
+        "arxiv": lambda: fetch_arxiv(cutoff),
         "sec_edgar": lambda: fetch_sec(cutoff),
         "github": lambda: fetch_github(cutoff),
         "github_trending": fetch_github_trending,

@@ -1,9 +1,12 @@
 """Offline contract tests for the cloud brief publisher."""
+import json
+import os
+from unittest.mock import patch
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from publish import render
+from publish import main, render
 
 
 class PublishTests(unittest.TestCase):
@@ -91,6 +94,34 @@ class PublishTests(unittest.TestCase):
         self.packet["generated_at"] = self.submission["generated_at"] = "2026-12-14T13:20:00+00:00"
         with self.assertRaises(ValueError):
             self.render()
+
+
+    def test_rejection_repair_and_idempotent_replay(self):
+        original = Path.cwd()
+        self.addCleanup(os.chdir, original)
+        os.chdir(self.root)
+        for name in ("_intel/inbox", "_intel/data"):
+            Path(name).mkdir(parents=True)
+        Path("_intel/data/packet.json").write_text(json.dumps(self.packet))
+        Path("_intel/data/context.json").write_text("{}")
+        inbox = Path(f"_intel/inbox/{self.base}.json")
+        inbox.write_text("not json")
+        state = Path(f"_intel/state/{self.base}.json")
+        with patch.dict(os.environ, SCHEDULE="", SESSION="morning", BRIEF_DATE="2026-12-15",
+                        GITHUB_OUTPUT="outputs"):
+            with self.assertRaises(ValueError):
+                main()
+            self.assertIn("validation_error", json.loads(state.read_text()))
+            inbox.with_suffix(".retry.json").write_text(json.dumps(self.submission))
+            main()
+            meta = json.loads(state.read_text())
+            self.assertNotIn("validation_error", meta)
+            self.assertIn("published_at", meta)
+            self.assertIn("deploy=true", Path("outputs").read_text())
+            state.write_text(json.dumps(dict(meta, notification_id="sent")))
+            main()
+            self.assertTrue(Path("outputs").read_text().endswith("deploy=false\n"))
+            self.assertEqual(Path("_intel/published/people/sama.md").read_text().count("research project"), 1)
 
 
 if __name__ == "__main__":

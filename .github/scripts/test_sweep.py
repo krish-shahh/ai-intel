@@ -89,3 +89,27 @@ class HealthTests(unittest.TestCase):
                 sweep.main()
             for name in ("sweep-latest.json", "packet.json"):
                 self.assertEqual(Path(tmp, name).read_text(), '{"items":[]}')
+
+    def test_arxiv_receives_the_same_cutoff_as_rss(self):
+        def only_arxiv(source, adapter, now, history, previous):
+            if source in ("arxiv", "rss"):
+                adapter()
+            return [], "empty", 0
+        with tempfile.TemporaryDirectory() as tmp, patch("sweep.load_local_env"), \
+                patch("sys.argv", ["sweep.py", "--data-dir", tmp]), \
+                patch("sweep.collect_source", side_effect=only_arxiv), \
+                patch("sweep.fetch_arxiv", autospec=True) as arxiv, \
+                patch("sweep.fetch_rss", autospec=True) as rss, \
+                patch.dict("os.environ", {"GITHUB_STEP_SUMMARY": ""}):
+            with self.assertRaises(SystemExit):
+                sweep.main()
+            arxiv.assert_called_once_with(rss.call_args.args[0])
+
+    @patch("sweep.reddit_oauth_token", return_value=None)
+    @patch("sweep.time.sleep")
+    @patch("sweep.urllib.request.urlopen")
+    def test_reddit_stops_after_repeated_denials(self, request, sleep, oauth):
+        request.side_effect = HTTPError("https://www.reddit.com", 403, "", {}, None)
+        result = sweep.collect_source("reddit", lambda: sweep.fetch_reddit(0), NOW, {}, [])
+        self.assertEqual(result, ([], "failed", 3))
+        self.assertEqual(request.call_count, 3)

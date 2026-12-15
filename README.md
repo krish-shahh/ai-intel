@@ -56,10 +56,12 @@ worktree and run `cd web && VERCEL_ENV=production npm run prebuild` there.
   permission limited to its inbox file. Enable a fresh chat on each run.
 - The default ntfy topic ai-intel is public. For a reserved topic, configure
   NTFY_TOPIC and NTFY_TOKEN as Actions secrets and update device subscriptions.
-- At 09:30 and 20:30 Vercel requests another production check. GitHub cron is a
+- At 09:20 and 20:20 a third cloud task checks for a missing submission or a
+  recorded validation error. It may submit one correction as inbox/BASE.retry.json.
+  At 09:30 and 20:30 Vercel requests another production check. GitHub cron is a
   backup. The workflow can publish a missed submission, retry deployment, or
-  deliver a missing notification. Receipts suppress repeated sends. A missing
-  submission needs a rerun from Scheduled. Inspect the sweep summary first.
+  deliver a missing notification. Receipts suppress repeated sends. A submission still missing after recovery
+  needs a rerun from Scheduled. Inspect the sweep summary first.
 - To retry a specific edition, use **Publish and verify brief** with its New York
   date and session. Inspect `state/<date>-<session>.json` on intel-data. A receipt
   confirms server acceptance. Failed submissions must be corrected before retrying.

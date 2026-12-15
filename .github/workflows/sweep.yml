@@ -19,12 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: main
           persist-credentials: false
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: intel-data
           path: _intel
@@ -41,7 +41,7 @@ jobs:
             echo "Already fresh or outside the pre-brief window. Skipping backup."
           fi
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         continue-on-error: true
         if: steps.guard.outputs.run == 'true'
 

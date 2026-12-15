@@ -15,6 +15,10 @@ on:
         type: choice
         options: [morning, evening]
         required: true
+      handoff:
+        description: Initial cloud submission, allow the recovery task to repair before alerting
+        type: boolean
+        default: false
       brief_date:
         description: New York publication date (YYYY-MM-DD, defaults to today)
         type: string
@@ -29,14 +33,17 @@ concurrency:
 
 jobs:
   publication:
+    outputs:
+      base: ${{ steps.edition.outputs.base }}
+      fresh: ${{ steps.edition.outputs.new }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: intel-data
           path: _intel
@@ -57,7 +64,7 @@ jobs:
           bash .github/scripts/save-data.sh "$BASE"
           curl -fsS --max-time 25 --retry 2 -X POST "$HOOK" -o /dev/null
       - name: Verify live edition and recover missing deliveries
-        if: always() && steps.edition.outputs.base != ''
+        if: always() && steps.edition.outputs.base != '' && (steps.edition.outcome == 'success' || github.event_name == 'schedule' || inputs.handoff != true)
         env:
           BASE: ${{ steps.edition.outputs.base }}
           DEPLOY: ${{ steps.edition.outputs.deploy }}
@@ -80,3 +87,25 @@ jobs:
         env:
           BASE: ${{ steps.edition.outputs.base }}
         run: bash .github/scripts/save-data.sh "$BASE delivery"
+  check-links:
+    needs: publication
+    if: needs.publication.outputs.fresh == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: intel-data
+          persist-credentials: false
+          sparse-checkout: published/briefs
+      - name: Check this edition's source links
+        env:
+          BASE: ${{ needs.publication.outputs.base }}
+        run: |
+          set -euo pipefail
+          while read -r url; do
+            code=$(curl -s -o /dev/null -L --proto '=https,http' --max-time 8 -w '%{http_code}' "$url" || true)
+            case "$code" in 404|410|000) echo "::warning::Source returned $code in $BASE" ;; esac
+          done < <(grep -oE 'https?://[^ >)]+' "published/briefs/$BASE.md" | sort -u)
