@@ -701,6 +701,9 @@ def make_packet(snapshot):
         bucket = feeds.setdefault(row["source"], deque())
         if not row.get("delayed_hours") or len(bucket) < 6:
             bucket.append(row)
+    if "x" in feeds:
+        # Keep the Jev order within each group and give live posts first use of the packet.
+        feeds["x"] = deque(sorted(feeds["x"], key=lambda row: bool(row.get("cached"))))
     while any(feeds.values()):
         for bucket in feeds.values():
             if not bucket:

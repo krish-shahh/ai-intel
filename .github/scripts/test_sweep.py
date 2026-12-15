@@ -49,6 +49,14 @@ class PacketTests(unittest.TestCase):
         self.assertEqual(packet["items"][2]["id"], rows[-1]["id"])
 
 
+    def test_live_x_posts_come_before_cached_posts(self):
+        cached = sweep.record("x", "1", "Cached", "https://x.com/a/status/1", cached=True)
+        live = sweep.record("x", "2", "Live", "https://x.com/a/status/2")
+        packet = sweep.make_packet({"items": [cached, live]})
+        self.assertEqual(packet["items"][0]["id"], live["id"])
+        self.assertTrue(packet["items"][1]["cached"])
+
+
 class HealthTests(unittest.TestCase):
     @patch.dict("os.environ", {"NEWSAPI_KEY": "dummy"})
     def test_failed_fetch_does_not_poison_twelve_hour_cache(self):
