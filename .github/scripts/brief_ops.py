@@ -1,4 +1,4 @@
-"""Shared heartbeat and ntfy delivery for published briefs."""
+"""Verify published editions and record their live URLs for cloud tasks."""
 import argparse
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -15,8 +15,6 @@ from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York")
 BRIEF = r"\d{4}-\d{2}-\d{2}-(morning|evening)"
-# Earlier editions were announced before receipts were tracked.
-FIRST_TRACKED_DATE = "2026-12-15"
 
 
 def heartbeat_target(schedule, now):
@@ -43,42 +41,6 @@ def summary(markdown):
             text = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", text).replace("**", "")
             return text if len(text) <= 350 else text[:349].rstrip() + "…"
     return ""
-
-
-def send(title, message, **fields):
-    topic = os.environ.get("NTFY_TOPIC") or "ai-intel"
-    payload = dict(topic=topic, title=title, message=message, **fields)
-    request = Request("https://ntfy.sh/", data=json.dumps(payload).encode(),
-                      headers={"Content-Type": "application/json"})
-    if token := os.environ.get("NTFY_TOKEN"):
-        request.add_unredirected_header("Authorization", f"Bearer {token}")
-    for attempt in range(3):
-        delay = 2 ** (attempt + 1)
-        try:
-            with urlopen(request, timeout=20) as response:
-                receipt = json.load(response)
-        except HTTPError as error:
-            error.close()
-            if error.code not in (408, 429, 500, 502, 503, 504):
-                raise
-            retry_after = error.headers.get("Retry-After", "")
-            if retry_after.isdigit():
-                delay = max(delay, int(retry_after))
-            if attempt == 2 or delay > 60:
-                raise
-            print(f"ntfy HTTP {error.code}, retrying in {delay}s")
-        except (OSError, HTTPException) as error:
-            if attempt == 2:
-                raise
-            print(f"ntfy connection failure ({error}), retrying in {delay}s")
-        else:
-            if (not isinstance(receipt, dict) or receipt.get("event") != "message"
-                    or receipt.get("topic") != topic or not isinstance(receipt.get("id"), str)
-                    or not receipt["id"].strip()):
-                raise RuntimeError("ntfy did not acknowledge the message")
-            print(f"ntfy accepted message {receipt['id']}")
-            return receipt["id"]
-        time.sleep(delay)
 
 
 class BriefMarker(HTMLParser):
@@ -122,44 +84,32 @@ def save_state(path, state):
     pending.replace(path)
 
 
-def deliver(base, heartbeat):
+def verify(base, heartbeat):
     path = Path(f"briefs/{base}.md")
     state_path = Path(f"state/{base}.json")
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
-    if not heartbeat and state.get("notification_id"):
-        print(f"Already notified: {base}")
-        return
-
     link = f"https://ai-krish.vercel.app/briefs/{base}"
     text = path.read_text(encoding="utf-8").strip() if path.is_file() else ""
-    legacy = base[:10] < FIRST_TRACKED_DATE
-    if not text:
-        problem, message = "MISSING", f"No {base} brief found. Check generation and publication."
-    elif not live(base, link, heartbeat):
-        problem, message = "OFFLINE", f"The {base} brief is unavailable at {link}. Check the deployment."
-    else:
-        if legacy or state.get("notification_id"):
-            print(f"OK: {base} is live, no further push needed.")
-            return
-        state["verified_at"] = datetime.now(timezone.utc).isoformat()
-        snippet = summary(text) or "New brief is up."
-        state["notification_id"] = send(f"ai-intel · {base}", f"{snippet}\n\n{link}", click=link)
-        state["notified_at"] = datetime.now(timezone.utc).isoformat()
+    if text and live(base, link, heartbeat):
+        state.pop("verification_error", None)
+        state.setdefault("verified_at", datetime.now(timezone.utc).isoformat())
+        state.update(url=link, summary=summary(text))
         save_state(state_path, state)
+        print(f"Verified {link}")
         return
 
-    print(f"::error::{message}", flush=True)
-    alerts = state.setdefault("alerts", {})
-    if not legacy and problem not in alerts:
-        alerts[problem] = send(f"ai-intel · {base} {problem}", message,
-                               priority=4, tags=["rotating_light"])
-        save_state(state_path, state)
+    for key in ("verified_at", "url", "summary"):
+        state.pop(key, None)
+    problem = "OFFLINE" if text else "MISSING"
+    state["verification_error"] = problem
+    save_state(state_path, state)
+    print(f"::error::{problem} edition {base}. Check publication and deployment.")
     sys.exit(1)
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["heartbeat", "notify", "links"])
+    parser.add_argument("command", choices=["heartbeat", "verify"])
     parser.add_argument("base", nargs="?")
     args = parser.parse_args()
     base = args.base
@@ -176,10 +126,7 @@ def main():
             base = f"{date}-{os.environ['SESSION']}"
     if not base or not re.fullmatch(BRIEF, base):
         parser.error("Expected YYYY-MM-DD-morning or YYYY-MM-DD-evening")
-    if args.command == "links":
-        send(f"ai-intel link check · {base}", sys.stdin.read()[:1000], priority=4, tags=["warning"])
-        return
-    deliver(base, args.command == "heartbeat")
+    verify(base, args.command == "heartbeat")
 
 
 if __name__ == "__main__":

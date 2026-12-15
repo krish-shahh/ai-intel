@@ -1,4 +1,4 @@
-"""Regression coverage for the scheduled heartbeat and ntfy brief text."""
+"""Regression coverage for the scheduled heartbeat and live edition verification."""
 
 import io
 import json
@@ -63,53 +63,6 @@ class SummaryTests(unittest.TestCase):
         self.assertEqual(summary("Data age: fresh.\n\n## The signal\nMore."), "")
 
 
-class DeliveryTests(unittest.TestCase):
-    def setUp(self):
-        self.url = patch("brief_ops.urlopen").start()
-        self.sleep = patch("brief_ops.time.sleep").start()
-        patch.dict("os.environ", NTFY_TOPIC="test-topic").start()
-        self.addCleanup(patch.stopall)
-
-    def test_retries_transient_errors_and_checks_receipt(self):
-        self.url.side_effect = [
-            TimeoutError(), HTTPError("url", 503, "down", {}, None),
-            io.BytesIO(b'{"event":"message","topic":"test-topic","id":"abc"}'),
-        ]
-        brief_ops.send("Title", "Body", priority=4)
-        self.assertEqual(self.sleep.call_count, 2)
-        request = self.url.call_args.args[0]
-        self.assertEqual(json.loads(request.data), {
-            "topic": "test-topic", "title": "Title", "message": "Body", "priority": 4,
-        })
-
-    def test_permanent_rejection_fails_immediately(self):
-        self.url.side_effect = HTTPError("url", 403, "forbidden", {}, None)
-        with self.assertRaises(HTTPError):
-            brief_ops.send("Title", "Body")
-        self.sleep.assert_not_called()
-
-    def test_bounded_retries(self):
-        self.url.side_effect = HTTPError("url", 429, "busy", {"Retry-After": "5"}, None)
-        with self.assertRaises(HTTPError):
-            brief_ops.send("Title", "Body")
-        self.assertEqual(self.url.call_count, 3)
-        self.sleep.assert_called_with(5)
-
-    def test_unacknowledged_message_fails(self):
-        self.url.return_value = io.BytesIO(b'{"error":"failed"}')
-        with self.assertRaises(RuntimeError):
-            brief_ops.send("Title", "Body")
-
-    @patch.dict("os.environ", NTFY_TOKEN="example")
-    def test_optional_token_is_only_attached_to_original_request(self):
-        self.url.return_value = io.BytesIO(b'{"event":"message","topic":"test-topic","id":"abc"}')
-        self.assertEqual(brief_ops.send("Title", "Body"), "abc")
-        request = self.url.call_args.args[0]
-        self.assertEqual(request.get_header("Authorization"), "Bearer example")
-        self.assertNotIn("Authorization", request.headers)
-        self.assertNotIn(b"example", request.data)
-
-
 class RecoveryTests(unittest.TestCase):
     base = "2026-12-15-morning"
     link = f"https://ai-krish.vercel.app/briefs/{base}"
@@ -124,8 +77,7 @@ class RecoveryTests(unittest.TestCase):
         patch("brief_ops.print").start()
         self.url = patch("brief_ops.urlopen").start()
         self.sleep = patch("brief_ops.time.sleep").start()
-        self.send = patch("brief_ops.send", return_value="receipt").start()
-        self.receipt = Path(f"state/{self.base}.json")
+        self.state = Path(f"state/{self.base}.json")
         self.brief = Path(f"briefs/{self.base}.md")
         self.brief.parent.mkdir()
         self.brief.write_text("TL;DR\nBrief text.", encoding="utf-8")
@@ -136,65 +88,64 @@ class RecoveryTests(unittest.TestCase):
         response.geturl = lambda: self.link
         return response
 
-    def test_waits_for_exact_rendered_marker_and_deduplicates_reruns(self):
+    def test_waits_for_exact_rendered_marker_and_preserves_verification(self):
+        redirected = self.page()
+        redirected.geturl = lambda: "https://ai-krish.vercel.app/"
         self.url.side_effect = [
             HTTPError(self.link, 404, "missing", {}, None),
             self.page(markup=f'<script>data-brief-id="{self.base}"</script>'),
             self.page(markup='<article data-brief-id="2026-12-14-morning">'),
+            redirected,
+            self.page(),
             self.page(),
         ]
-        brief_ops.deliver(self.base, heartbeat=False)
-        brief_ops.deliver(self.base, heartbeat=False)
-        self.assertEqual(self.sleep.call_count, 3)
-        self.send.assert_called_once_with(f"ai-intel · {self.base}", f"Brief text.\n\n{self.link}", click=self.link)
-        self.assertEqual(json.loads(self.receipt.read_text())["notification_id"], "receipt")
+        brief_ops.verify(self.base, heartbeat=False)
+        self.assertEqual(self.sleep.call_count, 4)
+        state = json.loads(self.state.read_text())
+        self.assertIsNotNone(datetime.fromisoformat(state["verified_at"]).tzinfo)
+        self.assertEqual(state["url"], self.link)
+        self.assertEqual(state["summary"], "Brief text.")
+        brief_ops.verify(self.base, heartbeat=True)
+        self.assertEqual(self.url.call_count, 6)
+        self.assertEqual(json.loads(self.state.read_text()), state)
 
-    def test_heartbeat_reports_missing_once_and_recovers(self):
+    def assert_failed_check(self, reason):
+        with self.assertRaises(SystemExit) as error:
+            brief_ops.verify(self.base, heartbeat=True)
+        self.assertNotEqual(error.exception.code, 0)
+        state = json.loads(self.state.read_text())
+        self.assertEqual(state["verification_error"], reason)
+        self.assertTrue({"verified_at", "url", "summary"}.isdisjoint(state))
+        self.assertEqual(state["published_at"], "2026-12-15T14:06:00+00:00")
+
+    def seed_verified_state(self):
+        self.state.parent.mkdir()
+        self.state.write_text(json.dumps({
+            "published_at": "2026-12-15T14:06:00+00:00",
+            "verified_at": "2026-12-15T14:09:00+00:00",
+            "url": self.link,
+            "summary": "Brief text.",
+        }))
+
+    def test_missing_or_blank_brief_clears_previous_verification(self):
+        self.seed_verified_state()
         self.brief.unlink()
-        for _ in range(2):
-            with self.assertRaises(SystemExit):
-                brief_ops.deliver(self.base, heartbeat=True)
+        self.assert_failed_check("MISSING")
+        self.brief.write_text("   ")
+        self.assert_failed_check("MISSING")
         self.url.assert_not_called()
-        self.send.assert_called_once()
-        self.brief.write_text("Brief returned.")
-        self.url.side_effect = [self.page(), self.page()]
-        brief_ops.deliver(self.base, heartbeat=True)
-        brief_ops.deliver(self.base, heartbeat=True)
-        self.assertEqual(self.send.call_count, 2)
-        self.assertEqual(self.url.call_count, 2)
-        state = json.loads(self.receipt.read_text())
-        self.assertEqual(state["alerts"]["MISSING"], "receipt")
-        self.assertEqual(state["notification_id"], "receipt")
 
-    def test_deployment_error_even_after_delivery(self):
-        self.receipt.parent.mkdir()
-        self.receipt.write_text('{"notification_id":"previous","generation":"ok"}')
-        self.url.side_effect = [self.page(503), TimeoutError(), self.page(markup="Wrong page")]
-        with self.assertRaises(SystemExit):
-            brief_ops.deliver(self.base, heartbeat=True)
+    def test_offline_clears_previous_verification_and_recovers(self):
+        self.seed_verified_state()
+        self.url.side_effect = [self.page(503), TimeoutError(), self.page(markup="Wrong page"), self.page()]
+        self.assert_failed_check("OFFLINE")
         self.assertEqual(self.sleep.call_count, 2)
-        self.assertIn("OFFLINE", self.send.call_args.args[0])
-        state = json.loads(self.receipt.read_text())
-        self.assertEqual(state["notification_id"], "previous")
-        self.assertEqual(state["generation"], "ok")
-
-    def test_rejected_push_does_not_prevent_recovery(self):
-        self.url.side_effect = [self.page(), self.page()]
-        self.send.side_effect = [RuntimeError("bad receipt"), "recovered"]
-        with self.assertRaises(RuntimeError):
-            brief_ops.deliver(self.base, heartbeat=False)
-        self.assertFalse(self.receipt.exists())
-        brief_ops.deliver(self.base, heartbeat=True)
-        self.assertEqual(json.loads(self.receipt.read_text())["notification_id"], "recovered")
-
-    def test_legacy_dates_never_send_retroactive_pushes(self):
-        legacy = "2026-12-14-evening"
-        with self.assertRaises(SystemExit):
-            brief_ops.deliver(legacy, heartbeat=True)
-        self.brief.rename(f"briefs/{legacy}.md")
-        with patch("brief_ops.live", return_value=True):
-            brief_ops.deliver(legacy, heartbeat=True)
-        self.send.assert_not_called()
+        brief_ops.verify(self.base, heartbeat=True)
+        state = json.loads(self.state.read_text())
+        self.assertNotIn("verification_error", state)
+        self.assertEqual(state["url"], self.link)
+        self.assertEqual(state["summary"], "Brief text.")
+        self.assertIn("verified_at", state)
 
 
 if __name__ == "__main__":

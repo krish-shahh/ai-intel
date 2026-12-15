@@ -30,9 +30,10 @@ flowchart TD
     vault -->|Deploy hook and overlay| build["Vercel production build"]
     main["Reader and vault on main"] --> build
     build --> live{"Edition ID live?"}
-    live -->|Yes, no receipt| push["ntfy summary and link"]
-    push --> receipt[("Save receipt on intel-data")]
-    live -->|Still offline| alert["Failure alert"]
+    live -->|Yes| state[("intel-data · verified URL and summary")]
+    state --> result["Cloud task returns summary and link"]
+    result --> phone["ChatGPT mobile notification"]
+    live -->|Still offline| alert["Record error and fail the check"]
 ```
 
 ### Daily schedule
@@ -45,13 +46,15 @@ and that the packet falls within the edition's time window.
 | --- | --- | --- | --- |
 | Collect sources | 8:15 AM | 7:15 PM | Vercel dispatches the sweep |
 | Write the brief | 9:00 AM | 8:00 PM | Codex web scheduled task |
-| Publish and notify | On submission | On submission | GitHub inbox workflow |
+| Publish and verify | On submission | On submission | GitHub inbox workflow |
 | Recover a missing or rejected edition | 9:20 AM | 8:20 PM | Codex recovery task |
-| Verify publication and delivery | 9:30 AM | 8:30 PM | Vercel dispatches the heartbeat |
+| Recheck production | 9:30 AM | 8:30 PM | Vercel dispatches the heartbeat |
 
 GitHub cron backs up collection and verification. The heartbeat can pick up a
-missed submission, retry a deployment or send a missing notification. A recorded
-ntfy message ID suppresses duplicate sends.
+missed handoff or retry a deployment. The task that submitted the edition checks
+for a verified URL before returning a short summary and link. ChatGPT handles
+mobile notifications. A successful heartbeat confirms the page is live, but
+cannot confirm a phone received a notification.
 
 ### Where the files live
 
@@ -61,7 +64,7 @@ ntfy message ID suppresses duplicate sends.
 | [intel-data/data](https://github.com/krish-shahh/ai-intel/tree/intel-data/data) | Full sweep, compact evidence packet, source health and entity context |
 | [intel-data/inbox](https://github.com/krish-shahh/ai-intel/tree/intel-data/inbox) | Original cloud submissions and optional corrections |
 | [intel-data/published](https://github.com/krish-shahh/ai-intel/tree/intel-data/published) | Validated editions, canvas files and updated wiki pages |
-| `intel-data/state/` | Per-edition validation errors, publication timestamps, alerts and delivery receipts |
+| `intel-data/state/` | Per-edition validation errors, publication timestamps, verification results and summaries |
 
 Routine content commits stay on `intel-data`. A deploy hook rebuilds `main` with
 the latest validated files. The reader can display a text brief if a drawing

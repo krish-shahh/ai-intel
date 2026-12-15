@@ -118,8 +118,17 @@ class PublishTests(unittest.TestCase):
             self.assertNotIn("validation_error", meta)
             self.assertIn("published_at", meta)
             self.assertIn("deploy=true", Path("outputs").read_text())
-            state.write_text(json.dumps(dict(meta, notification_id="sent")))
-            main()
+            with patch("brief_ops.live", return_value=False) as live:
+                main()
+                live.assert_called_once()
+                self.assertTrue(Path("outputs").read_text().endswith("deploy=true\n"))
+                live.return_value = True
+                main()
+                self.assertTrue(Path("outputs").read_text().endswith("deploy=false\n"))
+            state.write_text(json.dumps(dict(meta, verified_at="2026-12-15T14:09:00+00:00")))
+            with patch("brief_ops.live", return_value=False) as live:
+                main()
+                live.assert_not_called()
             self.assertTrue(Path("outputs").read_text().endswith("deploy=false\n"))
             self.assertEqual(Path("_intel/published/people/sama.md").read_text().count("research project"), 1)
 

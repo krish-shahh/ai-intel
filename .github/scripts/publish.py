@@ -137,6 +137,7 @@ def main():
             save_state(state, meta)
             raise
         meta.pop("validation_error", None)
+        meta.pop("verification_error", None)
         for name, text in files.items():
             dest = published / name
             dest.parent.mkdir(parents=True, exist_ok=True)
@@ -149,7 +150,7 @@ def main():
         with open(os.environ["GITHUB_OUTPUT"], "a") as out:
             print("new=true", file=out)
         deploy = True
-    elif (published / brief).exists() and not meta.get("notification_id"):
+    elif (published / brief).exists() and not meta.get("verified_at"):
         # A failed hook or deployment can be retried without regenerating the brief.
         from brief_ops import live
         deploy = not live(base, f"https://ai-krish.vercel.app/briefs/{base}", True)

@@ -15,13 +15,13 @@ Below, `BASE` means that full identifier. All paths in this table are on
 | No submission | `inbox/BASE.json` and the matching cloud task's run history | The recovery task checks 20 minutes after the slot. For today's edition, use **Run now** on the matching task if still missing. |
 | Submission rejected | `state/BASE.json` → `validation_error` | Recovery can create one `inbox/BASE.retry.json`. Check the rejected URL, timestamp or entity against the packet and context. |
 | Submission exists but no publication | **Cloud brief handoff** on `intel-data`, then **Publish and verify brief** on `main` | Verify the repository owner created the submission. Dispatch the publisher manually if the handoff was missed. |
-| Published but unavailable | `published/briefs/BASE.md`, `published_at` and Vercel production logs | Check the deploy hook and the build's published-file count. Rerun the publisher to retry an offline edition with no receipt. |
-| Live but no notification | `verified_at`, `notification_id`, `notified_at` and `alerts` | With no receipt, rerun the publisher. With a receipt, ntfy accepted the message. Check the phone's topic and notification permissions. |
+| Published but unavailable | `published/briefs/BASE.md`, `published_at` and Vercel production logs | Check the deploy hook and the build's published-file count. Rerun the publisher to retry an offline edition after a failed check. |
+| Live but no notification | Check `verified_at`, `url` and `summary`, then the cloud task result in Scheduled. | Check ChatGPT push settings and phone permissions. GitHub cannot resend a task result or confirm device delivery. |
 
 A missing file or key can simply mean that stage has yet to run. The publisher
 checks for an HTTP 200 response at the exact edition URL with a matching
 `data-brief-id` element. The source-link check runs only when the workflow publishes a new edition
-and the publication job, including delivery, succeeds.
+and the publication job, including production verification, succeeds.
 A link warning concerns an article cited in the brief.
 
 ### Retry publication
@@ -34,9 +34,10 @@ choose **Run workflow**, branch `main`, the session and the New York date. Leave
 gh workflow run heartbeat.yml --ref main -f session=evening -f brief_date=2026-12-15
 ```
 
-This is a live operation. It can deploy content, send a missing push or issue a
-failure alert. Existing editions skip rendering, so repeating a check preserves
-previous wiki updates. Receipt tracking starts with December 15, 2026.
+This can deploy content and update verification state. Existing editions skip
+rendering, so repeating a check preserves previous wiki updates. A missing or
+offline edition clears the verified URL and records `verification_error` as
+`MISSING` or `OFFLINE`. A successful recheck clears that error.
 
 For an unpublished edition, the submitted `generated_at` must match the current
 packet exactly and fall between three hours before and 30 minutes after the
@@ -53,7 +54,7 @@ validation in a disposable checkout before attempting a repair. A scheduled
 | GitHub Actions secrets | `INTEL_DEPLOY_HOOK` holds a Vercel deploy hook pointing to `main`. Treat the full URL as a credential. |
 | GitHub Actions variables | `SEC_USER_AGENT` identifies the application and provides a contact email for EDGAR. |
 | Optional provider secrets | `TYPESAFE_API_KEY` for Jev ranking, `NEWSAPI_KEY`, `MEDIASTACK_KEY`, and the pair `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET`. Actions supplies `GITHUB_TOKEN`. |
-| Notifications | Default public topic `ai-intel`. The `NTFY_TOPIC` secret takes precedence over the variable. For a reserved topic, configure `NTFY_TOKEN` and subscribe the phone to the same topic. |
+| Notifications | Enable Push for tasks in ChatGPT notification settings and allow notifications on the phone. Keep the emoji in the scheduled task title only. |
 | Codex web | Connect GitHub and allow access to this repository. Use a fresh chat for each run and the America/New_York timezone. Runs use subscription capacity. |
 
 The morning and evening tasks each read the [cloud contract](../config/cloud-brief.md)
@@ -61,6 +62,12 @@ on `main` and may create one session-specific inbox file. The third task runs
 twice daily. It skips published editions, fills missing submissions and may
 write one correction after a recorded rejection. The schedules live in the
 account's Scheduled view. Repository changes alone cannot create them.
+
+The task that writes the submission follows the [notification instructions](../config/cloud-brief.md#mobile-result).
+It checks the edition state for up to five minutes. If the build takes longer,
+the result may say verification is pending. The later heartbeat updates GitHub
+state without generating a second mobile result. Check failed workflows in
+Actions for deployment problems.
 
 ### Branch and build requirements
 
@@ -76,7 +83,7 @@ account's Scheduled view. Repository changes alone cannot create them.
   tracked entity slugs. Published pages override matching files in the base vault.
 - The repository name, archive root and production URL are configured in the
   [dispatch route](../web/app/api/fire-sweep/route.ts), production loader and
-  [delivery script](../.github/scripts/brief_ops.py). Update these and the cloud
+  [verification script](../.github/scripts/brief_ops.py). Update these and the cloud
   task prompts when moving the project.
 
 ## Preview current content
