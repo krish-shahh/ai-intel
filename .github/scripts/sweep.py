@@ -69,6 +69,10 @@ def fetch(url, headers=None, timeout=20):
             detail = f"HTTP {exc.code}"
             retry = exc.code in (408, 500, 502, 503, 504)
             delay = 2
+            if exc.code == 422 and host == "arctic-shift.photon-reddit.com":
+                # This index also uses 422 for query timeouts, not just invalid input.
+                retry = b"timeout" in exc.read(1024).lower()
+                delay = 8
             if exc.code == 429 and host == "api.gdeltproject.org":
                 hint = exc.headers.get("Retry-After", "")
                 # Respect long or date-based limits by going straight to the bulk feed.
@@ -168,6 +172,7 @@ def tracked_tickers():
 def reddit_archive(cutoff_ts):
     """Public headline index. Keep canonical Reddit URLs, no usernames or archived bodies."""
     items = []
+    consecutive_errors = 0
     for index, sub in enumerate(SUBREDDITS):
         if index:
             time.sleep(1)
@@ -177,9 +182,11 @@ def reddit_archive(cutoff_ts):
         if not data or not isinstance(data.get("data"), list):
             if data is not None:
                 failed("Invalid Arctic Shift response")
-            if len(_failures) >= 3 or (_failures and _failures[-1].endswith(("403", "429"))):
+            consecutive_errors += 1
+            if consecutive_errors >= 3 or (_failures and _failures[-1].endswith(("403", "429"))):
                 break
             continue
+        consecutive_errors = 0
         for post in data["data"]:
             pid = post.get("id") or ""
             created = post.get("created_utc")

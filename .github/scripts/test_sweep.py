@@ -163,3 +163,26 @@ class HealthTests(unittest.TestCase):
         rows, status, errors = sweep.collect_source("gdelt", lambda: sweep.fetch_gdelt(NOW), NOW, {}, [])
         self.assertEqual((rows[0]["feed"], status, errors), ("gkg", "partial", 1))
         sleep.assert_called_once_with(12)
+
+    @patch("sweep.time.sleep")
+    @patch("sweep.urllib.request.urlopen")
+    def test_archive_timeout_backs_off_but_invalid_request_does_not(self, get, sleep):
+        url = "https://arctic-shift.photon-reddit.com/api/posts/search"
+        get.side_effect = [
+            HTTPError(url, 422, "", {}, io.BytesIO(b'{"error":"Timeout. Maybe slow down a bit"}')),
+            io.BytesIO(b"[]"),
+            HTTPError(url, 422, "", {}, io.BytesIO(b'{"error":"Invalid field"}')),
+        ]
+        self.assertEqual(sweep.collect_source("reddit", lambda: sweep.fetch_json(url), NOW, {}, []),
+                         ([], "empty", 0))
+        self.assertIsNone(sweep.fetch_json(url))
+        sleep.assert_called_once_with(8)
+
+    @patch("sweep.SUBREDDITS", list("ABCDE"))
+    @patch("sweep.time.sleep")
+    @patch("sweep.fetch_json")
+    def test_archive_does_not_abandon_healthy_communities_after_scattered_failures(self, fetch, sleep):
+        sweep._failures.clear()
+        fetch.side_effect = [None, {"data": []}, None, None, {"data": []}]
+        sweep.reddit_archive(0)
+        self.assertEqual(fetch.call_count, 5)
