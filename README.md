@@ -1,102 +1,109 @@
-# ai-intel
+# AI Intel
 
-Collects AI and tech updates from APIs, RSS, and research feeds, then turns them into
-cited briefs and linked wiki pages.
+AI Intel publishes a morning and evening briefing on AI and technology. Each edition
+pairs cited reporting with illustrated explainers and links to the people, companies
+and topics behind the stories.
+
+[Read the latest brief](https://ai-krish.vercel.app) · [Explore the graph](https://ai-krish.vercel.app/graph) · [Check workflow runs](https://github.com/krish-shahh/ai-intel/actions) · [Troubleshoot an edition](docs/operations.md)
 
 ## System
 
+GitHub Actions collects and ranks evidence. Two Codex web tasks use the connected
+GitHub app to submit editions under the ChatGPT subscription. A third task handles
+recovery. All three run in the cloud without an OpenAI API key or a local computer.
+
 ```mermaid
 flowchart TD
-  V[Vercel schedule] --> G[GitHub Actions sweep]
-  G --> A[30-day snapshot artifact]
-  G --> D[(intel-data branch)]
-  D -->|Ranked evidence packet| C[Codex web scheduled tasks]
-  C -->|One JSON submission| I[intel-data inbox]
-  I --> P[Trusted publisher on main]
-  V -->|Recovery check| P
-  B[GitHub backup schedules] --> P
-  B --> G
-  P -->|Validated Markdown, canvas, wiki| D
-  P --> H[Vercel deploy hook]
-  H --> W[Production reader]
-  D -->|Published files only| W
-  W -->|Verify edition marker| N[ntfy]
-  N -->|Receipt| D
+    timer["Vercel schedule<br/>GitHub cron backup"] --> sweep["Actions sweep"]
+    feeds["APIs and feeds"] --> sweep
+    sweep -->|Rank and deduplicate| packet[("intel-data<br/>Snapshot and packet")]
+    sweep --> archive["30-day artifact"]
+    packet --> writer["Codex web writer"]
+    context["Wiki and watchlist"] --> writer
+    writer --> inbox["intel-data inbox"]
+    repair["Codex recovery task"] -->|Missing or corrected JSON| inbox
+    inbox -->|Owner push| publisher{"Validate on main"}
+    publisher -->|Rejected| error["Record error"]
+    error -.-> repair
+    check["Scheduled heartbeat"] -.-> publisher
+    publisher -->|Accepted| vault[("intel-data<br/>Published files")]
+    vault -->|Deploy hook and overlay| build["Vercel production build"]
+    main["Reader and vault on main"] --> build
+    build --> live{"Edition ID live?"}
+    live -->|Yes, no receipt| push["ntfy summary and link"]
+    push --> receipt[("Save receipt on intel-data")]
+    live -->|Still offline| alert["Failure alert"]
 ```
 
-All times are New York local time. Vercel dispatches collection at 08:15 and
-19:15. The sweep saves the full snapshot, per-source health and a compact packet
-on the separate [intel-data branch](https://github.com/krish-shahh/ai-intel/tree/intel-data).
-Only the collector has provider credentials. Its GitHub fallback checks freshness
-and skips late runs. NewsAPI results are delayed by 24 hours.
+### Daily schedule
 
-At 09:00 and 20:00 two subscription-backed Codex web tasks use the connected
-GitHub app. They read the packet and write a single submission following
-[the cloud contract](config/cloud-brief.md). No OpenAI API key is required.
-The tasks and the sweep have independent schedules. A stale packet blocks publication.
-The owner-only inbox workflow dispatches the publisher on main. The publisher
-validates the snapshot timestamp, URLs and entity names, adds wiki notes and
-repairs canvas layouts. Invalid canvases fall back to text.
+All times use **America/New_York**. Collection and writing run on independent
+clocks. The publisher checks that the submission identifies the current packet
+and that the packet falls within the edition's time window.
 
-Generated files and receipts stay on intel-data. History through December 14,
-2026 stays in the main vault. A Vercel production build overlays published files
-on that vault. Local development and previews use the checkout by default.
-To preview current content without modifying the main checkout, use a disposable
-worktree and run `cd web && VERCEL_ENV=production npm run prebuild` there.
+| Stage | Morning | Evening | What starts it |
+| --- | --- | --- | --- |
+| Collect sources | 8:15 AM | 7:15 PM | Vercel dispatches the sweep |
+| Write the brief | 9:00 AM | 8:00 PM | Codex web scheduled task |
+| Publish and notify | On submission | On submission | GitHub inbox workflow |
+| Recover a missing or rejected edition | 9:20 AM | 8:20 PM | Codex recovery task |
+| Verify publication and delivery | 9:30 AM | 8:30 PM | Vercel dispatches the heartbeat |
 
-## Operations
+GitHub cron backs up collection and verification. The heartbeat can pick up a
+missed submission, retry a deployment or send a missing notification. A recorded
+ntfy message ID suppresses duplicate sends.
 
-- Set the repository secrets for your data providers and optional Jev scoring.
-  For local collection use an ignored .env and run `python3 .github/scripts/sweep.py`.
-- The Vercel production project needs GITHUB_DISPATCH_TOKEN with Actions write
-  access on this repository. Store a Vercel main deploy hook as the GitHub
-  secret INTEL_DEPLOY_HOOK. Keep the inbox workflow in sync on both branches.
-- Create the two standalone tasks in Codex web Scheduled with GitHub connected.
-  Give each its session, the repository, the cloud contract on main, and write
-  permission limited to its inbox file. Enable a fresh chat on each run.
-- The default ntfy topic ai-intel is public. For a reserved topic, configure
-  NTFY_TOPIC and NTFY_TOKEN as Actions secrets and update device subscriptions.
-- At 09:20 and 20:20 a third cloud task checks for a missing submission or a
-  recorded validation error. It may submit one correction as inbox/BASE.retry.json.
-  At 09:30 and 20:30 Vercel requests another production check. GitHub cron is a
-  backup. The workflow can publish a missed submission, retry deployment, or
-  deliver a missing notification. Receipts suppress repeated sends. A submission still missing after recovery
-  needs a rerun from Scheduled. Inspect the sweep summary first.
-- To retry a specific edition, use **Publish and verify brief** with its New York
-  date and session. Inspect `state/<date>-<session>.json` on intel-data. A receipt
-  confirms server acceptance. Failed submissions must be corrected before retrying.
-  A later sweep changes the packet. Recover the original from the sweep artifact
-  when replaying older submissions.
-- New repo setup requires an intel-data branch with data/context.json (tracked
-  entity keys), data/sweep-latest.json, and .github/workflows/inbox.yml.
-  The publisher executes code only from main.
-- Run `python3 -m unittest discover -s .github/scripts` and
-  `python3 -m unittest discover -s web/scripts` before changing the handoff.
+### Where the files live
+
+| Location | Contents |
+| --- | --- |
+| [main](https://github.com/krish-shahh/ai-intel/tree/main) | Reader, workflows, editorial rules, tracked entities and the original vault through December 14, 2026 |
+| [intel-data/data](https://github.com/krish-shahh/ai-intel/tree/intel-data/data) | Full sweep, compact evidence packet, source health and entity context |
+| [intel-data/inbox](https://github.com/krish-shahh/ai-intel/tree/intel-data/inbox) | Original cloud submissions and optional corrections |
+| [intel-data/published](https://github.com/krish-shahh/ai-intel/tree/intel-data/published) | Validated editions, canvas files and updated wiki pages |
+| `intel-data/state/` | Per-edition validation errors, publication timestamps, alerts and delivery receipts |
+
+Routine content commits stay on `intel-data`. A deploy hook rebuilds `main` with
+the latest validated files. The reader can display a text brief if a drawing
+fails validation. [Deployment and recovery details](docs/operations.md)
 
 ## Sources
 
-Reddit uses OAuth when configured. Without it, the collector reads public
-[Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift/tree/master/api)
-headlines with links back to Reddit. The index can lag and has no post body in
-our packet. GDELT DOC throttling triggers bounded backoff followed by up to
-three quarter-hour English GKG batches. These are headline-only records.
-If FxTwitter fails, the sweep retries unavailable timelines once after a minute
-and can retain still-current posts from the recent data history. Cached posts
-retain the original timestamp and are marked in the packet and Actions summary.
-The intel-data branch must retain its web/vercel.json preview exclusion.
+The collector reads [configured RSS feeds](config/sources.json), Hacker News,
+Reddit, X, Polymarket, arXiv, SEC EDGAR, GitHub releases and Trending, GDELT,
+and optional NewsAPI and Mediastack feeds. Each sweep reports errors, counts and fallback
+use in its Actions summary. A successful run can still have partial coverage.
 
+| Source | How to read the results |
+| --- | --- |
+| Reddit | OAuth when configured. The public [Arctic Shift index](https://github.com/ArthurHeitmann/arctic_shift/tree/master/api) supplies headlines and original Reddit links when OAuth is absent or returns HTTP 401, 403 or 429. Indexing can lag. |
+| X | [research-sources](https://github.com/SamuelZ12/research-sources) reads tracked timelines through FxTwitter. Eligible failures get one delayed retry. Live posts take priority over cached posts still inside the 14-hour window. |
+| GDELT | The DOC API backs off on rate limits. Up to three recent quarter-hour GKG batches provide fallback headlines. |
+| NewsAPI | Results are delayed by 24 hours and treated as yesterday's context. |
 
-The collector uses Hacker News, Reddit, Polymarket, arXiv, SEC EDGAR, GitHub, GDELT,
-the RSS feeds in `config/sources.json`, and the X timelines of everyone in `people/`
-(read with [research-sources](https://github.com/SamuelZ12/research-sources); install
-with `uv tool install research-sources==0.2.0`, or the collector skips X). NewsAPI and Mediastack are optional. Jev
-scores items when `TYPESAFE_API_KEY` is set; scores affect ranking, not story facts.
-GitHub Trending is read from its public HTML page, so GitHub markup changes may require
-parser updates.
+The [editorial policy](config/brief-generation.md) limits new claims to collected
+evidence. [Preferences](config/brief-preferences.yml) guide selection and the
+[cloud contract](config/cloud-brief.md) defines the JSON submission.
 
-## Reader
+## Run locally
 
-`cd web && npm install && npm run dev`
+From the repository root, install the reader's locked dependencies and start Next.js.
 
-MIT license. Collector and agent settings: `config/`, `.github/scripts/`, and
-`.agents/skills/ai-intel-brief/`.
+```sh
+cd web
+npm ci
+npm run dev
+```
+
+Open [localhost:3000](http://localhost:3000). By default, local and preview builds
+read the checked-out vault. For the latest published content, follow the
+[local preview instructions](docs/operations.md#preview-current-content).
+
+Run the offline checks from the repository root.
+
+```sh
+python3 -m unittest discover -s .github/scripts
+python3 -m unittest discover -s web/scripts
+```
+
+[Operations guide](docs/operations.md) · [Product principles](PRODUCT.md) · [MIT license](LICENSE)

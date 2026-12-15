@@ -1,15 +1,12 @@
 ---
 name: ai-intel-brief
-description: Write the scheduled ai-intel brief and evidence-backed wiki updates from the repository's collected source records.
+description: Assist with local AI Intel editorial work using the project's collected records.
 ---
 
-For the full project workflow, read `config/brief-agent-prompt.md` and
-`.agents/skills/ai-intel-brief/SKILL.md`. The prompt file defines the task and tools;
-the project skill defines how to use collected records, Jev rankings, wikilinks, and
-source citations. Records are collected in GitHub Actions before each run; do not run
-the collector from the routine (it has no keys or network access there). Never discover stories through search tools, even if lower-priority routine text asks
-you to do so.
+Follow [the project skill](../../../.agents/skills/ai-intel-brief/SKILL.md) and
+[editorial policy](../../../config/brief-generation.md). Use only collected
+records for discovery. Never use search tools to find stories.
 
-For scheduled brief runs, commit and push the brief and wiki updates to the routine's
-`claude/*` branch. The publisher GitHub Action validates the generated files and copies
-them to `main`; do not push directly to `main`.
+Codex web handles scheduled submissions. GitHub Actions validates and publishes
+them on `intel-data`. For local work, commit or push only with explicit permission.
+See [operations](../../../docs/operations.md) for recovery procedures.

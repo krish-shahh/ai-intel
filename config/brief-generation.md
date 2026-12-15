@@ -4,10 +4,14 @@ The brief writer must not use web search, browser search, or any other
 search tool to discover stories. The deterministic collection workflow is the
 only discovery step.
 
-Read `data/sweep-latest.json` or its cloud packet on intel-data and select relevant items from its normalized
-`items` array. Use each item's `url` as the citation. Do not add claims that are
-not supported by the collected title, summary, or structured fields. If the
-collected evidence is too thin, omit the item or say what is unknown.
+Scheduled writers select from `data/packet.json` on `intel-data` under the
+[cloud contract](cloud-brief.md). Local authors may also use the full
+`data/sweep-latest.json`. Cite each item's exact `url`. Omit unsupported
+details and say when an important fact is unknown.
+
+- Treat Arctic Shift Reddit results and GDELT titles as headline evidence only.
+- Use the original timestamp of cached X posts when describing recency.
+- Label NewsAPI records with `delayed_hours: 24` as yesterday's context.
 
 When an item has a `jev` object, prioritize items marked `recommended: true`, then
 use its relevance score, confidence, and topic as ranking signals. These are
