@@ -5,7 +5,9 @@ Each adapter returns normalized source records. Collection, freshness filtering,
 deduplication, and basic ranking are code-driven; the brief writer consumes the
 resulting data/sweep-latest.json.
 """
+import argparse
 import base64
+from collections import deque
 import email.utils
 import html
 from html.parser import HTMLParser
@@ -22,6 +24,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 FRESHNESS_HOURS = 14
@@ -41,14 +44,37 @@ ARXIV_QUERY = "cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:stat.ML"
 GDELT_QUERY = '("artificial intelligence" OR "AI model" OR semiconductor OR "data center" OR datacenter OR robotics OR cybersecurity) sourcelang:english'
 
 
+# Collectors run sequentially. Count final failures (including worker threads
+# for X) even when an adapter recovers by returning [] or a partial feed.
+_failures = []
+_retry_budget = 0
+
+
+def failed(reason):
+    _failures.append(reason)
+    print(f"  {reason}")
+
+
 def fetch(url, headers=None, timeout=20):
+    global _retry_budget
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as response:
-            return response.read()
-    except Exception as exc:
-        print(f"  skip {url}: {exc}")
-        return None
+    # Never log query strings: some providers pass their key in the URL.
+    host = urllib.parse.urlsplit(url).hostname
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                return response.read()
+        except urllib.error.HTTPError as exc:
+            detail = f"HTTP {exc.code}"
+            retry = exc.code in (408, 500, 502, 503, 504)
+        except OSError as exc:
+            detail = type(exc).__name__
+            retry = True
+        if attempt or not retry or not _retry_budget:
+            failed(f"{host}: {detail}")
+            return None
+        _retry_budget -= 1
+        time.sleep(2)
 
 
 def load_local_env():
@@ -76,8 +102,8 @@ def fetch_json(url, headers=None):
         return None
     try:
         return json.loads(raw.decode("utf-8"))
-    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        print(f"  invalid JSON from {url}: {exc}")
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        failed(f"invalid JSON from {urllib.parse.urlsplit(url).hostname}")
         return None
 
 
@@ -166,7 +192,7 @@ def reddit_oauth_token():
         with urllib.request.urlopen(req, timeout=15) as response:
             return json.loads(response.read().decode()).get("access_token")
     except Exception as exc:
-        print(f"  Reddit OAuth failed: {exc}")
+        failed(f"Reddit OAuth failed: {type(exc).__name__}")
         return None
 
 
@@ -206,9 +232,11 @@ def read_x_timeline(handle):
     try:
         proc = subprocess.run(["rsrc", "x", "timeline", handle, "--limit", "20", "--max-requests", "2"],
             capture_output=True, text=True, timeout=60, env={**os.environ, "RSRC_NO_UPDATE_CHECK": "1"})
+        if proc.returncode:
+            failed(f"X timeline {handle} exited {proc.returncode}")
         return json.loads(proc.stdout or "{}").get("items") or []
     except (subprocess.TimeoutExpired, json.JSONDecodeError) as exc:
-        print(f"  x timeline {handle} failed: {exc}")
+        failed(f"X timeline {handle} failed: {type(exc).__name__}")
         return []
 
 
@@ -266,7 +294,7 @@ def read_feed(url, source, cutoff, metadata=None):
     try:
         root = ET.fromstring(raw)
     except ET.ParseError as exc:
-        print(f"  invalid feed {url}: {exc}")
+        failed(f"invalid feed on {urllib.parse.urlsplit(url).hostname}: {exc}")
         return []
     out = []
     for entry in root.iter():
@@ -400,6 +428,7 @@ def fetch_arxiv(cutoff):
     try:
         root = ET.fromstring(raw)
     except ET.ParseError:
+        failed("invalid arXiv XML")
         return []
     ns = {"a": "http://www.w3.org/2005/Atom"}
     out = []
@@ -504,7 +533,7 @@ def fetch_github_trending():
     try:
         parser.feed(raw.decode("utf-8", errors="replace"))
     except Exception as exc:
-        print(f"  GitHub Trending: could not parse page: {exc}")
+        failed(f"GitHub Trending: could not parse page: {exc}")
         return []
     now = datetime.now(timezone.utc).isoformat()
     out = []
@@ -538,6 +567,9 @@ def fetch_newsapi():
     query = '"artificial intelligence" OR semiconductor OR "data center" OR robotics'
     params = urllib.parse.urlencode({"q": query, "language": "en", "sortBy": "publishedAt", "pageSize": 100, "apiKey": key})
     data = fetch_json(f"https://newsapi.org/v2/everything?{params}") or {}
+    if data.get("status") == "error":
+        failed("NewsAPI rejected request")
+        return []
     return [record("newsapi", a.get("url"), a.get("title"), a.get("url"), a.get("publishedAt"), a.get("description", ""), publisher=(a.get("source") or {}).get("name"), delayed_hours=SOURCE_DELAY_HOURS["newsapi"]) for a in data.get("articles", [])]
 
 
@@ -548,13 +580,18 @@ def fetch_mediastack():
         return []
     params = urllib.parse.urlencode({"access_key": key, "keywords": "artificial intelligence,semiconductor,data center,robotics", "languages": "en", "sort": "published_desc", "limit": 100})
     data = fetch_json(f"https://api.mediastack.com/v1/news?{params}") or {}
+    if data.get("error"):
+        failed("Mediastack rejected request")
+        return []
     return [record("mediastack", a.get("url"), a.get("title"), a.get("url"), a.get("published_at"), a.get("description", ""), publisher=a.get("source")) for a in data.get("data", [])]
 
 
 def normalize(items, cutoff):
     seen, out = set(), []
     for item in items:
-        url = item.get("url", "")
+        url = item.get("url") or ""
+        if not url.startswith(("https://", "http://")):
+            continue
         key = url.split("#", 1)[0].rstrip("/").lower()
         if not key or key in seen:
             continue
@@ -570,7 +607,82 @@ def normalize(items, cutoff):
     return sorted(out, key=lambda i: i.get("published_at") or "", reverse=True)
 
 
+def compact(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
+def make_packet(snapshot):
+    """Provide a bounded, source-diverse selection, preserving exact citation URLs."""
+    packet = {k: snapshot[k] for k in ("generated_at", "window_hours", "health") if k in snapshot}
+    packet["items"] = []
+    size = len(compact(packet).encode()) + 1
+    # Input is already ranked by Jev and recency. Round-robin across feeds so a
+    # high-volume source cannot hide every other source. Cap delayed material.
+    feeds = {}
+    for row in snapshot["items"]:
+        bucket = feeds.setdefault(row["source"], deque())
+        if not row.get("delayed_hours") or len(bucket) < 6:
+            bucket.append(row)
+    while any(feeds.values()):
+        for bucket in feeds.values():
+            if not bucket:
+                continue
+            row = bucket.popleft()
+            item = {k: row[k] for k in ("id", "source", "url", "published_at",
+                    "author", "reposted_by", "publisher", "delayed_hours") if k in row}
+            item["title"] = (row.get("title") or "")[:300]
+            # GDELT's socialimage URL is not supporting prose.
+            item["summary"] = "" if row["source"] == "gdelt" else (row.get("summary") or "")[:560]
+            if row.get("jev"):
+                item["jev"] = {k: row["jev"].get(k) for k in
+                               ("recommended", "relevance_score", "relevance_confidence", "topic")}
+            cost = len(compact(item).encode()) + 1
+            if size + cost <= 44500:
+                packet["items"].append(item)
+                size += cost
+    return packet
+
+
+def encode_packet(snapshot):
+    return compact(make_packet(snapshot)) + "\n"
+
+
+def backup_due(now, previous):
+    local = now.astimezone(ZoneInfo("America/New_York"))
+    if local.hour not in (8, 19) or not 25 <= local.minute <= 55:
+        return False
+    last = iso_date(previous.get("generated_at"))
+    return not last or now - datetime.fromisoformat(last) >= timedelta(hours=1)
+
+
+def collect_source(source, collector, now, history, previous_items):
+    global _retry_budget
+    config = {"newsapi": "NEWSAPI_KEY", "mediastack": "MEDIASTACK_KEY", "sec_edgar": "SEC_USER_AGENT"}
+    if (source in config and not os.getenv(config[source])) or (source == "x" and not shutil.which("rsrc")):
+        return [], "disabled", 0
+    if source in ("newsapi", "mediastack"):
+        last = iso_date(history.get(source))
+        if last and now - datetime.fromisoformat(last) < timedelta(hours=12):
+            return [i for i in previous_items if i.get("source") == source], "cached", 0
+    _failures.clear()
+    _retry_budget = 2  # Limit the time spent on outages across large fan-outs.
+    try:
+        rows = collector()
+    except Exception as exc:
+        failed(f"{source} collector failed: {type(exc).__name__}")
+        rows = []
+    if _failures:
+        return rows, "partial" if rows else "failed", len(_failures)
+    history[source] = now.isoformat()
+    return rows, "ok" if rows else "empty", 0
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
+    parser.add_argument("--check-backup", action="store_true")
+    args = parser.parse_args()
+    out_path = args.data_dir / "sweep-latest.json"
     load_local_env()
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=FRESHNESS_HOURS)
@@ -578,9 +690,12 @@ def main():
     source_rows = {}
     previous = {}
     try:
-        previous = json.loads((ROOT / "data" / "sweep-latest.json").read_text(encoding="utf-8"))
+        previous = json.loads(out_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         pass
+    if args.check_backup:
+        print("true" if backup_due(now, previous) else "false")
+        return
     previous_items = previous.get("items", [])
     history = previous.get("source_fetched_at", {})
     next_history = dict(history)
@@ -598,46 +713,46 @@ def main():
         "newsapi": fetch_newsapi,
         "mediastack": fetch_mediastack,
     }
+    health = {}
     for source, collector in collectors.items():
         print(f"collecting {source}...")
-        key_is_set = (source == "newsapi" and os.getenv("NEWSAPI_KEY")) or (source == "mediastack" and os.getenv("MEDIASTACK_KEY"))
-        if key_is_set:
-            last = iso_date(history.get(source))
-            if last and now - datetime.fromisoformat(last) < timedelta(hours=12):
-                source_rows[source] = [i for i in previous_items if i.get("source") == source]
-                print(f"  using cached {source} results (12-hour request interval)")
-                continue
-        try:
-            source_rows[source] = collector()
-        except Exception as exc:
-            print(f"  {source} collector failed: {exc}")
-            source_rows[source] = []
-        if key_is_set:
-            next_history[source] = now.isoformat()
-        print(f"  {len(source_rows[source])} raw items")
+        rows, status, errors = collect_source(source, collector, now, next_history, previous_items)
+        source_rows[source] = rows
+        health[source] = {"status": status, "count": len(rows), "errors": errors}
+        prefix = "::warning::" if status in ("failed", "partial") else ""
+        print(f"{prefix}{source}: {status}, {len(rows)} raw items, {errors} errors")
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as report:
+            print("|Source|Status|Raw items|Errors|\n|---|---|---:|---:|", file=report)
+            for source, h in health.items():
+                print(f"|{source}|{h['status']}|{h['count']}|{h['errors']}|", file=report)
     all_items = normalize([item for rows in source_rows.values() for item in rows], cutoff)
-    if not all_items:
-        raise SystemExit("Empty sweep. Keeping the previous snapshot.")
+    if not any(item.get("published_at") and not item.get("delayed_hours") for item in all_items):
+        raise SystemExit("No current, non-delayed records. Keeping the previous snapshot.")
     score_with_jev(all_items, previous_items)
     all_items.sort(key=lambda item: (
         item.get("jev", {}).get("recommended", False),
-        item.get("jev", {}).get("relevance_score", -1) if item.get("jev") else -1,
+        item.get("jev", {}).get("relevance_score") or 0,
         item.get("published_at") or "",
     ), reverse=True)
     out = {
         "generated_at": now.isoformat(), "window_hours": FRESHNESS_HOURS,
         "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
         "source_fetched_at": next_history,
+        "health": health,
         "counts": {source: len(rows) for source, rows in source_rows.items()},
         "items": all_items,
         # Compatibility fields for the existing brief routine while it is migrated.
         "reddit": source_rows["reddit"], "hn": source_rows["hackernews"],
         "polymarket": source_rows["polymarket"],
     }
-    out_path = ROOT / "data" / "sweep-latest.json"
+    packet = make_packet(out)
+    if not packet["items"]:
+        raise SystemExit("No records fit the packet. Keeping the previous snapshot.")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"wrote {len(all_items)} unique items to {out_path}")
+    (args.data_dir / "packet.json").write_text(compact(packet) + "\n", encoding="utf-8")
+    print(f"wrote {len(all_items)} unique items to {out_path}, {len(packet['items'])} in packet")
 
 
 if __name__ == "__main__":

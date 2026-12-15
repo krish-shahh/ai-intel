@@ -11,3 +11,7 @@
 
 # Python bytecode
 __pycache__/
+
+# Locally collected copies. Scheduled snapshots live on intel-data.
+/data/sweep-latest.json
+/data/packet.json

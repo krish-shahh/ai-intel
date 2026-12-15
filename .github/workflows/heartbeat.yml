@@ -1,4 +1,4 @@
-name: Brief heartbeat
+name: Publish and verify brief
 
 # Vercel dispatches 30 minutes after each brief. Paired UTC schedules
 # provide a fallback if the Vercel dispatch fails or arrives late.
@@ -21,20 +21,62 @@ on:
         required: false
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: intel-data-write
+  cancel-in-progress: false
 
 jobs:
-  heartbeat:
+  publication:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-
-      - name: Confirm the expected brief landed
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: intel-data
+          path: _intel
+      - name: Validate submission and prepare the publication
+        id: edition
         env:
           SCHEDULE: ${{ github.event.schedule }}
           SESSION: ${{ inputs.session }}
           BRIEF_DATE: ${{ inputs.brief_date }}
-          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
-        run: python3 .github/scripts/brief_ops.py heartbeat
+        run: python3 .github/scripts/publish.py
+      - name: Publish the validated overlay
+        if: steps.edition.outputs.deploy == 'true'
+        env:
+          BASE: ${{ steps.edition.outputs.base }}
+          HOOK: ${{ secrets.INTEL_DEPLOY_HOOK }}
+        run: |
+          set -euo pipefail
+          bash .github/scripts/save-data.sh "$BASE"
+          curl -fsS --max-time 25 --retry 2 -X POST "$HOOK" -o /dev/null
+      - name: Verify live edition and recover missing deliveries
+        if: always() && steps.edition.outputs.base != ''
+        env:
+          BASE: ${{ steps.edition.outputs.base }}
+          DEPLOY: ${{ steps.edition.outputs.deploy }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || vars.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p _intel/state
+          ln -s _intel/state state
+          if [[ -f "_intel/published/briefs/$BASE.md" ]]; then
+            cp "_intel/published/briefs/$BASE.md" "briefs/$BASE.md"
+          fi
+          if [[ "$DEPLOY" == true ]]; then
+            python3 .github/scripts/brief_ops.py notify "$BASE"
+          else
+            python3 .github/scripts/brief_ops.py heartbeat "$BASE"
+          fi
+      - name: Save notification receipts
+        if: always() && steps.edition.outputs.base != ''
+        env:
+          BASE: ${{ steps.edition.outputs.base }}
+        run: bash .github/scripts/save-data.sh "$BASE delivery"

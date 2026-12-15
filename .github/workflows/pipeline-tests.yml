@@ -3,9 +3,9 @@ name: Brief pipeline tests
 on:
   push:
     branches: [main]
-    paths: ['.github/scripts/**', '.github/workflows/**']
+    paths: ['.github/scripts/**', '.github/workflows/**', 'web/scripts/**']
   pull_request:
-    paths: ['.github/scripts/**', '.github/workflows/**']
+    paths: ['.github/scripts/**', '.github/workflows/**', 'web/scripts/**']
 
 permissions:
   contents: read
@@ -16,3 +16,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s .github/scripts
+      - run: python3 -m unittest discover -s web/scripts

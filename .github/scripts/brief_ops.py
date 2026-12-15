@@ -1,6 +1,7 @@
 """Shared heartbeat and ntfy delivery for published briefs."""
 import argparse
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 from http.client import HTTPException
 import json
 import os
@@ -14,6 +15,8 @@ from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York")
 BRIEF = r"\d{4}-\d{2}-\d{2}-(morning|evening)"
+# Earlier editions were announced before receipts were tracked.
+FIRST_TRACKED_DATE = "2026-12-15"
 
 
 def heartbeat_target(schedule, now):
@@ -47,12 +50,15 @@ def send(title, message, **fields):
     payload = dict(topic=topic, title=title, message=message, **fields)
     request = Request("https://ntfy.sh/", data=json.dumps(payload).encode(),
                       headers={"Content-Type": "application/json"})
+    if token := os.environ.get("NTFY_TOKEN"):
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
     for attempt in range(3):
         delay = 2 ** (attempt + 1)
         try:
             with urlopen(request, timeout=20) as response:
                 receipt = json.load(response)
         except HTTPError as error:
+            error.close()
             if error.code not in (408, 429, 500, 502, 503, 504):
                 raise
             retry_after = error.headers.get("Retry-After", "")
@@ -67,11 +73,88 @@ def send(title, message, **fields):
             print(f"ntfy connection failure ({error}), retrying in {delay}s")
         else:
             if (not isinstance(receipt, dict) or receipt.get("event") != "message"
-                    or receipt.get("topic") != topic or not receipt.get("id")):
+                    or receipt.get("topic") != topic or not isinstance(receipt.get("id"), str)
+                    or not receipt["id"].strip()):
                 raise RuntimeError("ntfy did not acknowledge the message")
             print(f"ntfy accepted message {receipt['id']}")
-            return
+            return receipt["id"]
         time.sleep(delay)
+
+
+class BriefMarker(HTMLParser):
+    """Look for rendered markup, ignoring text in scripts and comments."""
+    def __init__(self, base):
+        super().__init__()
+        self.base = base
+        self.found = False
+
+    def handle_starttag(self, tag, attrs):
+        if ("data-brief-id", self.base) in attrs:
+            self.found = True
+
+
+def live(base, link, heartbeat):
+    # A new deployment may still be building when the publisher finishes.
+    attempts, interval = (3, 10) if heartbeat else (20, 15)
+    for attempt in range(attempts):
+        try:
+            request = Request(link, headers={"Cache-Control": "no-cache"})
+            with urlopen(request, timeout=10) as response:
+                marker = BriefMarker(base)
+                marker.feed(response.read(4 * 1024 * 1024).decode("utf-8", errors="replace"))
+                if response.status == 200 and response.geturl() == link and marker.found:
+                    return True
+                reason = f"HTTP {response.status} without the expected brief at this URL"
+        except (OSError, HTTPException) as error:
+            if isinstance(error, HTTPError):
+                error.close()
+            reason = str(error) or type(error).__name__
+        print(f"Production check {attempt + 1}/{attempts} for {base}: {reason}", flush=True)
+        if attempt + 1 < attempts:
+            time.sleep(interval)
+    return False
+
+
+def save_state(path, state):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pending = path.with_suffix(".tmp")
+    pending.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    pending.replace(path)
+
+
+def deliver(base, heartbeat):
+    path = Path(f"briefs/{base}.md")
+    state_path = Path(f"state/{base}.json")
+    state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
+    if not heartbeat and state.get("notification_id"):
+        print(f"Already notified: {base}")
+        return
+
+    link = f"https://ai-krish.vercel.app/briefs/{base}"
+    text = path.read_text(encoding="utf-8").strip() if path.is_file() else ""
+    legacy = base[:10] < FIRST_TRACKED_DATE
+    if not text:
+        problem, message = "MISSING", f"No {base} brief found. Check generation and publication."
+    elif not live(base, link, heartbeat):
+        problem, message = "OFFLINE", f"The {base} brief is unavailable at {link}. Check the deployment."
+    else:
+        if legacy or state.get("notification_id"):
+            print(f"OK: {base} is live, no further push needed.")
+            return
+        state["verified_at"] = datetime.now(timezone.utc).isoformat()
+        snippet = summary(text) or "New brief is up."
+        state["notification_id"] = send(f"ai-intel · {base}", f"{snippet}\n\n{link}", click=link)
+        state["notified_at"] = datetime.now(timezone.utc).isoformat()
+        save_state(state_path, state)
+        return
+
+    print(f"::error::{message}", flush=True)
+    alerts = state.setdefault("alerts", {})
+    if not legacy and problem not in alerts:
+        alerts[problem] = send(f"ai-intel · {base} {problem}", message,
+                               priority=4, tags=["rotating_light"])
+        save_state(state_path, state)
+    sys.exit(1)
 
 
 def main():
@@ -80,7 +163,7 @@ def main():
     parser.add_argument("base", nargs="?")
     args = parser.parse_args()
     base = args.base
-    if args.command == "heartbeat":
+    if args.command == "heartbeat" and not base:
         now = datetime.now(NY)
         schedule = os.environ.get("SCHEDULE")
         if schedule:
@@ -93,21 +176,10 @@ def main():
             base = f"{date}-{os.environ['SESSION']}"
     if not base or not re.fullmatch(BRIEF, base):
         parser.error("Expected YYYY-MM-DD-morning or YYYY-MM-DD-evening")
-    path = Path(f"briefs/{base}.md")
-    if args.command == "heartbeat":
-        if path.is_file() and path.stat().st_size:
-            print(f"OK: {path} is present.")
-            return
-        print(f"::error::Missing or empty {path}", flush=True)
-        send(f"ai-intel · {base} MISSING", f"No {base} brief on main. Check the routine and publisher.",
-             priority=4, tags=["rotating_light"])
-        sys.exit(1)
     if args.command == "links":
         send(f"ai-intel link check · {base}", sys.stdin.read()[:1000], priority=4, tags=["warning"])
         return
-    link = f"https://ai-krish.vercel.app/briefs/{base}"
-    text = summary(path.read_text(encoding="utf-8")) or "New brief is up."
-    send(f"ai-intel · {base}", f"{text}\n\n{link}", click=link)
+    deliver(base, args.command == "heartbeat")
 
 
 if __name__ == "__main__":

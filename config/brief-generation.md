@@ -1,10 +1,10 @@
 # Brief generation policy
 
-The brief writer must not use Claude web search, browser search, or any other
+The brief writer must not use web search, browser search, or any other
 search tool to discover stories. The deterministic collection workflow is the
 only discovery step.
 
-Read `data/sweep-latest.json` and select relevant items from its normalized
+Read `data/sweep-latest.json` or its cloud packet on intel-data and select relevant items from its normalized
 `items` array. Use each item's `url` as the citation. Do not add claims that are
 not supported by the collected title, summary, or structured fields. If the
 collected evidence is too thin, omit the item or say what is unknown.
@@ -24,8 +24,3 @@ The writer may deduplicate, group, explain, and connect collected records. It
 must preserve original source links and distinguish reported facts from
 inferences. It must not claim that sources were independently verified unless
 the collector provides that evidence.
-
-This is the repository policy for the externally hosted scheduled brief
-routines. Both hosted prompts now begin with the same no-search rule. Keep that
-rule in place if you edit the prompts; changes to this file do not synchronize
-automatically with Claude.

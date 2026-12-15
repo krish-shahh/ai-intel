@@ -1,38 +1,56 @@
 name: Deterministic sweep
 
-# Deterministic API and RSS collection; no LLM web search.
-# A Vercel schedule dispatches this at 8:15 AM and 7:15 PM New York time, before each
-# brief (web/vercel.json). GitHub's own cron often runs hours late, so it is only a
-# twice-daily backup.
-
+# Vercel dispatches at 08:15 and 19:15 New York time. GitHub cron is a
+# fallback only. A local-time guard ignores the inactive DST and late slots.
 on:
   schedule:
-    - cron: '45 11,22 * * *'
+    - cron: '35 0,12,13,23 * * *'
   workflow_dispatch: {}
 
 permissions:
   contents: write
 
-# A late backup and the Vercel dispatch write the same snapshot.
 concurrency:
-  group: sweep-main
+  group: intel-data-write
   cancel-in-progress: false
 
 jobs:
   sweep:
     runs-on: ubuntu-latest
+    timeout-minutes: 18
     steps:
-      - name: Check out repo
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
+          persist-credentials: false
 
-      - name: Install research-sources
-        uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v4
+        with:
+          ref: intel-data
+          path: _intel
 
-      - run: uv tool install research-sources==0.2.0
+      - name: Decide whether a fallback is needed
+        id: guard
+        run: |
+          run=true
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            run="$(python3 .github/scripts/sweep.py --data-dir _intel/data --check-backup)"
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+          if [[ "$run" == false ]]; then
+            echo "Already fresh or outside the pre-brief window. Skipping backup."
+          fi
 
-      - name: Run sweep
+      - uses: astral-sh/setup-uv@v6
+        continue-on-error: true
+        if: steps.guard.outputs.run == 'true'
+
+      - name: Install X adapter
+        if: steps.guard.outputs.run == 'true'
+        run: uv tool install research-sources==0.2.0 || echo "::warning::X adapter unavailable"
+
+      - name: Collect and rank
+        if: steps.guard.outputs.run == 'true'
         env:
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
@@ -43,22 +61,30 @@ jobs:
           JEV_MIN_RELEVANCE_SCORE: 2
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 .github/scripts/sweep.py
+        run: python3 .github/scripts/sweep.py --data-dir _intel/data
 
-      - name: Commit and push if changed
+      - name: Preserve immutable source snapshot
+        if: steps.guard.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sweep-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            _intel/data/sweep-latest.json
+            _intel/data/packet.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Update only the data branch
+        if: steps.guard.outputs.run == 'true'
+        working-directory: _intel
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/sweep-latest.json
-          if git diff --cached --quiet; then
-            echo "no changes"
-            exit 0
-          fi
-          git commit -m "sweep: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git add data/sweep-latest.json data/packet.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Sweep $GITHUB_RUN_ID (attempt $GITHUB_RUN_ATTEMPT)"
           for attempt in 1 2 3; do
-            echo "Sweep push attempt $attempt"
-            git push origin main && exit 0
-            git pull --rebase origin main
+            git push origin HEAD:intel-data && exit 0
+            if [[ "$attempt" == 3 ]]; then exit 1; fi
+            git pull --rebase origin intel-data
           done
-          echo "push failed after retries" >&2
-          exit 1

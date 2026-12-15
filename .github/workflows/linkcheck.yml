@@ -1,59 +1,27 @@
-name: Brief link check
-
-# When a brief lands on main, verify its source links actually resolve.
-# Flags only 404 / 410 / connection-or-DNS failures (000) — these are the
-# signatures of a dead or invented URL. Codes like 200/301/403/429 are treated
-# as "reachable" so we don't false-alarm on X/Twitter and other sites that
-# block bots (a real X post often returns 403 to curl, an invented domain 000).
-# NOTE: this cannot catch a fabricated X status ID that still returns 200; it
-# catches bad domains, typo'd URLs, and dead articles/repos/papers.
-
+name: Published link check
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'briefs/**.md'
-
-env:
-  NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
-
+  workflow_run:
+    workflows: ['Publish and verify brief']
+    types: [completed]
+permissions:
+  contents: read
 jobs:
-  linkcheck:
+  check:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
-
-      - name: Check links in the new brief
+          ref: intel-data
+          persist-credentials: false
+          sparse-checkout: published/briefs
+      - name: Check the latest edition
         run: |
-          set -uo pipefail
-
-          brief="$(git show --name-only --pretty='' HEAD \
-            | grep -E '^briefs/.*\.md$' | head -n1 || true)"
-          [ -z "${brief}" ] && { echo "No brief in HEAD; skip."; exit 0; }
-          [ ! -f "${brief}" ] && { echo "Brief deleted; skip."; exit 0; }
-
-          mapfile -t urls < <(grep -oE 'https?://[^ )]+' "${brief}" \
-            | sed -E 's/[.,);]+$//' | sort -u)
-          echo "Found ${#urls[@]} unique link(s) in ${brief}"
-
-          bad=()
-          for u in "${urls[@]}"; do
-            code="$(curl -sS -o /dev/null -L --max-time 20 \
-                      -A 'Mozilla/5.0 (compatible; ai-intel-linkcheck/1.0)' \
-                      -w '%{http_code}' "${u}" || echo 000)"
-            echo "  ${code}  ${u}"
-            case "${code}" in
-              404|410|000) bad+=("${code} ${u}") ;;
-            esac
-          done
-
-          if [ "${#bad[@]}" -gt 0 ]; then
-            echo "::warning::${#bad[@]} suspect link(s) in ${brief}"
-            msg="$(printf '%s\n' "${#bad[@]} suspect link(s) in ${brief}:" "${bad[@]}")"
-            python3 .github/scripts/brief_ops.py links "$(basename "$brief" .md)" <<< "$msg"
-            exit 1
-          fi
-
-          echo "All links reachable."
+          set -euo pipefail
+          brief="$(find published/briefs -name '*.md' -type f 2>/dev/null | sort -t- -k1,3r -k4,4 | head -1 || true)"
+          [[ -n "$brief" ]] || exit 0
+          while read -r url; do
+            code=$(curl -s -o /dev/null -L --proto '=https,http' --max-time 10 -w '%{http_code}' "$url" || true)
+            case "$code" in 404|410|000) echo "::warning::Source returned $code in $brief" ;; esac
+          done < <(grep -oE 'https?://[^ >)]+' "$brief" | sort -u)

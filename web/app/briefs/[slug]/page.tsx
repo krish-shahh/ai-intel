@@ -44,7 +44,7 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
         title={fmtDate(brief.data.date as string, true)}
       />
       {explainer ? <Explainer spec={explainer} briefHtml={brief.html} /> : <Prose html={brief.html} />}
-      <nav aria-label="Brief navigation" className="mt-12 flex justify-between gap-4 font-sans text-sm">
+      <nav data-brief-id={brief.slug} aria-label="Brief navigation" className="mt-12 flex justify-between gap-4 font-sans text-sm">
         {older ? (
           <Link href={`/briefs/${older.slug}`} className="grid gap-0.5">
             <small className="text-xs text-muted-foreground">Older brief</small>
