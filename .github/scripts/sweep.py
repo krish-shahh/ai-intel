@@ -6,6 +6,7 @@ deduplication, and basic ranking are code-driven; the brief writer consumes the
 resulting data/sweep-latest.json.
 """
 import argparse
+import gdelt_feed
 import base64
 from collections import deque
 import email.utils
@@ -67,14 +68,22 @@ def fetch(url, headers=None, timeout=20):
         except urllib.error.HTTPError as exc:
             detail = f"HTTP {exc.code}"
             retry = exc.code in (408, 500, 502, 503, 504)
+            delay = 2
+            if exc.code == 429 and host == "api.gdeltproject.org":
+                hint = exc.headers.get("Retry-After", "")
+                # Respect long or date-based limits by going straight to the bulk feed.
+                delay = max(6, int(hint)) if hint.isdigit() else 10
+                retry = (not hint or hint.isdigit()) and delay <= 30
+            exc.close()
         except OSError as exc:
             detail = type(exc).__name__
+            delay = 2
             retry = True
         if attempt or not retry or not _retry_budget:
             failed(f"{host}: {detail}")
             return None
         _retry_budget -= 1
-        time.sleep(2)
+        time.sleep(delay)
 
 
 def load_local_env():
@@ -96,8 +105,8 @@ def load_local_env():
             os.environ[key] = value
 
 
-def fetch_json(url, headers=None):
-    raw = fetch(url, headers)
+def fetch_json(url, headers=None, timeout=20):
+    raw = fetch(url, headers, timeout)
     if not raw:
         return None
     try:
@@ -156,23 +165,49 @@ def tracked_tickers():
     return sorted(set(tickers))
 
 
+def reddit_archive(cutoff_ts):
+    """Public headline index. Keep canonical Reddit URLs, no usernames or archived bodies."""
+    items = []
+    for index, sub in enumerate(SUBREDDITS):
+        if index:
+            time.sleep(1)
+        params = urllib.parse.urlencode(dict(subreddit=sub, after=cutoff_ts, sort="desc",
+            limit=15, fields="id,title,created_utc,subreddit,score,num_comments"))
+        data = fetch_json("https://arctic-shift.photon-reddit.com/api/posts/search?" + params, timeout=8)
+        if not data or not isinstance(data.get("data"), list):
+            if data is not None:
+                failed("Invalid Arctic Shift response")
+            if len(_failures) >= 3 or (_failures and _failures[-1].endswith(("403", "429"))):
+                break
+            continue
+        for post in data["data"]:
+            pid = post.get("id") or ""
+            created = post.get("created_utc")
+            title = clean(post.get("title"))
+            if (not re.fullmatch("[a-z0-9]+", pid) or not isinstance(created, (int, float))
+                    or not cutoff_ts <= created <= time.time() + 300
+                    or (post.get("subreddit") or "").lower() != sub.lower()
+                    or not title or title.lower() in ("[deleted]", "[removed]")):
+                continue
+            items.append(record("reddit", pid, title, f"https://www.reddit.com/r/{sub}/comments/{pid}/",
+                datetime.fromtimestamp(created, timezone.utc).isoformat(), subreddit=sub,
+                score=post.get("score"), comments=post.get("num_comments"), feed="arctic-shift"))
+    return items
+
+
 def fetch_reddit(cutoff_ts):
     token = reddit_oauth_token()
-    if token:
-        base, suffix = "https://oauth.reddit.com", ""
-        headers = {"Authorization": f"Bearer {token}"}
-    else:
-        print("  Reddit: no OAuth credentials; attempting public JSON endpoints")
-        base, suffix, headers = "https://www.reddit.com", ".json", {}
+    if not token:
+        print("  Reddit: using public Arctic Shift headlines")
+        return reddit_archive(cutoff_ts)
+    headers = {"Authorization": f"Bearer {token}"}
     items, seen = [], set()
     for sub in SUBREDDITS:
-        for endpoint in (f"r/{sub}/new{suffix}?limit=50", f"r/{sub}/top{suffix}?t=day&limit=25"):
-            data = fetch_json(f"{base}/{endpoint}", headers)
-            if not token and len(_failures) >= 3 and all(
-                    error == "www.reddit.com: HTTP 403" for error in _failures[-3:]):
-                print("  Reddit is denying public requests. Skipping remaining communities.")
-                return items
-            time.sleep(.4 if token else 1)
+        for endpoint in (f"r/{sub}/new?limit=50", f"r/{sub}/top?t=day&limit=25"):
+            data = fetch_json(f"https://oauth.reddit.com/{endpoint}", headers)
+            if data is None and _failures and _failures[-1].endswith(("401", "403", "429")):
+                return items + reddit_archive(cutoff_ts)
+            time.sleep(.4)
             for child in (data or {}).get("data", {}).get("children", []):
                 d = child.get("data", {})
                 pid = d.get("id")
@@ -231,38 +266,67 @@ def tracked_handles():
 
 
 def read_x_timeline(handle):
-    # rsrc can exit non-zero (e.g. a 404 on one FxTwitter page) yet still return the
-    # posts it already fetched, so parse items regardless of the exit code.
+    # rsrc may have valid results even if a later page failed. Never log its
+    # full output, environment or upstream response bodies.
     try:
         proc = subprocess.run(["rsrc", "x", "timeline", handle, "--limit", "20", "--max-requests", "2"],
-            capture_output=True, text=True, timeout=60, env={**os.environ, "RSRC_NO_UPDATE_CHECK": "1"})
-        if proc.returncode:
-            failed(f"X timeline {handle} exited {proc.returncode}")
-        return json.loads(proc.stdout or "{}").get("items") or []
-    except (subprocess.TimeoutExpired, json.JSONDecodeError) as exc:
-        failed(f"X timeline {handle} failed: {type(exc).__name__}")
-        return []
+            capture_output=True, text=True, timeout=30, env={**os.environ, "RSRC_NO_UPDATE_CHECK": "1"})
+        response = json.loads(proc.stdout or "{}")
+        error = response.get("error") or {}
+        reason = None
+        if proc.returncode or error or response.get("ok") is False:
+            match = re.search(r"HTTP [0-9]{3}", str(error.get("message", "")))
+            reason = match[0] if match else f"adapter exit {proc.returncode}"
+        return response.get("items") or [], reason
+    except (subprocess.TimeoutExpired, json.JSONDecodeError, OSError) as exc:
+        return [], type(exc).__name__
 
 
 def fetch_x(cutoff):
     if not shutil.which("rsrc"):
-        print("  rsrc not installed; skipping X timelines")
         return []
     handles = tracked_handles()
     items = []
     with ThreadPoolExecutor(max_workers=4) as pool:
-        for handle, posts in zip(handles, pool.map(read_x_timeline, handles)):
-            for post in posts:
-                url = post.get("url") or ""
-                published = iso_date(post.get("published_at"))
-                if "/status/" not in url or not published or datetime.fromisoformat(published) < cutoff:
-                    continue
-                text = post.get("text") or ""
-                author = post.get("author") or url.split("/")[3]
-                extra = {} if author.lower() == handle.lower() else {"reposted_by": handle}
-                items.append(record("x", post.get("id"), text[:140], url, published, text,
-                    author=author, engagement=post.get("engagement") or {}, **extra))
+        results = dict(zip(handles, pool.map(read_x_timeline, handles)))
+        # Known accounts sometimes return a transient 404. Space a second
+        # attempt out instead of immediately burning the same request budget.
+        retry = [h for h, (posts, reason) in results.items() if not posts and reason and
+                 (reason in ("HTTP 404", "TimeoutExpired") or reason.startswith("HTTP 5"))]
+        if retry and not any(reason == "HTTP 429" for _, reason in results.values()):
+            print(f"  X: retrying {len(retry)} unavailable timelines after 60s")
+            time.sleep(60)
+            results.update(zip(retry, pool.map(read_x_timeline, retry)))
+    for handle, (posts, reason) in results.items():
+        if reason:
+            failed(f"X timeline {handle}: {reason}")
+        for post in posts:
+            url = post.get("url") or ""
+            published = iso_date(post.get("published_at"))
+            if "/status/" not in url or not published or datetime.fromisoformat(published) < cutoff:
+                continue
+            text = post.get("text") or ""
+            author = post.get("author") or url.split("/")[3]
+            extra = {} if author.lower() == handle.lower() else {"reposted_by": handle}
+            items.append(record("x", post.get("id"), text[:140], url, published, text,
+                author=author, engagement=post.get("engagement") or {}, **extra))
     return items
+
+
+def recent_x(previous, cutoff, now, live):
+    """Retain only tracked, still-current, previously observed posts on a degraded run."""
+    tracked = {handle.lower() for handle in tracked_handles()}
+    seen = {row["url"] for row in live}
+    result = []
+    for row in previous:
+        if row.get("source") != "x" or not row.get("url") or row["url"] in seen:
+            continue
+        owner = row.get("reposted_by") or row.get("author") or ""
+        stamp = iso_date(row.get("published_at"))
+        if owner.lower() in tracked and stamp and cutoff <= datetime.fromisoformat(stamp) <= now:
+            result.append(dict(row, cached=True))
+            seen.add(row["url"])
+    return result
 
 
 def fetch_polymarket():
@@ -553,10 +617,13 @@ def fetch_github_trending():
     return out
 
 
-def fetch_gdelt():
+def fetch_gdelt(cutoff):
     params = urllib.parse.urlencode({"query": GDELT_QUERY, "mode": "ArtList", "format": "json", "sort": "DateDesc", "maxrecords": 75, "timespan": "14h"})
     data = fetch_json(f"https://api.gdeltproject.org/api/v2/doc/doc?{params}") or {}
     out = []
+    if not data.get("articles"):
+        print("  GDELT: DOC unavailable or empty, reading public GKG batches")
+        return [record(**row) for row in gdelt_feed.collect(cutoff)]
     for article in data.get("articles", []):
         out.append(record("gdelt", article.get("url"), article.get("title"), article.get("url"), article.get("seendate"),
             article.get("socialimage", ""), domain=article.get("domain"), language=article.get("language"), country=article.get("sourcecountry")))
@@ -633,7 +700,7 @@ def make_packet(snapshot):
                 continue
             row = bucket.popleft()
             item = {k: row[k] for k in ("id", "source", "url", "published_at",
-                    "author", "reposted_by", "publisher", "delayed_hours") if k in row}
+                    "author", "reposted_by", "publisher", "delayed_hours", "feed", "cached") if k in row}
             item["title"] = (row.get("title") or "")[:300]
             # GDELT's socialimage URL is not supporting prose.
             item["summary"] = "" if row["source"] == "gdelt" else (row.get("summary") or "")[:560]
@@ -713,7 +780,7 @@ def main():
         "sec_edgar": lambda: fetch_sec(cutoff),
         "github": lambda: fetch_github(cutoff),
         "github_trending": fetch_github_trending,
-        "gdelt": fetch_gdelt,
+        "gdelt": lambda: fetch_gdelt(cutoff),
         "newsapi": fetch_newsapi,
         "mediastack": fetch_mediastack,
     }
@@ -721,17 +788,31 @@ def main():
     for source, collector in collectors.items():
         print(f"collecting {source}...")
         rows, status, errors = collect_source(source, collector, now, next_history, previous_items)
+        info = {}
+        if source == "x" and status in ("partial", "failed", "disabled"):
+            cache = previous_items
+            if os.getenv("X_CACHE_FILE"):
+                cache = json.loads(Path(os.environ["X_CACHE_FILE"]).read_text())
+            retained = recent_x(cache, cutoff, now, rows)
+            if retained:
+                info["cached_count"] = len(retained)
+                print(f"  X: {len(rows)} live and {len(retained)} still in-window from prior collection")
+                status = "partial" if rows else "cached"
+                rows = rows + retained
+        if rows and rows[0].get("feed"):
+            info["feed"] = rows[0]["feed"]
         source_rows[source] = rows
-        health[source] = {"status": status, "count": len(rows), "errors": errors}
-        prefix = "::warning::" if status in ("failed", "partial") else ""
+        health[source] = {"status": status, "count": len(rows), "errors": errors, **info}
+        prefix = "::warning::" if errors else ""
         print(f"{prefix}{source}: {status}, {len(rows)} raw items, {errors} errors")
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as report:
             print("|Source|Status|Raw items|Errors|\n|---|---|---:|---:|", file=report)
             for source, h in health.items():
-                print(f"|{source}|{h['status']}|{h['count']}|{h['errors']}|", file=report)
+                detail = h.get("feed") or (f"{h['cached_count']} cached" if h.get("cached_count") else "")
+                print(f"|{source}|{h['status']} {detail}|{h['count']}|{h['errors']}|", file=report)
     all_items = normalize([item for rows in source_rows.values() for item in rows], cutoff)
-    if not any(item.get("published_at") and not item.get("delayed_hours") for item in all_items):
+    if not any(item.get("published_at") and not item.get("delayed_hours") and not item.get("cached") for item in all_items):
         raise SystemExit("No current, non-delayed records. Keeping the previous snapshot.")
     score_with_jev(all_items, previous_items)
     all_items.sort(key=lambda item: (

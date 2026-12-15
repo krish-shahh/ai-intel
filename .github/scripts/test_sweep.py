@@ -108,8 +108,58 @@ class HealthTests(unittest.TestCase):
     @patch("sweep.reddit_oauth_token", return_value=None)
     @patch("sweep.time.sleep")
     @patch("sweep.urllib.request.urlopen")
-    def test_reddit_stops_after_repeated_denials(self, request, sleep, oauth):
+    def test_reddit_stops_immediately_on_archive_denial(self, request, sleep, oauth):
         request.side_effect = HTTPError("https://www.reddit.com", 403, "", {}, None)
         result = sweep.collect_source("reddit", lambda: sweep.fetch_reddit(0), NOW, {}, [])
-        self.assertEqual(result, ([], "failed", 3))
-        self.assertEqual(request.call_count, 3)
+        self.assertEqual(result, ([], "failed", 1))
+        self.assertEqual(request.call_count, 1)
+
+    @patch("sweep.SUBREDDITS", ["LocalLLaMA"])
+    @patch("sweep.reddit_oauth_token", return_value=None)
+    @patch("sweep.fetch_json")
+    def test_archive_uses_original_links_and_only_recent_public_headlines(self, fetch, oauth):
+        row = dict(id="abc123", title="Local models", created_utc=1000, subreddit="LocalLLaMA",
+                   selftext="archived body")
+        fetch.return_value = {"data": [row, dict(row, created_utc=200), dict(row, title="[removed]"),
+                                       dict(row, subreddit="other"), dict(row, id="../bad")]}
+        items = sweep.fetch_reddit(900)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["url"], "https://www.reddit.com/r/LocalLLaMA/comments/abc123/")
+        self.assertEqual(items[0]["summary"], "")
+        self.assertIn("arctic-shift", fetch.call_args.args[0])
+
+    @patch("sweep.tracked_handles", return_value=["sama"])
+    def test_x_cache_preserves_dates_and_filters_untracked_and_old_posts(self, tracked):
+        current = dict(source="x", author="sama", url="https://x.com/sama/status/1",
+                       published_at=NOW.isoformat())
+        old = dict(current, published_at=(NOW-timedelta(hours=16)).isoformat(), url="old")
+        other = dict(current, author="other", url="other")
+        rows = sweep.recent_x([old, other, current, current], NOW-timedelta(hours=14), NOW, [])
+        self.assertEqual(rows, [dict(current, cached=True)])
+        self.assertEqual(sweep.recent_x([current], NOW-timedelta(hours=14), NOW, [current]), [])
+
+    @patch("sweep.shutil.which", return_value="rsrc")
+    @patch("sweep.tracked_handles", return_value=["sama"])
+    @patch("sweep.time.sleep")
+    @patch("sweep.subprocess.run")
+    def test_x_retries_upstream_404_once_and_keeps_partial_results(self, run, sleep, tracked, binary):
+        failure = Mock(returncode=1, stdout=json.dumps({"error": {"message": "HTTP 404"}}))
+        post = dict(url="https://x.com/sama/status/1", published_at=NOW.isoformat(), text="A post")
+        partial = Mock(returncode=1, stdout=json.dumps({"items": [post], "error": {"message": "HTTP 500"}}))
+        run.side_effect = [failure, partial]
+        rows, status, errors = sweep.collect_source("x", lambda: sweep.fetch_x(NOW), NOW, {}, [])
+        self.assertEqual((len(rows), status, errors), (1, "partial", 1))
+        sleep.assert_called_once_with(60)
+
+    @patch("sweep.time.sleep")
+    @patch("sweep.gdelt_feed.collect")
+    @patch("sweep.urllib.request.urlopen")
+    def test_gdelt_rate_limit_uses_bulk_after_bounded_backoff(self, get, bulk, sleep):
+        url = "https://api.gdeltproject.org/api/v2/doc/doc"
+        get.side_effect = [HTTPError(url, 429, "", {"Retry-After": "12"}, None),
+                           HTTPError(url, 429, "", {}, None)]
+        bulk.return_value = [dict(source="gdelt", source_id="1", title="AI", url="https://example.org",
+                                  published_at=NOW.isoformat(), feed="gkg")]
+        rows, status, errors = sweep.collect_source("gdelt", lambda: sweep.fetch_gdelt(NOW), NOW, {}, [])
+        self.assertEqual((rows[0]["feed"], status, errors), ("gkg", "partial", 1))
+        sleep.assert_called_once_with(12)

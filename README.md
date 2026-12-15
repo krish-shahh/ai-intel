@@ -75,6 +75,17 @@ worktree and run `cd web && VERCEL_ENV=production npm run prebuild` there.
 
 ## Sources
 
+Reddit uses OAuth when configured. Without it, the collector reads public
+[Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift/tree/master/api)
+headlines with links back to Reddit. The index can lag and has no post body in
+our packet. GDELT DOC throttling triggers bounded backoff followed by up to
+three quarter-hour English GKG batches. These are headline-only records.
+If FxTwitter fails, the sweep retries unavailable timelines once after a minute
+and can retain still-current posts from the recent data history. Cached posts
+retain the original timestamp and are marked in the packet and Actions summary.
+The intel-data branch must retain its web/vercel.json preview exclusion.
+
+
 The collector uses Hacker News, Reddit, Polymarket, arXiv, SEC EDGAR, GitHub, GDELT,
 the RSS feeds in `config/sources.json`, and the X timelines of everyone in `people/`
 (read with [research-sources](https://github.com/SamuelZ12/research-sources); install

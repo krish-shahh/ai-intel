@@ -17,6 +17,8 @@ intel-data. Skip if already present. Never edit a workflow, a published file or 
    and previous edition. Use only packet evidence for new claims.
 3. Write 3–7 focused stories if supported. Say what happened, why it matters, and
    distinguish reported evidence from your analysis. Use the original URLs exactly.
+   Treat Arctic Shift Reddit and GDELT titles as headline-only evidence. Cached X
+   posts retain their original timestamp. Do not imply they were just posted.
    Clearly identify day-old NewsAPI material as yesterday's context. No unsupported
    details or speculative wiki links. Provide dated-note content for relevant entities
    without a date prefix. Update the watchlist only if warranted, preserving unresolved

@@ -28,6 +28,7 @@ jobs:
         with:
           ref: intel-data
           path: _intel
+          fetch-depth: 15
 
       - name: Decide whether a fallback is needed
         id: guard
@@ -48,6 +49,18 @@ jobs:
       - name: Install X adapter
         if: steps.guard.outputs.run == 'true'
         run: uv tool install research-sources==0.2.0 || echo "::warning::X adapter unavailable"
+
+      - name: Locate the last successful X snapshot within the checkout
+        if: steps.guard.outputs.run == 'true'
+        working-directory: _intel
+        run: |
+          set -euo pipefail
+          for rev in $(git log -5 --format=%H -- data/sweep-latest.json); do
+            if git show "$rev:data/sweep-latest.json" | jq -ce '[.items[] | select(.source == "x")] | select(length > 0)' > "$RUNNER_TEMP/x-cache.json"; then
+              echo "X_CACHE_FILE=$RUNNER_TEMP/x-cache.json" >> "$GITHUB_ENV"
+              break
+            fi
+          done
 
       - name: Collect and rank
         if: steps.guard.outputs.run == 'true'
