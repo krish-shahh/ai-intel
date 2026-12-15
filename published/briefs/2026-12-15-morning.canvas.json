@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-15",
+  "session": "morning",
+  "tldr": "Claude can turn a personal idea into a phone widget without an app store submission.",
+  "stories": [
+    {
+      "id": "claude-widgets",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How does a Claude widget get onto your phone?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "claude",
+          "kind": "thing",
+          "label": "Claude",
+          "fact": "Claude lets users create custom widgets."
+        },
+        {
+          "id": "widget",
+          "kind": "thing",
+          "label": "Custom widget",
+          "fact": "TechCrunch describes the widgets as mini-apps."
+        },
+        {
+          "id": "phone",
+          "kind": "thing",
+          "label": "Your phone",
+          "fact": "The widgets run on iOS and Android devices."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How does a Claude widget get onto your phone?"
+        },
+        {
+          "say": "You can use Claude to create a custom widget. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "claude"
+            },
+            {
+              "actor": "widget"
+            },
+            {
+              "flow": [
+                "claude",
+                "widget"
+              ],
+              "label": "creates"
+            }
+          ]
+        },
+        {
+          "say": "That widget is a small app that runs on your iPhone or Android phone. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "phone"
+            },
+            {
+              "flow": [
+                "widget",
+                "phone"
+              ],
+              "label": "runs on"
+            }
+          ]
+        },
+        {
+          "say": "You can use it without submitting it to an app store. (TechCrunch)",
+          "draw": [
+            {
+              "stamp": "No submission",
+              "on": "widget"
+            }
+          ]
+        },
+        {
+          "say": "For a personal dashboard, how often can the widget refresh, and what access would it need on your phone?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Refresh frequency",
+          "near": "widget"
+        },
+        {
+          "label": "Required permissions",
+          "near": "phone"
+        }
+      ]
+    }
+  ]
+}
