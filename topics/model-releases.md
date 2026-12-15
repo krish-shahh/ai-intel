@@ -245,3 +245,5 @@ Model releases tracks new frontier and open models as they ship, along with thei
 - **2026-12-11 (evening)** OpenAI is rolling out GPT-6.3 Astra, a more efficient flagship that it says handles audio and video natively instead of via stills and transcripts (The Verge); no benchmarks in the excerpt. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
 
 - **2026-12-12** Türkiye released its BİLGE family of Turkish-language models on Dec. 11, built to run on developers' own systems (Hürriyet Daily News, yesterday); no sizes or benchmarks in the excerpt. [Hürriyet](https://www.hurriyetdailynews.com/turkiye-releases-bilge-models-for-turkish-language-ai-230443)
+
+- **2026-12-14 (evening)** The Verge: OpenAI's Skydive for ChatGPT on Mac runs on a new GPT-6.1 Terra model; no benchmarks in the excerpt. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
