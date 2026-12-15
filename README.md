@@ -100,13 +100,26 @@ AI. Briefs without a spec render as text.
 3. Optional manual fires: add `CLAUDE_AI_INTEL_ROUTINE_FIRE_TOKEN` as a repository
    secret and set `CLAUDE_ROUTINES_VIA_API=true` as a repository variable, then run the
    workflow from the Actions tab.
-4. For the pre-brief sweep, create a fine-grained GitHub token with **Actions:
+4. For the sweep and heartbeat, create a fine-grained GitHub token with **Actions:
    Read and write** on this repository only, and add it to the Vercel project as
-   `GITHUB_DISPATCH_TOKEN` (Production). The schedule appears under the project's
+   `GITHUB_DISPATCH_TOKEN` (Production). Both schedules appear under the project's
    **Schedules** tab after the next production deploy.
 
 For a fork, create a Claude routine with a cron schedule and replace the routine ID in
 `.github/workflows/fire-claude-routines.yml` with yours.
+
+## Monitoring and recovery
+
+Vercel dispatches the heartbeat at 9:30 AM and 8:30 PM New York time. GitHub cron
+also checks the most recent elapsed slot for each schedule. If the brief is still
+missing, the backup can send a second alert. To check a specific date, run
+**Brief heartbeat** manually with the New York date and session.
+
+The publisher sends the brief’s TL;DR and link in a separate **notify** job.
+If it fails, use **Re-run failed jobs** in Actions. A message ID in the log
+confirms ntfy accepted the push. Phone delivery depends on the subscription and
+device settings. The default topic `ai-intel` is public. To change it, set the
+`NTFY_TOPIC` Actions variable and subscribe to that same topic.
 
 ## Sources
 

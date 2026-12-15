@@ -616,6 +616,8 @@ def main():
             next_history[source] = now.isoformat()
         print(f"  {len(source_rows[source])} raw items")
     all_items = normalize([item for rows in source_rows.values() for item in rows], cutoff)
+    if not all_items:
+        raise SystemExit("Empty sweep. Keeping the previous snapshot.")
     score_with_jev(all_items, previous_items)
     all_items.sort(key=lambda item: (
         item.get("jev", {}).get("recommended", False),

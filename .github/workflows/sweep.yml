@@ -13,6 +13,11 @@ on:
 permissions:
   contents: write
 
+# A late backup and the Vercel dispatch write the same snapshot.
+concurrency:
+  group: sweep-main
+  cancel-in-progress: false
+
 jobs:
   sweep:
     runs-on: ubuntu-latest
@@ -50,7 +55,8 @@ jobs:
             exit 0
           fi
           git commit -m "sweep: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          for i in 1 2 3; do
+          for attempt in 1 2 3; do
+            echo "Sweep push attempt $attempt"
             git push origin main && exit 0
             git pull --rebase origin main
           done

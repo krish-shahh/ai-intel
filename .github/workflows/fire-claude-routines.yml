@@ -70,6 +70,10 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      brief_base: ${{ steps.publish.outputs.brief_base }}
+      source_sha: ${{ steps.publish.outputs.source_sha }}
+      published_sha: ${{ steps.publish.outputs.published_sha }}
     concurrency:
       group: publish-claude-routine-output
       cancel-in-progress: false
@@ -101,6 +105,8 @@ jobs:
               before_sha="$(git merge-base origin/main "$source_sha")"
             fi
           fi
+
+          echo "source_sha=$source_sha" >> "$GITHUB_OUTPUT"
 
           # Accept commits authored by the Claude routine only.
           while IFS= read -r author; do
@@ -188,24 +194,49 @@ jobs:
             fi
           done
 
-          echo "brief_path=$brief_path" >> "$GITHUB_OUTPUT"
           echo "brief_base=$(basename "$brief_path" .md)" >> "$GITHUB_OUTPUT"
-          echo "brief_summary=$(printf '%s' "$body" | sed -n '/[^[:space:]]/{p;q;}')" >> "$GITHUB_OUTPUT"
+          echo "published_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  notify:
+    needs: publish
+    if: needs.publish.outputs.brief_base != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.published_sha }}
+      - name: Notify about the published brief
+        env:
+          BRIEF_BASE: ${{ needs.publish.outputs.brief_base }}
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+        run: python3 .github/scripts/brief_ops.py notify "$BRIEF_BASE"
+
+  maintenance:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.published_sha || 'main' }}
 
       # The routine can only push to a fresh claude/* branch each run. Once its output is on
       # main the branch is dead weight, so remove it. A failed publish keeps the branch.
       - name: Delete published routine branch
         env:
           SOURCE_BRANCH: ${{ inputs.source_branch || github.ref_name }}
+          SOURCE_SHA: ${{ needs.publish.outputs.source_sha }}
         run: |
           if [[ "$SOURCE_BRANCH" == claude/* ]]; then
-            git push origin --delete "$SOURCE_BRANCH"
+            git push --force-with-lease="refs/heads/$SOURCE_BRANCH:$SOURCE_SHA" origin --delete "$SOURCE_BRANCH" ||
+              echo "::warning::Could not remove $SOURCE_BRANCH at the published revision"
           fi
 
       - name: Check source links
-        if: ${{ steps.publish.outputs.brief_path != '' }}
+        if: ${{ needs.publish.outputs.brief_base != '' }}
         env:
-          BRIEF: ${{ steps.publish.outputs.brief_path }}
+          BRIEF: briefs/${{ needs.publish.outputs.brief_base }}.md
         run: |
           set -uo pipefail
           mapfile -t urls < <(grep -oE 'https?://[^ )]+' "$BRIEF" | sed -E 's/[.,);]+$//' | sort -u)
@@ -219,18 +250,3 @@ jobs:
             case "$code" in 404|410|000) failed=1 ;; esac
           done
           [ "$failed" -eq 0 ] || echo "::warning::One or more source links may be unavailable."
-
-      - name: Notify about the published brief
-        if: ${{ steps.publish.outputs.brief_path != '' }}
-        env:
-          BRIEF_BASE: ${{ steps.publish.outputs.brief_base }}
-          SUMMARY: ${{ steps.publish.outputs.brief_summary }}
-        run: |
-          set -euo pipefail
-          link="https://ai-krish.vercel.app/briefs/${BRIEF_BASE}"
-          title="ai-intel · ${BRIEF_BASE}"
-          body="${SUMMARY:-New brief is up.}
-
-          ${link}"
-          curl -sS -m 20 -H "Title: ${title}" -H "Click: ${link}" \
-            -d "$body" "https://ntfy.sh/ai-intel"

@@ -6,6 +6,11 @@
     }
   },
   "schedules": {
+    "check-after-briefs": {
+      "schedule": "30 9,20 * * *",
+      "timezone": "America/New_York",
+      "function": "api/fire-sweep"
+    },
     "sweep-before-briefs": {
       "schedule": "15 8,19 * * *",
       "timezone": "America/New_York",

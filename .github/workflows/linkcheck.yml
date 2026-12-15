@@ -15,7 +15,7 @@ on:
       - 'briefs/**.md'
 
 env:
-  NTFY_TOPIC: ai-intel
+  NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
 
 jobs:
   linkcheck:
@@ -52,12 +52,7 @@ jobs:
           if [ "${#bad[@]}" -gt 0 ]; then
             echo "::warning::${#bad[@]} suspect link(s) in ${brief}"
             msg="$(printf '%s\n' "${#bad[@]} suspect link(s) in ${brief}:" "${bad[@]}")"
-            curl -s -m 20 \
-              -H "Title: ai-intel link check — ${brief##*/}" \
-              -H "Priority: high" \
-              -H "Tags: warning" \
-              -d "${msg}" \
-              "https://ntfy.sh/${NTFY_TOPIC}" || true
+            python3 .github/scripts/brief_ops.py links "$(basename "$brief" .md)" <<< "$msg"
             exit 1
           fi
 
