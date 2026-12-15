@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-12-15T00:20:27.089452+00:00",
+  "tldr": "OpenAI’s Skydive lets you speak to ChatGPT and have it click through Mac apps. Google is rolling out its Gemini agent in four countries. NVIDIA reports a training speed win on Vera Rubin. The missing measure for desktop agents is how often users have to step in.",
+  "stories": [
+    {
+      "heading": "Skydive lets ChatGPT act on spoken requests on a Mac",
+      "text": "TechCrunch reports that users can speak directly to OpenAI’s models through Skydive. The Verge says the update to ChatGPT for macOS uses GPT-6.1 Terra to click through apps. OpenAI says it can finish tasks faster than a person. Neither report gives a completion rate.\n\nFor teams testing [[agentic-ai]], I’d time the whole task, including corrections. A fast sequence of clicks can still cost time if a user has to check every step.",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Google rolls out its Gemini agent in four countries",
+      "text": "Google is making its Gemini agent available in the US, Canada, Australia and South Korea, according to TechCrunch. The Verge compares the redesign to Meta’s Muse and says Google initially limited its earlier Gemini Spark agent to AI Ultra subscribers.\n\nFor a team planning an [[agentic-ai]] pilot, the open question is which subscriptions qualify. The country list alone can’t tell you who on the team has access.",
+      "urls": [
+        "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "NVIDIA reports a training speed win on Vera Rubin",
+      "text": "[[nvidia]] says the fastest reinforcement learning runs on Vera Rubin in MLPerf Training v6.1 used TensorRT LLM to generate the examples the model learns from. The company reports time to train, and the excerpt gives no margin of victory.\n\nThe useful question for the [[ai-datacenter-stack]] is how much time the software saves on the same hardware. A comparison that changes only the component generating examples would help isolate its contribution.",
+      "urls": [
+        "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/feed/"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "topics/ai-datacenter-stack"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/agentic-ai",
+      "text": "TechCrunch reports that Skydive lets users control their computers by speaking directly to OpenAI’s models.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Google is rolling out its Gemini agent in the US, Canada, Australia and South Korea, according to TechCrunch.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "NVIDIA reports that the fastest MLPerf Training v6.1 reinforcement learning runs on Vera Rubin used TensorRT LLM as the rollout engine.",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/feed/"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "NVIDIA’s Vera Rubin training results pair the hardware with TensorRT LLM for generating training examples.",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/feed/"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-14",
+    "session": "evening",
+    "tldr": "Skydive turns speech into clicks. How much work does the user still have to do?",
+    "stories": [
+      {
+        "id": "skydive",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How does a spoken request turn into clicks on a Mac?",
+        "sources": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+          },
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+          }
+        ],
+        "actors": [
+          {
+            "id": "speaker",
+            "kind": "people",
+            "label": "Mac user",
+            "fact": "Skydive accepts spoken requests."
+          },
+          {
+            "id": "terra",
+            "kind": "thing",
+            "label": "GPT-6.1 Terra",
+            "fact": "This model powers Skydive in ChatGPT for macOS."
+          },
+          {
+            "id": "apps",
+            "kind": "thing",
+            "label": "Mac apps",
+            "fact": "Skydive can click through apps."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How does a spoken request turn into clicks on a Mac?"
+          },
+          {
+            "say": "A person using Skydive can speak directly to OpenAI’s models. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "speaker"
+              }
+            ]
+          },
+          {
+            "say": "In ChatGPT for macOS, GPT-6.1 Terra powers Skydive. (The Verge)",
+            "draw": [
+              {
+                "actor": "terra"
+              },
+              {
+                "flow": [
+                  "speaker",
+                  "terra"
+                ],
+                "label": "spoken request"
+              }
+            ]
+          },
+          {
+            "say": "Skydive can click through apps. OpenAI says it can finish tasks faster than a person. (The Verge)",
+            "draw": [
+              {
+                "actor": "apps"
+              },
+              {
+                "flow": [
+                  "terra",
+                  "apps"
+                ],
+                "label": "clicks"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: Count the time a person spends checking and correcting the result, too.",
+            "draw": [
+              {
+                "note": "Include correction time",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "How often does the user have to step in? How long does the whole task take?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "user interventions",
+            "near": "speaker"
+          },
+          {
+            "label": "total task time",
+            "near": "apps"
+          }
+        ]
+      }
+    ]
+  }
+}
