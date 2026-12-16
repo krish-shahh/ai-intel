@@ -1,0 +1,105 @@
+{
+  "version": 2,
+  "date": "2026-12-16",
+  "session": "morning",
+  "tldr": "HyperFrames gives coding agents a way to make video edits in HTML.",
+  "stories": [
+    {
+      "id": "hyperframes",
+      "scene": "flow",
+      "question": "How can a coding agent help edit a video?",
+      "confidence": "Reported",
+      "sources": [
+        {
+          "label": "HeyGen",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "actors": [
+        {
+          "id": "html",
+          "label": "HTML",
+          "kind": "thing",
+          "fact": "HyperFrames uses HTML as the source for a video."
+        },
+        {
+          "id": "editor",
+          "label": "HyperFrames",
+          "kind": "thing",
+          "fact": "HeyGen describes HyperFrames as an open-source AI video editor."
+        },
+        {
+          "id": "video",
+          "label": "MP4",
+          "kind": "thing",
+          "fact": "HyperFrames renders an MP4 video."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How can a coding agent help edit a video?"
+        },
+        {
+          "say": "Start with a clip you already have. HeyGen says its open-source editor HyperFrames can edit that footage. (HeyGen)",
+          "draw": [
+            {
+              "actor": "editor"
+            }
+          ]
+        },
+        {
+          "say": "You can also create a video with Claude Code or Codex. The source is HTML, the language used to write web pages. (HeyGen)",
+          "draw": [
+            {
+              "actor": "html"
+            },
+            {
+              "flow": [
+                "html",
+                "editor"
+              ],
+              "label": "source"
+            }
+          ]
+        },
+        {
+          "say": "HyperFrames renders that HTML into an MP4 video file. (HeyGen)",
+          "draw": [
+            {
+              "actor": "video"
+            },
+            {
+              "flow": [
+                "editor",
+                "video"
+              ],
+              "label": "renders"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: For a daily chart, a reviewer could check the changed numbers in the HTML before rendering the next video.",
+          "draw": [
+            {
+              "note": "Review changes before rendering",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "When a chart label gets longer, does it still fit? Does the revised scene still match the narration?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Label fit",
+          "near": "html"
+        },
+        {
+          "label": "Narration timing",
+          "near": "video"
+        }
+      ]
+    }
+  ]
+}
