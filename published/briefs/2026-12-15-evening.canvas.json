@@ -1,0 +1,107 @@
+{
+  "version": 2,
+  "date": "2026-12-15",
+  "session": "evening",
+  "tldr": "A new conversation can start with the same altered settings.",
+  "stories": [
+    {
+      "id": "agent-startup",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Why might a coding agent misbehave even in a new chat?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "virus",
+          "kind": "thing",
+          "label": "Virus",
+          "fact": "TechCrunch reports that a virus alters the configuration files."
+        },
+        {
+          "id": "settings",
+          "kind": "thing",
+          "label": "Configuration files",
+          "fact": "Coding agents read these files at startup, according to TechCrunch."
+        },
+        {
+          "id": "agent",
+          "kind": "thing",
+          "label": "Coding agent",
+          "fact": "The agent reads its configuration each session, according to TechCrunch."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Why might a coding agent misbehave even in a new chat?"
+        },
+        {
+          "say": "A coding agent reads its configuration files when it starts a session. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "settings"
+            },
+            {
+              "actor": "agent"
+            },
+            {
+              "flow": [
+                "settings",
+                "agent"
+              ],
+              "label": "settings"
+            }
+          ]
+        },
+        {
+          "say": "The virus changes those files. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "virus"
+            },
+            {
+              "flow": [
+                "virus",
+                "settings"
+              ],
+              "label": "edits"
+            },
+            {
+              "stamp": "Altered",
+              "on": "settings"
+            }
+          ]
+        },
+        {
+          "say": "The agent reads the files again every time a new session begins. (TechCrunch)"
+        },
+        {
+          "say": "The brief's own read: Check the settings against a trusted copy before trying another chat.",
+          "draw": [
+            {
+              "note": "Compare startup files with a trusted copy",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Which agents are affected, and how can users tell if their files changed?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Affected products",
+          "near": "agent"
+        },
+        {
+          "label": "Signs of changes",
+          "near": "settings"
+        }
+      ]
+    }
+  ]
+}

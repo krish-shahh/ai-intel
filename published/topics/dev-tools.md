@@ -140,5 +140,7 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-15 (evening)** TechCrunch reports that a virus alters configuration files that coding agents read at the start of every session. [techcrunch-ai](<https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/>)
+
 - **2026-12-15 (morning)** TechCrunch reports that Claude users can create custom iOS and Android widgets without submitting them to an app store. [techcrunch-ai](<https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/>)
 
