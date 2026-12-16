@@ -17,5 +17,3 @@ export default function GraphPage() {
     </>
   );
 }
-
-export const revalidate = 300;

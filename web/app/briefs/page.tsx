@@ -49,5 +49,3 @@ export default function BriefsPage() {
     </div>
   );
 }
-
-export const revalidate = 300;

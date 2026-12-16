@@ -17,4 +17,4 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
   return <CollectionDetail name="topics" slug={slug} />;
 }
 
-export const revalidate = 300;
+export const dynamicParams = false;

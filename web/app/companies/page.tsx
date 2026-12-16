@@ -6,5 +6,3 @@ export const metadata: Metadata = { title: 'Companies' };
 export default function CompaniesPage() {
   return <CollectionList name="companies" heading="Companies" />;
 }
-
-export const revalidate = 300;

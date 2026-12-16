@@ -17,4 +17,4 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   return <CollectionDetail name="companies" slug={slug} />;
 }
 
-export const revalidate = 300;
+export const dynamicParams = false;

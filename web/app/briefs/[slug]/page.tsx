@@ -62,4 +62,4 @@ export default async function BriefPage({ params }: { params: Promise<{ slug: st
   );
 }
 
-export const revalidate = 300;
+export const dynamicParams = false;

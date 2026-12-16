@@ -24,6 +24,15 @@ checks for an HTTP 200 response at the exact edition URL with a matching
 and the publication job, including production verification, succeeds.
 A link warning concerns an article cited in the brief.
 
+### Empty homepage or missing archives
+
+The reader builds static pages from the vault during deployment. Each publication
+triggers a fresh build. Keep timed revalidation off because the runtime may lack
+the Markdown files needed to render those pages again. The postbuild check
+verifies that the homepage has a brief and every vault page is prerendered
+without timed revalidation. If a page disappears after verification, inspect
+the production build log and the live homepage as well as the edition URL.
+
 ### Retry publication
 
 In [Publish and verify brief](https://github.com/krish-shahh/ai-intel/actions/workflows/heartbeat.yml),

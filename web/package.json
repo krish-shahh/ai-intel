@@ -6,6 +6,7 @@
     "dev": "next dev",
     "prebuild": "python3 scripts/load_published.py",
     "build": "next build",
+    "postbuild": "node scripts/check_static_vault.mjs",
     "start": "next start",
     "lint": "next lint"
   },

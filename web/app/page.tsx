@@ -51,5 +51,3 @@ export default function HomePage() {
     </ArticleLayout>
   );
 }
-
-export const revalidate = 300;
