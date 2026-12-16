@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-12-16T00:20:26.592898+00:00",
+  "tldr": "A virus targets settings that coding agents reread every session. Harbor reportedly processes over 600 trillion tokens a week for agent tests. Nvidia released an open-weight decision model, and Gemini made desktop control free on Mac.",
+  "stories": [
+    {
+      "heading": "A fresh coding session can inherit a compromised setup",
+      "text": "TechCrunch reports that a virus changes configuration files that coding agents read every time they start a session. For [[dev-tools]] teams investigating odd behavior, a fresh chat can be a misleading test. The agent can still read the same altered settings. I’d compare the startup files with a known good version before rerunning the task. The report doesn’t identify affected products in the available excerpt.",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Harbor’s token count measures activity. What measures progress?",
+      "text": "Latent Space, in a post reposted by [[swyx]], says Harbor processes over 600 trillion tokens a week for agent evaluations. The podcast also reports that the Terminal-Bench team announced Manifest with a $60 million seed round. Investor a16z confirms it co-led the round. Separately, TechCrunch asks how much useful work groups of agents actually finish. For [[ai-research]] teams comparing two coding agents, I’d give both the same set of bugs and count fixes that pass independent tests. Then divide total token spend, including failed attempts, by that count.",
+      "urls": [
+        "https://x.com/latentspacepod/status/2132961948774056170",
+        "https://www.a16z.news/p/investing-in-manifest",
+        "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      ],
+      "entities": [
+        "people/swyx",
+        "topics/ai-research"
+      ]
+    },
+    {
+      "heading": "Nvidia gives agents a model for small decisions",
+      "text": "[[nvidia]] describes Nemotron 3.5 Decision as a model for judgments such as which tool an agent should use and whether an action is safe to run. TechCrunch calls it the company’s first open-weight decision model. For teams building [[agentic-ai]] systems, that makes tool selection an interesting target for a separate test. Replay the same requests with a fixed set of tools and measure both wrong choices and added delay. The announcement alone doesn’t establish whether better choices justify the delay.",
+      "urls": [
+        "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/feed/",
+        "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Gemini’s Mac app lets you watch a desktop task from chat",
+      "text": "Google says computer use is now free in the macOS Gemini app, according to The Verge. Gemini works in a background window while a live preview appears in the chat. One example involves taking specifications from a PDF and entering them on the web. For a first test, I’d check whether you can catch a misplaced value before submission. Seeing the work and having a chance to stop it are separate capabilities.",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Nvidia reportedly pauses some China shipments",
+      "text": "TechCrunch reports that [[nvidia]] is pausing shipments of several AI chips to China even though US export rules still permit those sales. For anyone planning capacity, the distinction is practical. A chip can be legal to buy and still lack a delivery date. The report doesn’t specify which models are affected or when shipments might resume.",
+      "urls": [
+        "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      ],
+      "entities": [
+        "companies/nvidia"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "TechCrunch reports that a virus alters configuration files that coding agents read at the start of every session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "entity": "people/swyx",
+      "text": "Reposted Latent Space’s account of Harbor’s evaluation volume and the Terminal-Bench team’s launch of Manifest.",
+      "url": "https://x.com/latentspacepod/status/2132961948774056170"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "Latent Space reports that Harbor processes more than 600 trillion tokens a week for agent evaluations.",
+      "url": "https://x.com/latentspacepod/status/2132961948774056170"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "TechCrunch reports that Nvidia released its first open-weight decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Nvidia describes tool selection and action safety as use cases for Nemotron 3.5 Decision.",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/feed/"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "The Verge reports that Gemini’s free Mac computer-use feature shows a live preview of background work in chat.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "TechCrunch reports a pause in shipments of several AI chips to China despite continued US permission to sell them.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-15",
+    "session": "evening",
+    "tldr": "A new conversation can start with the same altered settings.",
+    "stories": [
+      {
+        "id": "agent-startup",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "Why might a coding agent misbehave even in a new chat?",
+        "sources": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+          }
+        ],
+        "actors": [
+          {
+            "id": "virus",
+            "kind": "thing",
+            "label": "Virus",
+            "fact": "TechCrunch reports that a virus alters the configuration files."
+          },
+          {
+            "id": "settings",
+            "kind": "thing",
+            "label": "Configuration files",
+            "fact": "Coding agents read these files at startup, according to TechCrunch."
+          },
+          {
+            "id": "agent",
+            "kind": "thing",
+            "label": "Coding agent",
+            "fact": "The agent reads its configuration each session, according to TechCrunch."
+          }
+        ],
+        "beats": [
+          {
+            "say": "Why might a coding agent misbehave even in a new chat?"
+          },
+          {
+            "say": "A coding agent reads its configuration files when it starts a session. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "settings"
+              },
+              {
+                "actor": "agent"
+              },
+              {
+                "flow": [
+                  "settings",
+                  "agent"
+                ],
+                "label": "settings"
+              }
+            ]
+          },
+          {
+            "say": "The virus changes those files. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "virus"
+              },
+              {
+                "flow": [
+                  "virus",
+                  "settings"
+                ],
+                "label": "edits"
+              },
+              {
+                "stamp": "Altered",
+                "on": "settings"
+              }
+            ]
+          },
+          {
+            "say": "The agent reads the files again every time a new session begins. (TechCrunch)"
+          },
+          {
+            "say": "The brief's own read: Check the settings against a trusted copy before trying another chat.",
+            "draw": [
+              {
+                "note": "Compare startup files with a trusted copy",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Which agents are affected, and how can users tell if their files changed?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Affected products",
+            "near": "agent"
+          },
+          {
+            "label": "Signs of changes",
+            "near": "settings"
+          }
+        ]
+      }
+    ]
+  }
+}
