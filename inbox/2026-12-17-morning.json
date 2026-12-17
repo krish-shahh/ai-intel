@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-17T13:20:32.448175+00:00",
+  "tldr": "Former OpenAI and Anthropic researchers allege competitive pressure weakened safety checks. Passenger pairs a .NET debugger with an agent server, and Boris Cherny says some engineers are saving features for better models.",
+  "stories": [
+    {
+      "heading": "Who decides when a model is safe to release?",
+      "text": "TechCrunch reports that former OpenAI and Anthropic researchers allege in sworn statements that the labs bent safety standards to stay competitive. They raise a specific concern about self-policing. Employees who judge whether a model is ready may also have a financial stake in its release.\n\nYesterday’s context from Yahoo on December 16 helps explain the stakes. Four state attorneys general asked a court to require additional safeguards before companies release new models. The reports describe allegations and a request for court action. Neither establishes that a judge has ruled. One useful test would be to compare the safety criteria set before a model was evaluated with the criteria used to approve its release.",
+      "urls": [
+        "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "https://www.yahoo.com/news/politics/articles/four-states-sue-ai-companies-131451404.html"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Passenger brings coding agents into a .NET editor",
+      "text": "Passenger’s GitHub listing describes an open-source C# and .NET editor for Windows, macOS and Linux. It includes a debugger with Hot Reload, a CPU and memory profiler and a Model Context Protocol server that connects coding agents to the editor.\n\nFor teams evaluating [[dev-tools]], the key question is which operations the server exposes. Try pausing at a breakpoint and asking an agent for the value of a local variable. The listing establishes that both tools exist. It leaves open whether an agent can inspect that live session.",
+      "urls": [
+        "https://github.com/Zaneris/passenger"
+      ],
+      "entities": [
+        "topics/dev-tools",
+        "topics/oss"
+      ]
+    },
+    {
+      "heading": "A read-only way to check API calls",
+      "text": "A Reddit headline describes a free, open-source server that lets [[claude-code]] and Cursor consult local documentation. The author wants to stop assistants from guessing how an API works. The headline provides no accuracy results.\n\nA useful trial would start with a method whose parameters changed between library versions. Give the assistant the same task twice, once with access to the installed version’s documentation and once without. Check which calls actually run.",
+      "urls": [
+        "https://www.reddit.com/r/cursor/comments/1yn1u8k/"
+      ],
+      "entities": [
+        "topics/claude-code"
+      ]
+    },
+    {
+      "heading": "When is a feature worth postponing?",
+      "text": "Boris Cherny [[bcherny]] says on X that people on his team sometimes put off a feature for a month or two because they expect a newer model to build it faster and better. That’s an observation about planning. The future time savings are still a bet.\n\nFor a backlog review, ask what users lose during the wait. A rarely used internal shortcut might be easy to defer. A fix that saves the whole team ten minutes every day starts paying off as soon as it ships.",
+      "urls": [
+        "https://x.com/bcherny/status/2133385146942529738"
+      ],
+      "entities": [
+        "people/bcherny"
+      ]
+    },
+    {
+      "heading": "Qwen4’s reported 11.7-point gain needs a scoring rule",
+      "text": "A LocalLLaMA headline claims Qwen4-35B-A3B went from 58.3% to 70.0% on AIME 2026 after 80 steps of reinforcement learning. A MachineLearning headline describes the same gain and mentions two scoring methods. Both records are headlines only, so count this as one [[ai-research]] claim awaiting replication.\n\nThe distinction matters. A model can solve a problem once in 16 tries and still struggle to solve it four times in a row. Before treating the gain as evidence of more reliable answers, check which rule produced each score and whether both runs had the same allowance for retries.",
+      "urls": [
+        "https://www.reddit.com/r/LocalLLaMA/comments/1yn1lrf/",
+        "https://www.reddit.com/r/MachineLearning/comments/1yn1pxj/"
+      ],
+      "entities": [
+        "topics/ai-research"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "Passenger lists a debugger, a profiler and an MCP server for coding agents in its .NET editor.",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "entity": "topics/oss",
+      "text": "Passenger describes its cross-platform C# and .NET editor as open source.",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "entity": "topics/claude-code",
+      "text": "A Reddit headline describes a local read-only documentation server for Claude Code and Cursor without reporting accuracy results.",
+      "url": "https://www.reddit.com/r/cursor/comments/1yn1u8k/"
+    },
+    {
+      "entity": "people/bcherny",
+      "text": "Cherny says some teammates defer features for a month or two in anticipation of more capable models.",
+      "url": "https://x.com/bcherny/status/2133385146942529738"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "A Reddit headline claims Qwen4-35B-A3B improved from 58.3% to 70.0% on AIME 2026 after 80 reinforcement learning steps.",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn1lrf/"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-17",
+    "session": "morning",
+    "tldr": "A local documentation server gives a coding assistant a way to look up API calls.",
+    "stories": [
+      {
+        "id": "local-docs",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How can a coding agent check an API before using it?",
+        "sources": [
+          {
+            "label": "Reddit headline",
+            "url": "https://www.reddit.com/r/cursor/comments/1yn1u8k/"
+          }
+        ],
+        "actors": [
+          {
+            "id": "agent",
+            "kind": "thing",
+            "label": "Claude Code",
+            "entity": "claude-code",
+            "fact": "The author names Claude Code and Cursor as clients for the server."
+          },
+          {
+            "id": "docs",
+            "kind": "thing",
+            "label": "Local docs server",
+            "fact": "The author describes the server as read-only and open source."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How can a coding agent check an API before using it?"
+          },
+          {
+            "say": "A developer wants Claude Code to stop guessing how to call software functions. (Reddit headline)",
+            "draw": [
+              {
+                "actor": "agent"
+              }
+            ]
+          },
+          {
+            "say": "The developer built a local server to supply documentation to the assistant. (Reddit headline)",
+            "draw": [
+              {
+                "actor": "docs"
+              },
+              {
+                "flow": [
+                  "docs",
+                  "agent"
+                ],
+                "label": "API docs"
+              }
+            ]
+          },
+          {
+            "say": "The server offers read-only access. The developer says it also works with Cursor. (Reddit headline)",
+            "draw": [
+              {
+                "stamp": "Read only",
+                "on": "docs"
+              }
+            ]
+          },
+          {
+            "say": "Does the server have the right documentation for the installed version? Does the assistant make fewer mistakes when it can read it?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Version coverage",
+            "near": "docs"
+          },
+          {
+            "label": "API error rate",
+            "near": "agent"
+          }
+        ]
+      }
+    ]
+  }
+}
