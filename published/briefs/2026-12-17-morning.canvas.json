@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "date": "2026-12-17",
+  "session": "morning",
+  "tldr": "A local documentation server gives a coding assistant a way to look up API calls.",
+  "stories": [
+    {
+      "id": "local-docs",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How can a coding agent check an API before using it?",
+      "sources": [
+        {
+          "label": "Reddit headline",
+          "url": "https://www.reddit.com/r/cursor/comments/1yn1u8k/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "agent",
+          "kind": "thing",
+          "label": "Claude Code",
+          "entity": "claude-code",
+          "fact": "The author names Claude Code and Cursor as clients for the server."
+        },
+        {
+          "id": "docs",
+          "kind": "thing",
+          "label": "Local docs server",
+          "fact": "The author describes the server as read-only and open source."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How can a coding agent check an API before using it?"
+        },
+        {
+          "say": "A developer wants Claude Code to stop guessing how to call software functions. (Reddit headline)",
+          "draw": [
+            {
+              "actor": "agent"
+            }
+          ]
+        },
+        {
+          "say": "The developer built a local server to supply documentation to the assistant. (Reddit headline)",
+          "draw": [
+            {
+              "actor": "docs"
+            },
+            {
+              "flow": [
+                "docs",
+                "agent"
+              ],
+              "label": "API docs"
+            }
+          ]
+        },
+        {
+          "say": "The server offers read-only access. The developer says it also works with Cursor. (Reddit headline)",
+          "draw": [
+            {
+              "stamp": "Read only",
+              "on": "docs"
+            }
+          ]
+        },
+        {
+          "say": "Does the server have the right documentation for the installed version? Does the assistant make fewer mistakes when it can read it?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Version coverage",
+          "near": "docs"
+        },
+        {
+          "label": "API error rate",
+          "near": "agent"
+        }
+      ]
+    }
+  ]
+}
