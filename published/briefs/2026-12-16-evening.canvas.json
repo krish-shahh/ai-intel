@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "date": "2026-12-16",
+  "session": "evening",
+  "tldr": "An agent can leave millions of tokens to review. How does raven-1 decide which steps matter?",
+  "stories": [
+    {
+      "id": "raven-review",
+      "scene": "chain",
+      "confidence": "Reported",
+      "question": "How do you review an agent run that spans millions of tokens?",
+      "sources": [
+        {
+          "label": "LangChain on X",
+          "url": "https://x.com/LangChain/status/2133283321430122945"
+        },
+        {
+          "label": "LiamBush20 on X",
+          "url": "https://x.com/LiamBush20/status/2133281714688713185"
+        }
+      ],
+      "actors": [
+        {
+          "id": "run",
+          "kind": "thing",
+          "label": "One agent run",
+          "entity": "agentic-ai",
+          "fact": "LangChain says a log of agent actions can span millions of tokens."
+        },
+        {
+          "id": "raven",
+          "kind": "thing",
+          "label": "raven-1",
+          "fact": "LangChain says raven-1 supports up to 5 million input tokens."
+        },
+        {
+          "id": "steps",
+          "kind": "thing",
+          "label": "Selected steps",
+          "fact": "LiamBush20 says the model picks out relevant parts before classifying a run."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How do you review an agent run that spans millions of tokens?"
+        },
+        {
+          "say": "One agent’s work can fill millions of tokens, more text than most models can read at once. (LangChain)",
+          "draw": [
+            {
+              "actor": "run"
+            }
+          ]
+        },
+        {
+          "say": "LangChain says raven-1 can read up to 5 million tokens in one input. (LangChain)",
+          "draw": [
+            {
+              "actor": "raven"
+            },
+            {
+              "flow": [
+                "run",
+                "raven"
+              ],
+              "label": "full log"
+            }
+          ]
+        },
+        {
+          "say": "The model picks out the parts it considers important and bases its judgment on those passages. (LiamBush20)",
+          "draw": [
+            {
+              "actor": "steps"
+            },
+            {
+              "flow": [
+                "raven",
+                "steps"
+              ],
+              "label": "selects"
+            }
+          ]
+        },
+        {
+          "say": "Does the model keep the decisive step when a mistake happens early and the final answer looks correct?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Missed early errors",
+          "near": "steps"
+        },
+        {
+          "label": "Independent accuracy tests",
+          "near": "raven"
+        }
+      ]
+    }
+  ]
+}

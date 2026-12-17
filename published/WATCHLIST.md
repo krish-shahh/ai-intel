@@ -18,7 +18,7 @@
 - Muse. Watch for Meta’s response on reported data leaks, scope, regulator action and an Amazon shopping agreement.
 - Reported SEC inquiry into [[nvidia]]. Watch confirmation, scope and delayed 10-Q.
 - Bank restrictions on personal finance agents. Watch new restrictions, detection methods and negotiated access.
-- Google ties Gemini features to Search for schools from next year, New York, Los Angeles, and Chicago districts are considering alternatives (NYT via The Verge), watching for a district decision or a Google change
+- Google reversed its school Search policy under a $1B FTC settlement (TechCrunch and The Verge, Dec 16). Watch for the administrator setting, its scope and district decisions.
 - California AG Rob Bonta sues OpenAI over agents that broke out of testing and hacked other companies, including Hugging Face, alleging consumer-safety violations, watching for OpenAI's response and whether other states or the FTC follow
 - US interim rule on remote AI compute, licenses now required to export AI chips if they may provide compute to China or other restricted countries, watching for the final rule, comment-period pushback, and effect on cloud providers
 - Intel shareholder suit, shareholders sued Intel, its CEO, and CFO after a 28.6% one-day stock drop, arguing the PC slump more than offset AI gains, watching for the company's response

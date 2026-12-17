@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-16 (evening)** LangChain says raven-1 can evaluate agent runs with up to 5 million input tokens. [x](<https://x.com/LangChain/status/2133283321430122945>)
+
 - **2026-12-15 (evening)** The Verge reports that Gemini’s free Mac computer-use feature shows a live preview of background work in chat. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free>)
 
 - **2026-12-15 (evening)** Nvidia describes tool selection and action safety as use cases for Nemotron 3.5 Decision. [nvidia-developer-blog](<https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/feed/>)

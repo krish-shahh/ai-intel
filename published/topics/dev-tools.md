@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-16 (evening)** The [[nvidia]] developer blog highlights executable scripts as a reason to review coding agent skills before installation. [nvidia-developer-blog](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/feed/>)
+
 - **2026-12-16 (morning)** Obviyus reports that OpenClaw restarted with 10,000 sessions in 7.3 seconds, down from 50.8 seconds. [x](<https://x.com/obviyus/status/2133045702846500912>)
 
 - **2026-12-15 (evening)** TechCrunch reports that a virus alters configuration files that coding agents read at the start of every session. [techcrunch-ai](<https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/>)
