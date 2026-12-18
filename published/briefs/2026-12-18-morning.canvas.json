@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "date": "2026-12-18",
+  "session": "morning",
+  "tldr": "Entergy wants seven gas plants for one Meta data center. Who picks up the bill?",
+  "stories": [
+    {
+      "id": "louisiana-power",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Who could pay to power Meta’s Louisiana data center?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        }
+      ],
+      "actors": [
+        {
+          "id": "meta",
+          "kind": "company",
+          "label": "Meta",
+          "fact": "Meta plans a data center in rural Louisiana."
+        },
+        {
+          "id": "plants",
+          "kind": "thing",
+          "label": "Seven gas plants",
+          "fact": "Entergy wants to build seven gas-fired plants for the data center."
+        },
+        {
+          "id": "homes",
+          "kind": "people",
+          "label": "Local households",
+          "fact": "The Verge reports that nearby residents could face higher electricity bills."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Who could pay to power Meta’s Louisiana data center?"
+        },
+        {
+          "say": "Meta plans a data center in rural Louisiana. (The Verge)",
+          "draw": [
+            {
+              "actor": "meta"
+            }
+          ]
+        },
+        {
+          "say": "Entergy wants to build seven new gas-fired plants to power that one site. (The Verge)",
+          "draw": [
+            {
+              "actor": "plants"
+            },
+            {
+              "flow": [
+                "plants",
+                "meta"
+              ],
+              "label": "power"
+            }
+          ]
+        },
+        {
+          "say": "If the utility recovers construction costs through local electricity rates, nearby residents could see higher bills. (The Verge)",
+          "draw": [
+            {
+              "actor": "homes"
+            },
+            {
+              "flow": [
+                "homes",
+                "plants"
+              ],
+              "label": "possible payments"
+            }
+          ]
+        },
+        {
+          "say": "How much of the construction bill would Meta cover, and what share, if any, would fall to households?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Meta’s share",
+          "near": "meta"
+        },
+        {
+          "label": "Household rates",
+          "near": "homes"
+        }
+      ]
+    }
+  ]
+}

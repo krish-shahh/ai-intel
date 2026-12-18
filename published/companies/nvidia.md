@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-18 (morning)** Biztoc relayed Bloomberg’s report that Anthropic was discussing $17 billion in financing with lenders to purchase Nvidia AI chips. [newsapi](<https://biztoc.com/x/4cba60e3e0daea11>)
+
 - **2026-12-17 (evening)** The Verge reports that senators from both parties questioned Howard Lutnick over suspected smuggling of Nvidia chips into China. [the-verge](<https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing>)
 
 - **2026-12-16 (evening)** [[nvidia]] described packaging agent skills in a verifiable Open Container Initiative format. [nvidia-developer-blog](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/feed/>)

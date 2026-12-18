@@ -250,6 +250,8 @@ Model releases tracks new frontier and open models as they ship, along with thei
 
 ## Recent
 
+- **2026-12-18 (morning)** TechCrunch reports that Thinking Machines launched its real-time AI model in limited preview. [techcrunch-ai](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)
+
 - **2026-12-17 (evening)** TechCrunch reports that Mistral released two smaller open-weight models aimed at competing with Chinese alternatives on performance and efficiency. [techcrunch-ai](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)
 
 - **2026-12-16 (evening)** TechCrunch reported that Google launched Titanium, its first dedicated frontier cybersecurity model. [techcrunch-ai](<https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/>)
