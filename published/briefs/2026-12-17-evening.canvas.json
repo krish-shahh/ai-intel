@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-17",
+  "session": "evening",
+  "tldr": "Lovable now helps take a native mobile app from development through store submission. What happens next?",
+  "stories": [
+    {
+      "id": "lovable-mobile",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How far can Lovable take a mobile app?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "builder",
+          "kind": "company",
+          "label": "Lovable",
+          "fact": "TechCrunch reports that Lovable has expanded beyond web apps."
+        },
+        {
+          "id": "app",
+          "kind": "thing",
+          "label": "Native app",
+          "fact": "Lovable supports creating and testing native iOS and Android apps, according to TechCrunch."
+        },
+        {
+          "id": "stores",
+          "kind": "thing",
+          "label": "App stores",
+          "fact": "TechCrunch reports support for submission to Apple’s and Google’s stores."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How far can Lovable take a mobile app?"
+        },
+        {
+          "say": "Lovable used to focus on web apps. Now you can build a native iOS or Android app with it. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "builder"
+            },
+            {
+              "actor": "app"
+            },
+            {
+              "flow": [
+                "builder",
+                "app"
+              ],
+              "label": "build"
+            }
+          ]
+        },
+        {
+          "say": "You can also test the mobile app with Lovable. (TechCrunch)",
+          "draw": [
+            {
+              "stamp": "Testing",
+              "on": "app"
+            }
+          ]
+        },
+        {
+          "say": "Lovable also helps you submit the app to Apple’s or Google’s store. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "stores"
+            },
+            {
+              "flow": [
+                "app",
+                "stores"
+              ],
+              "label": "submit"
+            }
+          ]
+        },
+        {
+          "say": "How often will apps pass review on the first try? How much work will developers need to do for the next release?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "First-pass approval",
+          "near": "stores"
+        },
+        {
+          "label": "Update workflow",
+          "near": "builder"
+        }
+      ]
+    }
+  ]
+}

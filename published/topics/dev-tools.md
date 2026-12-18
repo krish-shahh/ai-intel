@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-17 (evening)** Lovable added native iOS and Android development, testing and app store submission, according to TechCrunch. [techcrunch-ai](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)
+
 - **2026-12-17 (morning)** Passenger lists a debugger, a profiler and an MCP server for coding agents in its .NET editor. [github_trending](<https://github.com/Zaneris/passenger>)
 
 - **2026-12-16 (evening)** The [[nvidia]] developer blog highlights executable scripts as a reason to review coding agent skills before installation. [nvidia-developer-blog](<https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/feed/>)

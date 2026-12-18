@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-17 (evening)** A SiliconANGLE headline reports up to $100 million in grants for Anthropic’s Claude Conjectures biology catalog. [gdelt](<https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/>)
+
 - **2026-12-17 (morning)** A Reddit headline claims Qwen4-35B-A3B improved from 58.3% to 70.0% on AIME 2026 after 80 reinforcement learning steps. [reddit](<https://www.reddit.com/r/LocalLLaMA/comments/1yn1lrf/>)
 
 - **2026-12-16 (morning)** The Verge reports that four states sued major AI labs to halt development of increasingly powerful models on public safety grounds. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity>)

@@ -69,5 +69,7 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-17 (evening)** TechCrunch reports that Howard Lutnick wants chipmakers to disable export-controlled chips by software in prohibited locations. [techcrunch-ai](<https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/>)
+
 - **2026-12-15 (morning)** Neuralwatt says its software can double inference capacity in existing data centers without additional power, according to TechCrunch. [techcrunch-ai](<https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/>)
 
