@@ -1,4 +1,7 @@
 {
   "generated_at": "2026-12-19T00:20:34.276773+00:00",
-  "published_at": "2026-12-18T19:57:47.116267-05:00"
+  "published_at": "2026-12-18T19:57:47.116267-05:00",
+  "summary": "LangChain says raven-1 can evaluate an entire agent run of up to 5 million tokens in one call. Its tool search helps agents find the right tools during a run. Nvidia is separating inference engines into containers, and ChatGPT voice control has reached Windows.",
+  "url": "https://ai-krish.vercel.app/briefs/2026-12-18-evening",
+  "verified_at": "2026-12-19T00:58:43.296517+00:00"
 }
