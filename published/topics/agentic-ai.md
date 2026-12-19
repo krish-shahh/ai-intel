@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-18 (evening)** LangChain says raven-1 can evaluate a full agent run of up to five million tokens in one call. [x](<https://x.com/LangChain/status/2133999294793306589>)
+
 - **2026-12-16 (evening)** LangChain says raven-1 can evaluate agent runs with up to 5 million input tokens. [x](<https://x.com/LangChain/status/2133283321430122945>)
 
 - **2026-12-15 (evening)** The Verge reports that Gemini’s free Mac computer-use feature shows a live preview of background work in chat. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free>)

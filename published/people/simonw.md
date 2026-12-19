@@ -10,6 +10,8 @@ Simon Willison is a British programmer and open source developer, best known as 
 
 ## Recent
 
+- **2026-12-18 (evening)** [[simonw]] introduced Datasette plugins for searching government data portals and importing CSV or JSON files into tables. [x](<https://x.com/simonw/status/2134067269777203419>)
+
 - **2026-12-15 (morning)** Simon Willison announced a Datasette tool that extracts columns into a separate table linked by a foreign key. [x](<https://x.com/simonw/status/2132631889890713613>)
 
 - **2026-12-03** Demoed Datasette Charts, a charting library for Datasette that suggests charts from the shape of the data. [X](https://x.com/simonw/status/2128284377268515188)

@@ -10,6 +10,8 @@ Harrison Chase is co-founder and CEO of LangChain, the company behind the widely
 
 ## Recent
 
+- **2026-12-18 (evening)** [[hwchase17]] highlighted the need for tool search as persistent agents take on a wider range of tasks. [x](<https://x.com/hwchase17/status/2133997421558718507>)
+
 - **2026-12-16 (evening)** [[hwchase17]] reposted OpenRouter’s announcement of free raven-1 access through December 31. [x](<https://x.com/OpenRouter/status/2133312101859164660>)
 
 - **2026-06-28** Tweeted on building reliable agents: emphasized repeatable improvement lifecycles over one-off prompt tweaks, linking back to LangSmith traces as the ground truth for agent behavior. [X](https://x.com/hwchase17/status/2069467520474501544)

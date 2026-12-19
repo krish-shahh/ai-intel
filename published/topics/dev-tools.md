@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-18 (evening)** Sydney Runkle announced tool search middleware that lets agents find tools for each task. [x](<https://x.com/sydneyrunkle/status/2133988556414861794>)
+
 - **2026-12-18 (morning)** GitHub Trending listed google-gemini’s skills for the Gemini API, software development kit and model and agent interactions. [github_trending](<https://github.com/google-gemini/gemini-skills>)
 
 - **2026-12-17 (evening)** Lovable added native iOS and Android development, testing and app store submission, according to TechCrunch. [techcrunch-ai](<https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/>)

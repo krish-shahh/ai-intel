@@ -50,6 +50,6 @@
     "topics/opencode",
     "topics/oss"
   ],
-  "previous": "2026-12-18-morning",
-  "tldr": "Anthropic is offering up to $100 million to test Claude\u2019s biology hypotheses. Thinking Machines opened a limited preview of its real-time model. Entergy wants seven gas plants to power one Meta data center."
+  "previous": "2026-12-18-evening",
+  "tldr": "LangChain says raven-1 can evaluate an entire agent run of up to 5 million tokens in one call. Its tool search helps agents find the right tools during a run. Nvidia is separating inference engines into containers, and ChatGPT voice control has reached Windows."
 }

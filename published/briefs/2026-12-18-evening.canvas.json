@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "date": "2026-12-18",
+  "session": "evening",
+  "tldr": "Two Datasette plugins turn a search result into a table you can inspect.",
+  "stories": [
+    {
+      "id": "datasette-import",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How do you turn a public dataset into a Datasette table?",
+      "sources": [
+        {
+          "label": "Simon Willison on X",
+          "url": "https://x.com/simonw/status/2134067269777203419"
+        }
+      ],
+      "actors": [
+        {
+          "id": "portal",
+          "kind": "gov",
+          "label": "Government portal",
+          "fact": "Datasette’s search plugin looks for datasets on government open data portals."
+        },
+        {
+          "id": "search",
+          "kind": "thing",
+          "label": "Datasette search",
+          "fact": "The search plugin finds links to import."
+        },
+        {
+          "id": "importer",
+          "kind": "thing",
+          "label": "Datasette importer",
+          "fact": "The import plugin accepts a link to CSV or JSON data."
+        },
+        {
+          "id": "table",
+          "kind": "thing",
+          "label": "Datasette table",
+          "fact": "The import plugin creates a table from the linked data."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How do you turn a public dataset into a Datasette table?"
+        },
+        {
+          "say": "Start with one government data portal. Simon Willison’s new Datasette search plugin can look there for a dataset. (Simon Willison on X)",
+          "draw": [
+            {
+              "actor": "portal"
+            },
+            {
+              "actor": "search"
+            },
+            {
+              "flow": [
+                "portal",
+                "search"
+              ],
+              "label": "dataset link"
+            }
+          ]
+        },
+        {
+          "say": "The search result is a link. A second plugin takes that link as its input. (Simon Willison on X)",
+          "draw": [
+            {
+              "actor": "importer"
+            },
+            {
+              "flow": [
+                "search",
+                "importer"
+              ],
+              "label": "file link"
+            }
+          ]
+        },
+        {
+          "say": "If the file contains CSV or JSON data, the importer turns it into a Datasette table. (Simon Willison on X)",
+          "draw": [
+            {
+              "actor": "table"
+            },
+            {
+              "flow": [
+                "importer",
+                "table"
+              ],
+              "label": "rows"
+            }
+          ]
+        },
+        {
+          "say": "Which portals can you search, and how does the importer handle a file that changes later?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Portal coverage",
+          "near": "search"
+        },
+        {
+          "label": "Updated files",
+          "near": "importer"
+        }
+      ]
+    }
+  ]
+}
