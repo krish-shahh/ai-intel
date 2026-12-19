@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-12-19T13:20:29.182666+00:00",
+  "tldr": "The ds4 project lists three ways to run DeepSeek 4 locally. Simon Willison paired public data search with table imports. In yesterday’s reporting, Mistral Nano runs on one H100 and Huawei is asking some chip buyers to supply their own memory.",
+  "stories": [
+    {
+      "heading": "One local engine for two DeepSeek models",
+      "text": "The antirez/ds4 project on GitHub Trending lists support for running DeepSeek 4 Flash and PRO locally through Metal, CUDA and ROCm. That gives developers a way to compare the two models on the same machine. For a coding workload, I’d try the same repository edit with both and record peak memory, time to first token and whether the tests pass. The project description gives no hardware minimums or speed comparisons.",
+      "urls": [
+        "https://github.com/antirez/ds4"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Datasette connects government data search to table imports",
+      "text": "In a December 18 post, [[simonw]] described two Datasette plugins. The first, datasette-open-data-search, searches government portals for dataset links. The second, datasette-import-from-url, takes a CSV or JSON link and creates a table. The useful handoff is the link itself. If a table looks wrong, you can check the source file separately from the search result.",
+      "urls": [
+        "https://x.com/simonw/status/2134067269777203419"
+      ],
+      "entities": [
+        "people/simonw",
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Mistral Nano runs on one H100",
+      "text": "Yesterday’s context from Tom’s Hardware puts Mistral 5 Flash at 40.4 on the Artificial Analysis index and Nano at 35.6. Both were pretrained with [[nvidia]]. Nano runs on a single H100. For a team with one GPU, that makes Nano a candidate for a trial. The 4.8-point gap alone tells you little about how often either model will finish your coding tasks or how many requests it can handle at once.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
+      ],
+      "entities": [
+        "topics/model-releases",
+        "companies/nvidia"
+      ]
+    },
+    {
+      "heading": "Huawei asks some chip buyers to bring their own memory",
+      "text": "Tom’s Hardware reported yesterday that Huawei is asking some customers to supply high-bandwidth memory for the AI chips they buy. A BusinessWorld headline cites sources saying a memory shortage threatens Huawei’s target of more than two million AI chips in 2027. The headline gives no estimate of the shortfall. For buyers, the practical question is whether they can secure compatible memory in time to put the chips to work.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+        "http://bworldonline.com/technology/2026/12/18/802253/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "Nvidia asks cloud providers to flag suspected export violations",
+      "text": "In yesterday’s reporting, CNBC says documents it reviewed show [[nvidia]] asking cloud providers to report known or suspected export-control violations. CNBC’s headline highlights customers further down the chain. That raises a practical question for a provider selling through a reseller. What can it see about the final user, and what evidence would trigger a report? The account gives no reporting threshold.",
+      "urls": [
+        "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "topics/ai-datacenter-stack"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "The ds4 project lists local inference for DeepSeek 4 Flash and PRO on Metal, CUDA and ROCm.",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "entity": "people/simonw",
+      "text": "Simon Willison described paired Datasette plugins for finding government datasets and importing CSV or JSON links as tables.",
+      "url": "https://x.com/simonw/status/2134067269777203419"
+    },
+    {
+      "entity": "topics/model-releases",
+      "text": "Tom’s Hardware reported Artificial Analysis scores of 40.4 for Mistral 5 Flash and 35.6 for Nano, which runs on one H100.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Tom’s Hardware reported that Huawei is asking some AI chip customers to supply their own high-bandwidth memory.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "CNBC reported that Nvidia is asking cloud providers to report known or suspected export-control violations.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-19",
+    "session": "morning",
+    "tldr": "Two Datasette plugins turn a government data search into a table, with a link connecting the steps.",
+    "stories": [
+      {
+        "id": "datasette-import",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How does a public dataset become a Datasette table?",
+        "sources": [
+          {
+            "label": "Simon Willison on X",
+            "url": "https://x.com/simonw/status/2134067269777203419"
+          }
+        ],
+        "actors": [
+          {
+            "id": "portal",
+            "kind": "gov",
+            "label": "Government portal",
+            "fact": "Datasette can search government open data portals."
+          },
+          {
+            "id": "search",
+            "kind": "thing",
+            "label": "Datasette search",
+            "fact": "The search plugin finds dataset links."
+          },
+          {
+            "id": "importer",
+            "kind": "thing",
+            "label": "Datasette importer",
+            "fact": "The import plugin accepts a CSV or JSON link."
+          },
+          {
+            "id": "table",
+            "kind": "thing",
+            "label": "Datasette table",
+            "fact": "The importer creates a table from the linked data."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How does a public dataset become a Datasette table?"
+          },
+          {
+            "say": "On December 18, Simon Willison described a Datasette plugin that searches government open data portals. (X)",
+            "draw": [
+              {
+                "actor": "portal"
+              },
+              {
+                "actor": "search"
+              },
+              {
+                "flow": [
+                  "portal",
+                  "search"
+                ],
+                "label": "dataset links"
+              }
+            ]
+          },
+          {
+            "say": "A second plugin can take a link the search finds, provided it points to CSV or JSON data. (X)",
+            "draw": [
+              {
+                "actor": "importer"
+              },
+              {
+                "flow": [
+                  "search",
+                  "importer"
+                ],
+                "label": "selected link"
+              }
+            ]
+          },
+          {
+            "say": "The importer uses the linked data to create a table in Datasette. (X)",
+            "draw": [
+              {
+                "actor": "table"
+              },
+              {
+                "flow": [
+                  "importer",
+                  "table"
+                ],
+                "label": "imported rows"
+              }
+            ]
+          },
+          {
+            "say": "Which portals can you search, and can you refresh the table when the source changes?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Portal coverage",
+            "near": "search"
+          },
+          {
+            "label": "Table refresh",
+            "near": "table"
+          }
+        ]
+      }
+    ]
+  }
+}
