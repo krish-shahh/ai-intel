@@ -50,6 +50,6 @@
     "topics/opencode",
     "topics/oss"
   ],
-  "previous": "2026-12-18-evening",
-  "tldr": "LangChain says raven-1 can evaluate an entire agent run of up to 5 million tokens in one call. Its tool search helps agents find the right tools during a run. Nvidia is separating inference engines into containers, and ChatGPT voice control has reached Windows."
+  "previous": "2026-12-19-morning",
+  "tldr": "The ds4 project lists three ways to run DeepSeek 4 locally. Simon Willison paired public data search with table imports. In yesterday\u2019s reporting, Mistral Nano runs on one H100 and Huawei is asking some chip buyers to supply their own memory."
 }

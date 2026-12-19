@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-19 (morning)** Tom’s Hardware reported that Huawei is asking some AI chip customers to supply their own high-bandwidth memory. [newsapi](<https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000>)
+
 - **2026-12-18 (morning)** Entergy wants to build seven gas-fired power plants to supply Meta’s planned Louisiana data center, according to The Verge. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)
 
 - **2026-12-17 (evening)** TechCrunch reports that Howard Lutnick wants chipmakers to disable export-controlled chips by software in prohibited locations. [techcrunch-ai](<https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/>)

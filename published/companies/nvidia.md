@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-19 (morning)** CNBC reported that Nvidia is asking cloud providers to report known or suspected export-control violations. [newsapi](<https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html>)
+
 - **2026-12-18 (evening)** [[nvidia]] described a modular Dynamo design that lets each inference engine run in its own container. [nvidia-developer-blog](<https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/>)
 
 - **2026-12-18 (morning)** Biztoc relayed Bloomberg’s report that Anthropic was discussing $17 billion in financing with lenders to purchase Nvidia AI chips. [newsapi](<https://biztoc.com/x/4cba60e3e0daea11>)

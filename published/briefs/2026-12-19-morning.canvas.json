@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "date": "2026-12-19",
+  "session": "morning",
+  "tldr": "Two Datasette plugins turn a government data search into a table, with a link connecting the steps.",
+  "stories": [
+    {
+      "id": "datasette-import",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How does a public dataset become a Datasette table?",
+      "sources": [
+        {
+          "label": "Simon Willison on X",
+          "url": "https://x.com/simonw/status/2134067269777203419"
+        }
+      ],
+      "actors": [
+        {
+          "id": "portal",
+          "kind": "gov",
+          "label": "Government portal",
+          "fact": "Datasette can search government open data portals."
+        },
+        {
+          "id": "search",
+          "kind": "thing",
+          "label": "Datasette search",
+          "fact": "The search plugin finds dataset links."
+        },
+        {
+          "id": "importer",
+          "kind": "thing",
+          "label": "Datasette importer",
+          "fact": "The import plugin accepts a CSV or JSON link."
+        },
+        {
+          "id": "table",
+          "kind": "thing",
+          "label": "Datasette table",
+          "fact": "The importer creates a table from the linked data."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How does a public dataset become a Datasette table?"
+        },
+        {
+          "say": "On December 18, Simon Willison described a Datasette plugin that searches government open data portals. (X)",
+          "draw": [
+            {
+              "actor": "portal"
+            },
+            {
+              "actor": "search"
+            },
+            {
+              "flow": [
+                "portal",
+                "search"
+              ],
+              "label": "dataset links"
+            }
+          ]
+        },
+        {
+          "say": "A second plugin can take a link the search finds, provided it points to CSV or JSON data. (X)",
+          "draw": [
+            {
+              "actor": "importer"
+            },
+            {
+              "flow": [
+                "search",
+                "importer"
+              ],
+              "label": "selected link"
+            }
+          ]
+        },
+        {
+          "say": "The importer uses the linked data to create a table in Datasette. (X)",
+          "draw": [
+            {
+              "actor": "table"
+            },
+            {
+              "flow": [
+                "importer",
+                "table"
+              ],
+              "label": "imported rows"
+            }
+          ]
+        },
+        {
+          "say": "Which portals can you search, and can you refresh the table when the source changes?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Portal coverage",
+          "near": "search"
+        },
+        {
+          "label": "Table refresh",
+          "near": "table"
+        }
+      ]
+    }
+  ]
+}
