@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-12-19T00:20:34.276773+00:00",
+  "tldr": "LangChain says raven-1 can evaluate an entire agent run of up to 5 million tokens in one call. Its tool search helps agents find the right tools during a run. Nvidia is separating inference engines into containers, and ChatGPT voice control has reached Windows.",
+  "stories": [
+    {
+      "heading": "Raven-1 can review five million tokens in one call",
+      "text": "LangChain says its raven-1 evaluator is available on Vercel AI Gateway and free there through December 31. In a post reposted by [[hwchase17]], the team says AI SDK users can submit the full sequence of steps an agent took, up to five million tokens, without first shortening or summarizing it.\n\nOne useful test for [[agentic-ai]] teams is to pick a run where a human reviewer already found the first wrong turn. Give raven-1 the full record and then a summary. Does it identify the same step both times? The announcement gives an input limit but no accuracy results for that comparison.",
+      "urls": [
+        "https://x.com/LangChain/status/2133999294793306589",
+        "https://x.com/hwchase17/status/2133999745018560716"
+      ],
+      "entities": [
+        "people/hwchase17",
+        "topics/agentic-ai",
+        "topics/model-releases"
+      ]
+    },
+    {
+      "heading": "Tool search lets an agent choose from a larger catalog",
+      "text": "Sydney Runkle announced LangChain middleware that lets agents search for tools by task and says it works with any model. The post was reposted by [[hwchase17]], who argues that persistent agents need a wider range of tools because they handle more kinds of work.\n\nFor builders of [[dev-tools]], this changes what to inspect when an agent picks the wrong tool. First check whether search returned the right one. If it did, look at how the model chose among the results.",
+      "urls": [
+        "https://x.com/sydneyrunkle/status/2133988556414861794",
+        "https://x.com/hwchase17/status/2133997421558718507"
+      ],
+      "entities": [
+        "people/hwchase17",
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Dynamo separates inference engines into containers",
+      "text": "[[nvidia]] describes a more modular version of Dynamo that lets each inference engine run in its own container. Its developer post points to vLLM, SGLang and TensorRT-LLM as examples where optimizations can raise the number of tokens the same GPUs produce per second.\n\nFor a serving team, the useful comparison is to swap engines under the same workload and measure both throughput and the time users wait for the first token. The excerpt gives no end-to-end speedup figure.",
+      "urls": [
+        "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/"
+      ],
+      "entities": [
+        "companies/nvidia"
+      ]
+    },
+    {
+      "heading": "ChatGPT brings Skydive voice control to Windows",
+      "text": "The Verge reports that OpenAI added Skydive to the Windows desktop app after launching on macOS earlier this week. Access started with Pro and is expanding temporarily to lower-priced plans. A Digital Trends headline specifically names Plus. The reports leave open how long Plus users will have access, which matters for teams planning a longer trial.",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Two Datasette plugins connect public data search to import",
+      "text": "[[simonw]] introduced two plugins that work together. The first, datasette-open-data-search, searches government data portals for dataset links. The second, datasette-import-from-url, turns a CSV or JSON file at a link into a table. That gives an analyst a short path from finding a public dataset to inspecting its rows in Datasette.",
+      "urls": [
+        "https://x.com/simonw/status/2134067269777203419"
+      ],
+      "entities": [
+        "people/simonw",
+        "topics/dev-tools"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "people/hwchase17",
+      "text": "[[hwchase17]] highlighted the need for tool search as persistent agents take on a wider range of tasks.",
+      "url": "https://x.com/hwchase17/status/2133997421558718507"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "LangChain says raven-1 can evaluate a full agent run of up to five million tokens in one call.",
+      "url": "https://x.com/LangChain/status/2133999294793306589"
+    },
+    {
+      "entity": "topics/model-releases",
+      "text": "LangChain announced raven-1 on Vercel AI Gateway with free access through December 31.",
+      "url": "https://x.com/LangChain/status/2133999294793306589"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "Sydney Runkle announced tool search middleware that lets agents find tools for each task.",
+      "url": "https://x.com/sydneyrunkle/status/2133988556414861794"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "[[nvidia]] described a modular Dynamo design that lets each inference engine run in its own container.",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/"
+    },
+    {
+      "entity": "people/simonw",
+      "text": "[[simonw]] introduced Datasette plugins for searching government data portals and importing CSV or JSON files into tables.",
+      "url": "https://x.com/simonw/status/2134067269777203419"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-18",
+    "session": "evening",
+    "tldr": "Two Datasette plugins turn a search result into a table you can inspect.",
+    "stories": [
+      {
+        "id": "datasette-import",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How do you turn a public dataset into a Datasette table?",
+        "sources": [
+          {
+            "label": "Simon Willison on X",
+            "url": "https://x.com/simonw/status/2134067269777203419"
+          }
+        ],
+        "actors": [
+          {
+            "id": "portal",
+            "kind": "gov",
+            "label": "Government portal",
+            "fact": "Datasette’s search plugin looks for datasets on government open data portals."
+          },
+          {
+            "id": "search",
+            "kind": "thing",
+            "label": "Datasette search",
+            "fact": "The search plugin finds links to import."
+          },
+          {
+            "id": "importer",
+            "kind": "thing",
+            "label": "Datasette importer",
+            "fact": "The import plugin accepts a link to CSV or JSON data."
+          },
+          {
+            "id": "table",
+            "kind": "thing",
+            "label": "Datasette table",
+            "fact": "The import plugin creates a table from the linked data."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How do you turn a public dataset into a Datasette table?"
+          },
+          {
+            "say": "Start with one government data portal. Simon Willison’s new Datasette search plugin can look there for a dataset. (Simon Willison on X)",
+            "draw": [
+              {
+                "actor": "portal"
+              },
+              {
+                "actor": "search"
+              },
+              {
+                "flow": [
+                  "portal",
+                  "search"
+                ],
+                "label": "dataset link"
+              }
+            ]
+          },
+          {
+            "say": "The search result is a link. A second plugin takes that link as its input. (Simon Willison on X)",
+            "draw": [
+              {
+                "actor": "importer"
+              },
+              {
+                "flow": [
+                  "search",
+                  "importer"
+                ],
+                "label": "file link"
+              }
+            ]
+          },
+          {
+            "say": "If the file contains CSV or JSON data, the importer turns it into a Datasette table. (Simon Willison on X)",
+            "draw": [
+              {
+                "actor": "table"
+              },
+              {
+                "flow": [
+                  "importer",
+                  "table"
+                ],
+                "label": "rows"
+              }
+            ]
+          },
+          {
+            "say": "Which portals can you search, and how does the importer handle a file that changes later?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Portal coverage",
+            "near": "search"
+          },
+          {
+            "label": "Updated files",
+            "near": "importer"
+          }
+        ]
+      }
+    ]
+  }
+}
