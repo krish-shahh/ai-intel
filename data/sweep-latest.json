@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-18T13:20:33.524239+00:00",
+  "generated_at": "2026-12-19T00:20:34.276773+00:00",
   "window_hours": 14,
   "collection_mode": "deterministic_api_and_feeds_no_web_search_with_optional_jev_scoring",
   "source_fetched_at": {
     "newsapi": "2026-12-18T13:20:33.524239+00:00",
-    "hackernews": "2026-12-18T13:20:33.524239+00:00",
-    "polymarket": "2026-12-18T13:20:33.524239+00:00",
-    "sec_edgar": "2026-12-18T13:20:33.524239+00:00",
-    "github": "2026-12-18T13:20:33.524239+00:00",
-    "github_trending": "2026-12-18T13:20:33.524239+00:00",
+    "hackernews": "2026-12-19T00:20:34.276773+00:00",
+    "polymarket": "2026-12-19T00:20:34.276773+00:00",
+    "sec_edgar": "2026-12-19T00:20:34.276773+00:00",
+    "github": "2026-12-19T00:20:34.276773+00:00",
+    "github_trending": "2026-12-19T00:20:34.276773+00:00",
     "gdelt": "2026-12-17T00:20:29.338247+00:00",
     "rss": "2026-12-15T03:31:55.849467+00:00",
-    "arxiv": "2026-12-18T13:20:33.524239+00:00",
+    "arxiv": "2026-12-19T00:20:34.276773+00:00",
     "reddit": "2026-12-18T13:20:33.524239+00:00"
   },
   "health": {
     "reddit": {
-      "status": "empty",
+      "status": "failed",
       "count": 0,
-      "errors": 0
+      "errors": 1
     },
     "hackernews": {
-      "status": "empty",
-      "count": 0,
+      "status": "ok",
+      "count": 1,
       "errors": 0
     },
     "x": {
-      "status": "failed",
-      "count": 0,
-      "errors": 24
+      "status": "partial",
+      "count": 25,
+      "errors": 19
     },
     "polymarket": {
       "status": "empty",
@@ -37,7 +37,7 @@
     },
     "rss": {
       "status": "partial",
-      "count": 10,
+      "count": 18,
       "errors": 2
     },
     "arxiv": {
@@ -47,7 +47,7 @@
     },
     "sec_edgar": {
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "errors": 0
     },
     "github": {
@@ -61,13 +61,14 @@
       "errors": 0
     },
     "gdelt": {
-      "status": "failed",
-      "count": 0,
-      "errors": 1
+      "status": "partial",
+      "count": 71,
+      "errors": 1,
+      "feed": "gkg"
     },
     "newsapi": {
-      "status": "ok",
-      "count": 99,
+      "status": "cached",
+      "count": 98,
       "errors": 0
     },
     "mediastack": {
@@ -78,16 +79,16 @@
   },
   "counts": {
     "reddit": 0,
-    "hackernews": 0,
-    "x": 0,
+    "hackernews": 1,
+    "x": 25,
     "polymarket": 0,
-    "rss": 10,
+    "rss": 18,
     "arxiv": 0,
-    "sec_edgar": 3,
+    "sec_edgar": 1,
     "github": 0,
     "github_trending": 13,
-    "gdelt": 0,
-    "newsapi": 99,
+    "gdelt": 71,
+    "newsapi": 98,
     "mediastack": 0
   },
   "items": [
@@ -120,38 +121,6 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.32,
           "policy_business": 0.68,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "published_at": "2026-12-18T13:00:03+00:00",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 3.24,
-        "recommended": true,
-        "relevance_confidence": 0.77,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.0,
-          "2": 0.02,
-          "3": 0.73,
-          "4": 0.25
-        },
-        "topic": "ai_models_research",
-        "topic_confidence": 0.85,
-        "topic_probabilities": {
-          "ai_models_research": 0.88,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.12,
           "other_technology": 0.0
         }
       }
@@ -190,6 +159,40 @@
       }
     },
     {
+      "id": "gdelt:https://www.thestar.com.my/tech/tech-news/2026/12/19/openai-says-its-researchers-often-can039t-tell-what-their-ai-tools-decided-even-on-key-choices",
+      "source": "gdelt",
+      "source_id": "https://www.thestar.com.my/tech/tech-news/2026/12/19/openai-says-its-researchers-often-can039t-tell-what-their-ai-tools-decided-even-on-key-choices",
+      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/19/openai-says-its-researchers-often-can039t-tell-what-their-ai-tools-decided-even-on-key-choices",
+      "published_at": "2026-12-19T07:57:00+00:00",
+      "summary": "",
+      "domain": "www.thestar.com.my",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.12,
+        "recommended": true,
+        "relevance_confidence": 0.73,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.08,
+          "3": 0.69,
+          "4": 0.22
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "source": "newsapi",
       "source_id": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
@@ -223,6 +226,136 @@
       }
     },
     {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.06,
+        "recommended": true,
+        "relevance_confidence": 0.9,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.88,
+          "4": 0.09
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.99,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published_at": "2026-12-18T22:37:33+00:00",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.05,
+        "recommended": true,
+        "relevance_confidence": 0.87,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.05,
+          "3": 0.84,
+          "4": 0.11
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://abc23.com/news/nation-world/nvidia-reportedly-calls-on-customers-to-help-comply-with-export-controls-howard-lutnick-data-centers",
+      "source": "gdelt",
+      "source_id": "https://abc23.com/news/nation-world/nvidia-reportedly-calls-on-customers-to-help-comply-with-export-controls-howard-lutnick-data-centers",
+      "title": "Nvidia reportedly calls on customers to help comply with export controls",
+      "url": "https://abc23.com/news/nation-world/nvidia-reportedly-calls-on-customers-to-help-comply-with-export-controls-howard-lutnick-data-centers",
+      "published_at": "2026-12-18T20:14:00+00:00",
+      "summary": "",
+      "domain": "abc23.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.05,
+        "recommended": true,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.11,
+          "3": 0.64,
+          "4": 0.22
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.89,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.09,
+          "policy_business": 0.91,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.03,
+        "recommended": true,
+        "relevance_confidence": 0.92,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.03,
+          "3": 0.9,
+          "4": 0.07
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.9,
+        "topic_probabilities": {
+          "ai_models_research": 0.05,
+          "developer_tools": 0.02,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.92,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/05ebe59d2b1af0bb",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/05ebe59d2b1af0bb",
@@ -251,6 +384,46 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
           "policy_business": 0.99,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2133999294793306589",
+      "source": "x",
+      "source_id": "2133999294793306589",
+      "title": "raven-1 is now on @vercel AI Gateway, free through Dec 31. If you’re building agents with the AI SDK, it’s one call to evaluate a whole age",
+      "url": "https://x.com/LangChain/status/2133999294793306589",
+      "published_at": "2026-12-18T18:54:14+00:00",
+      "summary": "raven-1 is now on @vercel AI Gateway, free through Dec 31. If you’re building agents with the AI SDK, it’s one call to evaluate a whole agent trajectory, up to 5M tokens, without truncating or summarizing first. https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "author": "LangChain",
+      "engagement": {
+        "likes": 42,
+        "reposts": 12,
+        "replies": 5,
+        "quotes": 5,
+        "views": 8187
+      },
+      "reposted_by": "hwchase17",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 3.01,
+        "recommended": true,
+        "relevance_confidence": 0.9,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.06,
+          "3": 0.88,
+          "4": 0.06
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.78,
+          "developer_tools": 0.22,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
           "other_technology": 0.0
         }
       }
@@ -289,34 +462,70 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published_at": "2026-12-18T02:01:55+00:00",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-      "name": "The Verge",
+      "id": "gdelt:https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094",
+      "source": "gdelt",
+      "source_id": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094",
+      "title": "Top Google DeepMind Researcher Resigns With Warning of an 'AI Chernobyl'",
+      "url": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094",
+      "published_at": "2026-12-18T22:24:00+00:00",
+      "summary": "",
+      "domain": "www.ibtimes.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.98,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.05,
+          "2": 0.16,
+          "3": 0.53,
+          "4": 0.26
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.6,
+        "topic_probabilities": {
+          "ai_models_research": 0.68,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.3,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.thestar.com.my/tech/tech-news/2026/12/19/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats",
+      "source": "gdelt",
+      "source_id": "https://www.thestar.com.my/tech/tech-news/2026/12/19/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats",
+      "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/19/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats",
+      "published_at": "2026-12-19T07:15:00+00:00",
+      "summary": "",
+      "domain": "www.thestar.com.my",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 2.97,
         "recommended": true,
-        "relevance_confidence": 0.82,
+        "relevance_confidence": 0.64,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.01,
-          "2": 0.1,
-          "3": 0.8,
-          "4": 0.09
+          "1": 0.05,
+          "2": 0.13,
+          "3": 0.62,
+          "4": 0.2
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.45,
+        "topic": "other_technology",
+        "topic_confidence": 0.69,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.44,
-          "policy_business": 0.56,
-          "other_technology": 0.0
+          "ai_models_research": 0.01,
+          "developer_tools": 0.02,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.22,
+          "other_technology": 0.75
         }
       }
     },
@@ -349,6 +558,114 @@
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
           "policy_business": 0.09,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.fredericknewspost.com/public/ap/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous/article_4dd6e640-9868-5e39-b34b-d7a54fa2158d.html",
+      "source": "gdelt",
+      "source_id": "https://www.fredericknewspost.com/public/ap/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous/article_4dd6e640-9868-5e39-b34b-d7a54fa2158d.html",
+      "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "url": "https://www.fredericknewspost.com/public/ap/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous/article_4dd6e640-9868-5e39-b34b-d7a54fa2158d.html",
+      "published_at": "2026-12-18T21:05:00+00:00",
+      "summary": "",
+      "domain": "www.fredericknewspost.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.96,
+        "recommended": true,
+        "relevance_confidence": 0.78,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.13,
+          "3": 0.75,
+          "4": 0.11
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.51,
+        "topic_probabilities": {
+          "ai_models_research": 0.61,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.38,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "x:2133988556414861794",
+      "source": "x",
+      "source_id": "2133988556414861794",
+      "title": "tool search is an essential feature for agents now we give them WAY more tools than they can manage in their context window tool search le",
+      "url": "https://x.com/sydneyrunkle/status/2133988556414861794",
+      "published_at": "2026-12-18T18:11:34+00:00",
+      "summary": "tool search is an essential feature for agents now we give them WAY more tools than they can manage in their context window tool search lets your agent find the tools it needs for each task. we just released it as middleware that works with any model https://docs.langchain.com/oss/python/langchain/middleware/built-in#tool-search",
+      "author": "sydneyrunkle",
+      "engagement": {
+        "likes": 37,
+        "reposts": 5,
+        "replies": 6,
+        "quotes": 5,
+        "views": 6176
+      },
+      "reposted_by": "hwchase17",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.96,
+        "recommended": true,
+        "relevance_confidence": 0.87,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.1,
+          "3": 0.84,
+          "4": 0.06
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.56,
+        "topic_probabilities": {
+          "ai_models_research": 0.65,
+          "developer_tools": 0.35,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://jamaica-gleaner.com/article/news/20261218/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-reveal-sex-talk",
+      "source": "gdelt",
+      "source_id": "https://jamaica-gleaner.com/article/news/20261218/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-reveal-sex-talk",
+      "title": "Major US retailers pull AI chatbot toys after consumer tests reveal sex talk, dangerous advice",
+      "url": "https://jamaica-gleaner.com/article/news/20261218/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-reveal-sex-talk",
+      "published_at": "2026-12-18T21:30:00+00:00",
+      "summary": "",
+      "domain": "jamaica-gleaner.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.95,
+        "recommended": true,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.14,
+          "3": 0.74,
+          "4": 0.11
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.37,
+        "topic_probabilities": {
+          "ai_models_research": 0.49,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.5,
           "other_technology": 0.01
         }
       }
@@ -420,6 +737,40 @@
       }
     },
     {
+      "id": "gdelt:https://www.newsweek.com/anthropic-claude-ai-nasdaq-biology-12841671",
+      "source": "gdelt",
+      "source_id": "https://www.newsweek.com/anthropic-claude-ai-nasdaq-biology-12841671",
+      "title": "Anthropic Offers $100M to Test AI Discoveries in Claude as Company Set to Join Nasdaq",
+      "url": "https://www.newsweek.com/anthropic-claude-ai-nasdaq-biology-12841671",
+      "published_at": "2026-12-18T21:45:00+00:00",
+      "summary": "",
+      "domain": "www.newsweek.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.93,
+        "recommended": true,
+        "relevance_confidence": 0.65,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.05,
+          "2": 0.14,
+          "3": 0.63,
+          "4": 0.18
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.69,
+        "topic_probabilities": {
+          "ai_models_research": 0.25,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.75,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.techradar.com/pro/the-risks-threatening-the-uks-ai-infrastructure-ambitions",
       "source": "newsapi",
       "source_id": "https://www.techradar.com/pro/the-risks-threatening-the-uks-ai-infrastructure-ambitions",
@@ -453,6 +804,38 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.92,
+        "recommended": true,
+        "relevance_confidence": 0.91,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.09,
+          "3": 0.89,
+          "4": 0.02
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.98,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/9470608c00b645b7",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/9470608c00b645b7",
@@ -482,6 +865,108 @@
           "hardware_datacenters": 0.62,
           "policy_business": 0.38,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
+      "source": "gdelt",
+      "source_id": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
+      "title": "Jacob Tsimerman's AI safety institute lands $50-million grant from Coefficient Giving",
+      "url": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "betakit.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.9,
+        "recommended": true,
+        "relevance_confidence": 0.76,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.14,
+          "3": 0.74,
+          "4": 0.09
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.98,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+      "source": "gdelt",
+      "source_id": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+      "title": "PYMNTS | Stripe Lets AI Shopping Agents Take a Cut of Sales",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+      "published_at": "2026-12-18T19:53:00+00:00",
+      "summary": "",
+      "domain": "www.pymnts.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.88,
+        "recommended": true,
+        "relevance_confidence": 0.78,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.13,
+          "3": 0.77,
+          "4": 0.07
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.11,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.88,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.digitaltrends.com/computing/google-just-let-schools-avoid-ai-in-search-effs-free-extension-lets-you-do-the-same-on-mobile-and-desktop/",
+      "source": "gdelt",
+      "source_id": "https://www.digitaltrends.com/computing/google-just-let-schools-avoid-ai-in-search-effs-free-extension-lets-you-do-the-same-on-mobile-and-desktop/",
+      "title": "Google just let schools avoid AI in Search. EFF's free extension lets you do the same on mobile and desktop",
+      "url": "https://www.digitaltrends.com/computing/google-just-let-schools-avoid-ai-in-search-effs-free-extension-lets-you-do-the-same-on-mobile-and-desktop/",
+      "published_at": "2026-12-18T23:30:00+00:00",
+      "summary": "",
+      "domain": "www.digitaltrends.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.85,
+        "recommended": true,
+        "relevance_confidence": 0.82,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.01,
+          "2": 0.16,
+          "3": 0.8,
+          "4": 0.03
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.14,
+          "developer_tools": 0.21,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.58,
+          "other_technology": 0.07
         }
       }
     },
@@ -548,6 +1033,108 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.84,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.wunc.org/national/2026-12-18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk",
+      "source": "gdelt",
+      "source_id": "https://www.wunc.org/national/2026-12-18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "url": "https://www.wunc.org/national/2026-12-18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "www.wunc.org",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.83,
+        "recommended": true,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.03,
+          "2": 0.16,
+          "3": 0.76,
+          "4": 0.05
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.98,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/",
+      "source": "gdelt",
+      "source_id": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/",
+      "title": "ChatGPT Skydive lands on Windows, and ChatGPT Plus users also get a brief taste for free",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-skydive-has-landed-on-windows-and-chatgpt-plus-users-are-also-getting-a-brief-taste-for-free/",
+      "published_at": "2026-12-18T23:58:00+00:00",
+      "summary": "",
+      "domain": "www.digitaltrends.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.82,
+        "recommended": true,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.2,
+          "3": 0.72,
+          "4": 0.06
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.96,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.02,
+          "other_technology": 0.02
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://whbl.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
+      "source": "gdelt",
+      "source_id": "https://whbl.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
+      "title": "Nvidia board consulted US national security officials before Huang's return",
+      "url": "https://whbl.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
+      "published_at": "2026-12-18T23:27:00+00:00",
+      "summary": "",
+      "domain": "whbl.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.8,
+        "recommended": true,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.06,
+          "2": 0.19,
+          "3": 0.62,
+          "4": 0.13
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.11,
+          "policy_business": 0.88,
+          "other_technology": 0.01
         }
       }
     },
@@ -623,7 +1210,7 @@
       "source_id": "NVIDIA/physicsnemo",
       "title": "NVIDIA/physicsnemo",
       "url": "https://github.com/NVIDIA/physicsnemo",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -651,34 +1238,70 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the space while […]",
-      "name": "The Verge",
+      "id": "gdelt:https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
+      "source": "gdelt",
+      "source_id": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
+      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
+      "published_at": "2026-12-18T22:13:00+00:00",
+      "summary": "",
+      "domain": "www.cnet.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.78,
+        "relevance_score": 2.77,
         "recommended": true,
-        "relevance_confidence": 0.8,
+        "relevance_confidence": 0.55,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.21,
-          "3": 0.77,
-          "4": 0.01
+          "0": 0.01,
+          "1": 0.1,
+          "2": 0.16,
+          "3": 0.58,
+          "4": 0.15
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.47,
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
         "topic_probabilities": {
-          "ai_models_research": 0.28,
+          "ai_models_research": 1.0,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.58,
-          "other_technology": 0.14
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.digitaltrends.com/computing/chatgpt-can-now-see-what-you-see-while-talking-to-you-and-that-changes-everything/",
+      "source": "gdelt",
+      "source_id": "https://www.digitaltrends.com/computing/chatgpt-can-now-see-what-you-see-while-talking-to-you-and-that-changes-everything/",
+      "title": "ChatGPT can now see what you see while talking to you, and that changes everything",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-can-now-see-what-you-see-while-talking-to-you-and-that-changes-everything/",
+      "published_at": "2026-12-19T00:07:00+00:00",
+      "summary": "",
+      "domain": "www.digitaltrends.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.75,
+        "recommended": true,
+        "relevance_confidence": 0.48,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.11,
+          "2": 0.21,
+          "3": 0.49,
+          "4": 0.19
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -721,7 +1344,7 @@
       "source_id": "sponsors/vllm-project",
       "title": "sponsors/vllm-project",
       "url": "https://github.com/sponsors/vllm-project",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -749,66 +1372,70 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published_at": "2026-12-18T01:32:25+00:00",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "name": "TechCrunch AI",
+      "id": "gdelt:https://www.aol.com/articles/anthropic-jumps-12-closes-above-230814000.html",
+      "source": "gdelt",
+      "source_id": "https://www.aol.com/articles/anthropic-jumps-12-closes-above-230814000.html",
+      "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+      "url": "https://www.aol.com/articles/anthropic-jumps-12-closes-above-230814000.html",
+      "published_at": "2026-12-18T23:08:00+00:00",
+      "summary": "",
+      "domain": "www.aol.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.69,
+        "relevance_score": 2.68,
         "recommended": true,
-        "relevance_confidence": 0.73,
+        "relevance_confidence": 0.47,
         "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.01,
-          "2": 0.3,
-          "3": 0.69,
-          "4": 0.0
+          "0": 0.02,
+          "1": 0.13,
+          "2": 0.17,
+          "3": 0.53,
+          "4": 0.15
         },
-        "topic": "ai_models_research",
-        "topic_confidence": 1.0,
+        "topic": "policy_business",
+        "topic_confidence": 0.99,
         "topic_probabilities": {
-          "ai_models_research": 1.0,
+          "ai_models_research": 0.01,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
+          "policy_business": 0.99,
           "other_technology": 0.0
         }
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems […]",
-      "name": "The Verge",
+      "id": "gdelt:https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
+      "source": "gdelt",
+      "source_id": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
+      "title": "Whistleblower Says FAA's AI Tools Are Making Flying More Dangerous",
+      "url": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
+      "published_at": "2026-12-18T23:30:00+00:00",
+      "summary": "",
+      "domain": "gizmodo.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.68,
+        "relevance_score": 2.67,
         "recommended": true,
-        "relevance_confidence": 0.71,
+        "relevance_confidence": 0.68,
         "relevance_probabilities": {
           "0": 0.0,
-          "1": 0.02,
-          "2": 0.3,
-          "3": 0.67,
-          "4": 0.01
+          "1": 0.06,
+          "2": 0.23,
+          "3": 0.68,
+          "4": 0.03
         },
-        "topic": "other_technology",
-        "topic_confidence": 0.46,
+        "topic": "policy_business",
+        "topic_confidence": 0.86,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
+          "ai_models_research": 0.08,
           "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.43,
-          "other_technology": 0.57
+          "policy_business": 0.89,
+          "other_technology": 0.03
         }
       }
     },
@@ -945,6 +1572,40 @@
       }
     },
     {
+      "id": "gdelt:https://www.ghanamma.com/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk-19/",
+      "source": "gdelt",
+      "source_id": "https://www.ghanamma.com/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk-19/",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk – Ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk-19/",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "www.ghanamma.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.63,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.08,
+          "2": 0.23,
+          "3": 0.65,
+          "4": 0.03
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.96,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
       "id": "newsapi:https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
       "source": "newsapi",
       "source_id": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
@@ -974,6 +1635,46 @@
           "hardware_datacenters": 0.15,
           "policy_business": 0.84,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "x:2134002746504462755",
+      "source": "x",
+      "source_id": "2134002746504462755",
+      "title": "Excited to be a part of @LangChain's first model launch! A new category of model specifically built to evaluate agent trajectories.",
+      "url": "https://x.com/bonniejeong/status/2134002746504462755",
+      "published_at": "2026-12-18T19:07:57+00:00",
+      "summary": "Excited to be a part of @LangChain's first model launch! A new category of model specifically built to evaluate agent trajectories.",
+      "author": "bonniejeong",
+      "engagement": {
+        "likes": 9,
+        "reposts": 5,
+        "replies": 0,
+        "quotes": 0,
+        "views": 1741
+      },
+      "reposted_by": "hwchase17",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.61,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.38,
+          "3": 0.57,
+          "4": 0.03
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -1044,6 +1745,74 @@
       }
     },
     {
+      "id": "gdelt:https://www.thestar.com.my/tech/tech-news/2026/12/19/schumer-says-putting-guardrails-on-ai-will-top-democrats039-agenda-in-new-congress",
+      "source": "gdelt",
+      "source_id": "https://www.thestar.com.my/tech/tech-news/2026/12/19/schumer-says-putting-guardrails-on-ai-will-top-democrats039-agenda-in-new-congress",
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/19/schumer-says-putting-guardrails-on-ai-will-top-democrats039-agenda-in-new-congress",
+      "published_at": "2026-12-19T07:27:00+00:00",
+      "summary": "",
+      "domain": "www.thestar.com.my",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.56,
+        "recommended": true,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.05,
+          "2": 0.36,
+          "3": 0.57,
+          "4": 0.02
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://econotimes.com/Microsoft-AI-Chief-Says-Redistribution-Could-Ease-AI-Job-Disruption-1788071",
+      "source": "gdelt",
+      "source_id": "https://econotimes.com/Microsoft-AI-Chief-Says-Redistribution-Could-Ease-AI-Job-Disruption-1788071",
+      "title": "Microsoft AI Chief Says Redistribution Could Ease AI Job Disruption",
+      "url": "https://econotimes.com/Microsoft-AI-Chief-Says-Redistribution-Could-Ease-AI-Job-Disruption-1788071",
+      "published_at": "2026-12-18T23:43:00+00:00",
+      "summary": "",
+      "domain": "econotimes.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.56,
+        "recommended": true,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.07,
+          "2": 0.32,
+          "3": 0.59,
+          "4": 0.02
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
       "source": "newsapi",
       "source_id": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
@@ -1110,6 +1879,38 @@
       }
     },
     {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "name": "TechCrunch AI",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.52,
+        "recommended": true,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.02,
+          "2": 0.44,
+          "3": 0.54,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.51,
+        "topic_probabilities": {
+          "ai_models_research": 0.09,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.61,
+          "other_technology": 0.29
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/1f6c9f1db12cee69",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/1f6c9f1db12cee69",
@@ -1148,7 +1949,7 @@
       "source_id": "google-gemini/gemini-skills",
       "title": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Skills for the Gemini API, SDK and model/agent interactions",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1214,7 +2015,7 @@
       "source_id": "unitycatalog/unitycatalog",
       "title": "unitycatalog/unitycatalog",
       "url": "https://github.com/unitycatalog/unitycatalog",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Open, Multi-modal Catalog for Data & AI",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1247,7 +2048,7 @@
       "source_id": "sponsors/fastrepl",
       "title": "sponsors/fastrepl",
       "url": "https://github.com/sponsors/fastrepl",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1271,6 +2072,46 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "x:2134023688869888477",
+      "source": "x",
+      "source_id": "2134023688869888477",
+      "title": "Dario Amodei says Anthropic already waits 14 days before using a new AI model to build the next one. \"I have V5 of my model and I use it to",
+      "url": "https://x.com/vitrupo/status/2134023688869888477",
+      "published_at": "2026-12-18T20:31:10+00:00",
+      "summary": "Dario Amodei says Anthropic already waits 14 days before using a new AI model to build the next one. \"I have V5 of my model and I use it to make V6, and then V6 makes V7, and out pops V15 at 10 iterations of that process. And I don't have a clue how V15 works or how it was made 'cause it was made by 10 iterations of machines.\" Source: Cleo Abram https://www.youtube.com/watch?v=GZ5yON9Bhpk&t=3015s",
+      "author": "vitrupo",
+      "engagement": {
+        "likes": 435,
+        "reposts": 65,
+        "replies": 41,
+        "quotes": 7,
+        "views": 172423
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.48,
+        "recommended": true,
+        "relevance_confidence": 0.48,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.09,
+          "2": 0.39,
+          "3": 0.47,
+          "4": 0.05
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 1.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -1341,76 +2182,12 @@
       }
     },
     {
-      "id": "techcrunch-ai:https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "techcrunch-ai",
-      "source_id": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "name": "TechCrunch AI",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.47,
-        "recommended": true,
-        "relevance_confidence": 0.57,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.05,
-          "2": 0.42,
-          "3": 0.53,
-          "4": 0.0
-        },
-        "topic": "policy_business",
-        "topic_confidence": 1.0,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 1.0,
-          "other_technology": 0.0
-        }
-      }
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "published_at": "2026-12-18T11:55:56+00:00",
-      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish […]",
-      "name": "The Verge",
-      "jev": {
-        "model": "jev-1.14.0",
-        "relevance_score": 2.45,
-        "recommended": true,
-        "relevance_confidence": 0.53,
-        "relevance_probabilities": {
-          "0": 0.0,
-          "1": 0.12,
-          "2": 0.31,
-          "3": 0.56,
-          "4": 0.01
-        },
-        "topic": "policy_business",
-        "topic_confidence": 0.75,
-        "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.0,
-          "hardware_datacenters": 0.17,
-          "policy_business": 0.8,
-          "other_technology": 0.03
-        }
-      }
-    },
-    {
       "id": "github_trending:commaai/openpilot",
       "source": "github_trending",
       "source_id": "commaai/openpilot",
       "title": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1434,6 +2211,40 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.07
+        }
+      }
+    },
+    {
+      "id": "gdelt:http://www.advocateanddemocrat.com/news/national/article_4ee74116-b788-51f9-ba09-8ae79aa929e1.html",
+      "source": "gdelt",
+      "source_id": "http://www.advocateanddemocrat.com/news/national/article_4ee74116-b788-51f9-ba09-8ae79aa929e1.html",
+      "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+      "url": "http://www.advocateanddemocrat.com/news/national/article_4ee74116-b788-51f9-ba09-8ae79aa929e1.html",
+      "published_at": "2026-12-18T19:22:00+00:00",
+      "summary": "",
+      "domain": "www.advocateanddemocrat.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.44,
+        "recommended": true,
+        "relevance_confidence": 0.56,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.04,
+          "2": 0.48,
+          "3": 0.47,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.95,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.96,
+          "other_technology": 0.01
         }
       }
     },
@@ -1500,6 +2311,85 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.04
+        }
+      }
+    },
+    {
+      "id": "x:2133999745018560716",
+      "source": "x",
+      "source_id": "2133999745018560716",
+      "title": "analyze all your traces! raven-1 is now on vercel's ai gateway - also free there!",
+      "url": "https://x.com/hwchase17/status/2133999745018560716",
+      "published_at": "2026-12-18T18:56:01+00:00",
+      "summary": "analyze all your traces! raven-1 is now on vercel's ai gateway - also free there!",
+      "author": "hwchase17",
+      "engagement": {
+        "likes": 13,
+        "reposts": 3,
+        "replies": 6,
+        "quotes": 0,
+        "views": 2907
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.42,
+        "recommended": true,
+        "relevance_confidence": 0.55,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.06,
+          "2": 0.47,
+          "3": 0.46,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.46,
+        "topic_probabilities": {
+          "ai_models_research": 0.57,
+          "developer_tools": 0.43,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2134004912187171196",
+      "source": "x",
+      "source_id": "2134004912187171196",
+      "title": "Alex, a Neuralink clinical trial participant, shares how he uses his implant to design and build things with his mind.",
+      "url": "https://x.com/neuralink/status/2134004912187171196",
+      "published_at": "2026-12-18T19:16:33+00:00",
+      "summary": "Alex, a Neuralink clinical trial participant, shares how he uses his implant to design and build things with his mind.",
+      "author": "neuralink",
+      "engagement": {
+        "likes": 1817,
+        "reposts": 268,
+        "replies": 87,
+        "quotes": 49,
+        "views": 417556
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.39,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.06,
+          "2": 0.53,
+          "3": 0.36,
+          "4": 0.05
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
         }
       }
     },
@@ -1603,6 +2493,40 @@
       }
     },
     {
+      "id": "gdelt:https://news.cornell.edu/stories/2026/12/cornell-researchers-use-ai-uncover-hidden-flood-risks-new-york-city",
+      "source": "gdelt",
+      "source_id": "https://news.cornell.edu/stories/2026/12/cornell-researchers-use-ai-uncover-hidden-flood-risks-new-york-city",
+      "title": "Cornell researchers use AI to uncover hidden flood risks in New York city",
+      "url": "https://news.cornell.edu/stories/2026/12/cornell-researchers-use-ai-uncover-hidden-flood-risks-new-york-city",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "news.cornell.edu",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.34,
+        "recommended": true,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.07,
+          "2": 0.52,
+          "3": 0.41,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.9,
+        "topic_probabilities": {
+          "ai_models_research": 0.92,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.08
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/98fd1f8bffc5b4c9",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/98fd1f8bffc5b4c9",
@@ -1669,6 +2593,108 @@
       }
     },
     {
+      "id": "gdelt:https://www.freemalaysiatoday.com/category/world/2026/12/19/top-senate-democrat-vows-to-cut-costs-limit-ai",
+      "source": "gdelt",
+      "source_id": "https://www.freemalaysiatoday.com/category/world/2026/12/19/top-senate-democrat-vows-to-cut-costs-limit-ai",
+      "title": "Top Senate Democrat vows to cut costs, limit AI",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/top-senate-democrat-vows-to-cut-costs-limit-ai",
+      "published_at": "2026-12-18T22:44:00+00:00",
+      "summary": "",
+      "domain": "www.freemalaysiatoday.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.3,
+        "recommended": true,
+        "relevance_confidence": 0.41,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.14,
+          "2": 0.42,
+          "3": 0.43,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.ghanamma.com/2026/12/19/eib-lends-tim-e500m-for-italy-5g-and-data-centres/",
+      "source": "gdelt",
+      "source_id": "https://www.ghanamma.com/2026/12/19/eib-lends-tim-e500m-for-italy-5g-and-data-centres/",
+      "title": "EIB lends TIM €500m for Italy 5G and data centres – Ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/eib-lends-tim-e500m-for-italy-5g-and-data-centres/",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "www.ghanamma.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.29,
+        "recommended": true,
+        "relevance_confidence": 0.55,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.13,
+          "2": 0.47,
+          "3": 0.39,
+          "4": 0.01
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.6,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.31,
+          "policy_business": 0.68,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.govtech.com/education/higher-ed/sjsu-to-train-government-employees-to-work-with-ai-agents",
+      "source": "gdelt",
+      "source_id": "https://www.govtech.com/education/higher-ed/sjsu-to-train-government-employees-to-work-with-ai-agents",
+      "title": "SJSU to Train Government Employees to Work With AI Agents",
+      "url": "https://www.govtech.com/education/higher-ed/sjsu-to-train-government-employees-to-work-with-ai-agents",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "www.govtech.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.28,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.09,
+          "2": 0.55,
+          "3": 0.36,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.51,
+        "topic_probabilities": {
+          "ai_models_research": 0.24,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.61,
+          "other_technology": 0.15
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.thewrap.com/industry-news/labor-unions/courier-first-union-contract-wga-east-ai-protections/",
       "source": "newsapi",
       "source_id": "https://www.thewrap.com/industry-news/labor-unions/courier-first-union-contract-wga-east-ai-protections/",
@@ -1702,34 +2728,143 @@
       }
     },
     {
-      "id": "the-verge:https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "source": "the-verge",
-      "source_id": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "published_at": "2026-12-17T23:52:44+00:00",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
-      "name": "The Verge",
+      "id": "gdelt:https://www.govtech.com/artificial-intelligence/north-las-vegas-ai-powered-code-enforcement-pilot-begins",
+      "source": "gdelt",
+      "source_id": "https://www.govtech.com/artificial-intelligence/north-las-vegas-ai-powered-code-enforcement-pilot-begins",
+      "title": "North Las Vegas AI-Powered Code Enforcement Pilot Begins",
+      "url": "https://www.govtech.com/artificial-intelligence/north-las-vegas-ai-powered-code-enforcement-pilot-begins",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "www.govtech.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.25,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.1,
+          "2": 0.55,
+          "3": 0.35,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.81,
+        "topic_probabilities": {
+          "ai_models_research": 0.08,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.85,
+          "other_technology": 0.07
+        }
+      }
+    },
+    {
+      "id": "x:2134007149433069814",
+      "source": "x",
+      "source_id": "2134007149433069814",
+      "title": "and a reminder - we're doing a webinar on how we build raven next week! https://events.langchain.com/webinar/evaluating-agent-trajectories-",
+      "url": "https://x.com/hwchase17/status/2134007149433069814",
+      "published_at": "2026-12-18T19:25:27+00:00",
+      "summary": "and a reminder - we're doing a webinar on how we build raven next week! https://events.langchain.com/webinar/evaluating-agent-trajectories-with-raven-1/",
+      "author": "hwchase17",
+      "engagement": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 0,
+        "views": 1953
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.25,
+        "recommended": true,
+        "relevance_confidence": 0.69,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.06,
+          "2": 0.64,
+          "3": 0.29,
+          "4": 0.01
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.94,
+          "developer_tools": 0.06,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.pasadenastarnews.com/2026/12/18/feds-says-2-suspects-in-case-of-200-million-of-stolen-nvidia-chips-are-illegally-in-the-u-s/",
+      "source": "gdelt",
+      "source_id": "https://www.pasadenastarnews.com/2026/12/18/feds-says-2-suspects-in-case-of-200-million-of-stolen-nvidia-chips-are-illegally-in-the-u-s/",
+      "title": "2 suspects in case of $200 million of stolen Nvidia chips are illegally in the U.S., feds say",
+      "url": "https://www.pasadenastarnews.com/2026/12/18/feds-says-2-suspects-in-case-of-200-million-of-stolen-nvidia-chips-are-illegally-in-the-u-s/",
+      "published_at": "2026-12-18T19:15:00+00:00",
+      "summary": "",
+      "domain": "www.pasadenastarnews.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.25,
+        "recommended": true,
+        "relevance_confidence": 0.47,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.19,
+          "2": 0.4,
+          "3": 0.37,
+          "4": 0.04
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.57,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.66,
+          "policy_business": 0.04,
+          "other_technology": 0.3
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://wgy.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "source": "gdelt",
+      "source_id": "https://wgy.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "title": "Data Centers Face Power Cuts To Prevent Blackouts | News Radio 103.1 and 810 WGY",
+      "url": "https://wgy.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "wgy.iheart.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 2.24,
         "recommended": true,
-        "relevance_confidence": 0.38,
+        "relevance_confidence": 0.5,
         "relevance_probabilities": {
           "0": 0.01,
-          "1": 0.21,
-          "2": 0.3,
-          "3": 0.48,
-          "4": 0.0
+          "1": 0.17,
+          "2": 0.45,
+          "3": 0.33,
+          "4": 0.04
         },
-        "topic": "policy_business",
-        "topic_confidence": 0.96,
+        "topic": "hardware_datacenters",
+        "topic_confidence": 1.0,
         "topic_probabilities": {
           "ai_models_research": 0.0,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.0,
-          "policy_business": 0.97,
-          "other_technology": 0.03
+          "hardware_datacenters": 1.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
         }
       }
     },
@@ -1833,6 +2968,41 @@
       }
     },
     {
+      "id": "hackernews:50957129",
+      "source": "hackernews",
+      "source_id": "50957129",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "published_at": "2026-12-18T20:51:03+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50957129",
+      "points": 24,
+      "comments": 1,
+      "matched_term": "MediaTek",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.23,
+        "recommended": true,
+        "relevance_confidence": 0.33,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.19,
+          "2": 0.38,
+          "3": 0.41,
+          "4": 0.01
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.05,
+          "hardware_datacenters": 0.4,
+          "policy_business": 0.0,
+          "other_technology": 0.55
+        }
+      }
+    },
+    {
       "id": "newsapi:https://blog.arduino.cc/2026/12/17/the-new-arduino-uno-uwb-shield-turn-location-into-intelligence/",
       "source": "newsapi",
       "source_id": "https://blog.arduino.cc/2026/12/17/the-new-arduino-uno-uwb-shield-turn-location-into-intelligence/",
@@ -1866,12 +3036,44 @@
       }
     },
     {
+      "id": "the-verge:https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "published_at": "2026-12-18T23:47:42+00:00",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.21,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.12,
+          "2": 0.54,
+          "3": 0.34,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.02,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.98
+        }
+      }
+    },
+    {
       "id": "github_trending:shanraisshan/claude-code-best-practice",
       "source": "github_trending",
       "source_id": "shanraisshan/claude-code-best-practice",
       "title": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -1899,36 +3101,36 @@
       }
     },
     {
-      "id": "tldr-dev:https://tldr.tech/dev/2026-12-18",
-      "source": "tldr-dev",
-      "source_id": "https://tldr.tech/dev/2026-12-18",
-      "title": "TypeScript 7.1 🛠️, Safari’s new tooltips 💬, a coding font for astigmatism 👓",
-      "url": "https://tldr.tech/dev/2026-12-18",
-      "published_at": "2026-12-18T00:00:00+00:00",
+      "id": "gdelt:https://itwire.com/guest-articles/guest-opinion/the-rise-of-ai-powered-financial-technology-transforming-investment-research-and-portfolio-management",
+      "source": "gdelt",
+      "source_id": "https://itwire.com/guest-articles/guest-opinion/the-rise-of-ai-powered-financial-technology-transforming-investment-research-and-portfolio-management",
+      "title": "The Rise of AI-Powered Financial Technology: Transforming Investment Research and Portfolio Management",
+      "url": "https://itwire.com/guest-articles/guest-opinion/the-rise-of-ai-powered-financial-technology-transforming-investment-research-and-portfolio-management",
+      "published_at": "2026-12-18T21:12:00+00:00",
       "summary": "",
-      "name": "TLDR Dev",
-      "kind": "newsletter",
-      "publisher": "TLDR",
+      "domain": "itwire.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 2.19,
+        "relevance_score": 2.2,
         "recommended": true,
-        "relevance_confidence": 0.57,
+        "relevance_confidence": 0.53,
         "relevance_probabilities": {
-          "0": 0.01,
-          "1": 0.14,
-          "2": 0.51,
-          "3": 0.33,
-          "4": 0.01
+          "0": 0.0,
+          "1": 0.18,
+          "2": 0.44,
+          "3": 0.38,
+          "4": 0.0
         },
-        "topic": "developer_tools",
-        "topic_confidence": 0.98,
+        "topic": "policy_business",
+        "topic_confidence": 0.41,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
-          "developer_tools": 0.98,
+          "ai_models_research": 0.4,
+          "developer_tools": 0.0,
           "hardware_datacenters": 0.0,
-          "policy_business": 0.0,
-          "other_technology": 0.02
+          "policy_business": 0.53,
+          "other_technology": 0.07
         }
       }
     },
@@ -1966,36 +3168,243 @@
       }
     },
     {
-      "id": "tldr-tech:https://tldr.tech/tech/2026-12-18",
-      "source": "tldr-tech",
-      "source_id": "https://tldr.tech/tech/2026-12-18",
-      "title": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻",
-      "url": "https://tldr.tech/tech/2026-12-18",
-      "published_at": "2026-12-18T00:00:00+00:00",
+      "id": "gdelt:https://natlawreview.com/article/discovering-ai-preserving-ai-based-or-ai-generated-information",
+      "source": "gdelt",
+      "source_id": "https://natlawreview.com/article/discovering-ai-preserving-ai-based-or-ai-generated-information",
+      "title": "AI Discovery and Data Preservation: Key Employer Obligations",
+      "url": "https://natlawreview.com/article/discovering-ai-preserving-ai-based-or-ai-generated-information",
+      "published_at": "2026-12-19T00:30:00+00:00",
       "summary": "",
-      "name": "TLDR",
-      "kind": "newsletter",
-      "publisher": "TLDR",
+      "domain": "natlawreview.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.17,
+        "recommended": true,
+        "relevance_confidence": 0.3,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.2,
+          "2": 0.38,
+          "3": 0.4,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://wspd.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "source": "gdelt",
+      "source_id": "https://wspd.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "title": "Data Centers Face Power Cuts To Prevent Blackouts | NewsRadio 1370 AM & 92.9 FM WSPD",
+      "url": "https://wspd.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "wspd.iheart.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.16,
+        "recommended": true,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.18,
+          "2": 0.47,
+          "3": 0.31,
+          "4": 0.03
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 1.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://betakit.com/the-business-case-for-bringing-ai-computing-in-house/",
+      "source": "gdelt",
+      "source_id": "https://betakit.com/the-business-case-for-bringing-ai-computing-in-house/",
+      "title": "The business case for bringing AI computing in-house",
+      "url": "https://betakit.com/the-business-case-for-bringing-ai-computing-in-house/",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "betakit.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.16,
+        "recommended": true,
+        "relevance_confidence": 0.3,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.22,
+          "2": 0.37,
+          "3": 0.4,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.68,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.25,
+          "policy_business": 0.74,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "x:2134067269777203419",
+      "source": "x",
+      "source_id": "2134067269777203419",
+      "title": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette",
+      "url": "https://x.com/simonw/status/2134067269777203419",
+      "published_at": "2026-12-18T23:24:20+00:00",
+      "summary": "Two new plugins for today's Datasette video - datasette-import-from-url lets you import CSV/JSON from a URL to create a table, and datasette-open-data-search provides search over government open data portals to find URLs to import! https://datasette.io/videos/day-18-search-open-data-portals",
+      "author": "simonw",
+      "engagement": {
+        "likes": 8,
+        "reposts": 1,
+        "replies": 11,
+        "quotes": 0,
+        "views": 3494
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.16,
+        "recommended": true,
+        "relevance_confidence": 0.72,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.08,
+          "2": 0.67,
+          "3": 0.25,
+          "4": 0.0
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 1.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://55krc.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "source": "gdelt",
+      "source_id": "https://55krc.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+      "url": "https://55krc.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "55krc.iheart.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
         "relevance_score": 2.15,
         "recommended": true,
-        "relevance_confidence": 0.2,
+        "relevance_confidence": 0.51,
         "relevance_probabilities": {
-          "0": 0.02,
-          "1": 0.29,
-          "2": 0.27,
-          "3": 0.37,
-          "4": 0.05
+          "0": 0.01,
+          "1": 0.2,
+          "2": 0.45,
+          "3": 0.31,
+          "4": 0.03
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 1.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.govtech.com/artificial-intelligence/govt-transformation-is-top-priority-for-tennessee-ai-council",
+      "source": "gdelt",
+      "source_id": "https://www.govtech.com/artificial-intelligence/govt-transformation-is-top-priority-for-tennessee-ai-council",
+      "title": "Govt. Transformation Is Top Priority for Tennessee AI Council",
+      "url": "https://www.govtech.com/artificial-intelligence/govt-transformation-is-top-priority-for-tennessee-ai-council",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "www.govtech.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.15,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.15,
+          "2": 0.54,
+          "3": 0.31,
+          "4": 0.0
         },
         "topic": "policy_business",
-        "topic_confidence": 0.49,
+        "topic_confidence": 1.0,
         "topic_probabilities": {
-          "ai_models_research": 0.02,
-          "developer_tools": 0.11,
-          "hardware_datacenters": 0.19,
-          "policy_business": 0.59,
-          "other_technology": 0.09
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 1.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "ars-technica-technology:https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "ars-technica-technology",
+      "source_id": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published_at": "2026-12-18T22:55:08+00:00",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "name": "Ars Technica Technology",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.15,
+        "recommended": true,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.15,
+          "2": 0.55,
+          "3": 0.3,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.84,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.07,
+          "policy_business": 0.06,
+          "other_technology": 0.87
         }
       }
     },
@@ -2005,7 +3414,7 @@
       "source_id": "sponsors/obra",
       "title": "sponsors/obra",
       "url": "https://github.com/sponsors/obra",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "An agentic skills framework & software development methodology that works.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2066,12 +3475,114 @@
       }
     },
     {
+      "id": "gdelt:https://betakit.com/quebecs-ai-file-in-limbo-after-ministers-suspension/",
+      "source": "gdelt",
+      "source_id": "https://betakit.com/quebecs-ai-file-in-limbo-after-ministers-suspension/",
+      "title": "Quebec's AI file in limbo after minister's suspension",
+      "url": "https://betakit.com/quebecs-ai-file-in-limbo-after-ministers-suspension/",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "betakit.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.09,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.2,
+          "2": 0.49,
+          "3": 0.3,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.99,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://thesun.ng/babcock-students-secure-n50m-fg-grant-for-ai-powered-learning-app/",
+      "source": "gdelt",
+      "source_id": "https://thesun.ng/babcock-students-secure-n50m-fg-grant-for-ai-powered-learning-app/",
+      "title": "Babcock students secure N50m FG grant for AI-powered learning App",
+      "url": "https://thesun.ng/babcock-students-secure-n50m-fg-grant-for-ai-powered-learning-app/",
+      "published_at": "2026-12-18T22:19:00+00:00",
+      "summary": "",
+      "domain": "thesun.ng",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.09,
+        "recommended": true,
+        "relevance_confidence": 0.57,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.21,
+          "2": 0.49,
+          "3": 0.3,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.9,
+        "topic_probabilities": {
+          "ai_models_research": 0.07,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.92,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://froggyweb.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/",
+      "source": "gdelt",
+      "source_id": "https://froggyweb.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/",
+      "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+      "url": "https://froggyweb.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/",
+      "published_at": "2026-12-18T21:54:00+00:00",
+      "summary": "",
+      "domain": "froggyweb.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.09,
+        "recommended": true,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.22,
+          "2": 0.46,
+          "3": 0.3,
+          "4": 0.01
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.94,
+          "policy_business": 0.06,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:openai/plugins",
       "source": "github_trending",
       "source_id": "openai/plugins",
       "title": "openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "OpenAI Plugins",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2095,6 +3606,40 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.orovillemr.com/2026/12/18/nvidia-jensen-huang/",
+      "source": "gdelt",
+      "source_id": "https://www.orovillemr.com/2026/12/18/nvidia-jensen-huang/",
+      "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
+      "url": "https://www.orovillemr.com/2026/12/18/nvidia-jensen-huang/",
+      "published_at": "2026-12-18T21:53:00+00:00",
+      "summary": "",
+      "domain": "www.orovillemr.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.08,
+        "recommended": true,
+        "relevance_confidence": 0.15,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.3,
+          "2": 0.31,
+          "3": 0.32,
+          "4": 0.05
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.77,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.11,
+          "policy_business": 0.82,
+          "other_technology": 0.07
         }
       }
     },
@@ -2165,6 +3710,181 @@
       }
     },
     {
+      "id": "x:2134060384978186638",
+      "source": "x",
+      "source_id": "2134060384978186638",
+      "title": "Neuralink is helping people who have lost the connection from their mind to their body",
+      "url": "https://x.com/elonmusk/status/2134060384978186638",
+      "published_at": "2026-12-18T22:56:59+00:00",
+      "summary": "Neuralink is helping people who have lost the connection from their mind to their body",
+      "author": "elonmusk",
+      "engagement": {
+        "likes": 4574,
+        "reposts": 657,
+        "replies": 681,
+        "quotes": 61,
+        "views": 616762
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.07,
+        "recommended": true,
+        "relevance_confidence": 0.51,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.24,
+          "2": 0.45,
+          "3": 0.27,
+          "4": 0.03
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://panow.com/2026/12/18/will-saskatchewans-massive-ai-data-centre-actually-drive-up-your-power-bill/",
+      "source": "gdelt",
+      "source_id": "https://panow.com/2026/12/18/will-saskatchewans-massive-ai-data-centre-actually-drive-up-your-power-bill/",
+      "title": "Will Saskatchewan's massive AI data centre actually drive up your power bill?",
+      "url": "https://panow.com/2026/12/18/will-saskatchewans-massive-ai-data-centre-actually-drive-up-your-power-bill/",
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "summary": "",
+      "domain": "panow.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.04,
+        "recommended": true,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.25,
+          "2": 0.45,
+          "3": 0.28,
+          "4": 0.01
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.98,
+          "policy_business": 0.02,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://lenews.ch/2026/12/18/ai-is-fuelling-unemployment-in-switzerland-study-shows/",
+      "source": "gdelt",
+      "source_id": "https://lenews.ch/2026/12/18/ai-is-fuelling-unemployment-in-switzerland-study-shows/",
+      "title": "AI is fuelling unemployment in Switzerland, study shows",
+      "url": "https://lenews.ch/2026/12/18/ai-is-fuelling-unemployment-in-switzerland-study-shows/",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "lenews.ch",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.03,
+        "recommended": true,
+        "relevance_confidence": 0.58,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.23,
+          "2": 0.5,
+          "3": 0.27,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.82,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.86,
+          "other_technology": 0.13
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.hcamag.com/nz/news/general/4-ways-ai-will-challenge-hrs-approach-to-work-and-talent/601679",
+      "source": "gdelt",
+      "source_id": "https://www.hcamag.com/nz/news/general/4-ways-ai-will-challenge-hrs-approach-to-work-and-talent/601679",
+      "title": "4 ways AI will challenge HR's approach to work and talent",
+      "url": "https://www.hcamag.com/nz/news/general/4-ways-ai-will-challenge-hrs-approach-to-work-and-talent/601679",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "www.hcamag.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.02,
+        "recommended": true,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.18,
+          "2": 0.61,
+          "3": 0.21,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.89,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.91,
+          "other_technology": 0.07
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.govtech.com/artificial-intelligence/government-websites-now-have-new-users-to-serve-ai-bots",
+      "source": "gdelt",
+      "source_id": "https://www.govtech.com/artificial-intelligence/government-websites-now-have-new-users-to-serve-ai-bots",
+      "title": "Government Websites Now Have New Users to Serve: AI Bots",
+      "url": "https://www.govtech.com/artificial-intelligence/government-websites-now-have-new-users-to-serve-ai-bots",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "www.govtech.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.01,
+        "recommended": true,
+        "relevance_confidence": 0.63,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.21,
+          "2": 0.56,
+          "3": 0.23,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.32,
+        "topic_probabilities": {
+          "ai_models_research": 0.36,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.46,
+          "other_technology": 0.18
+        }
+      }
+    },
+    {
       "id": "newsapi:https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
       "source": "newsapi",
       "source_id": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
@@ -2203,7 +3923,7 @@
       "source_id": "aquasecurity/trivy",
       "title": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2227,6 +3947,74 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-27/",
+      "source": "gdelt",
+      "source_id": "https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-27/",
+      "title": "Ghana's Banking Cyberattack Is a Wake-Up Call: Are We Prepared for the Dark Side of AI? – Ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-27/",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "www.ghanamma.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.96,
+        "recommended": false,
+        "relevance_confidence": 0.54,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.28,
+          "2": 0.46,
+          "3": 0.25,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.66,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.24,
+          "other_technology": 0.73
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.ksmu.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration",
+      "source": "gdelt",
+      "source_id": "https://www.ksmu.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration",
+      "title": "The Nvidia scandal is coming for the Trump administration",
+      "url": "https://www.ksmu.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration",
+      "published_at": "2026-12-18T18:07:00+00:00",
+      "summary": "",
+      "domain": "www.ksmu.org",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.95,
+        "recommended": false,
+        "relevance_confidence": 0.17,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.36,
+          "2": 0.29,
+          "3": 0.31,
+          "4": 0.02
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.74,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.19,
+          "policy_business": 0.79,
+          "other_technology": 0.02
         }
       }
     },
@@ -2264,6 +4052,40 @@
       }
     },
     {
+      "id": "gdelt:https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
+      "source": "gdelt",
+      "source_id": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
+      "title": "What Australia can learn from Texas regarding data centres in rural areas",
+      "url": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
+      "published_at": "2026-12-18T23:31:00+00:00",
+      "summary": "",
+      "domain": "www.abc.net.au",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.91,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.03,
+          "1": 0.27,
+          "2": 0.46,
+          "3": 0.23,
+          "4": 0.01
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.98,
+          "policy_business": 0.02,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://blog.vyos.io/why-multi-cloud-routing-and-vpn-platforms-break-down",
       "source": "newsapi",
       "source_id": "https://blog.vyos.io/why-multi-cloud-routing-and-vpn-platforms-break-down",
@@ -2293,6 +4115,74 @@
           "hardware_datacenters": 0.88,
           "policy_business": 0.0,
           "other_technology": 0.07
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.postbulletin.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward",
+      "source": "gdelt",
+      "source_id": "https://www.postbulletin.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward",
+      "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+      "url": "https://www.postbulletin.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "www.postbulletin.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.89,
+        "recommended": false,
+        "relevance_confidence": 0.55,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.31,
+          "2": 0.47,
+          "3": 0.21,
+          "4": 0.0
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.7,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.76,
+          "policy_business": 0.24,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://punchng.com/fg-plans-ai-deployment-to-protect-oil-pipelines/",
+      "source": "gdelt",
+      "source_id": "https://punchng.com/fg-plans-ai-deployment-to-protect-oil-pipelines/",
+      "title": "FG plans AI deployment to protect oil pipelines",
+      "url": "https://punchng.com/fg-plans-ai-deployment-to-protect-oil-pipelines/",
+      "published_at": "2026-12-18T23:48:00+00:00",
+      "summary": "",
+      "domain": "punchng.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.89,
+        "recommended": false,
+        "relevance_confidence": 0.59,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.28,
+          "2": 0.52,
+          "3": 0.19,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.57,
+        "topic_probabilities": {
+          "ai_models_research": 0.18,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.66,
+          "other_technology": 0.16
         }
       }
     },
@@ -2363,6 +4253,40 @@
       }
     },
     {
+      "id": "gdelt:https://panow.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/",
+      "source": "gdelt",
+      "source_id": "https://panow.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/",
+      "title": "OpenAI wants Tumbler Ridge lawsuits moved from California to B.C.",
+      "url": "https://panow.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/",
+      "published_at": "2026-12-18T22:46:00+00:00",
+      "summary": "",
+      "domain": "panow.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.74,
+        "recommended": false,
+        "relevance_confidence": 0.37,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.46,
+          "2": 0.3,
+          "3": 0.22,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.9,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.04,
+          "policy_business": 0.92,
+          "other_technology": 0.04
+        }
+      }
+    },
+    {
       "id": "newsapi:https://m.economictimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
       "source": "newsapi",
       "source_id": "https://m.economictimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms",
@@ -2396,36 +4320,36 @@
       }
     },
     {
-      "id": "sec_edgar:000072312526000044",
-      "source": "sec_edgar",
-      "source_id": "000072312526000044",
-      "title": "MICRON TECHNOLOGY INC filed 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-      "published_at": "2026-12-18T00:00:00+00:00",
+      "id": "gdelt:https://www.ghanamma.com/2026/12/19/harnessing-ai-and-insurtech-to-accelerate-market-expansion-and-service-delivery-in-west-africa-22/",
+      "source": "gdelt",
+      "source_id": "https://www.ghanamma.com/2026/12/19/harnessing-ai-and-insurtech-to-accelerate-market-expansion-and-service-delivery-in-west-africa-22/",
+      "title": "Harnessing AI and InsurTech to accelerate market expansion and service delivery in West Africa – Ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/harnessing-ai-and-insurtech-to-accelerate-market-expansion-and-service-delivery-in-west-africa-22/",
+      "published_at": "2026-12-19T00:30:00+00:00",
       "summary": "",
-      "ticker": "MU",
-      "form": "10-Q",
-      "cik": "0000723125",
+      "domain": "www.ghanamma.com",
+      "language": "English",
+      "feed": "gkg",
       "jev": {
         "model": "jev-1.14.0",
-        "relevance_score": 1.71,
+        "relevance_score": 1.68,
         "recommended": false,
-        "relevance_confidence": 0.35,
+        "relevance_confidence": 0.4,
         "relevance_probabilities": {
-          "0": 0.03,
-          "1": 0.4,
+          "0": 0.02,
+          "1": 0.43,
           "2": 0.4,
-          "3": 0.16,
-          "4": 0.01
+          "3": 0.15,
+          "4": 0.0
         },
-        "topic": "hardware_datacenters",
-        "topic_confidence": 0.79,
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
         "topic_probabilities": {
-          "ai_models_research": 0.0,
+          "ai_models_research": 0.01,
           "developer_tools": 0.0,
-          "hardware_datacenters": 0.83,
-          "policy_business": 0.15,
-          "other_technology": 0.02
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.98,
+          "other_technology": 0.01
         }
       }
     },
@@ -2468,7 +4392,7 @@
       "source_id": "sponsors/mattpocock",
       "title": "sponsors/mattpocock",
       "url": "https://github.com/sponsors/mattpocock",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2562,12 +4486,80 @@
       }
     },
     {
+      "id": "gdelt:https://abc7.com/post/rihanna-home-shooting-suspect-allegedly-used-chatgpt-google-help-plan-attack-la/20175970/",
+      "source": "gdelt",
+      "source_id": "https://abc7.com/post/rihanna-home-shooting-suspect-allegedly-used-chatgpt-google-help-plan-attack-la/20175970/",
+      "title": "Rihanna home shooting suspect allegedly used ChatGPT, Google to help plan attack",
+      "url": "https://abc7.com/post/rihanna-home-shooting-suspect-allegedly-used-chatgpt-google-help-plan-attack-la/20175970/",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "abc7.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.57,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.49,
+          "2": 0.43,
+          "3": 0.07,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.84,
+        "topic_probabilities": {
+          "ai_models_research": 0.12,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.87
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.whio.com/news/local/people-can-voice-opinions-about-temporary-data-center-ban-miamisburg/J6RMCYIHIZBD7JAF5UJ2WYSE7Q/",
+      "source": "gdelt",
+      "source_id": "https://www.whio.com/news/local/people-can-voice-opinions-about-temporary-data-center-ban-miamisburg/J6RMCYIHIZBD7JAF5UJ2WYSE7Q/",
+      "title": "Miamisburg officials seek feedback on data center pause - WHIO TV 7 and WHIO Radio",
+      "url": "https://www.whio.com/news/local/people-can-voice-opinions-about-temporary-data-center-ban-miamisburg/J6RMCYIHIZBD7JAF5UJ2WYSE7Q/",
+      "published_at": "2026-12-18T23:05:00+00:00",
+      "summary": "",
+      "domain": "www.whio.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.57,
+        "recommended": false,
+        "relevance_confidence": 0.46,
+        "relevance_probabilities": {
+          "0": 0.04,
+          "1": 0.47,
+          "2": 0.37,
+          "3": 0.12,
+          "4": 0.0
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.55,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.64,
+          "policy_business": 0.36,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "github_trending:sponsors/Leonxlnx",
       "source": "github_trending",
       "source_id": "sponsors/Leonxlnx",
       "title": "sponsors/Leonxlnx",
       "url": "https://github.com/sponsors/Leonxlnx",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2595,12 +4587,148 @@
       }
     },
     {
+      "id": "gdelt:https://redstate.com/terichristoph/2026/12/18/now-we-know-who-in-trumps-inner-circle-talked-to-nvidia-n2210626",
+      "source": "gdelt",
+      "source_id": "https://redstate.com/terichristoph/2026/12/18/now-we-know-who-in-trumps-inner-circle-talked-to-nvidia-n2210626",
+      "title": "We Now Know Who in Trump's Inner Circle Talked to Nvidia About Jensen Huang",
+      "url": "https://redstate.com/terichristoph/2026/12/18/now-we-know-who-in-trumps-inner-circle-talked-to-nvidia-n2210626",
+      "published_at": "2026-12-18T20:29:00+00:00",
+      "summary": "",
+      "domain": "redstate.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.55,
+        "recommended": false,
+        "relevance_confidence": 0.53,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.58,
+          "2": 0.26,
+          "3": 0.14,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.37,
+          "policy_business": 0.55,
+          "other_technology": 0.08
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://newsroompanama.com/2026/12/18/give-ai-a-blood-bank-not-a-battlefield/",
+      "source": "gdelt",
+      "source_id": "https://newsroompanama.com/2026/12/18/give-ai-a-blood-bank-not-a-battlefield/",
+      "title": "Give AI a Blood Bank, Not a Battlefield - Newsroom Panama",
+      "url": "https://newsroompanama.com/2026/12/18/give-ai-a-blood-bank-not-a-battlefield/",
+      "published_at": "2026-12-18T21:17:00+00:00",
+      "summary": "",
+      "domain": "newsroompanama.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.54,
+        "recommended": false,
+        "relevance_confidence": 0.46,
+        "relevance_probabilities": {
+          "0": 0.06,
+          "1": 0.5,
+          "2": 0.29,
+          "3": 0.15,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.54,
+        "topic_probabilities": {
+          "ai_models_research": 0.24,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.63,
+          "other_technology": 0.13
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.willistonherald.com/news/local/planning-zoning-commission-recommends-data-center-expansion-4-1",
+      "source": "gdelt",
+      "source_id": "https://www.willistonherald.com/news/local/planning-zoning-commission-recommends-data-center-expansion-4-1",
+      "title": "Planning & Zoning Commission recommends data center expansion 4-1",
+      "url": "https://www.willistonherald.com/news/local/planning-zoning-commission-recommends-data-center-expansion-4-1",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "www.willistonherald.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.53,
+        "recommended": false,
+        "relevance_confidence": 0.52,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.5,
+          "2": 0.4,
+          "3": 0.08,
+          "4": 0.0
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.66,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.73,
+          "policy_business": 0.27,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.manilatimes.net/2026/12/19/world/americas-emea/rihanna-home-shooter-planned-attack-with-chatgpt-docs/2494669",
+      "source": "gdelt",
+      "source_id": "https://www.manilatimes.net/2026/12/19/world/americas-emea/rihanna-home-shooter-planned-attack-with-chatgpt-docs/2494669",
+      "title": "Rihanna Home Shooter Planned Attack With ChatGPT — Docs",
+      "url": "https://www.manilatimes.net/2026/12/19/world/americas-emea/rihanna-home-shooter-planned-attack-with-chatgpt-docs/2494669",
+      "published_at": "2026-12-18T23:09:00+00:00",
+      "summary": "",
+      "domain": "www.manilatimes.net",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.53,
+        "recommended": false,
+        "relevance_confidence": 0.45,
+        "relevance_probabilities": {
+          "0": 0.07,
+          "1": 0.54,
+          "2": 0.2,
+          "3": 0.18,
+          "4": 0.01
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.62,
+        "topic_probabilities": {
+          "ai_models_research": 0.27,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.03,
+          "other_technology": 0.7
+        }
+      }
+    },
+    {
       "id": "github_trending:php/php-src",
       "source": "github_trending",
       "source_id": "php/php-src",
       "title": "php/php-src",
       "url": "https://github.com/php/php-src",
-      "published_at": "2026-12-18T13:24:13.145231+00:00",
+      "published_at": "2026-12-19T00:24:34.738244+00:00",
       "summary": "The PHP Interpreter",
       "trending_period": "daily",
       "trending_page": "https://github.com/trending",
@@ -2623,6 +4751,40 @@
           "developer_tools": 1.0,
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.fool.com/investing/2026/12/18/heres-how-much-anthropic-stock-will-be-worth-by-year-end-2027-according-to-wall-street-analysts/?source=iedfolrf0000001",
+      "source": "gdelt",
+      "source_id": "https://www.fool.com/investing/2026/12/18/heres-how-much-anthropic-stock-will-be-worth-by-year-end-2027-according-to-wall-street-analysts/?source=iedfolrf0000001",
+      "title": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
+      "url": "https://www.fool.com/investing/2026/12/18/heres-how-much-anthropic-stock-will-be-worth-by-year-end-2027-according-to-wall-street-analysts/?source=iedfolrf0000001",
+      "published_at": "2026-12-18T23:17:00+00:00",
+      "summary": "",
+      "domain": "www.fool.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.51,
+        "recommended": false,
+        "relevance_confidence": 0.54,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.59,
+          "2": 0.25,
+          "3": 0.14,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.98,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.98,
           "other_technology": 0.0
         }
       }
@@ -2661,6 +4823,113 @@
       }
     },
     {
+      "id": "gdelt:https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+      "source": "gdelt",
+      "source_id": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+      "title": "Ethical responsibility of written word assumes greater significance in age of AI and competing narratives: President Droupadi Murmu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary": "",
+      "domain": "www.thehindu.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.46,
+        "recommended": false,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.55,
+          "2": 0.41,
+          "3": 0.03,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.73,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.78,
+          "other_technology": 0.2
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://wsbt.com/news/local/communication-concerns-over-potential-data-centers-projects-development-acquired-land-residents-community-group-no-solar-opposition-moratorium-county-public-council-members-job-company-discussions-allegations-recuse-regulation",
+      "source": "gdelt",
+      "source_id": "https://wsbt.com/news/local/communication-concerns-over-potential-data-centers-projects-development-acquired-land-residents-community-group-no-solar-opposition-moratorium-county-public-council-members-job-company-discussions-allegations-recuse-regulation",
+      "title": "Communication concerns over potential data centers",
+      "url": "https://wsbt.com/news/local/communication-concerns-over-potential-data-centers-projects-development-acquired-land-residents-community-group-no-solar-opposition-moratorium-county-public-council-members-job-company-discussions-allegations-recuse-regulation",
+      "published_at": "2026-12-18T23:13:00+00:00",
+      "summary": "",
+      "domain": "wsbt.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.41,
+        "recommended": false,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.03,
+          "1": 0.58,
+          "2": 0.33,
+          "3": 0.06,
+          "4": 0.0
+        },
+        "topic": "hardware_datacenters",
+        "topic_confidence": 0.92,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.94,
+          "policy_business": 0.05,
+          "other_technology": 0.01
+        }
+      }
+    },
+    {
+      "id": "x:2133997421558718507",
+      "source": "x",
+      "source_id": "2133997421558718507",
+      "title": "will write more on this topic this weekend, but persistent agents generally have way more tools (because they need the flexibility to do way",
+      "url": "https://x.com/hwchase17/status/2133997421558718507",
+      "published_at": "2026-12-18T18:46:47+00:00",
+      "summary": "will write more on this topic this weekend, but persistent agents generally have way more tools (because they need the flexibility to do way more things) tool search becomes really important!!!",
+      "author": "hwchase17",
+      "engagement": {
+        "likes": 28,
+        "reposts": 2,
+        "replies": 23,
+        "quotes": 1,
+        "views": 2846
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.41,
+        "recommended": false,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.0,
+          "1": 0.6,
+          "2": 0.4,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "ai_models_research",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.99,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.insurancejournal.com/news/international/2026/12/17/896242.htm",
       "source": "newsapi",
       "source_id": "https://www.insurancejournal.com/news/international/2026/12/17/896242.htm",
@@ -2690,6 +4959,74 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.19,
           "other_technology": 0.81
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.success.com/the-new-rules-of-career-reinvention-in-the-ai-era",
+      "source": "gdelt",
+      "source_id": "https://www.success.com/the-new-rules-of-career-reinvention-in-the-ai-era",
+      "title": "The New Rules of Career Reinvention in the AI Era",
+      "url": "https://www.success.com/the-new-rules-of-career-reinvention-in-the-ai-era",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "www.success.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.36,
+        "recommended": false,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.63,
+          "2": 0.33,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.45,
+        "topic_probabilities": {
+          "ai_models_research": 0.02,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.56,
+          "other_technology": 0.42
+        }
+      }
+    },
+    {
+      "id": "gdelt:http://www.asiabulletin.com/news/279512244/it-important-to-protect-inaaya-from-public-eye-soha-ali-khan-shares-concern-over-use-of-ai-in-cybercrime-photomorphing",
+      "source": "gdelt",
+      "source_id": "http://www.asiabulletin.com/news/279512244/it-important-to-protect-inaaya-from-public-eye-soha-ali-khan-shares-concern-over-use-of-ai-in-cybercrime-photomorphing",
+      "title": "It's important to protect Inaaya from public eye: Soha Ali Khan shares concern over use of AI in cybercrime, photomorphing",
+      "url": "http://www.asiabulletin.com/news/279512244/it-important-to-protect-inaaya-from-public-eye-soha-ali-khan-shares-concern-over-use-of-ai-in-cybercrime-photomorphing",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "www.asiabulletin.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.35,
+        "recommended": false,
+        "relevance_confidence": 0.7,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.66,
+          "2": 0.31,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.45,
+        "topic_probabilities": {
+          "ai_models_research": 0.04,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.4,
+          "other_technology": 0.56
         }
       }
     },
@@ -2727,6 +5064,165 @@
       }
     },
     {
+      "id": "x:2134054864523051380",
+      "source": "x",
+      "source_id": "2134054864523051380",
+      "title": "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
+      "url": "https://x.com/elonmusk/status/2134054864523051380",
+      "published_at": "2026-12-18T22:35:03+00:00",
+      "summary": "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
+      "author": "elonmusk",
+      "engagement": {
+        "likes": 6663,
+        "reposts": 710,
+        "replies": 570,
+        "quotes": 50,
+        "views": 3730421
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.34,
+        "recommended": false,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.64,
+          "2": 0.32,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.71,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.23,
+          "policy_business": 0.0,
+          "other_technology": 0.77
+        }
+      }
+    },
+    {
+      "id": "x:2134009407730295123",
+      "source": "x",
+      "source_id": "2134009407730295123",
+      "title": "Ford was the most recalled automaker in the US in 2026 so far, while @Tesla was one of the least. Tesla’s recall count in 2026 is down 45% f",
+      "url": "https://x.com/SawyerMerritt/status/2134009407730295123",
+      "published_at": "2026-12-18T19:34:25+00:00",
+      "summary": "Ford was the most recalled automaker in the US in 2026 so far, while @Tesla was one of the least. Tesla’s recall count in 2026 is down 45% from 2025, and its lowest annual total in 6 years. Total recalls (including physical & software update recalls): • Ford: 99 • FCA: 53 • Toyota: 30 • GM: 28 • Hyundai: 24 • BMW: 20 • Honda: 18 • JLR: 15 • Nissan: 14 • Mercedes: 13 • Kia: 9 • Lucid: 7 • Rivian: 7 • Tesla: 6 • Volvo: 5 • Subaru: 4 • Porsche: 2 • Mazda: 1 (according to NHTSA data)",
+      "author": "SawyerMerritt",
+      "engagement": {
+        "likes": 1348,
+        "reposts": 172,
+        "replies": 137,
+        "quotes": 27,
+        "views": 222517
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.34,
+        "recommended": false,
+        "relevance_confidence": 0.61,
+        "relevance_probabilities": {
+          "0": 0.06,
+          "1": 0.58,
+          "2": 0.31,
+          "3": 0.05,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.41,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.53,
+          "other_technology": 0.47
+        }
+      }
+    },
+    {
+      "id": "x:2134003440183660888",
+      "source": "x",
+      "source_id": "2134003440183660888",
+      "title": "Konstantin Kisin defends Elon Musk’s takeover of Twitter, condemning the suppression of the Hunter Biden laptop story as damaging to America",
+      "url": "https://x.com/garrxttt/status/2134003440183660888",
+      "published_at": "2026-12-18T19:10:42+00:00",
+      "summary": "Konstantin Kisin defends Elon Musk’s takeover of Twitter, condemning the suppression of the Hunter Biden laptop story as damaging to American democracy. 🇺🇸 “I’m a big fan of Elon Musk. I know that he’s not perfect. Nobody is. But who else is articulating any vision for what human beings should be reaching for, aspiring to, moving towards?” “With Twitter specifically, I think that the previous regime had the Overton window shut very tight.” “I woke up in the morning, I opened my phone and I saw that Twitter had suspended the account of the New York Post and prevented the sharing of the Hunter Biden laptop story. People talk about election interference. What could be more dishonest and damaging to American democracy than that? A group of hoodie-wearing billionaires getting together and going, ‘You know what, we actually can put our thumb on the scales now, and because we feel this is the right thing to do, let’s suppress this.’ I don’t think you had to be a right-winger or a fan of Donald Trump to see that as a huge problem.” “I think you’d have to be lying to pretend that the result of opening up the Overton window has not been that there’s been more offensive speech on Twitter, including things like antisemitism and other forms of racism.” “People are unwilling to recognize the trade-off between safety and freedom. I am happy to accept more unpleasant speech on Twitter as a price for opening up the conversations that need to be had. And if that’s the way that trade-off works, I don’t mind. I’m comfortable with that.”",
+      "author": "garrxttt",
+      "engagement": {
+        "likes": 1035,
+        "reposts": 143,
+        "replies": 42,
+        "quotes": 7,
+        "views": 158574
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.34,
+        "recommended": false,
+        "relevance_confidence": 0.66,
+        "relevance_probabilities": {
+          "0": 0.04,
+          "1": 0.62,
+          "2": 0.31,
+          "3": 0.03,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.45,
+          "other_technology": 0.55
+        }
+      }
+    },
+    {
+      "id": "x:2134048527613415803",
+      "source": "x",
+      "source_id": "2134048527613415803",
+      "title": "NEIL DEGRASSE TYSON SAYS BEFORE ELON MUSK'S SPACEX, GOING TO SPACE WAS LIKE PUSHING A 747 OFF A CLIFF AFTER EVERY FLIGHT \"If every time you",
+      "url": "https://x.com/WOLF_Financial/status/2134048527613415803",
+      "published_at": "2026-12-18T22:09:52+00:00",
+      "summary": "NEIL DEGRASSE TYSON SAYS BEFORE ELON MUSK'S SPACEX, GOING TO SPACE WAS LIKE PUSHING A 747 OFF A CLIFF AFTER EVERY FLIGHT \"If every time you flew to Europe in a 747, they pushed it off the cliff and rolled out a brand new one to fly back to the United States, it would be really expensive to fly to Europe\" \"So, that's what we were doing up through SpaceX.\" Tyson credited Elon's reusable boosters, saying \"it works every time\" and \"Some of them have flown 30, 40 times.\" \"so he's brought down the launch cost\"",
+      "author": "WOLF_Financial",
+      "engagement": {
+        "likes": 1012,
+        "reposts": 135,
+        "replies": 91,
+        "quotes": 11,
+        "views": 168928
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.33,
+        "recommended": false,
+        "relevance_confidence": 0.68,
+        "relevance_probabilities": {
+          "0": 0.03,
+          "1": 0.65,
+          "2": 0.29,
+          "3": 0.03,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://www.techradar.com/pro/website-hosting/inmotion-vps-hosting-review",
       "source": "newsapi",
       "source_id": "https://www.techradar.com/pro/website-hosting/inmotion-vps-hosting-review",
@@ -2756,6 +5252,45 @@
           "hardware_datacenters": 0.57,
           "policy_business": 0.0,
           "other_technology": 0.41
+        }
+      }
+    },
+    {
+      "id": "x:2134046787157827963",
+      "source": "x",
+      "source_id": "2134046787157827963",
+      "title": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, i",
+      "url": "https://x.com/simonw/status/2134046787157827963",
+      "published_at": "2026-12-18T22:02:57+00:00",
+      "summary": "Friendly reminder that today is the deadline for submitting your proposals for talks, workshops, and posters for PyCon US 2027 (May 12-18, in Long Beach, California) https://us.pycon.org/2027/speaking/guidelines/",
+      "author": "simonw",
+      "engagement": {
+        "likes": 20,
+        "reposts": 4,
+        "replies": 3,
+        "quotes": 0,
+        "views": 6359
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.29,
+        "recommended": false,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.06,
+          "1": 0.63,
+          "2": 0.28,
+          "3": 0.03,
+          "4": 0.0
+        },
+        "topic": "developer_tools",
+        "topic_confidence": 0.8,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.84,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.16
         }
       }
     },
@@ -2892,6 +5427,261 @@
       }
     },
     {
+      "id": "x:2134040401988227159",
+      "source": "x",
+      "source_id": "2134040401988227159",
+      "title": "Driving next to a lake at sunset with Tesla’s new snowy Santa Mode in FSD V15.1.3",
+      "url": "https://x.com/SawyerMerritt/status/2134040401988227159",
+      "published_at": "2026-12-18T21:37:35+00:00",
+      "summary": "Driving next to a lake at sunset with Tesla’s new snowy Santa Mode in FSD V15.1.3",
+      "author": "SawyerMerritt",
+      "engagement": {
+        "likes": 1070,
+        "reposts": 102,
+        "replies": 69,
+        "quotes": 9,
+        "views": 201406
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.21,
+        "recommended": false,
+        "relevance_confidence": 0.8,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.77,
+          "2": 0.2,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.64,
+        "topic_probabilities": {
+          "ai_models_research": 0.28,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 0.71
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.upr.org/show/behind-the-headlines/2026-12-18/geothermal-fracking-ai-chatbot-ad-campaign-cache-county-data-centers",
+      "source": "gdelt",
+      "source_id": "https://www.upr.org/show/behind-the-headlines/2026-12-18/geothermal-fracking-ai-chatbot-ad-campaign-cache-county-data-centers",
+      "title": "PODCAST: Geothermal fracking, AI chatbot ad campaign, and more Utah news",
+      "url": "https://www.upr.org/show/behind-the-headlines/2026-12-18/geothermal-fracking-ai-chatbot-ad-campaign-cache-county-data-centers",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "www.upr.org",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.19,
+        "recommended": false,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.02,
+          "1": 0.79,
+          "2": 0.17,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.47,
+        "topic_probabilities": {
+          "ai_models_research": 0.09,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.33,
+          "other_technology": 0.58
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://thenewamerican.com/us/tech/openai-foundation-funds-biometric-vaccination-tracking-from-birth/",
+      "source": "gdelt",
+      "source_id": "https://thenewamerican.com/us/tech/openai-foundation-funds-biometric-vaccination-tracking-from-birth/",
+      "title": "OpenAI Foundation Funds Biometric Vaccination Tracking From Birth",
+      "url": "https://thenewamerican.com/us/tech/openai-foundation-funds-biometric-vaccination-tracking-from-birth/",
+      "published_at": "2026-12-18T19:01:00+00:00",
+      "summary": "",
+      "domain": "thenewamerican.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.13,
+        "recommended": false,
+        "relevance_confidence": 0.67,
+        "relevance_probabilities": {
+          "0": 0.14,
+          "1": 0.69,
+          "2": 0.08,
+          "3": 0.09,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.65,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.72,
+          "other_technology": 0.27
+        }
+      }
+    },
+    {
+      "id": "gdelt:http://fax.al/news/49348871/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "source": "gdelt",
+      "source_id": "http://fax.al/news/49348871/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "title": "If AI Takes All the Jobs, What Will People Do All Day?",
+      "url": "http://fax.al/news/49348871/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "summary": "",
+      "domain": "fax.al",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.12,
+        "recommended": false,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.87,
+          "2": 0.11,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.42,
+        "topic_probabilities": {
+          "ai_models_research": 0.05,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.41,
+          "other_technology": 0.54
+        }
+      }
+    },
+    {
+      "id": "x:2134042361693143042",
+      "source": "x",
+      "source_id": "2134042361693143042",
+      "title": "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately ex",
+      "url": "https://x.com/elonmusk/status/2134042361693143042",
+      "published_at": "2026-12-18T21:45:22+00:00",
+      "summary": "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new. An original Tesla Roadster in good condition costs more than it did new.",
+      "author": "elonmusk",
+      "engagement": {
+        "likes": 8532,
+        "reposts": 798,
+        "replies": 1030,
+        "quotes": 112,
+        "views": 1239791
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.12,
+        "recommended": false,
+        "relevance_confidence": 0.81,
+        "relevance_probabilities": {
+          "0": 0.05,
+          "1": 0.78,
+          "2": 0.16,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.39,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.51,
+          "other_technology": 0.48
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://timesofindia.indiatimes.com/life-style/people/techie-earning-rs-50-lpa-in-remote-job-regrets-staying-in-india-for-family-i-want-to-leave-india-but-the-market-is-so-bad-due-to-ai-says-he-missed-his-chance-to-settle-abroad/articleshow/136843779.cms",
+      "source": "gdelt",
+      "source_id": "https://timesofindia.indiatimes.com/life-style/people/techie-earning-rs-50-lpa-in-remote-job-regrets-staying-in-india-for-family-i-want-to-leave-india-but-the-market-is-so-bad-due-to-ai-says-he-missed-his-chance-to-settle-abroad/articleshow/136843779.cms",
+      "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but the market is so bad due to AI,' says he missed his chance to settle abroad",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/techie-earning-rs-50-lpa-in-remote-job-regrets-staying-in-india-for-family-i-want-to-leave-india-but-the-market-is-so-bad-due-to-ai-says-he-missed-his-chance-to-settle-abroad/articleshow/136843779.cms",
+      "published_at": "2026-12-19T00:15:00+00:00",
+      "summary": "",
+      "domain": "timesofindia.indiatimes.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.06,
+        "recommended": false,
+        "relevance_confidence": 0.9,
+        "relevance_probabilities": {
+          "0": 0.03,
+          "1": 0.88,
+          "2": 0.09,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.5,
+        "topic_probabilities": {
+          "ai_models_research": 0.01,
+          "developer_tools": 0.01,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.38,
+          "other_technology": 0.6
+        }
+      }
+    },
+    {
+      "id": "x:2133995501670592889",
+      "source": "x",
+      "source_id": "2133995501670592889",
+      "title": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16",
+      "url": "https://x.com/SpaceX/status/2133995501670592889",
+      "published_at": "2026-12-18T18:39:09+00:00",
+      "summary": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16",
+      "author": "SpaceX",
+      "engagement": {
+        "likes": 7076,
+        "reposts": 823,
+        "replies": 257,
+        "quotes": 113,
+        "views": 509132
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.06,
+        "recommended": false,
+        "relevance_confidence": 0.62,
+        "relevance_probabilities": {
+          "0": 0.2,
+          "1": 0.59,
+          "2": 0.17,
+          "3": 0.04,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 1.0,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.0,
+          "other_technology": 1.0
+        }
+      }
+    },
+    {
       "id": "newsapi:https://biztoc.com/x/67e4a03559856ce6",
       "source": "newsapi",
       "source_id": "https://biztoc.com/x/67e4a03559856ce6",
@@ -2958,6 +5748,142 @@
       }
     },
     {
+      "id": "gdelt:https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+      "source": "gdelt",
+      "source_id": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+      "title": "Andrew Garfield: Making 'Artificial' Sans AI Renewed \"Passion For Life\"",
+      "url": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+      "published_at": "2026-12-18T23:55:00+00:00",
+      "summary": "",
+      "domain": "deadline.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 1.01,
+        "recommended": false,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.14,
+          "1": 0.74,
+          "2": 0.1,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.77,
+        "topic_probabilities": {
+          "ai_models_research": 0.15,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.03,
+          "other_technology": 0.82
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?source=iedfolrf0000001",
+      "source": "gdelt",
+      "source_id": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?source=iedfolrf0000001",
+      "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio \"Dogs,\" and Lasting Lessons from Warren Buffett",
+      "url": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?source=iedfolrf0000001",
+      "published_at": "2026-12-18T22:45:00+00:00",
+      "summary": "",
+      "domain": "www.fool.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.99,
+        "recommended": false,
+        "relevance_confidence": 0.84,
+        "relevance_probabilities": {
+          "0": 0.1,
+          "1": 0.83,
+          "2": 0.05,
+          "3": 0.02,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.39,
+        "topic_probabilities": {
+          "ai_models_research": 0.08,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.51,
+          "other_technology": 0.41
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://www.fool.com/investing/2026/12/18/warren-buffetts-timeless-wisdom-and-ais-reality-check/?source=iedfolrf0000001",
+      "source": "gdelt",
+      "source_id": "https://www.fool.com/investing/2026/12/18/warren-buffetts-timeless-wisdom-and-ais-reality-check/?source=iedfolrf0000001",
+      "title": "Warren Buffett's Timeless Wisdom and AI's Reality Check",
+      "url": "https://www.fool.com/investing/2026/12/18/warren-buffetts-timeless-wisdom-and-ais-reality-check/?source=iedfolrf0000001",
+      "published_at": "2026-12-18T23:30:00+00:00",
+      "summary": "",
+      "domain": "www.fool.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.98,
+        "recommended": false,
+        "relevance_confidence": 0.77,
+        "relevance_probabilities": {
+          "0": 0.15,
+          "1": 0.73,
+          "2": 0.11,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.32,
+        "topic_probabilities": {
+          "ai_models_research": 0.16,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.46,
+          "other_technology": 0.38
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://hot967fm.com/2026/12/18/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
+      "source": "gdelt",
+      "source_id": "https://hot967fm.com/2026/12/18/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
+      "title": "Andrew Garfield on how he prepared to play OpenAI CEO Sam Altman in 'Artificial'",
+      "url": "https://hot967fm.com/2026/12/18/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
+      "published_at": "2026-12-18T20:00:00+00:00",
+      "summary": "",
+      "domain": "hot967fm.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.95,
+        "recommended": false,
+        "relevance_confidence": 0.9,
+        "relevance_probabilities": {
+          "0": 0.09,
+          "1": 0.88,
+          "2": 0.03,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.79,
+        "topic_probabilities": {
+          "ai_models_research": 0.05,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.12,
+          "other_technology": 0.83
+        }
+      }
+    },
+    {
       "id": "newsapi:https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html",
       "source": "newsapi",
       "source_id": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html",
@@ -2987,6 +5913,40 @@
           "hardware_datacenters": 0.01,
           "policy_business": 0.06,
           "other_technology": 0.93
+        }
+      }
+    },
+    {
+      "id": "gdelt:https://warm1069.com/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
+      "source": "gdelt",
+      "source_id": "https://warm1069.com/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
+      "title": "Andrew Garfield on how he prepared to play OpenAI CEO Sam Altman in 'Artificial' – WARM 106.9",
+      "url": "https://warm1069.com/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
+      "published_at": "2026-12-18T20:00:00+00:00",
+      "summary": "",
+      "domain": "warm1069.com",
+      "language": "English",
+      "feed": "gkg",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.93,
+        "recommended": false,
+        "relevance_confidence": 0.88,
+        "relevance_probabilities": {
+          "0": 0.11,
+          "1": 0.86,
+          "2": 0.03,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.85,
+        "topic_probabilities": {
+          "ai_models_research": 0.04,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.08,
+          "other_technology": 0.88
         }
       }
     },
@@ -3057,6 +6017,86 @@
       }
     },
     {
+      "id": "x:2133991100767412493",
+      "source": "x",
+      "source_id": "2133991100767412493",
+      "title": "Joe Rogan responds to Lewis Hamilton's criticism of Elon Musk's enormous wealth, explaining why he'd rather see Musk invest his money in inn",
+      "url": "https://x.com/HKFinalThird/status/2133991100767412493",
+      "published_at": "2026-12-18T18:21:40+00:00",
+      "summary": "Joe Rogan responds to Lewis Hamilton's criticism of Elon Musk's enormous wealth, explaining why he'd rather see Musk invest his money in innovative companies than simply give it away. \"Shut the f*** up and drive fast.\" Rogan: \"Wasn't Lewis Hamilton, the uber-rich race car driver, talking about how Elon has too much money? Wasn't that something that came up recently?\" \"Somebody showed it to me on Instagram and I couldn't look at it. I'm like, I don't want to look at that. Lucy: I'd rather have Elon have his money and make cool stuff and cool industries than to have, what, you give it to a charity? Who's on the charity? Who's on the board? It's like these government officials who don't know what they're doing. I guarantee you Elon knows how to spend money better than anyone in the government.\" Rogan: \"Well, it's just when you give the incentive to the private sector to have them accomplish results, you get stuff like SpaceX, especially with the right people behind it. When you don't, you get bureaucracy and bloat and nothing gets done. And the difference between what he's been able to do with SpaceX ...it's not even close. Like, he's doing things that are just completely revolutionary.\" Lucy: \"Remember when he went up and saved people from the space station?\" They're like, 'No, we don't need you.' And then they're like, 'Actually, you can come save us.'\" Rogan: \"They needed him and he got no credit for it. He literally rescued those people. They were stuck up there for six months.\" Lucy: \"And he just gave all of the kids in America, like, a SpaceX share, and everyone's like, 'Eat the rich.'\" Joe Rogan: \"Hamilton questioned why children are starving while enormous fortunes exist. Musk called him a hypocrite because Hamilton is wealthy himself. Hamilton's response is essentially, 'Scrutinise my wealth too, but that doesn't invalidate the issue.' Which is true. So what did he say? He said, 'There are kids that are starving today where there's a trillionaire out there today. There's clearly plenty of money, but in all the wrong places.' Like, okay, just drive fast, dude. Shut the f* up. Drive fast. Shut the f*** up.**\" Lucy: \"This doesn't make sense. I'm like, it's just showing me, like, oh, you have a low IQ. That's not how this works.\" Rogan: \"I think he just got ahead of his skis and he's just talking. And the problem is you're worth an insane amount of money and you have Ferraris and you drive 200 miles an hour. Shut the f*** up, dude. Right. And also, you've got a watch that's worth a house.\"",
+      "author": "HKFinalThird",
+      "engagement": {
+        "likes": 2958,
+        "reposts": 284,
+        "replies": 116,
+        "quotes": 18,
+        "views": 476202
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.74,
+        "recommended": false,
+        "relevance_confidence": 0.75,
+        "relevance_probabilities": {
+          "0": 0.28,
+          "1": 0.7,
+          "2": 0.02,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.6,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.32,
+          "other_technology": 0.68
+        }
+      }
+    },
+    {
+      "id": "x:2133980865218621661",
+      "source": "x",
+      "source_id": "2133980865218621661",
+      "title": "I love my new Tesla YL",
+      "url": "https://x.com/jasoncrandall96/status/2133980865218621661",
+      "published_at": "2026-12-18T17:41:00+00:00",
+      "summary": "I love my new Tesla YL",
+      "author": "jasoncrandall96",
+      "engagement": {
+        "likes": 1680,
+        "reposts": 189,
+        "replies": 113,
+        "quotes": 13,
+        "views": 212725
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.58,
+        "recommended": false,
+        "relevance_confidence": 0.65,
+        "relevance_probabilities": {
+          "0": 0.42,
+          "1": 0.58,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.99
+        }
+      }
+    },
+    {
       "id": "newsapi:https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
       "source": "newsapi",
       "source_id": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
@@ -3119,6 +6159,77 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.0,
           "other_technology": 1.0
+        }
+      }
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "published_at": "2026-12-18T19:01:12+00:00",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "name": "The Verge",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.48,
+        "recommended": false,
+        "relevance_confidence": 0.6,
+        "relevance_probabilities": {
+          "0": 0.53,
+          "1": 0.46,
+          "2": 0.01,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.99,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.01,
+          "other_technology": 0.99
+        }
+      }
+    },
+    {
+      "id": "x:2134067549440708722",
+      "source": "x",
+      "source_id": "2134067549440708722",
+      "title": "... oops, it's tomorrow, not today! At least I got the day wrong in a way that gives you an extra day to get them in https://x.com/pamelafo",
+      "url": "https://x.com/simonw/status/2134067549440708722",
+      "published_at": "2026-12-18T23:25:27+00:00",
+      "summary": "... oops, it's tomorrow, not today! At least I got the day wrong in a way that gives you an extra day to get them in https://x.com/pamelafox/status/2134055268283785672",
+      "author": "simonw",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "views": 1815
+      },
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.38,
+        "recommended": false,
+        "relevance_confidence": 0.69,
+        "relevance_probabilities": {
+          "0": 0.67,
+          "1": 0.3,
+          "2": 0.02,
+          "3": 0.01,
+          "4": 0.0
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.59,
+        "topic_probabilities": {
+          "ai_models_research": 0.03,
+          "developer_tools": 0.12,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.18,
+          "other_technology": 0.67
         }
       }
     },
@@ -3284,6 +6395,46 @@
           "hardware_datacenters": 0.0,
           "policy_business": 0.46,
           "other_technology": 0.54
+        }
+      }
+    },
+    {
+      "id": "x:2134013203524759921",
+      "source": "x",
+      "source_id": "2134013203524759921",
+      "title": "And don’t forget: employers can also contribute to their employees’ children’s Trump Accounts - up to $2,500 per year, per employee. Visit:",
+      "url": "https://x.com/SBA_Kelly/status/2134013203524759921",
+      "published_at": "2026-12-18T19:49:30+00:00",
+      "summary": "And don’t forget: employers can also contribute to their employees’ children’s Trump Accounts - up to $2,500 per year, per employee. Visit: https://employer.trumpaccount.com/",
+      "author": "SBA_Kelly",
+      "engagement": {
+        "likes": 815,
+        "reposts": 190,
+        "replies": 38,
+        "quotes": 7,
+        "views": 157158
+      },
+      "reposted_by": "elonmusk",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 0.05,
+        "recommended": false,
+        "relevance_confidence": 0.97,
+        "relevance_probabilities": {
+          "0": 0.96,
+          "1": 0.04,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        },
+        "topic": "policy_business",
+        "topic_confidence": 0.54,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.0,
+          "hardware_datacenters": 0.0,
+          "policy_business": 0.63,
+          "other_technology": 0.37
         }
       }
     },
@@ -3552,6 +6703,162 @@
       }
     },
     {
+      "id": "x:2133977041099759980",
+      "source": "x",
+      "source_id": "2133977041099759980",
+      "title": "\"As long as you're white, you're not human (to us)!\" There is only one race in the West that it is acceptable to attack, dehumanize, and op",
+      "url": "https://x.com/Rothmus/status/2133977041099759980",
+      "published_at": "2026-12-18T17:25:48+00:00",
+      "summary": "\"As long as you're white, you're not human (to us)!\" There is only one race in the West that it is acceptable to attack, dehumanize, and openly call for the genocide of, without being harassed by the government, fired from your job, ostracized, or facing any social or legal consequences whatsoever. In any other context, it is hate speech, some variation of a phobia, and “shit must burn.” But because this has been normalized and continues to be, should it escalate into more aggressive action in the future, it will not be met with resistance from a demoralized population. Many will accept that they deserve it, and many will join the aggressors, as they often have.",
+      "author": "Rothmus",
+      "engagement": {
+        "likes": 2250,
+        "reposts": 474,
+        "replies": 214,
+        "quotes": 29,
+        "views": 253259
+      },
+      "reposted_by": "elonmusk"
+    },
+    {
+      "id": "ars-technica-technology:https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "ars-technica-technology",
+      "source_id": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "published_at": "2026-12-18T17:23:52+00:00",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "name": "Ars Technica Technology"
+    },
+    {
+      "id": "nvidia-developer-blog:https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/",
+      "source": "nvidia-developer-blog",
+      "source_id": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/feed/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "name": "NVIDIA Developer Blog"
+    },
+    {
+      "id": "x:2133960240316215521",
+      "source": "x",
+      "source_id": "2133960240316215521",
+      "title": "Grok Bot can now see your screen, no more screenshots. Just press Option + Space, hover over what you want it to see (or drag to select par",
+      "url": "https://x.com/Texas_Twins_Dad/status/2133960240316215521",
+      "published_at": "2026-12-18T16:19:03+00:00",
+      "summary": "Grok Bot can now see your screen, no more screenshots. Just press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.",
+      "author": "Texas_Twins_Dad",
+      "engagement": {
+        "likes": 891,
+        "reposts": 96,
+        "replies": 74,
+        "quotes": 10,
+        "views": 156171
+      },
+      "reposted_by": "elonmusk"
+    },
+    {
+      "id": "techcrunch-ai:https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "techcrunch-ai",
+      "source_id": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "name": "TechCrunch AI"
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "published_at": "2026-12-18T15:21:38+00:00",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
+      "name": "The Verge"
+    },
+    {
+      "id": "a16z-news:https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "source": "a16z-news",
+      "source_id": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+      "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "published_at": "2026-12-18T15:20:27+00:00",
+      "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; He who dies with the most toys, wins",
+      "name": "a16z News",
+      "kind": "newsletter",
+      "publisher": "a16z"
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "title": "007 First Light is getting a sequel",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "published_at": "2026-12-18T15:18:04+00:00",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
+      "name": "The Verge"
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "title": "The Snap Specs are a disaster",
+      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "published_at": "2026-12-18T14:39:32+00:00",
+      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
+      "name": "The Verge"
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "published_at": "2026-12-18T14:21:39+00:00",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
+      "name": "The Verge"
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "published_at": "2026-12-18T14:18:28+00:00",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+      "name": "The Verge"
+    },
+    {
+      "id": "the-verge:https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "source": "the-verge",
+      "source_id": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
+      "name": "The Verge"
+    },
+    {
+      "id": "x:2133915933064520111",
+      "source": "x",
+      "source_id": "2133915933064520111",
+      "title": "Grok @bot in the car doing work. So let me get this straight… You have a full-time chauffeur along with a group of digital workers complet",
+      "url": "https://x.com/Cyber_Trailer/status/2133915933064520111",
+      "published_at": "2026-12-18T13:22:59+00:00",
+      "summary": "Grok @bot in the car doing work. So let me get this straight… You have a full-time chauffeur along with a group of digital workers completing tasks at light speed. You don’t have to be the CEO of a multinational company to need a little bit of help once in a while. Sometimes you just need to get that order in at @dunkindonuts",
+      "author": "Cyber_Trailer",
+      "engagement": {
+        "likes": 851,
+        "reposts": 136,
+        "replies": 55,
+        "quotes": 10,
+        "views": 170661
+      },
+      "reposted_by": "elonmusk"
+    },
+    {
       "id": "newsapi:https://onefootball.com/en/news/breaking-raul-asencio-injured-again-at-real-madrid-43977870",
       "source": "newsapi",
       "source_id": "https://onefootball.com/en/news/breaking-raul-asencio-injured-again-at-real-madrid-43977870",
@@ -3806,6 +7113,42 @@
     }
   ],
   "reddit": [],
-  "hn": [],
+  "hn": [
+    {
+      "id": "hackernews:50957129",
+      "source": "hackernews",
+      "source_id": "50957129",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "published_at": "2026-12-18T20:51:03+00:00",
+      "summary": "",
+      "thread_url": "https://news.ycombinator.com/item?id=50957129",
+      "points": 24,
+      "comments": 1,
+      "matched_term": "MediaTek",
+      "jev": {
+        "model": "jev-1.14.0",
+        "relevance_score": 2.23,
+        "recommended": true,
+        "relevance_confidence": 0.33,
+        "relevance_probabilities": {
+          "0": 0.01,
+          "1": 0.19,
+          "2": 0.38,
+          "3": 0.41,
+          "4": 0.01
+        },
+        "topic": "other_technology",
+        "topic_confidence": 0.44,
+        "topic_probabilities": {
+          "ai_models_research": 0.0,
+          "developer_tools": 0.05,
+          "hardware_datacenters": 0.4,
+          "policy_business": 0.0,
+          "other_technology": 0.55
+        }
+      }
+    }
+  ],
   "polymarket": []
 }
