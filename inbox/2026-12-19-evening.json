@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-12-20T00:20:29.413752+00:00",
+  "tldr": "Nvidia wants cloud providers to flag suspected export violations even one customer removed, according to CNBC’s reporting yesterday. California is pushing tech companies to label media, and Google’s Gemini skills cover both API calls and agent interactions.",
+  "stories": [
+    {
+      "heading": "Nvidia wants cloud providers to look one customer further",
+      "text": "In yesterday’s reporting, CNBC says documents it reviewed show [[nvidia]] asking AI cloud providers to report known or suspected export violations. The request reaches beyond a provider’s direct customer to that customer’s own clients. Consider a reseller renting compute on someone else’s behalf. The practical question for the cloud provider is how it would identify who ultimately uses the chips.\n\nYesterday’s International Business Times Australia report puts a price on the dispute from Nvidia’s perspective. Commerce Secretary Howard Lutnick told senators that [[jensenhuang]] blamed US export limits for $40 billion in lost sales. That figure is Huang’s estimate. Neither report quantifies what the new checks would cost providers.",
+      "urls": [
+        "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+        "https://www.ibtimes.com.au/nvidia-ceo-export-controls-40-billion-lost-sales-1880918"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "people/jensenhuang"
+      ]
+    },
+    {
+      "heading": "California turns to labels to flag deepfakes",
+      "text": "IEEE Spectrum reports that California is requiring large tech companies to label media to help people spot deepfakes. It cites Surfshark’s estimate that video impersonation scams on social media cost consumers and businesses $1.73 billion globally in 2025. That figure gives a sense of the problem’s scale. To judge the labels, I’d look at what happens when someone downloads a clip and posts it again. Does the warning follow the video?",
+      "urls": [
+        "https://spectrum.ieee.org/california-deepfake-law"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Gemini skills cover both API calls and agent behavior",
+      "text": "Google’s Gemini skills repository lists guidance for the API, the software development kit and interactions with models and agents. For a team evaluating these tools, I’d split the test in two. Can the coding assistant produce a working call? Then, given two available tools, can the agent choose the right one? The repository description gives no results for either test.",
+      "urls": [
+        "https://github.com/google-gemini/gemini-skills"
+      ],
+      "entities": [
+        "topics/dev-tools",
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "PhysicsNeMo spans research through deployment",
+      "text": "On GitHub, [[nvidia]] describes PhysicsNeMo as an open-source framework for building, training and deploying AI models for physics. For a research team, the useful test is whether a trained model gives the same prediction on a fixed example after deployment. The listing covers both stages but gives no comparison of their outputs.",
+      "urls": [
+        "https://github.com/NVIDIA/physicsnemo"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "topics/oss",
+        "topics/ai-research"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "companies/nvidia",
+      "text": "CNBC reported that Nvidia wants AI cloud providers to report suspected or known export violations involving downstream customers.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    },
+    {
+      "entity": "people/jensenhuang",
+      "text": "Howard Lutnick told senators that Jensen Huang attributed $40 billion in lost sales to US chip export limits, according to International Business Times Australia.",
+      "url": "https://www.ibtimes.com.au/nvidia-ceo-export-controls-40-billion-lost-sales-1880918"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "Google’s Gemini skills repository covers the Gemini API and software development kit.",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Google lists model and agent interactions among the areas covered by its Gemini skills.",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "entity": "topics/oss",
+      "text": "Nvidia describes PhysicsNeMo as an open-source framework for physics AI models.",
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "PhysicsNeMo covers research, training and deployment of AI models for physics.",
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-19",
+    "session": "evening",
+    "tldr": "A cloud provider knows who rents its chips. Can it see who uses them next?",
+    "stories": [
+      {
+        "id": "cloud-customers",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How far down the customer chain does Nvidia want clouds to look?",
+        "sources": [
+          {
+            "label": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+          }
+        ],
+        "actors": [
+          {
+            "id": "chipmaker",
+            "kind": "company",
+            "label": "Nvidia",
+            "entity": "nvidia",
+            "fact": "CNBC reviewed documents describing Nvidia’s reporting request."
+          },
+          {
+            "id": "cloud",
+            "kind": "company",
+            "label": "Cloud provider",
+            "fact": "CNBC reported that Nvidia is asking AI cloud providers to flag suspected export violations."
+          },
+          {
+            "id": "customer",
+            "kind": "thing",
+            "label": "Direct customer",
+            "fact": "CNBC describes a cloud customer with customers of its own."
+          },
+          {
+            "id": "client",
+            "kind": "people",
+            "label": "Downstream client",
+            "fact": "CNBC says the checks extend to the customer’s customer."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How far down the customer chain does Nvidia want clouds to look?"
+          },
+          {
+            "say": "Start with one AI cloud provider and its direct customer. (CNBC, Dec 18)",
+            "draw": [
+              {
+                "actor": "cloud"
+              },
+              {
+                "actor": "customer"
+              },
+              {
+                "flow": [
+                  "cloud",
+                  "customer"
+                ],
+                "label": "compute access"
+              }
+            ]
+          },
+          {
+            "say": "That customer can serve another client. Nvidia wants providers to check this next relationship too. (CNBC, Dec 18)",
+            "draw": [
+              {
+                "actor": "client"
+              },
+              {
+                "flow": [
+                  "customer",
+                  "client"
+                ],
+                "label": "service"
+              }
+            ]
+          },
+          {
+            "say": "Nvidia is asking providers to report even suspected violations of export controls. (CNBC, Dec 18)",
+            "draw": [
+              {
+                "actor": "chipmaker"
+              },
+              {
+                "flow": [
+                  "chipmaker",
+                  "cloud"
+                ],
+                "label": "reporting request"
+              }
+            ]
+          },
+          {
+            "say": "What information can a cloud provider get about the end user, and what would trigger a report?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "End user visibility",
+            "near": "client"
+          },
+          {
+            "label": "Reporting threshold",
+            "near": "cloud"
+          }
+        ]
+      }
+    ]
+  }
+}
