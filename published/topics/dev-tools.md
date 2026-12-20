@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-20 (morning)** The ds4 repository lists Metal, CUDA and ROCm support for running DeepSeek 4 Flash and Pro locally. [github_trending](<https://github.com/antirez/ds4>)
+
 - **2026-12-19 (evening)** Google’s Gemini skills repository covers the Gemini API and software development kit. [github_trending](<https://github.com/google-gemini/gemini-skills>)
 
 - **2026-12-19 (morning)** The ds4 project lists local inference for DeepSeek 4 Flash and PRO on Metal, CUDA and ROCm. [github_trending](<https://github.com/antirez/ds4>)

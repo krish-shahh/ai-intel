@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "date": "2026-12-20",
+  "session": "morning",
+  "tldr": "Musk says Grok Bot needs enough revenue to cover costs or permission to train on user data.",
+  "stories": [
+    {
+      "id": "grok-limits",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What if a Grok Bot user declines training?",
+      "sources": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2134430783687499789"
+        }
+      ],
+      "actors": [
+        {
+          "id": "user",
+          "kind": "people",
+          "label": "Grok user",
+          "fact": "Musk says users can allow training on their data."
+        },
+        {
+          "id": "bot",
+          "kind": "thing",
+          "label": "Grok Bot",
+          "fact": "Musk described a break-even principle for Grok Bot usage limits."
+        },
+        {
+          "id": "revenue",
+          "kind": "thing",
+          "label": "Revenue",
+          "fact": "Musk says revenue must cover costs if training is off limits."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What if a Grok Bot user declines training?"
+        },
+        {
+          "say": "On Dec 19, Musk described one option for a Grok Bot user. They can let Grok train on their data. (Elon Musk on X)",
+          "draw": [
+            {
+              "actor": "user"
+            },
+            {
+              "actor": "bot"
+            },
+            {
+              "flow": [
+                "user",
+                "bot"
+              ],
+              "label": "training permission"
+            }
+          ]
+        },
+        {
+          "say": "If the user declines, Musk says revenue has to cover the cost of the service. (Elon Musk on X)",
+          "draw": [
+            {
+              "actor": "revenue"
+            },
+            {
+              "flow": [
+                "revenue",
+                "bot"
+              ],
+              "label": "covers costs"
+            }
+          ]
+        },
+        {
+          "say": "How much usage comes with training turned off? Which plans cover that cost?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "usage limits",
+          "near": "bot"
+        },
+        {
+          "label": "plan pricing",
+          "near": "revenue"
+        }
+      ]
+    }
+  ]
+}

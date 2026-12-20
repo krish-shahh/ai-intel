@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-20 (morning)** Business Standard reported that Deloitte India launched an Nvidia-powered digital twin platform for AI data centers. [newsapi](<https://www.business-standard.com/technology/tech-news/deloitte-india-launches-nvidia-powered-digital-twin-for-ai-data-centres-126121900349_1.html>)
+
 - **2026-12-19 (evening)** CNBC reported that Nvidia wants AI cloud providers to report suspected or known export violations involving downstream customers. [newsapi](<https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html>)
 
 - **2026-12-19 (morning)** CNBC reported that Nvidia is asking cloud providers to report known or suspected export-control violations. [newsapi](<https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html>)

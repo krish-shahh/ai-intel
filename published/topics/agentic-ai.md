@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-20 (morning)** AG-UI describes a protocol for connecting agents to frontend applications. [github_trending](<https://github.com/ag-ui-protocol/ag-ui>)
+
 - **2026-12-19 (evening)** Google lists model and agent interactions among the areas covered by its Gemini skills. [github_trending](<https://github.com/google-gemini/gemini-skills>)
 
 - **2026-12-18 (evening)** LangChain says raven-1 can evaluate a full agent run of up to five million tokens in one call. [x](<https://x.com/LangChain/status/2133999294793306589>)
