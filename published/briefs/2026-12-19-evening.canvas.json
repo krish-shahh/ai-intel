@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "date": "2026-12-19",
+  "session": "evening",
+  "tldr": "A cloud provider knows who rents its chips. Can it see who uses them next?",
+  "stories": [
+    {
+      "id": "cloud-customers",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How far down the customer chain does Nvidia want clouds to look?",
+      "sources": [
+        {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+        }
+      ],
+      "actors": [
+        {
+          "id": "chipmaker",
+          "kind": "company",
+          "label": "Nvidia",
+          "entity": "nvidia",
+          "fact": "CNBC reviewed documents describing Nvidia’s reporting request."
+        },
+        {
+          "id": "cloud",
+          "kind": "company",
+          "label": "Cloud provider",
+          "fact": "CNBC reported that Nvidia is asking AI cloud providers to flag suspected export violations."
+        },
+        {
+          "id": "customer",
+          "kind": "thing",
+          "label": "Direct customer",
+          "fact": "CNBC describes a cloud customer with customers of its own."
+        },
+        {
+          "id": "client",
+          "kind": "people",
+          "label": "Downstream client",
+          "fact": "CNBC says the checks extend to the customer’s customer."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How far down the customer chain does Nvidia want clouds to look?"
+        },
+        {
+          "say": "Start with one AI cloud provider and its direct customer. (CNBC, Dec 18)",
+          "draw": [
+            {
+              "actor": "cloud"
+            },
+            {
+              "actor": "customer"
+            },
+            {
+              "flow": [
+                "cloud",
+                "customer"
+              ],
+              "label": "compute access"
+            }
+          ]
+        },
+        {
+          "say": "That customer can serve another client. Nvidia wants providers to check this next relationship too. (CNBC, Dec 18)",
+          "draw": [
+            {
+              "actor": "client"
+            },
+            {
+              "flow": [
+                "customer",
+                "client"
+              ],
+              "label": "service"
+            }
+          ]
+        },
+        {
+          "say": "Nvidia is asking providers to report even suspected violations of export controls. (CNBC, Dec 18)",
+          "draw": [
+            {
+              "actor": "chipmaker"
+            },
+            {
+              "flow": [
+                "chipmaker",
+                "cloud"
+              ],
+              "label": "reporting request"
+            }
+          ]
+        },
+        {
+          "say": "What information can a cloud provider get about the end user, and what would trigger a report?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "End user visibility",
+          "near": "client"
+        },
+        {
+          "label": "Reporting threshold",
+          "near": "cloud"
+        }
+      ]
+    }
+  ]
+}
