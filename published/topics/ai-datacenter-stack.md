@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-20 (evening)** Yesterday’s report from Tom’s Hardware UK describes plans to convert 347 self-storage locations into small AI data centers in partnership with Microsoft. [newsapi](<https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community>)
+
 - **2026-12-20 (morning)** Deloitte India’s digital twin platform covers AI data center design, testing, operations and expansion, according to Business Standard. [newsapi](<https://www.business-standard.com/technology/tech-news/deloitte-india-launches-nvidia-powered-digital-twin-for-ai-data-centres-126121900349_1.html>)
 
 - **2026-12-19 (morning)** Tom’s Hardware reported that Huawei is asking some AI chip customers to supply their own high-bandwidth memory. [newsapi](<https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000>)

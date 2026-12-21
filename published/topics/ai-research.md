@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-20 (evening)** Google lists GNM Head as the starting point for its open collection of parametric human models and perception software. [github_trending](<https://github.com/google/GNM>)
+
 - **2026-12-20 (morning)** The Verge reported OpenAI’s claim to have solved another Millennium Prize problem, with verification still open. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem>)
 
 - **2026-12-19 (evening)** PhysicsNeMo covers research, training and deployment of AI models for physics. [github_trending](<https://github.com/NVIDIA/physicsnemo>)

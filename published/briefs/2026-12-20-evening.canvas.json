@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "date": "2026-12-20",
+  "session": "evening",
+  "tldr": "The Senate passed chip export controls. A House vote is still an open question.",
+  "stories": [
+    {
+      "id": "chip-bill",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What happens next to the US chip export bill?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "senate",
+          "kind": "gov",
+          "label": "US Senate",
+          "fact": "The Senate passed new chip export controls."
+        },
+        {
+          "id": "house",
+          "kind": "gov",
+          "label": "US House",
+          "fact": "The House could consider the bill on December 21."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What happens next to the US chip export bill?"
+        },
+        {
+          "say": "The Senate passed a bill on chip export controls. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "senate"
+            },
+            {
+              "stamp": "Passed",
+              "on": "senate"
+            }
+          ]
+        },
+        {
+          "say": "The House could take up the bill as soon as Monday, December 21. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "house"
+            },
+            {
+              "flow": [
+                "senate",
+                "house"
+              ],
+              "label": "Export bill"
+            }
+          ]
+        },
+        {
+          "say": "Will the House take it up on Monday, and which chip sales would the bill cover?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Monday consideration",
+          "near": "house"
+        },
+        {
+          "label": "Covered sales",
+          "near": "house"
+        }
+      ]
+    }
+  ]
+}
