@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-21T00:20:30.660005+00:00",
+  "tldr": "The Senate passed chip export controls, with House consideration possible Monday. AG-UI connects agents to frontends, Google’s GNM starts with human heads, and a Microsoft partner plans small data centers at 347 self-storage sites.",
+  "stories": [
+    {
+      "heading": "Chip export bill clears the Senate",
+      "text": "The US Senate passed new chip export controls, and the House could take up the bill on Monday, December 21, according to TechCrunch. A Hindustan Times headline links the vote to concerns over [[nvidia]] chips reaching China. The next question for chip buyers is which products and transactions the bill would cover. The reporting gives no thresholds or effective date.",
+      "urls": [
+        "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html"
+      ],
+      "entities": [
+        "companies/nvidia"
+      ]
+    },
+    {
+      "heading": "What AG-UI puts between an agent and an app",
+      "text": "AG-UI appeared on GitHub Trending. Its maintainers describe it as a protocol for connecting agents to frontend applications. For teams evaluating [[dev-tools]], try one interruption test. Cancel a task in the interface while the agent is working, then check whether both sides agree on what finished. That would tell you more about the integration than a successful chat demo.",
+      "urls": [
+        "https://github.com/ag-ui-protocol/ag-ui"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Google starts with the human head",
+      "text": "Google’s GNM repository describes an open collection of human models and perception software, starting with GNM Head. The useful distinction for [[ai-research]] is between representing a head with adjustable parameters and estimating those parameters from an image. If you need the second capability, look for a worked example before choosing the model.",
+      "urls": [
+        "https://github.com/google/GNM"
+      ],
+      "entities": [
+        "topics/ai-research"
+      ]
+    },
+    {
+      "heading": "Microsoft’s partner eyes 347 self-storage sites",
+      "text": "Yesterday’s context, December 19. Tom’s Hardware UK reports that the largest US self-storage operator partnered with Microsoft to convert 347 sites into small AI data centers. For the [[ai-datacenter-stack]], the missing number is usable power per site. A count of proposed locations alone says little about how much computing capacity the project could deliver.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "companies/nvidia",
+      "text": "A Hindustan Times headline places the Senate vote on export controls in the context of concerns about Nvidia chips reaching China.",
+      "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "AG-UI describes its Agent-User Interaction Protocol as a way to integrate agents into frontend applications.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "Google lists GNM Head as the starting point for its open collection of parametric human models and perception software.",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Yesterday’s report from Tom’s Hardware UK describes plans to convert 347 self-storage locations into small AI data centers in partnership with Microsoft.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-20",
+    "session": "evening",
+    "tldr": "The Senate passed chip export controls. A House vote is still an open question.",
+    "stories": [
+      {
+        "id": "chip-bill",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "What happens next to the US chip export bill?",
+        "sources": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+          }
+        ],
+        "actors": [
+          {
+            "id": "senate",
+            "kind": "gov",
+            "label": "US Senate",
+            "fact": "The Senate passed new chip export controls."
+          },
+          {
+            "id": "house",
+            "kind": "gov",
+            "label": "US House",
+            "fact": "The House could consider the bill on December 21."
+          }
+        ],
+        "beats": [
+          {
+            "say": "What happens next to the US chip export bill?"
+          },
+          {
+            "say": "The Senate passed a bill on chip export controls. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "senate"
+              },
+              {
+                "stamp": "Passed",
+                "on": "senate"
+              }
+            ]
+          },
+          {
+            "say": "The House could take up the bill as soon as Monday, December 21. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "house"
+              },
+              {
+                "flow": [
+                  "senate",
+                  "house"
+                ],
+                "label": "Export bill"
+              }
+            ]
+          },
+          {
+            "say": "Will the House take it up on Monday, and which chip sales would the bill cover?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Monday consideration",
+            "near": "house"
+          },
+          {
+            "label": "Covered sales",
+            "near": "house"
+          }
+        ]
+      }
+    ]
+  }
+}
