@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-21 (morning)** A Verge headline reports that Anthropic’s safeguards block Claude from helping pretrain new models. [gdelt](<https://www.theverge.com/ai-artificial-intelligence/1060071/anthropics-latest-safeguards-block-claude-from-helping-pre-train-new-ai-models>)
+
 - **2026-12-20 (evening)** Google lists GNM Head as the starting point for its open collection of parametric human models and perception software. [github_trending](<https://github.com/google/GNM>)
 
 - **2026-12-20 (morning)** The Verge reported OpenAI’s claim to have solved another Millennium Prize problem, with verification still open. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem>)
