@@ -92,7 +92,7 @@
 - SK Hynix reportedly skips its 24GB LPDDR5X phone memory in 2027 (Maeil via Biztoc), watching for the reason and company confirmation
 - [[darioamodei]] says Anthropic's policy position "will be clear soon", watching for it
 - NYT v. SpaceX (Grok), filed Dec 8 in San Francisco federal court alleging Grok was trained on and regurgitates Times articles (The Verge), watching for SpaceX's response and relief sought
-- Congress China chip limits in the defense bill, provisions from three measures sit in competing versions, watching final text and Nvidia's response
+- Chip export controls. The House voted 331–0 to send three bills to President Trump (The Verge, Dec 21). Watch presidential action, effective dates, final scope and [[nvidia]]’s response.
 - DRAM squeeze on carmakers, Mobility Global estimates ~$300 added per new car in 2027, Subaru Indiana paused, watching DRAM pricing and more plant pauses
 - Nscale West Virginia campus. Watch financing, Nvidia loan guarantees, Anthropic commitments and a restart date.
 - State unemployment system attacks. Watch attribution, losses and federal review findings.

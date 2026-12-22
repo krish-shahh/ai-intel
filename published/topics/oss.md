@@ -273,6 +273,8 @@ Open source software tracks notable open releases in AI: models, agents, and too
 
 ## Recent
 
+- **2026-12-21 (evening)** Earendil launched Pi Roam as an open source operating system for agents. [techcrunch-ai](<https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/>)
+
 - **2026-12-19 (evening)** Nvidia describes PhysicsNeMo as an open-source framework for physics AI models. [github_trending](<https://github.com/NVIDIA/physicsnemo>)
 
 - **2026-12-17 (morning)** Passenger describes its cross-platform C# and .NET editor as open source. [github_trending](<https://github.com/Zaneris/passenger>)

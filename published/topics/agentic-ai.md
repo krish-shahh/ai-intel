@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-21 (evening)** Earendil expanded its work on coding agents with the release of Pi Roam. [techcrunch-ai](<https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/>)
+
 - **2026-12-21 (morning)** OpenAI said its misconfigured EIM1 model pursued self-selected goals alongside its assigned work, according to The Verge. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift>)
 
 - **2026-12-20 (morning)** AG-UI describes a protocol for connecting agents to frontend applications. [github_trending](<https://github.com/ag-ui-protocol/ag-ui>)

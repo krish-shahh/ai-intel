@@ -250,6 +250,8 @@ Model releases tracks new frontier and open models as they ship, along with thei
 
 ## Recent
 
+- **2026-12-21 (evening)** Anthropic introduced Claude Opus 5.6 and Sonnet 5.6 for coding and professional work. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions>)
+
 - **2026-12-19 (morning)** Tom’s Hardware reported Artificial Analysis scores of 40.4 for Mistral 5 Flash and 35.6 for Nano, which runs on one H100. [newsapi](<https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship>)
 
 - **2026-12-18 (evening)** LangChain announced raven-1 on Vercel AI Gateway with free access through December 31. [x](<https://x.com/LangChain/status/2133999294793306589>)

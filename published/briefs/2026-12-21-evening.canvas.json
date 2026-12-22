@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "date": "2026-12-21",
+  "session": "evening",
+  "tldr": "A unanimous House vote sends three chip export bills to the president. What remains undecided?",
+  "stories": [
+    {
+      "id": "chip-export-vote",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What did the House vote change for chip exports?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        }
+      ],
+      "actors": [
+        {
+          "id": "house",
+          "kind": "gov",
+          "label": "US House",
+          "fact": "The House voted 331–0 on the export package."
+        },
+        {
+          "id": "president",
+          "kind": "gov",
+          "label": "President Trump",
+          "fact": "Congress sent the president three chip export bills."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What did the House vote change for chip exports?"
+        },
+        {
+          "say": "The House took up a package that included the AI OVERWATCH Act. (The Verge)",
+          "draw": [
+            {
+              "actor": "house"
+            }
+          ]
+        },
+        {
+          "say": "The vote was unanimous, with 331 in favor and none opposed. (The Verge)",
+          "draw": [
+            {
+              "stamp": "331–0",
+              "on": "house"
+            }
+          ]
+        },
+        {
+          "say": "Congress sent three chip export bills to President Trump, including the MATCH Act. (The Verge)",
+          "draw": [
+            {
+              "actor": "president"
+            },
+            {
+              "flow": [
+                "house",
+                "president"
+              ],
+              "label": "3 bills"
+            }
+          ]
+        },
+        {
+          "say": "Will the president sign the bills, and when would suppliers have to comply?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Presidential decision",
+          "near": "president"
+        },
+        {
+          "label": "Effective dates",
+          "near": "president"
+        }
+      ]
+    }
+  ]
+}

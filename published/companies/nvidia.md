@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-21 (evening)** The Verge reports that the House voted 331–0 to send three chip export bills to President Trump following the Nvidia scandal. [the-verge](<https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia>)
+
 - **2026-12-21 (morning)** CBS News reports in a headline that the House will consider tighter AI export controls following investigations involving Nvidia. [gdelt](<https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/>)
 
 - **2026-12-20 (evening)** A Hindustan Times headline places the Senate vote on export controls in the context of concerns about Nvidia chips reaching China. [gdelt](<https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html>)
