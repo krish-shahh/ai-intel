@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-22T13:20:30.130036+00:00",
+  "tldr": "Meta’s Muse agents can exchange information across accounts. Alibaba pairs fixed code checks with an AI reviewer, and Nvidia’s NOCA runs tasks on isolated machines. China warned of countermeasures over US chip controls, while reports named three potential Intel buyers.",
+  "stories": [
+    {
+      "heading": "Meta lets personal agents talk to each other",
+      "text": "The Verge reports that Meta’s Muse Network lets your personal agent coordinate with agents belonging to friends, relatives and colleagues. They can exchange information in the background while working toward a shared goal. For teams using [[agentic-ai]], the practical question is who approves each handoff. Can you inspect what your Muse plans to send a colleague before it leaves your account? The report excerpt doesn’t say.",
+      "urls": [
+        "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Alibaba combines fixed checks with an AI code reviewer",
+      "text": "Alibaba describes Open Code Review as a tool that pairs repeatable rules with a language model and leaves comments on individual lines. Its rules cover issues such as null pointers and thread safety, and the project lists support for OpenAI and Anthropic. One way to evaluate it alongside other [[dev-tools]] is to replay old pull requests with known bugs. Count how many additional bugs the agent catches beyond the rules alone and how many extra comments reviewers dismiss.",
+      "urls": [
+        "https://github.com/alibaba/open-code-review"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Nvidia’s NOCA works across a desktop, browser and terminal",
+      "text": "The [[nvidia]] repository describes NOCA as a computer-use agent with a command-line interface that operates on isolated target machines. That makes it a candidate for testing a workflow that crosses several apps. Before giving it a real task, I’d check which files, credentials and network services the target can reach. The project description leaves those boundaries open.",
+      "urls": [
+        "https://github.com/NVIDIA/NOCA"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "China warns of a response to US chip controls",
+      "text": "Yesterday’s context from The Times of India puts Beijing’s warning before the US vote. A December 22 WVTM 13 headline reports that China still warns of countermeasures if the US proceeds with the controls Congress passed. Neither account identifies a measure already in force. For chip buyers, the next useful detail is which products any response would cover.",
+      "urls": [
+        "https://timesofindia.indiatimes.com/technology/tech-news/as-us-gets-ready-to-vote-today-on-new-laws-to-restrict-chinas-access-to-advanced-ai-chips-beijings-foreign-ministry-issues-a-warning-says-we-will-take-resolute-measures-to-firmly-/articleshow/136923702.cms",
+        "https://www.wvtm13.com/article/china-warns-countermeasures-us-ai-chip-restrictions/74768647"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Three Chinese buyers named in Intel chip reports",
+      "text": "A Mint headline names ByteDance, Tencent and Alibaba as prospective buyers of [[intel]]’s Crescent Island chip. The Jakarta Post describes commitments in China as [[nvidia]] loses ground. Only headlines were available for both reports. Without order volumes or delivery dates, it’s too early to estimate how much business might shift to Intel.",
+      "urls": [
+        "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html",
+        "http://www.thejakartapost.com/business/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
+      ],
+      "entities": [
+        "companies/intel",
+        "companies/nvidia"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/agentic-ai",
+      "text": "The Verge reports that Meta’s Muse Network lets personal agents exchange information and coordinate on shared goals across accounts.",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "Alibaba’s Open Code Review pairs fixed checks with a language model and supports line-level comments.",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "Nvidia describes NOCA as an agent for desktop, browser and terminal workflows on isolated machines.",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "entity": "companies/intel",
+      "text": "A Mint headline names ByteDance, Tencent and Alibaba as prospective Crescent Island buyers without specifying order sizes.",
+      "url": "https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-22",
+    "session": "morning",
+    "tldr": "Meta’s Muse agents can work together across accounts. Who controls what they share?",
+    "stories": [
+      {
+        "id": "muse-network",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "What can your Muse share with a colleague’s agent?",
+        "sources": [
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+          }
+        ],
+        "actors": [
+          {
+            "id": "mine",
+            "kind": "thing",
+            "label": "Your Muse",
+            "fact": "Meta lets a personal Muse connect to other people’s agents."
+          },
+          {
+            "id": "theirs",
+            "kind": "thing",
+            "label": "Colleague’s Muse",
+            "fact": "A colleague’s Muse can coordinate with yours on a shared goal."
+          }
+        ],
+        "beats": [
+          {
+            "say": "What can your Muse share with a colleague’s agent?"
+          },
+          {
+            "say": "Meta calls its personal AI agent Muse. (The Verge)",
+            "draw": [
+              {
+                "actor": "mine"
+              }
+            ]
+          },
+          {
+            "say": "Through Muse Network, your Muse can connect with a colleague’s personal agent. (The Verge)",
+            "draw": [
+              {
+                "actor": "theirs"
+              }
+            ]
+          },
+          {
+            "say": "The two agents can exchange information in the background as they work toward a shared goal. (The Verge)",
+            "draw": [
+              {
+                "flow": [
+                  "mine",
+                  "theirs"
+                ],
+                "label": "shared information"
+              }
+            ]
+          },
+          {
+            "say": "Can you review what your agent sends? Can your colleague see what their agent received?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Approval before sharing",
+            "near": "mine"
+          },
+          {
+            "label": "Record of receipt",
+            "near": "theirs"
+          }
+        ]
+      }
+    ]
+  }
+}
