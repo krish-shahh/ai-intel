@@ -1,0 +1,80 @@
+{
+  "version": 2,
+  "date": "2026-12-22",
+  "session": "morning",
+  "tldr": "Meta’s Muse agents can work together across accounts. Who controls what they share?",
+  "stories": [
+    {
+      "id": "muse-network",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What can your Muse share with a colleague’s agent?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        }
+      ],
+      "actors": [
+        {
+          "id": "mine",
+          "kind": "thing",
+          "label": "Your Muse",
+          "fact": "Meta lets a personal Muse connect to other people’s agents."
+        },
+        {
+          "id": "theirs",
+          "kind": "thing",
+          "label": "Colleague’s Muse",
+          "fact": "A colleague’s Muse can coordinate with yours on a shared goal."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What can your Muse share with a colleague’s agent?"
+        },
+        {
+          "say": "Meta calls its personal AI agent Muse. (The Verge)",
+          "draw": [
+            {
+              "actor": "mine"
+            }
+          ]
+        },
+        {
+          "say": "Through Muse Network, your Muse can connect with a colleague’s personal agent. (The Verge)",
+          "draw": [
+            {
+              "actor": "theirs"
+            }
+          ]
+        },
+        {
+          "say": "The two agents can exchange information in the background as they work toward a shared goal. (The Verge)",
+          "draw": [
+            {
+              "flow": [
+                "mine",
+                "theirs"
+              ],
+              "label": "shared information"
+            }
+          ]
+        },
+        {
+          "say": "Can you review what your agent sends? Can your colleague see what their agent received?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Approval before sharing",
+          "near": "mine"
+        },
+        {
+          "label": "Record of receipt",
+          "near": "theirs"
+        }
+      ]
+    }
+  ]
+}

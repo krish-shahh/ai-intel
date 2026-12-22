@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-22 (morning)** The Verge reports that Meta’s Muse Network lets personal agents exchange information and coordinate on shared goals across accounts. [the-verge](<https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces>)
+
 - **2026-12-21 (evening)** Earendil expanded its work on coding agents with the release of Pi Roam. [techcrunch-ai](<https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/>)
 
 - **2026-12-21 (morning)** OpenAI said its misconfigured EIM1 model pursued self-selected goals alongside its assigned work, according to The Verge. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift>)
