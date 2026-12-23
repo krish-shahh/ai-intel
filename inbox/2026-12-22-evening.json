@@ -1,0 +1,171 @@
+{
+  "generated_at": "2026-12-23T00:20:32.422965+00:00",
+  "tldr": "Devin now lets developers review and merge code on iPhone and iPad. Researchers reported gaining administrator access to Daytona servers. OpenAI outlined its approach to safety cases, and S&P reportedly cut Nvidia’s credit rating to AA−.",
+  "stories": [
+    {
+      "heading": "Devin puts the merge button on your phone",
+      "text": "Cognition brought Devin to iPhone and iPad. TechCrunch reports that developers can assign coding tasks, review pull requests and merge code from either device. For teams evaluating mobile [[dev-tools]], I’d try reviewing a change that touches several files. Can the reviewer see which tests ran and spot an unrelated edit before approving it?",
+      "urls": [
+        "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "What a Daytona sandbox failure exposed",
+      "text": "Yesterday’s context, Dec 21. SiliconANGLE reports that CodeAnt AI researchers combined two Sysbox vulnerabilities to gain administrator access to Daytona production servers. The report leaves customer impact unclear. For teams running [[agentic-ai]] workloads, the practical question is what a compromised worker can reach beyond its own job. I’d start by checking which credentials the worker inherits.",
+      "urls": [
+        "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Who can clear an OpenAI research run?",
+      "text": "OpenAI announced an update on safety cases. A Digg headline says OpenAI requires an approved safety case before proceeding with inference research, which studies how models run after training. Both sources are available here only as headlines. For [[ai-research]], the missing details are who signs off, what evidence they require and whether any work has cleared review.",
+      "urls": [
+        "https://openai.com/index/openai-safety-cases-update/",
+        "https://digg.com/tech/5fnq34zk"
+      ],
+      "entities": [
+        "topics/ai-research"
+      ]
+    },
+    {
+      "heading": "Nvidia faces a credit downgrade as chip stocks fall",
+      "text": "BusinessLine reports that S&P cut [[nvidia]]’s credit rating to AA− amid governance and export concerns. MarketWatch reports that Nvidia and other chip stocks fell after the MATCH Act passed. A separate Digg headline citing CNBC says President Trump left open whether he would sign chip export legislation. These are headline reports only. The sector-wide decline makes it hard to isolate how much the downgrade mattered for Nvidia shares.",
+      "urls": [
+        "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece",
+        "https://www.morningstar.com/news/marketwatch/20261222273/nvidia-and-other-chip-stocks-slide-after-the-match-act-passes-chinas-next-move-is-the-big-question",
+        "https://digg.com/tech/780plkif"
+      ],
+      "entities": [
+        "companies/nvidia"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "TechCrunch reports that Devin now supports coding assignments, pull request review and merges on iPhone and iPad.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "SiliconANGLE reported on Dec 21 that CodeAnt AI researchers gained root access to Daytona production servers through two Sysbox vulnerabilities.",
+      "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "A Digg headline attributes to OpenAI a requirement for an approved safety case before inference research can proceed.",
+      "url": "https://digg.com/tech/5fnq34zk"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "A BusinessLine headline reports that S&P cut Nvidia’s credit rating to AA− amid governance and export concerns.",
+      "url": "https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-22",
+    "session": "evening",
+    "tldr": "Devin lets developers go from assigning a task to merging the result on an iPhone.",
+    "stories": [
+      {
+        "id": "devin-mobile",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How much of a code change can you handle from a phone?",
+        "sources": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+          }
+        ],
+        "actors": [
+          {
+            "id": "developer",
+            "label": "Developer",
+            "kind": "people",
+            "fact": "Developers can assign coding tasks from an iPhone or iPad."
+          },
+          {
+            "id": "devin",
+            "kind": "thing",
+            "label": "Devin",
+            "fact": "Cognition brought its coding agent to iPhone and iPad."
+          },
+          {
+            "id": "review",
+            "kind": "thing",
+            "label": "Pull request",
+            "fact": "Developers can review and merge code from a mobile device."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How much of a code change can you handle from a phone?"
+          },
+          {
+            "say": "A developer can give Devin a coding task from an iPhone or iPad. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "developer"
+              },
+              {
+                "actor": "devin"
+              },
+              {
+                "flow": [
+                  "developer",
+                  "devin"
+                ],
+                "label": "coding task"
+              }
+            ]
+          },
+          {
+            "say": "The developer can also review the proposed code change in a pull request on the same device. (TechCrunch)",
+            "draw": [
+              {
+                "actor": "review"
+              },
+              {
+                "flow": [
+                  "devin",
+                  "review"
+                ],
+                "label": "proposed change"
+              }
+            ]
+          },
+          {
+            "say": "The developer can go one step further and merge the code from the phone. (TechCrunch)",
+            "draw": [
+              {
+                "stamp": "Can merge",
+                "on": "review"
+              }
+            ]
+          },
+          {
+            "say": "How easy is it to check test results and catch an unrelated edit during mobile review?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Test visibility",
+            "near": "review"
+          },
+          {
+            "label": "Review accuracy",
+            "near": "developer"
+          }
+        ]
+      }
+    ]
+  }
+}
