@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-22 (evening)** TechCrunch reports that Devin now supports coding assignments, pull request review and merges on iPhone and iPad. [techcrunch-ai](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)
+
 - **2026-12-22 (morning)** Alibaba’s Open Code Review pairs fixed checks with a language model and supports line-level comments. [github_trending](<https://github.com/alibaba/open-code-review>)
 
 - **2026-12-21 (evening)** Earendil, the team behind the Pi coding harness, released Pi Roam. [techcrunch-ai](<https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/>)

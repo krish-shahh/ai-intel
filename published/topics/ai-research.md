@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-22 (evening)** A Digg headline attributes to OpenAI a requirement for an approved safety case before inference research can proceed. [gdelt](<https://digg.com/tech/5fnq34zk>)
+
 - **2026-12-21 (evening)** OpenAI is seeking collaborators to test the unreleased GPT-Ada model. [techcrunch-ai](<https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/>)
 
 - **2026-12-21 (morning)** A Verge headline reports that Anthropic’s safeguards block Claude from helping pretrain new models. [gdelt](<https://www.theverge.com/ai-artificial-intelligence/1060071/anthropics-latest-safeguards-block-claude-from-helping-pre-train-new-ai-models>)

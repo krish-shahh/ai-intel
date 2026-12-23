@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-22",
+  "session": "evening",
+  "tldr": "Devin lets developers go from assigning a task to merging the result on an iPhone.",
+  "stories": [
+    {
+      "id": "devin-mobile",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How much of a code change can you handle from a phone?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "developer",
+          "label": "Developer",
+          "kind": "people",
+          "fact": "Developers can assign coding tasks from an iPhone or iPad."
+        },
+        {
+          "id": "devin",
+          "kind": "thing",
+          "label": "Devin",
+          "fact": "Cognition brought its coding agent to iPhone and iPad."
+        },
+        {
+          "id": "review",
+          "kind": "thing",
+          "label": "Pull request",
+          "fact": "Developers can review and merge code from a mobile device."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How much of a code change can you handle from a phone?"
+        },
+        {
+          "say": "A developer can give Devin a coding task from an iPhone or iPad. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "developer"
+            },
+            {
+              "actor": "devin"
+            },
+            {
+              "flow": [
+                "developer",
+                "devin"
+              ],
+              "label": "coding task"
+            }
+          ]
+        },
+        {
+          "say": "The developer can also review the proposed code change in a pull request on the same device. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "review"
+            },
+            {
+              "flow": [
+                "devin",
+                "review"
+              ],
+              "label": "proposed change"
+            }
+          ]
+        },
+        {
+          "say": "The developer can go one step further and merge the code from the phone. (TechCrunch)",
+          "draw": [
+            {
+              "stamp": "Can merge",
+              "on": "review"
+            }
+          ]
+        },
+        {
+          "say": "How easy is it to check test results and catch an unrelated edit during mobile review?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Test visibility",
+          "near": "review"
+        },
+        {
+          "label": "Review accuracy",
+          "near": "developer"
+        }
+      ]
+    }
+  ]
+}
