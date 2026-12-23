@@ -1,0 +1,108 @@
+{
+  "version": 2,
+  "date": "2026-12-23",
+  "session": "morning",
+  "tldr": "What does an AI reviewer add when a rule can already catch the bug?",
+  "stories": [
+    {
+      "id": "hybrid-review",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How does Alibaba combine fixed checks with an AI reviewer?",
+      "sources": [
+        {
+          "label": "Alibaba on GitHub",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ],
+      "actors": [
+        {
+          "id": "rules",
+          "kind": "thing",
+          "label": "Fixed checks",
+          "fact": "Alibaba lists rules for null pointers and thread safety."
+        },
+        {
+          "id": "review",
+          "kind": "thing",
+          "label": "Open Code Review",
+          "fact": "Alibaba combines deterministic pipelines with a language model agent."
+        },
+        {
+          "id": "comments",
+          "kind": "thing",
+          "label": "Line comments",
+          "fact": "The tool comments on individual lines of code."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How does Alibaba combine fixed checks with an AI reviewer?"
+        },
+        {
+          "say": "Take a null pointer, a reference that points to nothing. Alibaba includes a rule for that problem. (Alibaba on GitHub)",
+          "draw": [
+            {
+              "actor": "rules"
+            }
+          ]
+        },
+        {
+          "say": "Open Code Review combines those fixed checks with a language model agent. (Alibaba on GitHub)",
+          "draw": [
+            {
+              "actor": "review"
+            },
+            {
+              "flow": [
+                "rules",
+                "review"
+              ],
+              "label": "checks"
+            }
+          ]
+        },
+        {
+          "say": "The tool supports models from OpenAI and Anthropic. (Alibaba on GitHub)"
+        },
+        {
+          "say": "Review comments identify individual lines of code. (Alibaba on GitHub)",
+          "draw": [
+            {
+              "actor": "comments"
+            },
+            {
+              "flow": [
+                "review",
+                "comments"
+              ],
+              "label": "feedback"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: run the same code changes with and without the agent to measure what it adds.",
+          "draw": [
+            {
+              "note": "Compare fixes and review time",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "How many extra fixes justify the time spent reading additional comments?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Additional fixes",
+          "near": "review"
+        },
+        {
+          "label": "Review time",
+          "near": "comments"
+        }
+      ]
+    }
+  ]
+}

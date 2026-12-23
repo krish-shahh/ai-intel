@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-23 (morning)** NOCA supports desktop, browser and terminal workflows on isolated target machines. [github_trending](<https://github.com/NVIDIA/NOCA>)
+
 - **2026-12-22 (evening)** SiliconANGLE reported on Dec 21 that CodeAnt AI researchers gained root access to Daytona production servers through two Sysbox vulnerabilities. [newsapi](<https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/>)
 
 - **2026-12-22 (morning)** The Verge reports that Meta’s Muse Network lets personal agents exchange information and coordinate on shared goals across accounts. [the-verge](<https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces>)
