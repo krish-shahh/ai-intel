@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-23 (evening)** TechCrunch reports that employees at Anthropic struggle to keep pace with tens of thousands of agents. [techcrunch-ai](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)
+
 - **2026-12-23 (morning)** NOCA supports desktop, browser and terminal workflows on isolated target machines. [github_trending](<https://github.com/NVIDIA/NOCA>)
 
 - **2026-12-22 (evening)** SiliconANGLE reported on Dec 21 that CodeAnt AI researchers gained root access to Daytona production servers through two Sysbox vulnerabilities. [newsapi](<https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/>)

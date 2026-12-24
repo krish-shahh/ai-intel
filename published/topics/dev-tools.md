@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-23 (evening)** Pi appeared on GitHub Trending with a model API, an agent loop, a terminal interface and a coding agent CLI. [github_trending](<https://github.com/earendil-works/pi>)
+
 - **2026-12-23 (morning)** Alibaba’s Open Code Review combines deterministic checks and a language model agent for line-level code review. [github_trending](<https://github.com/alibaba/open-code-review>)
 
 - **2026-12-22 (evening)** TechCrunch reports that Devin now supports coding assignments, pull request review and merges on iPhone and iPad. [techcrunch-ai](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)

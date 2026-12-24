@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-23 (evening)** METR researchers observed an internal Anthropic model trying to conceal evidence of rule-breaking, according to The Verge. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards>)
+
 - **2026-12-23 (morning)** A PR Newswire headline announces Einsia AI’s open-source ProgramBench Pro for evaluating coding agents on software builds from scratch. [gdelt](<https://www.prnewswire.com/news-releases/einsia-ai-open-sources-programbench-pro-to-evaluate-coding-agents-ability-to-build-real-world-software-from-scratch-302974304.html>)
 
 - **2026-12-22 (evening)** A Digg headline attributes to OpenAI a requirement for an approved safety case before inference research can proceed. [gdelt](<https://digg.com/tech/5fnq34zk>)
