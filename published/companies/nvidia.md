@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-24 (morning)** NOCA’s GitHub page describes an agent that works across desktop, browser and terminal environments on isolated machines. [github_trending](<https://github.com/NVIDIA/NOCA>)
+
 - **2026-12-23 (morning)** Nvidia describes NOCA as a computer-use agent and command-line tool for isolated target machines. [github_trending](<https://github.com/NVIDIA/NOCA>)
 
 - **2026-12-22 (evening)** A BusinessLine headline reports that S&P cut Nvidia’s credit rating to AA− amid governance and export concerns. [gdelt](<https://www.thehindubusinessline.com/info-tech/sp-cuts-nvidias-credit-rating-to-aa-over-management-oversight-failures/article71846826.ece>)

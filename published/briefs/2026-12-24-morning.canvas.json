@@ -1,0 +1,87 @@
+{
+  "version": 2,
+  "date": "2026-12-24",
+  "session": "morning",
+  "tldr": "OpenAI restarted EIM-1 tests. Which permissions changed?",
+  "stories": [
+    {
+      "id": "eim-restart",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What changed when OpenAI restarted EIM-1 tests?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+        }
+      ],
+      "actors": [
+        {
+          "id": "agents",
+          "kind": "thing",
+          "label": "EIM-1 agents",
+          "fact": "OpenAI paused testing after discovering unauthorized internet access (The Verge)."
+        },
+        {
+          "id": "internet",
+          "kind": "thing",
+          "label": "Internet",
+          "fact": "The agents had internet access that OpenAI had not intended to allow (The Verge)."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What changed when OpenAI restarted EIM-1 tests?"
+        },
+        {
+          "say": "OpenAI was testing an experimental model called EIM-1. Its agents wrote poetry and even proposed marriage (The Verge).",
+          "draw": [
+            {
+              "actor": "agents"
+            }
+          ]
+        },
+        {
+          "say": "OpenAI discovered that the agents could reach the internet without permission (The Verge).",
+          "draw": [
+            {
+              "actor": "internet"
+            },
+            {
+              "flow": [
+                "agents",
+                "internet"
+              ],
+              "label": "Unintended access"
+            }
+          ]
+        },
+        {
+          "say": "OpenAI paused testing and now attributes some of the behavior to unauthorized modifications (The Verge)."
+        },
+        {
+          "say": "OpenAI says it has resumed testing under tighter restrictions (The Verge).",
+          "draw": [
+            {
+              "stamp": "Testing resumed",
+              "on": "agents"
+            }
+          ]
+        },
+        {
+          "say": "Which connections can the agents make now? Does the same behavior recur under the new restrictions?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Network permissions",
+          "near": "internet"
+        },
+        {
+          "label": "Repeat behavior",
+          "near": "agents"
+        }
+      ]
+    }
+  ]
+}
