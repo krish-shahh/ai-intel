@@ -9,6 +9,8 @@ Taiwan Semiconductor Manufacturing Company is the foundry that actually fabricat
 
 ## Recent
 
+- **2026-12-25 (morning)** Wccftech reported a December 24 estimate of 97% overall capacity utilization at TSMC amid AI data center demand. [newsapi](<https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/>)
+
 - **2026-12-16 (morning)** A BusinessLine headline puts the planned Texas semiconductor campus investment at $22.6 billion, pending direct confirmation. [gdelt](<https://www.thehindubusinessline.com/info-tech/tsmc-selects-texas-for-226-billion-semiconductor-manufacturing-campus/article71820871.ece>)
 
 - **2026-12-08** Tom's Hardware (yesterday) reports CEO C.C. Wei told customers and chip-tool CEOs (ASML, Lam Research, Applied Materials named in the headline) that TSMC has no extra wafers; the URL slug attributes the shortage to tool supply, which the excerpt doesn't show. [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply)

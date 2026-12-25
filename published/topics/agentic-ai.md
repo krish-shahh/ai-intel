@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-25 (morning)** Alibaba’s Open Code Review combines deterministic checks with a language model agent and supports line-level comments. [github_trending](<https://github.com/alibaba/open-code-review>)
+
 - **2026-12-24 (evening)** TechCrunch reports that ChatGPT and Claude can create tasks and manage schedules in Things. [techcrunch-ai](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)
 
 - **2026-12-24 (morning)** Anthropic’s sandbox-runtime describes operating system controls for file and network access without requiring a container. [github_trending](<https://github.com/anthropics/sandbox-runtime>)

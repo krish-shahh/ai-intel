@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-25 (morning)** Google’s Gemini DemoLab collects skills, prompts and scripts for reproducing model demos. [github_trending](<https://github.com/google-gemini/demolab>)
+
 - **2026-12-24 (evening)** Orca lists desktop, mobile and remote options for running coding bots. [github_trending](<https://github.com/stablyai/orca>)
 
 - **2026-12-24 (morning)** Alibaba’s open-code-review pairs fixed checks with an AI agent that comments on specific lines of code. [github_trending](<https://github.com/alibaba/open-code-review>)

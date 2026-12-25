@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "date": "2026-12-25",
+  "session": "morning",
+  "tldr": "How Alibaba combines fixed rules and an AI agent to review code.",
+  "stories": [
+    {
+      "id": "alibaba-review",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How does Alibaba combine rules and AI in code review?",
+      "sources": [
+        {
+          "label": "Alibaba on GitHub",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ],
+      "actors": [
+        {
+          "id": "rules",
+          "kind": "thing",
+          "label": "Built-in rules",
+          "fact": "Alibaba lists checks for null pointer errors and thread safety."
+        },
+        {
+          "id": "review",
+          "kind": "thing",
+          "label": "Open Code Review",
+          "fact": "Alibaba combines deterministic pipelines with a language model agent."
+        },
+        {
+          "id": "line",
+          "kind": "thing",
+          "label": "Code line",
+          "fact": "The tool supports comments on individual lines."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How does Alibaba combine rules and AI in code review?"
+        },
+        {
+          "say": "Take a null pointer error. Code tries to use an object that isn’t there. Alibaba lists this among its built-in checks. (Alibaba on GitHub)",
+          "draw": [
+            {
+              "actor": "rules"
+            }
+          ]
+        },
+        {
+          "say": "Open Code Review combines repeatable checks with a language model agent. (Alibaba on GitHub)",
+          "draw": [
+            {
+              "actor": "review"
+            },
+            {
+              "flow": [
+                "rules",
+                "review"
+              ],
+              "label": "checks"
+            }
+          ]
+        },
+        {
+          "say": "The reviewer can attach a comment to the specific line of code it flags. (Alibaba on GitHub)",
+          "draw": [
+            {
+              "actor": "line"
+            },
+            {
+              "flow": [
+                "review",
+                "line"
+              ],
+              "label": "comment"
+            }
+          ]
+        },
+        {
+          "say": "How many real bugs does the agent catch beyond the fixed checks? How many extra comments do reviewers dismiss?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Additional bugs found",
+          "near": "review"
+        },
+        {
+          "label": "Dismissed comments",
+          "near": "line"
+        }
+      ]
+    }
+  ]
+}
