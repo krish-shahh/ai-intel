@@ -1,0 +1,179 @@
+{
+  "generated_at": "2026-12-25T13:20:30.920286+00:00",
+  "tldr": "Alibaba pairs fixed checks with an AI agent for line-by-line code review. Google shares the scripts behind Gemini demos, and Sam Altman calls for a federal AI regulator. Yesterday’s chip reports cover TSMC’s estimated 97% utilization and a glass substrate test at Broadcom.",
+  "stories": [
+    {
+      "heading": "Alibaba pairs fixed checks with an AI code reviewer",
+      "text": "Alibaba’s Open Code Review combines rules that run the same way each time with a language model agent. The project lists checks for null pointer errors and thread safety across multiple languages and supports comments on individual lines. To measure what the agent adds, replay past code changes with known bugs. Compare the bugs each approach catches and count how many comments engineers dismiss.",
+      "urls": [
+        "https://github.com/alibaba/open-code-review"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Google shares the ingredients for Gemini demos",
+      "text": "Google’s Gemini DemoLab repository collects the skills, prompts and scripts used to build and reproduce model demos. A useful test for teams evaluating Gemini is to rerun a demo, then change just the input to a real example from their own workflow. That makes it easier to spot which parts depend on the original example.",
+      "urls": [
+        "https://github.com/google-gemini/demolab"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Altman calls for a federal AI regulator",
+      "text": "An NBC Los Angeles headline reports that OpenAI CEO [[sama]] wants a new federal agency to regulate AI. The headline leaves the agency’s powers open. For model developers, the practical question is whether it could require testing before release or only investigate problems afterward.",
+      "urls": [
+        "https://www.nbclosangeles.com/news/national-international/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/3986284/"
+      ],
+      "entities": [
+        "people/sama"
+      ]
+    },
+    {
+      "heading": "What the 97% estimate tells us about TSMC",
+      "text": "Yesterday’s context, December 24. Wccftech cited an estimate that [[tsmc]] was using 97% of its overall manufacturing capacity amid demand from AI data centers. The report names the 2 nm, 3 nm and 5 nm processes. The company-wide figure alone cannot tell a chip designer how much room remains on any one of them.",
+      "urls": [
+        "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/"
+      ],
+      "entities": [
+        "companies/tsmc"
+      ]
+    },
+    {
+      "heading": "Samsung’s glass substrate clears an initial Broadcom test",
+      "text": "Yesterday’s context, December 24. SamMobile reported that Samsung Electro-Mechanics’ glass substrate, a component used in chip packaging, passed [[broadcom]]’s initial reliability test. The next signal to look for is a production order. The report gives no shipment volumes or delivery dates.",
+      "urls": [
+        "https://www.sammobile.com/news/samsung-electro-mechanics-ai-chips-glass-substrates-pass-test/"
+      ],
+      "entities": [
+        "companies/broadcom"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Alibaba’s Open Code Review combines deterministic checks with a language model agent and supports line-level comments.",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "Google’s Gemini DemoLab collects skills, prompts and scripts for reproducing model demos.",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "entity": "people/sama",
+      "text": "An NBC Los Angeles headline reports that Altman called for a new federal agency to regulate AI.",
+      "url": "https://www.nbclosangeles.com/news/national-international/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/3986284/"
+    },
+    {
+      "entity": "companies/tsmc",
+      "text": "Wccftech reported a December 24 estimate of 97% overall capacity utilization at TSMC amid AI data center demand.",
+      "url": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/"
+    },
+    {
+      "entity": "companies/broadcom",
+      "text": "SamMobile reported on December 24 that Samsung Electro-Mechanics’ glass substrate passed Broadcom’s initial reliability test.",
+      "url": "https://www.sammobile.com/news/samsung-electro-mechanics-ai-chips-glass-substrates-pass-test/"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-25",
+    "session": "morning",
+    "tldr": "How Alibaba combines fixed rules and an AI agent to review code.",
+    "stories": [
+      {
+        "id": "alibaba-review",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How does Alibaba combine rules and AI in code review?",
+        "sources": [
+          {
+            "label": "Alibaba on GitHub",
+            "url": "https://github.com/alibaba/open-code-review"
+          }
+        ],
+        "actors": [
+          {
+            "id": "rules",
+            "kind": "thing",
+            "label": "Built-in rules",
+            "fact": "Alibaba lists checks for null pointer errors and thread safety."
+          },
+          {
+            "id": "review",
+            "kind": "thing",
+            "label": "Open Code Review",
+            "fact": "Alibaba combines deterministic pipelines with a language model agent."
+          },
+          {
+            "id": "line",
+            "kind": "thing",
+            "label": "Code line",
+            "fact": "The tool supports comments on individual lines."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How does Alibaba combine rules and AI in code review?"
+          },
+          {
+            "say": "Take a null pointer error. Code tries to use an object that isn’t there. Alibaba lists this among its built-in checks. (Alibaba on GitHub)",
+            "draw": [
+              {
+                "actor": "rules"
+              }
+            ]
+          },
+          {
+            "say": "Open Code Review combines repeatable checks with a language model agent. (Alibaba on GitHub)",
+            "draw": [
+              {
+                "actor": "review"
+              },
+              {
+                "flow": [
+                  "rules",
+                  "review"
+                ],
+                "label": "checks"
+              }
+            ]
+          },
+          {
+            "say": "The reviewer can attach a comment to the specific line of code it flags. (Alibaba on GitHub)",
+            "draw": [
+              {
+                "actor": "line"
+              },
+              {
+                "flow": [
+                  "review",
+                  "line"
+                ],
+                "label": "comment"
+              }
+            ]
+          },
+          {
+            "say": "How many real bugs does the agent catch beyond the fixed checks? How many extra comments do reviewers dismiss?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Additional bugs found",
+            "near": "review"
+          },
+          {
+            "label": "Dismissed comments",
+            "near": "line"
+          }
+        ]
+      }
+    ]
+  }
+}
