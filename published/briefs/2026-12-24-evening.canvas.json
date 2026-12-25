@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-24",
+  "session": "evening",
+  "tldr": "A request in chat can now change your schedule in Things.",
+  "stories": [
+    {
+      "id": "things-tasks",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What can you ask ChatGPT or Claude to do in Things?",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        }
+      ],
+      "actors": [
+        {
+          "id": "user",
+          "kind": "people",
+          "label": "You",
+          "fact": "Users can ask their preferred assistant to create to-dos in Things."
+        },
+        {
+          "id": "assistant",
+          "kind": "thing",
+          "label": "ChatGPT or Claude",
+          "fact": "Things now works with both assistants."
+        },
+        {
+          "id": "things",
+          "kind": "thing",
+          "label": "Things",
+          "fact": "Things supports project organization and schedule management through these assistants."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What can you ask ChatGPT or Claude to do in Things?"
+        },
+        {
+          "say": "You can ask ChatGPT or Claude to add a single to-do. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "user"
+            },
+            {
+              "actor": "assistant"
+            },
+            {
+              "flow": [
+                "user",
+                "assistant"
+              ],
+              "label": "task request"
+            }
+          ]
+        },
+        {
+          "say": "The assistant can create that task directly in Things. (TechCrunch)",
+          "draw": [
+            {
+              "actor": "things"
+            },
+            {
+              "flow": [
+                "assistant",
+                "things"
+              ],
+              "label": "new task"
+            }
+          ]
+        },
+        {
+          "say": "You can also ask it to organize projects and manage your schedule. (TechCrunch)",
+          "draw": [
+            {
+              "stamp": "Schedule changes",
+              "on": "things"
+            }
+          ]
+        },
+        {
+          "say": "If two tasks have similar names, will the assistant ask which one you mean? Can you undo a mistaken change?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Clarification",
+          "near": "assistant"
+        },
+        {
+          "label": "Undo changes",
+          "near": "things"
+        }
+      ]
+    }
+  ]
+}

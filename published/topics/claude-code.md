@@ -139,6 +139,8 @@ Claude Code is Anthropic's command-line coding agent. It runs in the terminal an
 
 ## Recent
 
+- **2026-12-24 (evening)** Orca lists [[claude-code]] among the tools developers can use to run multiple bots with an existing subscription. [github_trending](<https://github.com/stablyai/orca>)
+
 - **2026-12-17 (morning)** A Reddit headline describes a local read-only documentation server for Claude Code and Cursor without reporting accuracy results. [reddit](<https://www.reddit.com/r/cursor/comments/1yn1u8k/>)
 
 - **2026-12-16 (morning)** HeyGen lists Claude Code as a way to create or edit videos in HyperFrames. [github_trending](<https://github.com/heygen-com/hyperframes>)

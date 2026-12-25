@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-24 (evening)** A headline from The Verge reports that New York extended its data center moratorium through 2027. [gdelt](<https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027>)
+
 - **2026-12-21 (morning)** A Next Web headline reports that China promised measures ahead of a US House vote on AI chip restrictions. [gdelt](<https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote>)
 
 - **2026-12-20 (evening)** Yesterday’s report from Tom’s Hardware UK describes plans to convert 347 self-storage locations into small AI data centers in partnership with Microsoft. [newsapi](<https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community>)

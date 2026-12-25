@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-24 (evening)** TechCrunch reports that ChatGPT and Claude can create tasks and manage schedules in Things. [techcrunch-ai](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)
+
 - **2026-12-24 (morning)** Anthropic’s sandbox-runtime describes operating system controls for file and network access without requiring a container. [github_trending](<https://github.com/anthropics/sandbox-runtime>)
 
 - **2026-12-23 (evening)** TechCrunch reports that employees at Anthropic struggle to keep pace with tens of thousands of agents. [techcrunch-ai](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)

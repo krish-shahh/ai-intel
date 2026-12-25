@@ -24,7 +24,7 @@
 - Intel shareholder suit, shareholders sued Intel, its CEO, and CFO after a 28.6% one-day stock drop, arguing the PC slump more than offset AI gains, watching for the company's response
 - Megaspeed and [[jensenhuang]]. A Dec 24 Asharq Al-Awsat headline says Singapore plans to charge Megaspeed. Watch for the filing. Watch testimony transcripts, Dec 17 Lutnick hearing, blacklist status, DOJ or Commerce action and any referral.
 - Anthropic IPO. Watch final share count, trading against the $83 offer and private valuations.
-- US data center backlash. Watch capital spending guidance and possible taxes on overseas projects.
+- US data center backlash. The Verge reports New York’s moratorium extends through 2027. Watch exemptions and permit status. Watch capital spending guidance and possible taxes on overseas projects.
 - Reported DOJ scrutiny of Nvidia’s Groq licensing deal. Watch confirmation, penalties and implications for Hugging Face.
 - Anthropic's Claude Duet research preview, dedicated safety-architecture writeup still hasn't published
 - Anthropic Public Benefit Fund, TechCrunch estimates that at $95/share the Public Benefit Foundation, employee donations, and company match total $156B, still watching for a disclosed valuation baseline and whether $95 reflects actual trading
@@ -92,7 +92,7 @@
 - SK Hynix reportedly skips its 24GB LPDDR5X phone memory in 2027 (Maeil via Biztoc), watching for the reason and company confirmation
 - [[darioamodei]] says Anthropic's policy position "will be clear soon", watching for it
 - NYT v. SpaceX (Grok), filed Dec 8 in San Francisco federal court alleging Grok was trained on and regurgitates Times articles (The Verge), watching for SpaceX's response and relief sought
-- Chip export controls. Trump warned of a trade war on Dec 23 (New York Post). Watch signature or veto, final scope, effective dates and [[nvidia]]’s response.
+- Chip export controls. Dec 24 headlines say Trump plans to sign and Beijing warned of countermeasures. Watch signature, scope, effective dates, Chinese action and [[nvidia]]’s response.
 - DRAM squeeze on carmakers, Mobility Global estimates ~$300 added per new car in 2027, Subaru Indiana paused, watching DRAM pricing and more plant pauses
 - Nscale West Virginia campus. Watch financing, Nvidia loan guarantees, Anthropic commitments and a restart date.
 - State unemployment system attacks. Watch attribution, losses and federal review findings.
