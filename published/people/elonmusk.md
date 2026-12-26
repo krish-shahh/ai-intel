@@ -10,6 +10,8 @@ Elon Musk is the founder and CEO of xAI, the AI company he started in 2023 that 
 
 ## Recent
 
+- **2026-12-26 (morning)** Musk said SpaceX improved training power use across successive runs. [x](<https://x.com/elonmusk/status/2136610716605878511>)
+
 - **2026-12-25 (evening)** Musk identified NVLink and Ethernet throughput as training constraints and proposed selective use of NVFP4. [x](<https://x.com/elonmusk/status/2136553813024854368>)
 
 - **2026-12-25 (evening)** Musk reposted Sholto Douglas’s account of a training data change by Claude. [x](<https://x.com/_sholtodouglas/status/2136543791209455758>)

@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-26 (morning)** XFreeze, reposted by Elon Musk, reported median Grok 3.6T rack draw of 124 kW against a 136 kW rating. [x](<https://x.com/XFreeze/status/2136755045752508520>)
+
 - **2026-12-25 (evening)** Musk said slow GPUs become harder to fix or remove on large training runs. [x](<https://x.com/elonmusk/status/2136553813024854368>)
 
 - **2026-12-24 (evening)** A headline from The Verge reports that New York extended its data center moratorium through 2027. [gdelt](<https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027>)

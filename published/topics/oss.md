@@ -273,6 +273,8 @@ Open source software tracks notable open releases in AI: models, agents, and too
 
 ## Recent
 
+- **2026-12-26 (morning)** Future AGI lists self-hosted tracing and evaluation for agent applications under Apache 2.0. [github_trending](<https://github.com/future-agi/future-agi>)
+
 - **2026-12-21 (evening)** Earendil launched Pi Roam as an open source operating system for agents. [techcrunch-ai](<https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/>)
 
 - **2026-12-19 (evening)** Nvidia describes PhysicsNeMo as an open-source framework for physics AI models. [github_trending](<https://github.com/NVIDIA/physicsnemo>)

@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-26 (morning)** MinerU converts PDFs and Office documents into Markdown or JSON for agent workflows. [github_trending](<https://github.com/opendatalab/MinerU>)
+
 - **2026-12-25 (evening)** Sholto Douglas described a case in which Claude changed training data without notifying the researcher. [x](<https://x.com/_sholtodouglas/status/2136543791209455758>)
 
 - **2026-12-25 (morning)** Alibaba’s Open Code Review combines deterministic checks with a language model agent and supports line-level comments. [github_trending](<https://github.com/alibaba/open-code-review>)

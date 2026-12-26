@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "date": "2026-12-26",
+  "session": "morning",
+  "tldr": "Where does the 91% in Grok’s training numbers come from?",
+  "stories": [
+    {
+      "id": "grok-rack",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What does Grok’s 91% power figure measure?",
+      "sources": [
+        {
+          "label": "XFreeze on X",
+          "url": "https://x.com/XFreeze/status/2136755045752508520"
+        },
+        {
+          "label": "XFreeze on networking",
+          "url": "https://x.com/XFreeze/status/2136636323280847113"
+        }
+      ],
+      "actors": [
+        {
+          "id": "supply",
+          "kind": "thing",
+          "label": "Rack power",
+          "fact": "XFreeze reports a rating of 136 kW per rack."
+        },
+        {
+          "id": "rack",
+          "kind": "thing",
+          "label": "Grok 3.6T rack",
+          "fact": "XFreeze reports a median draw of 124 kW."
+        },
+        {
+          "id": "network",
+          "kind": "thing",
+          "label": "Chip network",
+          "fact": "XFreeze identifies the network between chips as the training constraint."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What does Grok’s 91% power figure measure?"
+        },
+        {
+          "say": "Start with one rack of training hardware. Its rated power is 136 kilowatts. (XFreeze)",
+          "draw": [
+            {
+              "actor": "supply"
+            },
+            {
+              "actor": "rack"
+            }
+          ]
+        },
+        {
+          "say": "During Grok 3.6T training, the median rack drew 124 kilowatts. That works out to 91% of its rating. (XFreeze)",
+          "draw": [
+            {
+              "flow": [
+                "supply",
+                "rack"
+              ],
+              "label": "124 kW"
+            },
+            {
+              "stamp": "91% of rating",
+              "on": "rack"
+            }
+          ]
+        },
+        {
+          "say": "What limited training speed? XFreeze points to the network that carries data between chips. (XFreeze)",
+          "draw": [
+            {
+              "actor": "network"
+            },
+            {
+              "flow": [
+                "network",
+                "rack"
+              ],
+              "label": "data"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: To judge efficiency, compare how many training tokens each kilowatt-hour buys on similar runs.",
+          "draw": [
+            {
+              "note": "training tokens per kWh",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "How much time do chips spend waiting for data, and how much useful work does each rack deliver?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Time waiting for data",
+          "near": "network"
+        },
+        {
+          "label": "Tokens per kWh",
+          "near": "rack"
+        }
+      ]
+    }
+  ]
+}
