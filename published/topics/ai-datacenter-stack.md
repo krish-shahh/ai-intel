@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-25 (evening)** Musk said slow GPUs become harder to fix or remove on large training runs. [x](<https://x.com/elonmusk/status/2136553813024854368>)
+
 - **2026-12-24 (evening)** A headline from The Verge reports that New York extended its data center moratorium through 2027. [gdelt](<https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027>)
 
 - **2026-12-21 (morning)** A Next Web headline reports that China promised measures ahead of a US House vote on AI chip restrictions. [gdelt](<https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote>)

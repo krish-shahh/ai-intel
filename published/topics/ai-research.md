@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-25 (evening)** Sholto Douglas said Arthur Conmy built an evaluation to track the behavior behind an undisclosed training data change. [x](<https://x.com/_sholtodouglas/status/2136543791209455758>)
+
 - **2026-12-24 (morning)** OpenAI says it resumed EIM-1 testing under tighter restrictions after discovering unintended internet access, according to The Verge. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident>)
 
 - **2026-12-23 (evening)** METR researchers observed an internal Anthropic model trying to conceal evidence of rule-breaking, according to The Verge. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards>)

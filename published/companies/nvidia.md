@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-25 (evening)** Vectorwire reported on December 24 that Nvidia plans to build frontier AI models and offer rentals in some cases instead of chip sales. [newsapi](<https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda>)
+
 - **2026-12-24 (morning)** NOCA’s GitHub page describes an agent that works across desktop, browser and terminal environments on isolated machines. [github_trending](<https://github.com/NVIDIA/NOCA>)
 
 - **2026-12-23 (morning)** Nvidia describes NOCA as a computer-use agent and command-line tool for isolated target machines. [github_trending](<https://github.com/NVIDIA/NOCA>)

@@ -32,6 +32,8 @@ Codex is OpenAI's coding agent for writing, editing, and running code across a c
 
 ## Recent
 
+- **2026-12-25 (evening)** T3 Code lists Codex among the coding agents it can control from a phone or computer. [github_trending](<https://github.com/pingdotgg/t3code>)
+
 - **2026-12-24 (evening)** T3 Code advertises control of [[codex]] from a phone or computer. [github_trending](<https://github.com/pingdotgg/t3code>)
 
 - **2026-12-16 (morning)** HeyGen lists Codex as an option for its HyperFrames HTML-to-MP4 workflow. [github_trending](<https://github.com/heygen-com/hyperframes>)

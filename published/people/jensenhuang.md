@@ -10,6 +10,8 @@ Jensen Huang is co-founder and CEO of NVIDIA, which he has led since founding it
 
 ## Recent
 
+- **2026-12-25 (evening)** Vectorwire reported on December 24 that Huang described Nvidia’s plans to become a frontier AI model company. [newsapi](<https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda>)
+
 - **2026-12-19 (evening)** Howard Lutnick told senators that Jensen Huang attributed $40 billion in lost sales to US chip export limits, according to International Business Times Australia. [newsapi](<https://www.ibtimes.com.au/nvidia-ceo-export-controls-40-billion-lost-sales-1880918>)
 
 - **2026-12-05 (evening)** TechCrunch says Huang said "I do not recall" 138 times and "I don't know" 122 times in his closed-door congressional testimony; no transcript in the record. CNBC (yesterday) says Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on Dec. 17. [TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) · [CNBC](https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html)

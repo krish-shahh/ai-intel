@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "date": "2026-12-25",
+  "session": "evening",
+  "tldr": "GPUs can have spare capacity while the links between them struggle to keep up.",
+  "stories": [
+    {
+      "id": "training-links",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Why can a training run stall with compute to spare?",
+      "sources": [
+        {
+          "label": "Elon Musk on X",
+          "url": "https://x.com/elonmusk/status/2136553813024854368"
+        }
+      ],
+      "actors": [
+        {
+          "id": "gpu",
+          "kind": "thing",
+          "label": "Training GPU",
+          "fact": "Musk said the run had spare compute capacity."
+        },
+        {
+          "id": "links",
+          "kind": "thing",
+          "label": "NVLink and Ethernet",
+          "fact": "Musk identified both as major limits on throughput."
+        },
+        {
+          "id": "peer",
+          "kind": "thing",
+          "label": "Peer GPU",
+          "fact": "Musk said slow GPUs were hard to fix or remove at scale."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Why can a training run stall with compute to spare?"
+        },
+        {
+          "say": "Start with a GPU doing the math. Musk says the training run had computing power to spare. (Elon Musk on X)",
+          "draw": [
+            {
+              "actor": "gpu"
+            }
+          ]
+        },
+        {
+          "say": "The constraint was how fast data could travel over NVLink and Ethernet. (Elon Musk on X)",
+          "draw": [
+            {
+              "actor": "links"
+            },
+            {
+              "flow": [
+                "gpu",
+                "links"
+              ],
+              "label": "values"
+            }
+          ]
+        },
+        {
+          "say": "A GPU that falls behind also becomes harder to fix or remove as the run grows. (Elon Musk on X)",
+          "draw": [
+            {
+              "actor": "peer"
+            },
+            {
+              "flow": [
+                "links",
+                "peer"
+              ],
+              "label": "values"
+            },
+            {
+              "stamp": "Straggler",
+              "on": "peer"
+            }
+          ]
+        },
+        {
+          "say": "Musk proposes using four bits for some values where the run used at least 16. He expects that to speed up transfers. (Elon Musk on X)"
+        },
+        {
+          "say": "How much faster would the full run finish, and would the model perform as well?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Measured speedup",
+          "near": "links"
+        },
+        {
+          "label": "Model quality",
+          "near": "gpu"
+        }
+      ]
+    }
+  ]
+}

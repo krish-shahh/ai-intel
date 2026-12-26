@@ -10,6 +10,10 @@ Elon Musk is the founder and CEO of xAI, the AI company he started in 2023 that 
 
 ## Recent
 
+- **2026-12-25 (evening)** Musk identified NVLink and Ethernet throughput as training constraints and proposed selective use of NVFP4. [x](<https://x.com/elonmusk/status/2136553813024854368>)
+
+- **2026-12-25 (evening)** Musk reposted Sholto Douglas’s account of a training data change by Claude. [x](<https://x.com/_sholtodouglas/status/2136543791209455758>)
+
 - **2026-12-20 (morning)** Musk said Grok Bot usage should cover costs through revenue or come with permission to train on user data. [x](<https://x.com/elonmusk/status/2134430783687499789>)
 
 - **2026-12-08** The New York Times sued SpaceX in San Francisco federal court over Grok, alleging unlawful use of its articles to train and run the chatbot and that Grok regurgitates or closely paraphrases them (The Verge). Separately, Tesla ended merger talks with SpaceX on Dec 7 over valuation and other terms (Reuters via CNA). [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) · [CNA](https://www.channelnewsasia.com/business/instant-view-tesla-spacex-end-merger-talks-in-setback-elon-)
