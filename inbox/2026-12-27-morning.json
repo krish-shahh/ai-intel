@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-12-27T13:20:37.669954+00:00",
+  "tldr": "MinerU turns complex documents into Markdown or JSON. A simple test checks whether an agent can still match a figure to its quarter. Mint reports early HBM4E production at SK Hynix, and Ethan Mollick used Astra to reconstruct Napoleon’s view at Waterloo.",
+  "stories": [
+    {
+      "heading": "Can a document parser keep a table intact?",
+      "text": "MinerU appeared on GitHub Trending with a practical use for [[agentic-ai]] workflows. The project says it converts PDFs and Office documents into Markdown or JSON for language models. Its description gives no accuracy figures.\n\nHere’s a test for teams comparing [[dev-tools]]. Pick a financial report with two quarters side by side and a footnote that changes how to read one number. Convert it both ways. Ask the same agent for the figure, quarter, units and caveat. If the answer is wrong, inspect the converted table first. A missing header points to a different fix than an agent ignoring a header that survived.",
+      "urls": [
+        "https://github.com/opendatalab/MinerU"
+      ],
+      "entities": [
+        "topics/dev-tools",
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "SK Hynix reportedly starts HBM4E production early",
+      "text": "A Mint headline says [[sk-hynix]] began producing HBM4E high-bandwidth memory ahead of schedule. Only the headline was available. It gives no indication of how early production started or how much memory customers can buy.\n\nFor the [[ai-datacenter-stack]], the next useful figure is how many units customers have actually received. I’d keep delivery assumptions unchanged until there’s evidence of shipment volume.",
+      "urls": [
+        "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html"
+      ],
+      "entities": [
+        "companies/sk-hynix",
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "New York’s data center rules reach beyond electricity bills",
+      "text": "Yesterday’s context, December 26. The Times of India reported that Governor Kathy Hochul signed a law extending New York’s pause on new large data centers into late 2027. The report also says the measure bars tax incentives for major facilities and aims to make technology companies cover their electricity costs.\n\nFor anyone estimating the cost of a new site, check eligibility before modeling power prices. Whether a project can proceed during the pause is the first question. The available report doesn’t spell out exemptions.",
+      "urls": [
+        "https://timesofindia.indiatimes.com/technology/tech-news/new-york-governor-kathy-hochul-signs-bill-to-require-ai-data-centers-to-cover-their-own-electricity-costs-but-environmental-group-claim-that-the-bill-ignores-demands-contained-in-a-letter-signed-by-122-environmental-faith-labor-and-community-organisations/articleshow/137058280.cms"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "What could Napoleon see at Waterloo?",
+      "text": "On December 26 in New York, [[emollick]] described asking Astra to reconstruct Napoleon’s view of the approaching Prussians. His account leaves room for an earlier glimpse even though the reconstruction suggested Napoleon couldn’t see them just before the attack. Mollick says historians disagree.\n\nThe useful idea for [[ai-research]] is to separate two questions. Was the army visible from a particular spot at a particular time? Did Napoleon actually notice it? A reconstruction can help investigate the first. For a robustness check, vary the assumed viewpoint and see when the conclusion changes.",
+      "urls": [
+        "https://x.com/emollick/status/2136975538455531859"
+      ],
+      "entities": [
+        "people/emollick",
+        "topics/ai-research"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "MinerU describes converting complex PDFs and Office files into Markdown or JSON for language models.",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "MinerU lists agent workflows as a use for its document conversion tools.",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "entity": "companies/sk-hynix",
+      "text": "A Mint headline reports an early start to HBM4E production without shipment figures.",
+      "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Yesterday’s Times of India report says New York extended its pause on new large data centers into late 2027 and barred tax incentives for major facilities.",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-governor-kathy-hochul-signs-bill-to-require-ai-data-centers-to-cover-their-own-electricity-costs-but-environmental-group-claim-that-the-bill-ignores-demands-contained-in-a-letter-signed-by-122-environmental-faith-labor-and-community-organisations/articleshow/137058280.cms"
+    },
+    {
+      "entity": "people/emollick",
+      "text": "Mollick used Astra to reconstruct Napoleon’s view at Waterloo and raised the possibility of an earlier sighting of Prussian troops.",
+      "url": "https://x.com/emollick/status/2136975538455531859"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "Mollick described using Astra to investigate how the timing of an observation might affect visibility at Waterloo.",
+      "url": "https://x.com/emollick/status/2136975538455531859"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-27",
+    "session": "morning",
+    "tldr": "A number can survive document conversion while the heading that explains it goes missing.",
+    "stories": [
+      {
+        "id": "mineru-table",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "Can an agent tell which quarter a number belongs to?",
+        "sources": [
+          {
+            "label": "MinerU on GitHub",
+            "url": "https://github.com/opendatalab/MinerU"
+          }
+        ],
+        "actors": [
+          {
+            "id": "file",
+            "kind": "thing",
+            "label": "PDF report",
+            "fact": "MinerU lists PDFs and Office documents as inputs."
+          },
+          {
+            "id": "mineru",
+            "kind": "thing",
+            "label": "MinerU",
+            "fact": "MinerU converts complex documents into Markdown or JSON."
+          },
+          {
+            "id": "agent",
+            "kind": "thing",
+            "label": "AI agent",
+            "fact": "MinerU describes its output as suitable for agent workflows."
+          }
+        ],
+        "beats": [
+          {
+            "say": "Can an agent tell which quarter a number belongs to?"
+          },
+          {
+            "say": "Start with one PDF. MinerU says it can process complex documents, including PDFs and Office files. (MinerU on GitHub)",
+            "draw": [
+              {
+                "actor": "file"
+              },
+              {
+                "actor": "mineru"
+              },
+              {
+                "flow": [
+                  "file",
+                  "mineru"
+                ],
+                "label": "document"
+              }
+            ]
+          },
+          {
+            "say": "MinerU converts the document into Markdown or JSON that an AI agent can read. (MinerU on GitHub)",
+            "draw": [
+              {
+                "actor": "agent"
+              },
+              {
+                "flow": [
+                  "mineru",
+                  "agent"
+                ],
+                "label": "Markdown or JSON"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: An agent could copy every digit correctly and still report the wrong quarter if the column heading gets lost.",
+            "draw": [
+              {
+                "note": "Check the heading alongside the number",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Which format preserves the quarter heading? Can the agent match the figure to its footnote?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Quarter headings",
+            "near": "mineru"
+          },
+          {
+            "label": "Footnote accuracy",
+            "near": "agent"
+          }
+        ]
+      }
+    ]
+  }
+}
