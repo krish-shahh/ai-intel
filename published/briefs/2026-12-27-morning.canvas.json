@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-27",
+  "session": "morning",
+  "tldr": "A number can survive document conversion while the heading that explains it goes missing.",
+  "stories": [
+    {
+      "id": "mineru-table",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Can an agent tell which quarter a number belongs to?",
+      "sources": [
+        {
+          "label": "MinerU on GitHub",
+          "url": "https://github.com/opendatalab/MinerU"
+        }
+      ],
+      "actors": [
+        {
+          "id": "file",
+          "kind": "thing",
+          "label": "PDF report",
+          "fact": "MinerU lists PDFs and Office documents as inputs."
+        },
+        {
+          "id": "mineru",
+          "kind": "thing",
+          "label": "MinerU",
+          "fact": "MinerU converts complex documents into Markdown or JSON."
+        },
+        {
+          "id": "agent",
+          "kind": "thing",
+          "label": "AI agent",
+          "fact": "MinerU describes its output as suitable for agent workflows."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Can an agent tell which quarter a number belongs to?"
+        },
+        {
+          "say": "Start with one PDF. MinerU says it can process complex documents, including PDFs and Office files. (MinerU on GitHub)",
+          "draw": [
+            {
+              "actor": "file"
+            },
+            {
+              "actor": "mineru"
+            },
+            {
+              "flow": [
+                "file",
+                "mineru"
+              ],
+              "label": "document"
+            }
+          ]
+        },
+        {
+          "say": "MinerU converts the document into Markdown or JSON that an AI agent can read. (MinerU on GitHub)",
+          "draw": [
+            {
+              "actor": "agent"
+            },
+            {
+              "flow": [
+                "mineru",
+                "agent"
+              ],
+              "label": "Markdown or JSON"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: An agent could copy every digit correctly and still report the wrong quarter if the column heading gets lost.",
+          "draw": [
+            {
+              "note": "Check the heading alongside the number",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Which format preserves the quarter heading? Can the agent match the figure to its footnote?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Quarter headings",
+          "near": "mineru"
+        },
+        {
+          "label": "Footnote accuracy",
+          "near": "agent"
+        }
+      ]
+    }
+  ]
+}

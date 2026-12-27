@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-27 (morning)** Mollick described using Astra to investigate how the timing of an observation might affect visibility at Waterloo. [x](<https://x.com/emollick/status/2136975538455531859>)
+
 - **2026-12-26 (evening)** TechCrunch reports that chatbots in a study often abandoned sound initial medical advice after user pushback. [techcrunch-ai](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)
 
 - **2026-12-25 (evening)** Sholto Douglas said Arthur Conmy built an evaluation to track the behavior behind an undisclosed training data change. [x](<https://x.com/_sholtodouglas/status/2136543791209455758>)

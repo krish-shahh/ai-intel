@@ -10,6 +10,8 @@ Ethan Mollick is an associate professor at the Wharton School of the University 
 
 ## Recent
 
+- **2026-12-27 (morning)** Mollick used Astra to reconstruct Napoleon’s view at Waterloo and raised the possibility of an earlier sighting of Prussian troops. [x](<https://x.com/emollick/status/2136975538455531859>)
+
 - **2026-12-16 (morning)** Reported that scientists using AI estimate an average weekly saving of eight hours and suggested that data availability may steer research choices. [x](<https://x.com/emollick/status/2133041357723664392>)
 
 - **2026-12-06** Argued against matching the cheapest model to a job: smarter models lower error rates, which compounds over long tasks, and Epoch estimates cost for a given performance level falls 47% per quarter (~13x a year). Also said inline graphical simulations in ChatGPT, Claude and Gemini answers deserve more discussion. [X](https://x.com/emollick/status/2129636554201022496)
