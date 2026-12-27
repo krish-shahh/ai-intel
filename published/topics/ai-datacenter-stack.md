@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-26 (evening)** IEEE Spectrum reports that Mythic AI plans a 2027 launch for Vanguard, an analog device that computes in memory for language model workloads. [ieee-spectrum-ai](<https://spectrum.ieee.org/analog-ai-chips>)
+
 - **2026-12-26 (morning)** XFreeze, reposted by Elon Musk, reported median Grok 3.6T rack draw of 124 kW against a 136 kW rating. [x](<https://x.com/XFreeze/status/2136755045752508520>)
 
 - **2026-12-25 (evening)** Musk said slow GPUs become harder to fix or remove on large training runs. [x](<https://x.com/elonmusk/status/2136553813024854368>)
