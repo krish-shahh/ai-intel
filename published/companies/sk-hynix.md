@@ -9,6 +9,8 @@ SK Hynix is the leading supplier of High Bandwidth Memory (HBM), the stacked-DRA
 
 ## Recent
 
+- **2026-12-28 (morning)** Yesterday, December 27, Livemint reported that SK Hynix started HBM4E production early. [newsapi](<https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html>)
+
 - **2026-12-27 (morning)** A Mint headline reports an early start to HBM4E production without shipment figures. [gdelt](<https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html>)
 
 - **2026-12-08** Tom's Hardware (yesterday): China's draft rule would require a license to export 3D NAND bonding tech, which could threaten YMTC's reported patent deals with Samsung and SK hynix (reported, not confirmed). [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung)

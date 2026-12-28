@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-28",
+  "session": "morning",
+  "tldr": "Can an agent still tell which footnote goes with a number after a PDF changes format?",
+  "stories": [
+    {
+      "id": "mineru-pdf",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What can an agent read after MinerU converts a PDF?",
+      "sources": [
+        {
+          "label": "MinerU on GitHub",
+          "url": "https://github.com/opendatalab/MinerU"
+        }
+      ],
+      "actors": [
+        {
+          "id": "pdf",
+          "kind": "thing",
+          "label": "PDF",
+          "fact": "MinerU accepts complex PDF documents."
+        },
+        {
+          "id": "mineru",
+          "kind": "thing",
+          "label": "MinerU",
+          "fact": "MinerU converts documents for AI workflows."
+        },
+        {
+          "id": "output",
+          "kind": "thing",
+          "label": "Markdown or JSON",
+          "fact": "MinerU lists both formats as outputs."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What can an agent read after MinerU converts a PDF?"
+        },
+        {
+          "say": "Start with a single PDF. MinerU lists complex PDFs among the documents it can convert. (GitHub)",
+          "draw": [
+            {
+              "actor": "pdf"
+            },
+            {
+              "actor": "mineru"
+            },
+            {
+              "flow": [
+                "pdf",
+                "mineru"
+              ],
+              "label": "document"
+            }
+          ]
+        },
+        {
+          "say": "MinerU offers two ways to represent the document for an AI agent, Markdown and JSON. (GitHub)",
+          "draw": [
+            {
+              "actor": "output"
+            },
+            {
+              "flow": [
+                "mineru",
+                "output"
+              ],
+              "label": "converts"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: A number can survive conversion and still mislead an agent if it loses the footnote that explains its units.",
+          "draw": [
+            {
+              "note": "Check the number and its units",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Which format keeps the footnote with the right row? Can an agent recover the same units from both?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Footnote placement",
+          "near": "output"
+        },
+        {
+          "label": "Unit accuracy",
+          "near": "mineru"
+        }
+      ]
+    }
+  ]
+}
