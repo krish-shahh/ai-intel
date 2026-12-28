@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-27 (evening)** Gemini DemoLab collects the skills, prompts and scripts used to build and reproduce Gemini demos. [github_trending](<https://github.com/google-gemini/demolab>)
+
 - **2026-12-27 (morning)** MinerU describes converting complex PDFs and Office files into Markdown or JSON for language models. [github_trending](<https://github.com/opendatalab/MinerU>)
 
 - **2026-12-26 (evening)** Gemini DemoLab lists skills, prompts and scripts for reproducing Gemini model demonstrations. [github_trending](<https://github.com/google-gemini/demolab>)

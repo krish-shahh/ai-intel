@@ -188,6 +188,10 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-27 (evening)** Lusor describes cloud deployment of real iPhones and Android devices for mobile agents. [github_trending](<https://github.com/lusor-ai/lusor>)
+
+- **2026-12-27 (evening)** Agent-Reach advertises a single command-line interface for reading and searching six platforms, including Reddit and GitHub. [github_trending](<https://github.com/Panniantong/Agent-Reach>)
+
 - **2026-12-27 (morning)** MinerU lists agent workflows as a use for its document conversion tools. [github_trending](<https://github.com/opendatalab/MinerU>)
 
 - **2026-12-26 (evening)** Cobus Greyling describes a trajectory as the ordered decisions, actions and outcomes behind an agent run. [x](<https://x.com/CobusGreylingZA/status/2136769684821115020>)

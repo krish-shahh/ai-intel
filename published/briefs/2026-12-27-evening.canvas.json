@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "date": "2026-12-27",
+  "session": "evening",
+  "tldr": "A Gemini demo comes with more than a prompt.",
+  "stories": [
+    {
+      "id": "gemini-demolab",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What does it take to reproduce a Gemini demo?",
+      "sources": [
+        {
+          "label": "Gemini DemoLab",
+          "url": "https://github.com/google-gemini/demolab"
+        }
+      ],
+      "actors": [
+        {
+          "id": "prompt",
+          "kind": "thing",
+          "label": "Prompt",
+          "fact": "DemoLab includes prompts used for Gemini demos."
+        },
+        {
+          "id": "kit",
+          "kind": "thing",
+          "label": "Gemini DemoLab",
+          "fact": "The repository also includes skills and scripts."
+        },
+        {
+          "id": "demo",
+          "kind": "thing",
+          "label": "Gemini demo",
+          "fact": "The project describes its materials as tools for reproducing demos."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What does it take to reproduce a Gemini demo?"
+        },
+        {
+          "say": "Start with a prompt used to build a Gemini demo. Google shares those prompts in DemoLab. (Gemini DemoLab)",
+          "draw": [
+            {
+              "actor": "prompt"
+            },
+            {
+              "actor": "kit"
+            },
+            {
+              "flow": [
+                "prompt",
+                "kit"
+              ],
+              "label": "included in"
+            }
+          ]
+        },
+        {
+          "say": "The repository also supplies skills and scripts used to build and reproduce the demos. (Gemini DemoLab)",
+          "draw": [
+            {
+              "stamp": "Skills and scripts",
+              "on": "kit"
+            },
+            {
+              "actor": "demo"
+            },
+            {
+              "flow": [
+                "kit",
+                "demo"
+              ],
+              "label": "reproduce"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: Replay the original example first. Then change just the input to see which parts of the setup still work.",
+          "draw": [
+            {
+              "note": "Same setup, new input",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Can another developer reproduce the original result? What changes when the input is unfamiliar?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Independent replay",
+          "near": "demo"
+        },
+        {
+          "label": "New input",
+          "near": "kit"
+        }
+      ]
+    }
+  ]
+}
