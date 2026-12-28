@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-28T13:20:34.070029+00:00",
+  "tldr": "Two headlines point toward the China AI chip bill passing without a signature. Its legal status remains unconfirmed. MinerU turns PDFs into Markdown or JSON, and yesterday’s reports put SK Hynix’s early HBM4E production alongside a $10 billion fund commitment.",
+  "stories": [
+    {
+      "heading": "Trump reportedly plans to let the China AI chip bill pass",
+      "text": "After yesterday evening’s conflicting reports, two December 28 headlines point in the same direction. Channel Africa says Trump plans to let the China AI chip bill become law without signing it. Dow Jones also reports that Trump said he would allow the Export Controls Act to pass. Both reports are available here only as headlines. Neither confirms enactment or an effective date. For chip suppliers, the next useful evidence is the official text specifying which shipments face restrictions and when.",
+      "urls": [
+        "https://www.channelafrica.co.za/channelafrica/news/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
+        "https://www.morningstar.com/news/dow-jones/202612281514/ai-tech-stocks-fall-after-trump-says-he-would-allow-export-controls-act-to-pass"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Can MinerU preserve the meaning of a table?",
+      "text": "MinerU’s GitHub description says it converts complex PDFs and Office documents into Markdown or JSON for AI agents. That gives teams comparing [[dev-tools]] a simple test. Pick a financial table with a footnote that changes the units for one row. Give an agent each output separately and ask for the same figure, its units and the qualifying note. If the answer differs, inspect the extracted row before changing the prompt. The project description gives no accuracy figures for that case.",
+      "urls": [
+        "https://github.com/opendatalab/MinerU"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "SK Hynix starts HBM4E output early, according to Livemint",
+      "text": "Yesterday’s context, December 27. Livemint reported an early start to HBM4E memory production at [[sk-hynix]]. Separately, Biztoc reported a $10 billion commitment to an AI and semiconductor fund intended to support long-term expansion and chip infrastructure. For the [[ai-datacenter-stack]], the near-term question is how much memory customers can actually receive. Neither report gives shipment volumes or links the fund to that production run.",
+      "urls": [
+        "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html",
+        "https://biztoc.com/x/a728d95240a8ec52"
+      ],
+      "entities": [
+        "companies/sk-hynix",
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "Nvidia’s Warp brings GPU simulation to Python",
+      "text": "[[nvidia]] describes Warp as a Python framework for GPU-accelerated simulation, robotics and machine learning. For a robotics team evaluating it, I’d time one complete simulation step with the same inputs on both implementations. Include the time spent moving data and check that the results agree. The repository description makes no speed comparison for that workload.",
+      "urls": [
+        "https://github.com/NVIDIA/warp"
+      ],
+      "entities": [
+        "companies/nvidia"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "MinerU describes support for converting PDFs and Office files into Markdown or JSON for AI agents.",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "entity": "companies/sk-hynix",
+      "text": "Yesterday, December 27, Livemint reported that SK Hynix started HBM4E production early.",
+      "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Yesterday, December 27, Biztoc reported a $10 billion SK Hynix commitment to a fund supporting AI expansion and chip infrastructure.",
+      "url": "https://biztoc.com/x/a728d95240a8ec52"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "Nvidia describes Warp as a Python framework for GPU-accelerated simulation, robotics and machine learning.",
+      "url": "https://github.com/NVIDIA/warp"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-28",
+    "session": "morning",
+    "tldr": "Can an agent still tell which footnote goes with a number after a PDF changes format?",
+    "stories": [
+      {
+        "id": "mineru-pdf",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "What can an agent read after MinerU converts a PDF?",
+        "sources": [
+          {
+            "label": "MinerU on GitHub",
+            "url": "https://github.com/opendatalab/MinerU"
+          }
+        ],
+        "actors": [
+          {
+            "id": "pdf",
+            "kind": "thing",
+            "label": "PDF",
+            "fact": "MinerU accepts complex PDF documents."
+          },
+          {
+            "id": "mineru",
+            "kind": "thing",
+            "label": "MinerU",
+            "fact": "MinerU converts documents for AI workflows."
+          },
+          {
+            "id": "output",
+            "kind": "thing",
+            "label": "Markdown or JSON",
+            "fact": "MinerU lists both formats as outputs."
+          }
+        ],
+        "beats": [
+          {
+            "say": "What can an agent read after MinerU converts a PDF?"
+          },
+          {
+            "say": "Start with a single PDF. MinerU lists complex PDFs among the documents it can convert. (GitHub)",
+            "draw": [
+              {
+                "actor": "pdf"
+              },
+              {
+                "actor": "mineru"
+              },
+              {
+                "flow": [
+                  "pdf",
+                  "mineru"
+                ],
+                "label": "document"
+              }
+            ]
+          },
+          {
+            "say": "MinerU offers two ways to represent the document for an AI agent, Markdown and JSON. (GitHub)",
+            "draw": [
+              {
+                "actor": "output"
+              },
+              {
+                "flow": [
+                  "mineru",
+                  "output"
+                ],
+                "label": "converts"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: A number can survive conversion and still mislead an agent if it loses the footnote that explains its units.",
+            "draw": [
+              {
+                "note": "Check the number and its units",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Which format keeps the footnote with the right row? Can an agent recover the same units from both?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Footnote placement",
+            "near": "output"
+          },
+          {
+            "label": "Unit accuracy",
+            "near": "mineru"
+          }
+        ]
+      }
+    ]
+  }
+}
