@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "date": "2026-12-29",
+  "session": "morning",
+  "tldr": "A developer counted 153 system queries. What does that tell us about the data Claude Desktop collected?",
+  "stories": [
+    {
+      "id": "device-checks",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What did Claude Desktop check on one developer’s PC?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "actors": [
+        {
+          "id": "module",
+          "kind": "thing",
+          "label": "Umber Finch",
+          "fact": "The Verge describes Umber Finch as an undisclosed module in Claude Desktop."
+        },
+        {
+          "id": "pc",
+          "kind": "thing",
+          "label": "WildVariable’s PC",
+          "fact": "WildVariable found 153 native system queries on his PC, according to The Verge."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What did Claude Desktop check on one developer’s PC?"
+        },
+        {
+          "say": "Developer WildVariable discovered an undisclosed module called Umber Finch inside Claude Desktop. (The Verge)",
+          "draw": [
+            {
+              "actor": "module"
+            }
+          ]
+        },
+        {
+          "say": "On his PC, the module made 153 queries to the operating system. (The Verge)",
+          "draw": [
+            {
+              "actor": "pc"
+            },
+            {
+              "flow": [
+                "module",
+                "pc"
+              ],
+              "label": "153 queries"
+            }
+          ]
+        },
+        {
+          "say": "Anthropic removed the module after criticism of the silent checks. (The Verge)",
+          "draw": [
+            {
+              "stamp": "Removed",
+              "on": "module"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: Counting local queries cannot tell us how much information left the computer.",
+          "draw": [
+            {
+              "note": "Local checks and data transfers are separate events",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Which device details did the module read, and did any results leave the PC?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Details collected",
+          "near": "module"
+        },
+        {
+          "label": "Data sent elsewhere",
+          "near": "pc"
+        }
+      ]
+    }
+  ]
+}

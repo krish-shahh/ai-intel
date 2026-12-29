@@ -250,6 +250,8 @@ Model releases tracks new frontier and open models as they ship, along with thei
 
 ## Recent
 
+- **2026-12-29 (morning)** Wccftech cites George Grigorev on a Nemotron model in development and projects a 2027 release. [newsapi](<https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/>)
+
 - **2026-12-23 (evening)** The Verge reports math refusals following the release of Claude Opus 5.6 and Sonnet 5.6. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)
 
 - **2026-12-21 (evening)** Anthropic introduced Claude Opus 5.6 and Sonnet 5.6 for coding and professional work. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions>)

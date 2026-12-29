@@ -1,7 +1,7 @@
 # Watchlist
 
 - Four states sued to halt development of more powerful models (The Verge, Dec 16). Watch the requested scope, court action and lab responses.
-- Hawley data center moratorium bill, first from a Republican (TechCrunch), watching for co-sponsors and committee action (opened 2026-12-09), Dec 11, Breitbart (yesterday) frames it as a one-year nationwide moratorium
+- Hawley data center moratorium bill, first from a Republican (TechCrunch), watching for co-sponsors and committee action (opened 2026-12-09), Dec 11, Breitbart frames it as a one-year nationwide moratorium
 - Anthropic pretraining delay and proposed speed limit. Watch for training to resume, draft legislation, thresholds and lab responses.
 - OpenAI and Apple trade secrets litigation. An iClarified headline reports a records order against OpenAI. Watch for the order’s scope, Apple’s reply and court dates.
 - Cryptography disclosures by OpenAI and Anthropic. Watch for affected algorithms, factoring evidence, researcher access, advisories and MiniMax restrictions.
@@ -92,7 +92,7 @@
 - SK Hynix reportedly skips its 24GB LPDDR5X phone memory in 2027 (Maeil via Biztoc), watching for the reason and company confirmation
 - [[darioamodei]] says Anthropic's policy position "will be clear soon", watching for it
 - NYT v. SpaceX (Grok), filed Dec 8 in San Francisco federal court alleging Grok was trained on and regurgitates Times articles (The Verge), watching for SpaceX's response and relief sought
-- Chip export controls. The Verge reports Trump intends to allow passage without signing. Watch enactment, scope, effective dates, China’s response and [[nvidia]]’s response.
+- Chip export controls. On Dec 28 Al Jazeera English reported China warned of countermeasures if the US implements proposed restrictions. Watch enactment, scope, effective dates, concrete responses and [[nvidia]]’s position.
 - DRAM squeeze on carmakers, Mobility Global estimates ~$300 added per new car in 2027, Subaru Indiana paused, watching DRAM pricing and more plant pauses
 - Nscale West Virginia campus. Watch financing, Nvidia loan guarantees, Anthropic commitments and a restart date.
 - State unemployment system attacks. Watch attribution, losses and federal review findings.

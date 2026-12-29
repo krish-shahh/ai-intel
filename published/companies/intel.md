@@ -9,6 +9,8 @@ Intel is a US semiconductor manufacturer and foundry operator, central to effort
 
 ## Recent
 
+- **2026-12-29 (morning)** Tom’s Hardware UK names Intel in its coverage of investment in design and validation facilities in Guadalajara. [newsapi](<https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly>)
+
 - **2026-12-22 (morning)** A Mint headline names ByteDance, Tencent and Alibaba as prospective Crescent Island buyers without specifying order sizes. [gdelt](<https://www.livemint.com/companies/news/bytedance-tencent-alibaba-among-firms-to-purchase-intel-s-crescent-island-chip-amid-growing-nvidia-scrutiny-report-11797930619792.html>)
 
 - **2026-12-05 (evening)** Times of India (yesterday) says Intel Foundry expects EMIB-T packaging to ramp in 2027, with AWS, Cisco and Microsoft among customers. [Times of India](https://timesofindia.indiatimes.com/technology/tech-news/intel-foundry-says-emib-t-packaging-will-ramp-in-2027-with-aws-cisco-and-microsoft-among-customers-as-it-pitches-packaging-as-the-next-ai-bottleneck/articleshow/136451520.cms)

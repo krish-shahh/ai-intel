@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2026-12-29 (morning)** Wccftech reports that NVIDIA is developing a two-trillion-parameter Nemotron model with a possible 2027 launch. [newsapi](<https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/>)
+
 - **2026-12-28 (evening)** NVIDIA describes Warp as a Python framework for GPU-accelerated simulation, robotics and machine learning. [github_trending](<https://github.com/NVIDIA/warp>)
 
 - **2026-12-28 (morning)** Nvidia describes Warp as a Python framework for GPU-accelerated simulation, robotics and machine learning. [github_trending](<https://github.com/NVIDIA/warp>)

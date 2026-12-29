@@ -140,6 +140,10 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-29 (morning)** Agent-Reach advertises one command-line interface for searching and reading GitHub, Reddit, YouTube and other sites. [github_trending](<https://github.com/Panniantong/Agent-Reach>)
+
+- **2026-12-29 (morning)** The Verge reports that Anthropic removed Umber Finch from Claude Desktop after a developer found 153 system queries on his PC. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner>)
+
 - **2026-12-28 (evening)** Warp offers a Python framework for running simulations on GPUs. [github_trending](<https://github.com/NVIDIA/warp>)
 
 - **2026-12-28 (morning)** MinerU describes support for converting PDFs and Office files into Markdown or JSON for AI agents. [github_trending](<https://github.com/opendatalab/MinerU>)

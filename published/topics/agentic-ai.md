@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-29 (morning)** RAGFlow describes its evolution from a retrieval engine into a database for agent context. [github_trending](<https://github.com/infiniflow/ragflow>)
+
 - **2026-12-28 (evening)** Lusor describes cloud access to real iPhones and Android devices for mobile agents. [github_trending](<https://github.com/lusor-ai/lusor>)
 
 - **2026-12-27 (evening)** Lusor describes cloud deployment of real iPhones and Android devices for mobile agents. [github_trending](<https://github.com/lusor-ai/lusor>)

@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-29 (morning)** Tom’s Hardware UK reports that Mexico’s AI server exports overtook vehicle exports for the first time. [newsapi](<https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly>)
+
 - **2026-12-28 (morning)** Yesterday, December 27, Biztoc reported a $10 billion SK Hynix commitment to a fund supporting AI expansion and chip infrastructure. [newsapi](<https://biztoc.com/x/a728d95240a8ec52>)
 
 - **2026-12-27 (morning)** Yesterday’s Times of India report says New York extended its pause on new large data centers into late 2027 and barred tax incentives for major facilities. [newsapi](<https://timesofindia.indiatimes.com/technology/tech-news/new-york-governor-kathy-hochul-signs-bill-to-require-ai-data-centers-to-cover-their-own-electricity-costs-but-environmental-group-claim-that-the-bill-ignores-demands-contained-in-a-letter-signed-by-122-environmental-faith-labor-and-community-organisations/articleshow/137058280.cms>)
