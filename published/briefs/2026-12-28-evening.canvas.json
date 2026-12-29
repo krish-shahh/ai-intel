@@ -1,0 +1,89 @@
+{
+  "version": 2,
+  "date": "2026-12-28",
+  "session": "evening",
+  "tldr": "A device that never switches off has a reason to care about every bit of energy it uses.",
+  "stories": [
+    {
+      "id": "local-ai",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Why might a tiny device need a brain-inspired chip?",
+      "sources": [
+        {
+          "label": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+        }
+      ],
+      "actors": [
+        {
+          "id": "device",
+          "kind": "thing",
+          "label": "Always-on device",
+          "fact": "Dylan Muir sees small, always-on devices as promising early applications."
+        },
+        {
+          "id": "chip",
+          "kind": "thing",
+          "label": "Neuromorphic chip",
+          "fact": "Neuromorphic computers take inspiration from the brain’s energy-efficient wiring."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Why might a tiny device need a brain-inspired chip?"
+        },
+        {
+          "say": "Consider a small device that stays on all day. Dylan Muir sees it as a promising early use for brain-inspired computing. (IEEE Spectrum)",
+          "draw": [
+            {
+              "actor": "device"
+            }
+          ]
+        },
+        {
+          "say": "A neuromorphic chip takes inspiration from how the brain does a lot of work with very little energy. (IEEE Spectrum)",
+          "draw": [
+            {
+              "actor": "chip"
+            }
+          ]
+        },
+        {
+          "say": "The device could process its data and run AI on the chip itself, without sending the work to the cloud. (IEEE Spectrum)",
+          "draw": [
+            {
+              "flow": [
+                "device",
+                "chip"
+              ],
+              "label": "local data"
+            }
+          ]
+        },
+        {
+          "say": "Research and niche uses have dominated so far. A new consumer market could open in 2027. (IEEE Spectrum)",
+          "draw": [
+            {
+              "stamp": "2027?",
+              "on": "device"
+            }
+          ]
+        },
+        {
+          "say": "Which devices will ship, and how much battery life will they gain on the same task?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "First products",
+          "near": "device"
+        },
+        {
+          "label": "Measured energy use",
+          "near": "chip"
+        }
+      ]
+    }
+  ]
+}

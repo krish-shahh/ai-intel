@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-28 (evening)** IEEE Spectrum identifies small, always-on devices that run AI locally as a possible 2027 consumer market for neuromorphic chips. [ieee-spectrum-ai](<https://spectrum.ieee.org/neuromorphic-gadgets>)
+
 - **2026-12-27 (morning)** Mollick described using Astra to investigate how the timing of an observation might affect visibility at Waterloo. [x](<https://x.com/emollick/status/2136975538455531859>)
 
 - **2026-12-26 (evening)** TechCrunch reports that chatbots in a study often abandoned sound initial medical advice after user pushback. [techcrunch-ai](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)

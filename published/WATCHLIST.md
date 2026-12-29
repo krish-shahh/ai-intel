@@ -3,7 +3,7 @@
 - Four states sued to halt development of more powerful models (The Verge, Dec 16). Watch the requested scope, court action and lab responses.
 - Hawley data center moratorium bill, first from a Republican (TechCrunch), watching for co-sponsors and committee action (opened 2026-12-09), Dec 11, Breitbart (yesterday) frames it as a one-year nationwide moratorium
 - Anthropic pretraining delay and proposed speed limit. Watch for training to resume, draft legislation, thresholds and lab responses.
-- OpenAI and Apple trade secrets litigation. Watch for Apple’s reply and court dates.
+- OpenAI and Apple trade secrets litigation. An iClarified headline reports a records order against OpenAI. Watch for the order’s scope, Apple’s reply and court dates.
 - Cryptography disclosures by OpenAI and Anthropic. Watch for affected algorithms, factoring evidence, researcher access, advisories and MiniMax restrictions.
 - Texas data-center demand, ERCOT audit finds only 143 of 429 large-load applicants have a customer (Tom's Hardware), watching the grid operator's response and any price impact
 - Google vs. Anthropic on OpenRouter, OpenRouter says users spent more on Google's models than Anthropic's on Nov 29, a first in 2026, with Gemini 4 Neon out about 12 days, watching whether the lead holds
@@ -92,7 +92,7 @@
 - SK Hynix reportedly skips its 24GB LPDDR5X phone memory in 2027 (Maeil via Biztoc), watching for the reason and company confirmation
 - [[darioamodei]] says Anthropic's policy position "will be clear soon", watching for it
 - NYT v. SpaceX (Grok), filed Dec 8 in San Francisco federal court alleging Grok was trained on and regurgitates Times articles (The Verge), watching for SpaceX's response and relief sought
-- Chip export controls. Dec 27 headlines conflict on veto versus passage without signature. Watch official status, scope, effective dates, Chinese action and [[nvidia]]’s response.
+- Chip export controls. The Verge reports Trump intends to allow passage without signing. Watch enactment, scope, effective dates, China’s response and [[nvidia]]’s response.
 - DRAM squeeze on carmakers, Mobility Global estimates ~$300 added per new car in 2027, Subaru Indiana paused, watching DRAM pricing and more plant pauses
 - Nscale West Virginia campus. Watch financing, Nvidia loan guarantees, Anthropic commitments and a restart date.
 - State unemployment system attacks. Watch attribution, losses and federal review findings.

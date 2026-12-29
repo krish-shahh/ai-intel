@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-28 (evening)** Lusor describes cloud access to real iPhones and Android devices for mobile agents. [github_trending](<https://github.com/lusor-ai/lusor>)
+
 - **2026-12-27 (evening)** Lusor describes cloud deployment of real iPhones and Android devices for mobile agents. [github_trending](<https://github.com/lusor-ai/lusor>)
 
 - **2026-12-27 (evening)** Agent-Reach advertises a single command-line interface for reading and searching six platforms, including Reddit and GitHub. [github_trending](<https://github.com/Panniantong/Agent-Reach>)

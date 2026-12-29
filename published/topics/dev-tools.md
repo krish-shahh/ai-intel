@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-28 (evening)** Warp offers a Python framework for running simulations on GPUs. [github_trending](<https://github.com/NVIDIA/warp>)
+
 - **2026-12-28 (morning)** MinerU describes support for converting PDFs and Office files into Markdown or JSON for AI agents. [github_trending](<https://github.com/opendatalab/MinerU>)
 
 - **2026-12-27 (evening)** Gemini DemoLab collects the skills, prompts and scripts used to build and reproduce Gemini demos. [github_trending](<https://github.com/google-gemini/demolab>)
