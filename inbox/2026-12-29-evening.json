@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-30T00:20:30.686583+00:00",
+  "tldr": "Google says a hacker stole code for two Gemini models. The extent of the theft remains unclear. Raea turns creative requests into code you can render locally, and Impeccable gives coding agents separate commands for reviewing and revising a design. AI executives are due before Congress in February.",
+  "stories": [
+    {
+      "heading": "Google reports code theft involving two Gemini models",
+      "text": "An iTnews headline attributes the disclosure to Google. A headline from The Columbian also reports a breach involving Gemini code. Neither identifies the versions involved or says whether the attacker took model weights, the numerical values learned during training.\n\nThat distinction matters when assessing the damage. The code could reveal how Google built parts of Gemini. The headlines alone give us no basis to conclude that someone can run a copy of either trained model.",
+      "urls": [
+        "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+        "https://www.columbian.com/news/2026/dec/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Raea puts a video project into React and TypeScript",
+      "text": "The Render Anything Engine project, or Raea, says you can describe a video, motion graphic, 3D project or game to an AI. It represents the work in React and TypeScript and renders it on your own GPU. The project lists Rust and Bevy and supports macOS, Linux and Windows.\n\nFor teams evaluating [[dev-tools]], try changing one caption halfway through a clip. Inspect the code changes and compare the frames before and after the edit. If the rest of the scene stays put, a designer can review a small revision without checking the entire video again. The project description only specifies where rendering happens. It leaves open where the AI processes the prompt.",
+      "urls": [
+        "https://github.com/shinyobjectz/raea"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "Can a coding agent critique a screen before changing it?",
+      "text": "Impeccable gives a coding agent distinct commands for design review and revision. Its GitHub description pairs critique and audit with review, while polish and bolder steer changes.\n\nOne way to test that distinction in an [[agentic-ai]] workflow is to give the agent a dashboard with a deliberately hard-to-read warning. Ask for a critique first and check whether it spots the warning before touching any code. Then ask for a revision and see whether the fix preserves the rest of the layout.",
+      "urls": [
+        "https://github.com/pbakaus/impeccable"
+      ],
+      "entities": [
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "AI executives face a February hearing",
+      "text": "A Japan Today headline says leaders of AI companies are set to testify before Congress in February amid security concerns. The Journal names [[elonmusk]], Mark Zuckerberg and [[sama]] among the executives expected to appear. The available headlines give no exact date or detailed agenda.\n\nThe question to watch is whether lawmakers ask each company to explain the same scenario, such as how it would report a breach. That would make the answers easier to compare across companies.",
+      "urls": [
+        "https://japantoday.com/category/tech/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow",
+        "https://www.thejournal.ie:443/tech-executives-to-face-us-congress-ai-hearing-7271186-Dec2026/"
+      ],
+      "entities": [
+        "people/elonmusk",
+        "people/sama"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "Raea describes a React and TypeScript workflow for rendering AI-generated projects on the user's GPU.",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Impeccable offers coding agents separate commands for design critique and revision.",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "entity": "people/elonmusk",
+      "text": "The Journal's headline names Elon Musk among executives expected at a US congressional AI hearing.",
+      "url": "https://www.thejournal.ie:443/tech-executives-to-face-us-congress-ai-hearing-7271186-Dec2026/"
+    },
+    {
+      "entity": "people/sama",
+      "text": "The Journal's headline names Sam Altman among executives expected at a US congressional AI hearing.",
+      "url": "https://www.thejournal.ie:443/tech-executives-to-face-us-congress-ai-hearing-7271186-Dec2026/"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-29",
+    "session": "evening",
+    "tldr": "Raea takes a video idea through code to a local GPU. Where does the AI itself run?",
+    "stories": [
+      {
+        "id": "raea-render",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "What runs on your GPU when an AI makes a video?",
+        "sources": [
+          {
+            "label": "Raea on GitHub",
+            "url": "https://github.com/shinyobjectz/raea"
+          }
+        ],
+        "actors": [
+          {
+            "id": "creator",
+            "kind": "people",
+            "label": "Video creator",
+            "fact": "The creator describes a project to an AI."
+          },
+          {
+            "id": "raea",
+            "kind": "thing",
+            "label": "Raea",
+            "fact": "Raea represents video projects in React and TypeScript."
+          },
+          {
+            "id": "gpu",
+            "kind": "thing",
+            "label": "Your GPU",
+            "fact": "Raea renders projects on the user's graphics processor."
+          }
+        ],
+        "beats": [
+          {
+            "say": "What runs on your GPU when an AI makes a video?"
+          },
+          {
+            "say": "A creator describes the video they want to make to an AI. (Raea on GitHub)",
+            "draw": [
+              {
+                "actor": "creator"
+              },
+              {
+                "actor": "raea"
+              },
+              {
+                "flow": [
+                  "creator",
+                  "raea"
+                ],
+                "label": "Video request"
+              }
+            ]
+          },
+          {
+            "say": "Raea represents the video as code written with React and TypeScript. (Raea on GitHub)",
+            "draw": [
+              {
+                "stamp": "React + TypeScript",
+                "on": "raea"
+              }
+            ]
+          },
+          {
+            "say": "Your own graphics processor turns that project into video frames. (Raea on GitHub)",
+            "draw": [
+              {
+                "actor": "gpu"
+              },
+              {
+                "flow": [
+                  "raea",
+                  "gpu"
+                ],
+                "label": "Project code"
+              }
+            ]
+          },
+          {
+            "say": "Where does the AI process your request, and can you make the whole video offline?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Prompt processing",
+            "near": "raea"
+          },
+          {
+            "label": "Offline use",
+            "near": "gpu"
+          }
+        ]
+      }
+    ]
+  }
+}
