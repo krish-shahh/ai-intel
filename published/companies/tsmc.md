@@ -9,6 +9,8 @@ Taiwan Semiconductor Manufacturing Company is the foundry that actually fabricat
 
 ## Recent
 
+- **2026-12-30 (morning)** A Seeking Alpha headline attributes a possible $80 billion 2027 capital spending estimate for [[tsmc]] to Wedbush. [gdelt](<https://seekingalpha.com/news/4687518-taiwan-semiconductor-capex-could-reach-80b-in-2027-wedbush-says>)
+
 - **2026-12-25 (morning)** Wccftech reported a December 24 estimate of 97% overall capacity utilization at TSMC amid AI data center demand. [newsapi](<https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/>)
 
 - **2026-12-16 (morning)** A BusinessLine headline puts the planned Texas semiconductor campus investment at $22.6 billion, pending direct confirmation. [gdelt](<https://www.thehindubusinessline.com/info-tech/tsmc-selects-texas-for-226-billion-semiconductor-manufacturing-campus/article71820871.ece>)

@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-30 (morning)** Biztoc reports that TeraWulf subsidiary Raylan Finance closed a $5.25 billion debt sale to fund a data center campus. [newsapi](<https://biztoc.com/x/14a3041139bf558e>)
+
 - **2026-12-29 (morning)** Tom’s Hardware UK reports that Mexico’s AI server exports overtook vehicle exports for the first time. [newsapi](<https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly>)
 
 - **2026-12-28 (morning)** Yesterday, December 27, Biztoc reported a $10 billion SK Hynix commitment to a fund supporting AI expansion and chip infrastructure. [newsapi](<https://biztoc.com/x/a728d95240a8ec52>)

@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-30 (morning)** RAGFlow describes its evolution from a retrieval engine into a database that supplies context to agents. [github_trending](<https://github.com/infiniflow/ragflow>)
+
 - **2026-12-29 (evening)** Impeccable offers coding agents separate commands for design critique and revision. [github_trending](<https://github.com/pbakaus/impeccable>)
 
 - **2026-12-29 (morning)** RAGFlow describes its evolution from a retrieval engine into a database for agent context. [github_trending](<https://github.com/infiniflow/ragflow>)
