@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-30T13:20:31.696737+00:00",
+  "tldr": "Nvidia has invested in companies that buy its chips and rent out computing power. How long that backing lasts is an open question. For teams building document agents, MinerU and RAGFlow illustrate how to tell a parsing failure from a retrieval miss.",
+  "stories": [
+    {
+      "heading": "Nvidia backs the companies that buy its chips",
+      "text": "CoreWeave and other specialist cloud providers buy chips from [[nvidia]] and rent computing power to companies building or running AI models. The Verge reports that the chipmaker has also invested in several of those customers, including CoreWeave, Crusoe and Lambda. The Verge questions whether that support will last into 2027. A cutoff remains unconfirmed.\n\nThe distinction matters when judging demand. A provider’s ability to finance its next chip order and a developer’s willingness to pay for another hour of compute are separate questions. If investment slows, watch whether providers can still finance expansion on the strength of rental contracts.",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      ],
+      "entities": [
+        "companies/nvidia"
+      ]
+    },
+    {
+      "heading": "A $5.25 billion debt sale for an Anthropic campus",
+      "text": "Yesterday’s context from Biztoc via NewsAPI gives a sense of how much financing a single project can require. Raylan Finance, a TeraWulf subsidiary, closed a $5.25 billion sale of senior secured notes on December 28 to fund a data center campus. The headline identifies Anthropic as the customer.\n\nThe debt sale tells us how the builder is raising money. To judge whether the project can cover its payments, the missing pieces are when the campus starts earning revenue and how much capacity the customer has committed to pay for.",
+      "urls": [
+        "https://biztoc.com/x/14a3041139bf558e"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "Two chip forecasts measure different things",
+      "text": "A Seeking Alpha headline says Google expects its AI chip production volume to match Nvidia’s in 2027. A second headline puts Wedbush’s estimate for possible 2027 capital spending at [[tsmc]] as high as $80 billion. Both are headline-only reports. Neither establishes a firm production or spending commitment.\n\nThe key question for Google is what counts as a unit. Even equal chip counts would tell us little about how much work the chips can do. The spending estimate also gives no breakdown by customer, so it cannot confirm Google’s forecast.",
+      "urls": [
+        "https://seekingalpha.com/news/4687526-google-expects-ai-chip-production-to-match-nvidias-volume-next-year-report",
+        "https://seekingalpha.com/news/4687518-taiwan-semiconductor-capex-could-reach-80b-in-2027-wedbush-says"
+      ],
+      "entities": [
+        "companies/tsmc",
+        "companies/nvidia"
+      ]
+    },
+    {
+      "heading": "When a document agent misses a number, check the parser first",
+      "text": "Two projects on GitHub Trending illustrate different stages of a document search. MinerU converts PDFs and Office files to Markdown or JSON. RAGFlow describes itself as a retrieval engine that grew into a database for agents. Their descriptions give no benchmark for how well either handles complex tables.\n\nTry a question whose answer sits in a table with a year in the column header and a metric in the row label. Inspect the extracted text first. If the number lost its year, fix extraction. If both labels survived, inspect the passage the agent retrieved. That test can save a round of tuning search against incomplete input.",
+      "urls": [
+        "https://github.com/opendatalab/MinerU",
+        "https://github.com/infiniflow/ragflow"
+      ],
+      "entities": [
+        "topics/dev-tools",
+        "topics/agentic-ai"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "companies/nvidia",
+      "text": "The Verge reports that [[nvidia]] invested in cloud customers including CoreWeave, Crusoe and Lambda.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Biztoc reports that TeraWulf subsidiary Raylan Finance closed a $5.25 billion debt sale to fund a data center campus.",
+      "url": "https://biztoc.com/x/14a3041139bf558e"
+    },
+    {
+      "entity": "companies/tsmc",
+      "text": "A Seeking Alpha headline attributes a possible $80 billion 2027 capital spending estimate for [[tsmc]] to Wedbush.",
+      "url": "https://seekingalpha.com/news/4687518-taiwan-semiconductor-capex-could-reach-80b-in-2027-wedbush-says"
+    },
+    {
+      "entity": "companies/nvidia",
+      "text": "A Seeking Alpha headline reports that Google expects to match Nvidia’s AI chip production volume in 2027.",
+      "url": "https://seekingalpha.com/news/4687526-google-expects-ai-chip-production-to-match-nvidias-volume-next-year-report"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "MinerU converts PDF and Office documents into Markdown or JSON for agent workflows.",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "RAGFlow describes its evolution from a retrieval engine into a database that supplies context to agents.",
+      "url": "https://github.com/infiniflow/ragflow"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-30",
+    "session": "morning",
+    "tldr": "Nvidia plays two roles in the GPU rental business. What happens if it steps back from one?",
+    "stories": [
+      {
+        "id": "chip-rentals",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "Why would a chipmaker invest in its own customers?",
+        "sources": [
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          }
+        ],
+        "actors": [
+          {
+            "id": "supplier",
+            "kind": "company",
+            "label": "Nvidia",
+            "entity": "nvidia",
+            "fact": "The Verge reports that Nvidia has invested in CoreWeave and other cloud providers."
+          },
+          {
+            "id": "provider",
+            "kind": "company",
+            "label": "CoreWeave",
+            "fact": "The Verge names CoreWeave as one of the cloud companies backed by Nvidia."
+          },
+          {
+            "id": "customer",
+            "kind": "people",
+            "label": "Model developers",
+            "fact": "The Verge says companies rent computing power to develop and run AI models."
+          }
+        ],
+        "beats": [
+          {
+            "say": "Why would a chipmaker invest in its own customers?"
+          },
+          {
+            "say": "Companies like CoreWeave buy chips from Nvidia. (The Verge)",
+            "draw": [
+              {
+                "actor": "supplier"
+              },
+              {
+                "actor": "provider"
+              },
+              {
+                "flow": [
+                  "supplier",
+                  "provider"
+                ],
+                "label": "chips"
+              }
+            ]
+          },
+          {
+            "say": "They rent computing power to companies that develop and run AI models. (The Verge)",
+            "draw": [
+              {
+                "actor": "customer"
+              },
+              {
+                "flow": [
+                  "provider",
+                  "customer"
+                ],
+                "label": "rented compute"
+              }
+            ]
+          },
+          {
+            "say": "Nvidia also invested in CoreWeave, Crusoe and Lambda. (The Verge)",
+            "draw": [
+              {
+                "stamp": "Investor",
+                "on": "supplier"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: Backing a rental company can help a chipmaker reach developers who want to rent hardware.",
+            "draw": [
+              {
+                "note": "Renters can drive chip demand",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Will Nvidia keep investing, and how much equipment could rental companies buy without that backing?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Future investments",
+            "near": "supplier"
+          },
+          {
+            "label": "Equipment purchases",
+            "near": "provider"
+          }
+        ]
+      }
+    ]
+  }
+}
