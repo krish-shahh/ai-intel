@@ -10,6 +10,8 @@ Sam Altman is co-founder and CEO of OpenAI, the company behind ChatGPT and the G
 
 ## Recent
 
+- **2026-12-29 (evening)** The Journal's headline names Sam Altman among executives expected at a US congressional AI hearing. [gdelt](<https://www.thejournal.ie:443/tech-executives-to-face-us-congress-ai-hearing-7271186-Dec2026/>)
+
 - **2026-12-25 (morning)** An NBC Los Angeles headline reports that Altman called for a new federal agency to regulate AI. [gdelt](<https://www.nbclosangeles.com/news/national-international/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/3986284/>)
 
 - **2026-12-23 (evening)** Sam Altman proposed a new federal agency for AI safety, according to TechCrunch. [techcrunch-ai](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)

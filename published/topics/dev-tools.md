@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-29 (evening)** Raea describes a React and TypeScript workflow for rendering AI-generated projects on the user's GPU. [github_trending](<https://github.com/shinyobjectz/raea>)
+
 - **2026-12-29 (morning)** Agent-Reach advertises one command-line interface for searching and reading GitHub, Reddit, YouTube and other sites. [github_trending](<https://github.com/Panniantong/Agent-Reach>)
 
 - **2026-12-29 (morning)** The Verge reports that Anthropic removed Umber Finch from Claude Desktop after a developer found 153 system queries on his PC. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner>)

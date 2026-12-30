@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "date": "2026-12-29",
+  "session": "evening",
+  "tldr": "Raea takes a video idea through code to a local GPU. Where does the AI itself run?",
+  "stories": [
+    {
+      "id": "raea-render",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What runs on your GPU when an AI makes a video?",
+      "sources": [
+        {
+          "label": "Raea on GitHub",
+          "url": "https://github.com/shinyobjectz/raea"
+        }
+      ],
+      "actors": [
+        {
+          "id": "creator",
+          "kind": "people",
+          "label": "Video creator",
+          "fact": "The creator describes a project to an AI."
+        },
+        {
+          "id": "raea",
+          "kind": "thing",
+          "label": "Raea",
+          "fact": "Raea represents video projects in React and TypeScript."
+        },
+        {
+          "id": "gpu",
+          "kind": "thing",
+          "label": "Your GPU",
+          "fact": "Raea renders projects on the user's graphics processor."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What runs on your GPU when an AI makes a video?"
+        },
+        {
+          "say": "A creator describes the video they want to make to an AI. (Raea on GitHub)",
+          "draw": [
+            {
+              "actor": "creator"
+            },
+            {
+              "actor": "raea"
+            },
+            {
+              "flow": [
+                "creator",
+                "raea"
+              ],
+              "label": "Video request"
+            }
+          ]
+        },
+        {
+          "say": "Raea represents the video as code written with React and TypeScript. (Raea on GitHub)",
+          "draw": [
+            {
+              "stamp": "React + TypeScript",
+              "on": "raea"
+            }
+          ]
+        },
+        {
+          "say": "Your own graphics processor turns that project into video frames. (Raea on GitHub)",
+          "draw": [
+            {
+              "actor": "gpu"
+            },
+            {
+              "flow": [
+                "raea",
+                "gpu"
+              ],
+              "label": "Project code"
+            }
+          ]
+        },
+        {
+          "say": "Where does the AI process your request, and can you make the whole video offline?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Prompt processing",
+          "near": "raea"
+        },
+        {
+          "label": "Offline use",
+          "near": "gpu"
+        }
+      ]
+    }
+  ]
+}
