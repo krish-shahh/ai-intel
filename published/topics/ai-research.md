@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-30 (evening)** OpenBMB describes VoxCPM2 as a tokenizer-free system for multilingual speech generation and voice design. [github_trending](<https://github.com/OpenBMB/VoxCPM>)
+
 - **2026-12-28 (evening)** IEEE Spectrum identifies small, always-on devices that run AI locally as a possible 2027 consumer market for neuromorphic chips. [ieee-spectrum-ai](<https://spectrum.ieee.org/neuromorphic-gadgets>)
 
 - **2026-12-27 (morning)** Mollick described using Astra to investigate how the timing of an observation might affect visibility at Waterloo. [x](<https://x.com/emollick/status/2136975538455531859>)

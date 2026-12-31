@@ -50,6 +50,6 @@
     "topics/opencode",
     "topics/oss"
   ],
-  "previous": "2026-12-30-morning",
-  "tldr": "Nvidia has invested in companies that buy its chips and rent out computing power. How long that backing lasts is an open question. For teams building document agents, MinerU and RAGFlow illustrate how to tell a parsing failure from a retrieval miss."
+  "previous": "2026-12-30-evening",
+  "tldr": "The FBI is reportedly investigating the theft of code from two Gemini models. The scope remains unclear. For coding teams, Cursor\u2019s plugin spec and Impeccable\u2019s review commands suggest a simple test for whether an agent catches a real UI defect."
 }

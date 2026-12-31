@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "date": "2026-12-30",
+  "session": "evening",
+  "tldr": "The Gemini theft raises a question about what the stolen code lets someone do.",
+  "stories": [
+    {
+      "id": "gemini-theft",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What did the attackers take from Google?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ],
+      "actors": [
+        {
+          "id": "google",
+          "kind": "company",
+          "label": "Google",
+          "fact": "Google is reportedly working with the FBI on the breach."
+        },
+        {
+          "id": "attackers",
+          "kind": "unknown",
+          "label": "Attackers",
+          "fact": "Attackers stole code from two recently released Gemini models."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What did the attackers take from Google?"
+        },
+        {
+          "say": "Attackers stole code from Google’s Gemini models. (The Verge)",
+          "draw": [
+            {
+              "actor": "google"
+            },
+            {
+              "actor": "attackers"
+            },
+            {
+              "flow": [
+                "google",
+                "attackers"
+              ],
+              "label": "Gemini code"
+            }
+          ]
+        },
+        {
+          "say": "The theft involved two recently released models. The FBI is reportedly investigating. (The Verge)",
+          "draw": [
+            {
+              "stamp": "Two models",
+              "on": "google"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: Knowing how many models were affected tells us little about how much of either model the attackers obtained.",
+          "draw": [
+            {
+              "note": "The scope is still unclear",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Will Google identify the files taken? Did they include the learned values that let a model make predictions?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Files identified",
+          "near": "google"
+        },
+        {
+          "label": "Weights obtained?",
+          "near": "attackers"
+        }
+      ]
+    }
+  ]
+}
