@@ -1,0 +1,178 @@
+{
+  "generated_at": "2026-12-31T13:20:45.692251+00:00",
+  "tldr": "DeerFlow and Hatchet raise a practical question for long coding jobs. What survives an interruption? MinerU offers two ways to test document accuracy. Yesterday’s hardware reports put numbers on Broadcom’s cooling challenge and Innosilicon’s memory bandwidth claim.",
+  "stories": [
+    {
+      "heading": "What survives an interrupted coding job?",
+      "text": "ByteDance describes DeerFlow as an open-source framework for research and coding jobs that can run for minutes or hours. It combines sandboxes, memory, tools and subagents. Hatchet tackles a different part of [[agentic-ai]] work by coordinating background tasks and workflows designed to survive interruptions. For teams evaluating [[oss]] tools, the descriptions leave one question open. How much work would a restart repeat?\n\nA useful test for either tool is to interrupt a coding job just after it writes a patch. On restart, check whether the agent finds the patch, runs the remaining tests and avoids applying the same change twice. That separates remembering a plan from knowing which steps actually finished.",
+      "urls": [
+        "https://github.com/bytedance/deer-flow",
+        "https://github.com/hatchet-dev/hatchet"
+      ],
+      "entities": [
+        "topics/agentic-ai",
+        "topics/oss"
+      ]
+    },
+    {
+      "heading": "Can an agent trace a figure back to the right table?",
+      "text": "OpenDataLab’s MinerU converts PDFs and Office documents into Markdown or JSON for agents. Its description gives teams comparing [[dev-tools]] a choice of formats but no accuracy figures.\n\nTry a financial report where two columns show the same metric for different quarters. Give the agent each conversion separately and ask for one quarter’s value, unit and column heading. If the answer is wrong, inspect the converted table first. That tells you whether the error was already present before the model read it.",
+      "urls": [
+        "https://github.com/opendatalab/MinerU"
+      ],
+      "entities": [
+        "topics/dev-tools",
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "Broadcom’s 3,000-watt cooling problem",
+      "text": "Yesterday’s context, December 30. Tom’s Hardware reports that Frore Systems developed a custom LiquidJet cooling plate for an upcoming [[broadcom]] AI processor package expected to draw 3,000 watts. The report describes 6,000 square millimeters of stacked silicon and 12 stacks of high-bandwidth memory.\n\nThe key question for data center designers is where the heat concentrates. Total power alone cannot tell them how hot the hottest spot gets. A temperature map under sustained load would show how well the plate handles that problem.",
+      "urls": [
+        "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
+      ],
+      "entities": [
+        "companies/broadcom",
+        "topics/ai-datacenter-stack"
+      ]
+    },
+    {
+      "heading": "What does 32 TB/s buy in practice?",
+      "text": "Yesterday’s context, December 30. Tom’s Hardware reports that Innosilicon demonstrated a chip with memory stacked directly on top of a processor. The company claims 32 terabytes per second of memory bandwidth. The outlet compares that figure with 16 stacks of HBM4 memory. Innosilicon did not disclose the customer or application.\n\nThe comparison covers how fast data can move. To judge whether a model would run faster, look for a workload that spends much of its time waiting for memory and a measurement of how long that same job takes on each design.",
+      "urls": [
+        "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/agentic-ai",
+      "text": "DeerFlow combines memory, sandboxes and subagents for research and coding tasks that can last hours.",
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "entity": "topics/oss",
+      "text": "ByteDance describes DeerFlow as an open-source framework for long-running agent tasks.",
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "MinerU converts complex PDFs and Office files into Markdown or JSON for agent workflows.",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "entity": "companies/broadcom",
+      "text": "Tom’s Hardware reports that Frore developed a custom LiquidJet cooling plate for Broadcom’s upcoming 3,000-watt AI processor package.",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "Innosilicon claims 32 TB/s of bandwidth from memory stacked on a processor, with the application undisclosed, according to Tom’s Hardware.",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-31",
+    "session": "morning",
+    "tldr": "Follow a PDF through MinerU to see where an agent could lose track of a table heading.",
+    "stories": [
+      {
+        "id": "mineru-table",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "Can you trace a number from an agent’s answer back to a PDF?",
+        "sources": [
+          {
+            "label": "OpenDataLab",
+            "url": "https://github.com/opendatalab/MinerU"
+          }
+        ],
+        "actors": [
+          {
+            "id": "pdf",
+            "kind": "thing",
+            "label": "PDF",
+            "fact": "MinerU accepts complex PDF documents."
+          },
+          {
+            "id": "mineru",
+            "kind": "thing",
+            "label": "MinerU",
+            "fact": "OpenDataLab describes MinerU as a document converter."
+          },
+          {
+            "id": "agent",
+            "kind": "thing",
+            "label": "AI agent",
+            "entity": "agentic-ai",
+            "fact": "MinerU produces Markdown or JSON for agent workflows."
+          }
+        ],
+        "beats": [
+          {
+            "say": "Can you trace a number from an agent’s answer back to a PDF?"
+          },
+          {
+            "say": "Start with a single PDF. MinerU can convert complex documents like this one. (OpenDataLab)",
+            "draw": [
+              {
+                "actor": "pdf"
+              },
+              {
+                "actor": "mineru"
+              },
+              {
+                "flow": [
+                  "pdf",
+                  "mineru"
+                ],
+                "label": "document"
+              }
+            ]
+          },
+          {
+            "say": "An agent can work from two different versions of the document. MinerU can produce Markdown or JSON. (OpenDataLab)",
+            "draw": [
+              {
+                "actor": "agent"
+              },
+              {
+                "flow": [
+                  "mineru",
+                  "agent"
+                ],
+                "label": "Markdown or JSON"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: Check whether each conversion keeps the number under the right heading before asking the agent to interpret it.",
+            "draw": [
+              {
+                "note": "Check the heading with the number",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Which format preserves the table headings, and can the agent identify the right quarter in both versions?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Heading accuracy",
+            "near": "mineru"
+          },
+          {
+            "label": "Correct quarter",
+            "near": "agent"
+          }
+        ]
+      }
+    ]
+  }
+}
