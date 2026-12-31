@@ -9,6 +9,8 @@ Broadcom designs custom AI accelerators (ASICs) for hyperscalers -- including Go
 
 ## Recent
 
+- **2026-12-31 (morning)** Tom’s Hardware reports that Frore developed a custom LiquidJet cooling plate for Broadcom’s upcoming 3,000-watt AI processor package. [newsapi](<https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots>)
+
 - **2026-12-25 (morning)** SamMobile reported on December 24 that Samsung Electro-Mechanics’ glass substrate passed Broadcom’s initial reliability test. [newsapi](<https://www.sammobile.com/news/samsung-electro-mechanics-ai-chips-glass-substrates-pass-test/>)
 
 - **2026-12-08** Biztoc's weekly preview says Broadcom reports fiscal Q4 results Wednesday (Dec 9), with investors watching whether AI chip revenue meets expectations. [Biztoc](https://biztoc.com/x/0c4a53f5d8386dce)

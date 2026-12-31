@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2026-12-31 (morning)** MinerU converts complex PDFs and Office files into Markdown or JSON for agent workflows. [github_trending](<https://github.com/opendatalab/MinerU>)
+
 - **2026-12-30 (evening)** Cursor publishes its plugin specification alongside its official plugins. [github_trending](<https://github.com/cursor/plugins>)
 
 - **2026-12-30 (morning)** MinerU converts PDF and Office documents into Markdown or JSON for agent workflows. [github_trending](<https://github.com/opendatalab/MinerU>)

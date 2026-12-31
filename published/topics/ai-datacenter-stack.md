@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2026-12-31 (morning)** Innosilicon claims 32 TB/s of bandwidth from memory stacked on a processor, with the application undisclosed, according to Tom’s Hardware. [newsapi](<https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps>)
+
 - **2026-12-30 (evening)** An American Bazaar headline reports that NRG Energy plans a $3.2 billion Texas power plant for an AI data center. [gdelt](<https://americanbazaaronline.com/2026/12/30/nrg-energy-to-build-3-2-billion-texas-plant-for-ai-data-center-495713/>)
 
 - **2026-12-30 (morning)** Biztoc reports that TeraWulf subsidiary Raylan Finance closed a $5.25 billion debt sale to fund a data center campus. [newsapi](<https://biztoc.com/x/14a3041139bf558e>)

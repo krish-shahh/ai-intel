@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "date": "2026-12-31",
+  "session": "morning",
+  "tldr": "Follow a PDF through MinerU to see where an agent could lose track of a table heading.",
+  "stories": [
+    {
+      "id": "mineru-table",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Can you trace a number from an agent’s answer back to a PDF?",
+      "sources": [
+        {
+          "label": "OpenDataLab",
+          "url": "https://github.com/opendatalab/MinerU"
+        }
+      ],
+      "actors": [
+        {
+          "id": "pdf",
+          "kind": "thing",
+          "label": "PDF",
+          "fact": "MinerU accepts complex PDF documents."
+        },
+        {
+          "id": "mineru",
+          "kind": "thing",
+          "label": "MinerU",
+          "fact": "OpenDataLab describes MinerU as a document converter."
+        },
+        {
+          "id": "agent",
+          "kind": "thing",
+          "label": "AI agent",
+          "entity": "agentic-ai",
+          "fact": "MinerU produces Markdown or JSON for agent workflows."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Can you trace a number from an agent’s answer back to a PDF?"
+        },
+        {
+          "say": "Start with a single PDF. MinerU can convert complex documents like this one. (OpenDataLab)",
+          "draw": [
+            {
+              "actor": "pdf"
+            },
+            {
+              "actor": "mineru"
+            },
+            {
+              "flow": [
+                "pdf",
+                "mineru"
+              ],
+              "label": "document"
+            }
+          ]
+        },
+        {
+          "say": "An agent can work from two different versions of the document. MinerU can produce Markdown or JSON. (OpenDataLab)",
+          "draw": [
+            {
+              "actor": "agent"
+            },
+            {
+              "flow": [
+                "mineru",
+                "agent"
+              ],
+              "label": "Markdown or JSON"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: Check whether each conversion keeps the number under the right heading before asking the agent to interpret it.",
+          "draw": [
+            {
+              "note": "Check the heading with the number",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Which format preserves the table headings, and can the agent identify the right quarter in both versions?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Heading accuracy",
+          "near": "mineru"
+        },
+        {
+          "label": "Correct quarter",
+          "near": "agent"
+        }
+      ]
+    }
+  ]
+}

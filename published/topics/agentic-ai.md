@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-31 (morning)** DeerFlow combines memory, sandboxes and subagents for research and coding tasks that can last hours. [github_trending](<https://github.com/bytedance/deer-flow>)
+
 - **2026-12-30 (evening)** Impeccable lists critique and audit as design review commands for coding agents. [github_trending](<https://github.com/pbakaus/impeccable>)
 
 - **2026-12-30 (morning)** RAGFlow describes its evolution from a retrieval engine into a database that supplies context to agents. [github_trending](<https://github.com/infiniflow/ragflow>)
