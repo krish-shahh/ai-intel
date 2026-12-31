@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-31T00:20:30.859026+00:00",
+  "tldr": "The FBI is reportedly investigating the theft of code from two Gemini models. The scope remains unclear. For coding teams, Cursor’s plugin spec and Impeccable’s review commands suggest a simple test for whether an agent catches a real UI defect.",
+  "stories": [
+    {
+      "heading": "The Gemini theft involved code from two models",
+      "text": "The Verge reports that attackers stole code from two recently released Gemini models. It cites Financial Times reporting that Google is working with the FBI on the investigation. The extent of the theft remains unclear. In particular, the report doesn’t establish whether the attackers obtained model weights, the learned values a model uses to make predictions.\n\nA WSAU headline cites a source who says Anthropic saw unsuccessful attempts around the same time. Timing alone gives us no basis to attribute both incidents to the same group.",
+      "urls": [
+        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "https://wsau.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Can a coding agent catch a broken form?",
+      "text": "Cursor’s repository pairs its plugin specification with official plugins. Impeccable takes a different angle on [[dev-tools]] for coding agents. Its project description names separate commands for reviewing a design and changing it, including critique and polish.\n\nHere’s a test for a team evaluating those tools. Give the agent a form that loses the user’s input after a validation error. Ask for a critique first and record whether it spots the lost input. Then ask for a fix and replay the same interaction. Scoring those steps separately tells you whether the agent needed help finding the bug or fixing it.",
+      "urls": [
+        "https://github.com/cursor/plugins",
+        "https://github.com/pbakaus/impeccable"
+      ],
+      "entities": [
+        "topics/dev-tools",
+        "topics/agentic-ai"
+      ]
+    },
+    {
+      "heading": "A multilingual speech test for VoxCPM2",
+      "text": "OpenBMB describes VoxCPM2 as a multilingual text-to-speech system that works without a tokenizer. The project also lists voice design and cloning. Its description gives no language-by-language quality results.\n\nFor an [[ai-research]] comparison, try a sentence with a name, a date and a price in each target language. Ask native speakers to transcribe the details before rating how natural the voice sounds. A fluent reading can still quote the wrong price.",
+      "urls": [
+        "https://github.com/OpenBMB/VoxCPM"
+      ],
+      "entities": [
+        "topics/ai-research"
+      ]
+    },
+    {
+      "heading": "Texas power plans and Utah tax incentives measure different things",
+      "text": "An American Bazaar headline says NRG Energy plans a $3.2 billion Texas power plant for an AI data center. A Washington Examiner headline says Utah approved a $6.1 billion data center tax incentive deal with Google. Both reports are available here only as headlines.\n\nFor anyone tracking the [[ai-datacenter-stack]], adding those figures would mix a construction budget with a tax benefit. The useful next figures are how much power the Texas plant will deliver and how much Google must invest to qualify in Utah.",
+      "urls": [
+        "https://americanbazaaronline.com/2026/12/30/nrg-energy-to-build-3-2-billion-texas-plant-for-ai-data-center-495713/",
+        "https://www.washingtonexaminer.com/policy/technology/4847803/utah-data-center-tax-incentive-deal-google/"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/dev-tools",
+      "text": "Cursor publishes its plugin specification alongside its official plugins.",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Impeccable lists critique and audit as design review commands for coding agents.",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "OpenBMB describes VoxCPM2 as a tokenizer-free system for multilingual speech generation and voice design.",
+      "url": "https://github.com/OpenBMB/VoxCPM"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "An American Bazaar headline reports that NRG Energy plans a $3.2 billion Texas power plant for an AI data center.",
+      "url": "https://americanbazaaronline.com/2026/12/30/nrg-energy-to-build-3-2-billion-texas-plant-for-ai-data-center-495713/"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-30",
+    "session": "evening",
+    "tldr": "The Gemini theft raises a question about what the stolen code lets someone do.",
+    "stories": [
+      {
+        "id": "gemini-theft",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "What did the attackers take from Google?",
+        "sources": [
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          }
+        ],
+        "actors": [
+          {
+            "id": "google",
+            "kind": "company",
+            "label": "Google",
+            "fact": "Google is reportedly working with the FBI on the breach."
+          },
+          {
+            "id": "attackers",
+            "kind": "unknown",
+            "label": "Attackers",
+            "fact": "Attackers stole code from two recently released Gemini models."
+          }
+        ],
+        "beats": [
+          {
+            "say": "What did the attackers take from Google?"
+          },
+          {
+            "say": "Attackers stole code from Google’s Gemini models. (The Verge)",
+            "draw": [
+              {
+                "actor": "google"
+              },
+              {
+                "actor": "attackers"
+              },
+              {
+                "flow": [
+                  "google",
+                  "attackers"
+                ],
+                "label": "Gemini code"
+              }
+            ]
+          },
+          {
+            "say": "The theft involved two recently released models. The FBI is reportedly investigating. (The Verge)",
+            "draw": [
+              {
+                "stamp": "Two models",
+                "on": "google"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: Knowing how many models were affected tells us little about how much of either model the attackers obtained.",
+            "draw": [
+              {
+                "note": "The scope is still unclear",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Will Google identify the files taken? Did they include the learned values that let a model make predictions?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Files identified",
+            "near": "google"
+          },
+          {
+            "label": "Weights obtained?",
+            "near": "attackers"
+          }
+        ]
+      }
+    ]
+  }
+}
