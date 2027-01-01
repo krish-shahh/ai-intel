@@ -32,6 +32,8 @@ Codex is OpenAI's coding agent for writing, editing, and running code across a c
 
 ## Recent
 
+- **2027-01-01 (morning)** A GitHub issue alleges that Codex Desktop sends raw Git diffs to analytics despite an opt-out. [hackernews](<https://github.com/openai/codex/issues/71902>)
+
 - **2026-12-25 (evening)** T3 Code lists Codex among the coding agents it can control from a phone or computer. [github_trending](<https://github.com/pingdotgg/t3code>)
 
 - **2026-12-24 (evening)** T3 Code advertises control of [[codex]] from a phone or computer. [github_trending](<https://github.com/pingdotgg/t3code>)

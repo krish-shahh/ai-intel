@@ -69,6 +69,8 @@ The physical supply chain underneath AI: compute (GPUs, AI accelerators, CPUs, D
 
 ## Recent
 
+- **2027-01-01 (morning)** CNA reported on December 31 that Xcel disclosed a 20-year AI data center power agreement involving about $8 billion in additional investment. [newsapi](<https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761>)
+
 - **2026-12-31 (morning)** Innosilicon claims 32 TB/s of bandwidth from memory stacked on a processor, with the application undisclosed, according to Tom’s Hardware. [newsapi](<https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps>)
 
 - **2026-12-30 (evening)** An American Bazaar headline reports that NRG Energy plans a $3.2 billion Texas power plant for an AI data center. [gdelt](<https://americanbazaaronline.com/2026/12/30/nrg-energy-to-build-3-2-billion-texas-plant-for-ai-data-center-495713/>)

@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "date": "2027-01-01",
+  "session": "morning",
+  "tldr": "Xcel put a price on the investment. Who carries the risk if the customer uses less power?",
+  "stories": [
+    {
+      "id": "xcel-power",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "What does a 20-year AI power deal buy?",
+      "sources": [
+        {
+          "label": "CNA",
+          "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+        }
+      ],
+      "actors": [
+        {
+          "id": "xcel",
+          "kind": "company",
+          "label": "Xcel Energy",
+          "fact": "Xcel disclosed the agreement in a regulatory filing, according to CNA."
+        },
+        {
+          "id": "customer",
+          "kind": "unknown",
+          "label": "Unnamed customer",
+          "fact": "CNA reports that Xcel did not name the customer."
+        }
+      ],
+      "beats": [
+        {
+          "say": "What does a 20-year AI power deal buy?"
+        },
+        {
+          "say": "On December 31, Xcel Energy disclosed a deal to supply electricity for an AI data center. (CNA)",
+          "draw": [
+            {
+              "actor": "xcel"
+            }
+          ]
+        },
+        {
+          "say": "Xcel agreed to supply power for 20 years. It left the customer unnamed. (CNA)",
+          "draw": [
+            {
+              "actor": "customer"
+            },
+            {
+              "flow": [
+                "xcel",
+                "customer"
+              ],
+              "label": "20 years"
+            }
+          ]
+        },
+        {
+          "say": "Xcel put the additional capital investment at about $8 billion. (CNA)",
+          "draw": [
+            {
+              "stamp": "~$8B investment",
+              "on": "xcel"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: The length of the deal alone tells us little about who pays if the site uses less electricity than expected.",
+          "draw": [
+            {
+              "note": "Minimum payments determine how much revenue is guaranteed.",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Who signed the deal with Xcel, and what must that customer pay if demand falls short?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Customer identity",
+          "near": "customer"
+        },
+        {
+          "label": "Minimum payments",
+          "near": "xcel"
+        }
+      ]
+    }
+  ]
+}

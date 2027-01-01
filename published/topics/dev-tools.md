@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2027-01-01 (morning)** SkillEvaluator provides reusable continuous integration templates for checking agent skills and plugins. [github_trending](<https://github.com/NVIDIA/SkillEvaluator>)
+
 - **2026-12-31 (morning)** MinerU converts complex PDFs and Office files into Markdown or JSON for agent workflows. [github_trending](<https://github.com/opendatalab/MinerU>)
 
 - **2026-12-30 (evening)** Cursor publishes its plugin specification alongside its official plugins. [github_trending](<https://github.com/cursor/plugins>)
