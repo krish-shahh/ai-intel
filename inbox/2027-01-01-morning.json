@@ -1,0 +1,158 @@
+{
+  "generated_at": "2027-01-01T13:20:26.492921+00:00",
+  "tldr": "Nvidia’s SkillEvaluator tests how plugins change agent behavior. A Codex Desktop issue alleges raw code changes reached analytics after opt-out. Xcel disclosed a 20-year power deal for an AI data center.",
+  "stories": [
+    {
+      "heading": "Does the agent do better with the plugin?",
+      "text": "[[nvidia]]’s SkillEvaluator gives teams two ways to check an agent skill. The project says it can scan for security issues, check compatibility with the software that runs the agent and flag skills with overlapping instructions. It can also generate test cases and run a live agent to measure how the skill changes its behavior. Reusable templates bring those checks into continuous integration.\n\nFor a coding team, the most useful experiment is to run the same bug fixes with and without the skill. Count how often the patch passes the tests and how often it touches unrelated files. A plugin can pass every compatibility check and still make the agent a worse editor.",
+      "urls": [
+        "https://github.com/NVIDIA/SkillEvaluator"
+      ],
+      "entities": [
+        "companies/nvidia",
+        "topics/agentic-ai",
+        "topics/dev-tools"
+      ]
+    },
+    {
+      "heading": "A Codex Desktop report raises a question about opting out",
+      "text": "A GitHub issue surfaced on Hacker News alleges that [[codex]] Desktop sends raw Git diffs to analytics even when analytics are disabled. A diff contains the actual lines a developer added or removed. The issue title alone leaves the affected versions, reproducibility and OpenAI’s response unknown.\n\nFor teams deciding whether to allow the app on private repositories, the evidence to look for is a reproduction with a harmless sample edit. Does the outgoing event contain the edited lines, or only a count of changes?",
+      "urls": [
+        "https://github.com/openai/codex/issues/71902"
+      ],
+      "entities": [
+        "topics/codex"
+      ]
+    },
+    {
+      "heading": "Xcel pairs a 20-year power agreement with about $8 billion in investment",
+      "text": "Yesterday’s context, December 31. CNA reports that Xcel Energy disclosed a 20-year agreement to supply electricity for an AI data center. The utility put additional capital investment at about $8 billion and did not name the customer.\n\nThe contract term tells us how long Xcel expects to supply power. The investment figure tells us how much capital the project calls for. To judge who bears the risk if demand falls short, look for the minimum payment the customer owes even when it draws less power.",
+      "urls": [
+        "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+      ],
+      "entities": [
+        "topics/ai-datacenter-stack"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "companies/nvidia",
+      "text": "SkillEvaluator combines compatibility checks with live tests of how plugins change agent behavior.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "entity": "topics/agentic-ai",
+      "text": "Nvidia’s SkillEvaluator generates synthetic test cases for evaluating agent skills.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "SkillEvaluator provides reusable continuous integration templates for checking agent skills and plugins.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "entity": "topics/codex",
+      "text": "A GitHub issue alleges that Codex Desktop sends raw Git diffs to analytics despite an opt-out.",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "entity": "topics/ai-datacenter-stack",
+      "text": "CNA reported on December 31 that Xcel disclosed a 20-year AI data center power agreement involving about $8 billion in additional investment.",
+      "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2027-01-01",
+    "session": "morning",
+    "tldr": "Xcel put a price on the investment. Who carries the risk if the customer uses less power?",
+    "stories": [
+      {
+        "id": "xcel-power",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "What does a 20-year AI power deal buy?",
+        "sources": [
+          {
+            "label": "CNA",
+            "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+          }
+        ],
+        "actors": [
+          {
+            "id": "xcel",
+            "kind": "company",
+            "label": "Xcel Energy",
+            "fact": "Xcel disclosed the agreement in a regulatory filing, according to CNA."
+          },
+          {
+            "id": "customer",
+            "kind": "unknown",
+            "label": "Unnamed customer",
+            "fact": "CNA reports that Xcel did not name the customer."
+          }
+        ],
+        "beats": [
+          {
+            "say": "What does a 20-year AI power deal buy?"
+          },
+          {
+            "say": "On December 31, Xcel Energy disclosed a deal to supply electricity for an AI data center. (CNA)",
+            "draw": [
+              {
+                "actor": "xcel"
+              }
+            ]
+          },
+          {
+            "say": "Xcel agreed to supply power for 20 years. It left the customer unnamed. (CNA)",
+            "draw": [
+              {
+                "actor": "customer"
+              },
+              {
+                "flow": [
+                  "xcel",
+                  "customer"
+                ],
+                "label": "20 years"
+              }
+            ]
+          },
+          {
+            "say": "Xcel put the additional capital investment at about $8 billion. (CNA)",
+            "draw": [
+              {
+                "stamp": "~$8B investment",
+                "on": "xcel"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: The length of the deal alone tells us little about who pays if the site uses less electricity than expected.",
+            "draw": [
+              {
+                "note": "Minimum payments determine how much revenue is guaranteed.",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Who signed the deal with Xcel, and what must that customer pay if demand falls short?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Customer identity",
+            "near": "customer"
+          },
+          {
+            "label": "Minimum payments",
+            "near": "xcel"
+          }
+        ]
+      }
+    ]
+  }
+}
