@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "date": "2026-12-31",
+  "session": "evening",
+  "tldr": "A lap around Grand Detour gave Grok 5 a way to test its own work.",
+  "stories": [
+    {
+      "id": "grand-detour",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How did Grok 5 test a racing game while building it?",
+      "sources": [
+        {
+          "label": "@nettofarah on X",
+          "url": "https://x.com/nettofarah/status/2138746628949639177"
+        }
+      ],
+      "actors": [
+        {
+          "id": "agents",
+          "label": "Grok 5 agents",
+          "kind": "thing",
+          "fact": "The developer reports that one session coordinated over 2,000 agents."
+        },
+        {
+          "id": "game",
+          "label": "Grand Detour",
+          "kind": "thing",
+          "fact": "Grand Detour is a browser racing game."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How did Grok 5 test a racing game while building it?"
+        },
+        {
+          "say": "The developer says Grok 5 agents built the cars and tracks for Grand Detour. (@nettofarah on X)",
+          "draw": [
+            {
+              "actor": "agents"
+            },
+            {
+              "actor": "game"
+            },
+            {
+              "flow": [
+                "agents",
+                "game"
+              ],
+              "label": "cars and tracks"
+            }
+          ]
+        },
+        {
+          "say": "The agents also drove full laps and critiqued the visuals. (@nettofarah on X)",
+          "draw": [
+            {
+              "flow": [
+                "game",
+                "agents"
+              ],
+              "label": "test laps"
+            }
+          ]
+        },
+        {
+          "say": "They tuned the handling and audio mix and worked on frame rate. The session ran for over 20 rounds. (@nettofarah on X)",
+          "draw": [
+            {
+              "stamp": "20+ rounds",
+              "on": "game"
+            }
+          ]
+        },
+        {
+          "say": "How much did the session cost, and how much did handling improve between the first lap and the last?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "session cost",
+          "near": "agents"
+        },
+        {
+          "label": "handling gains",
+          "near": "game"
+        }
+      ]
+    }
+  ]
+}

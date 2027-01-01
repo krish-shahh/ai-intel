@@ -97,6 +97,8 @@ AI research covers new papers, methods, and findings across machine learning: mo
 
 ## Recent
 
+- **2026-12-31 (evening)** TechCrunch reported that AI systems were producing mathematics that experts found unfamiliar. [techcrunch-ai](<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>)
+
 - **2026-12-30 (evening)** OpenBMB describes VoxCPM2 as a tokenizer-free system for multilingual speech generation and voice design. [github_trending](<https://github.com/OpenBMB/VoxCPM>)
 
 - **2026-12-28 (evening)** IEEE Spectrum identifies small, always-on devices that run AI locally as a possible 2027 consumer market for neuromorphic chips. [ieee-spectrum-ai](<https://spectrum.ieee.org/neuromorphic-gadgets>)

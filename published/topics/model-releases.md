@@ -250,6 +250,8 @@ Model releases tracks new frontier and open models as they ship, along with thei
 
 ## Recent
 
+- **2026-12-31 (evening)** A 9to5Mac headline reported a Grok 5 beta launch with faster replies in Grok Bot. [gdelt](<https://9to5mac.com/2026/12/31/grok-5-beta-access/>)
+
 - **2026-12-29 (morning)** Wccftech cites George Grigorev on a Nemotron model in development and projects a 2027 release. [newsapi](<https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/>)
 
 - **2026-12-23 (evening)** The Verge reports math refusals following the release of Claude Opus 5.6 and Sonnet 5.6. [the-verge](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)

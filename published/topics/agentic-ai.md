@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2026-12-31 (evening)** @nettofarah reported that Grok 5 agents drove full laps while tuning Grand Detour over more than 20 rounds. [x](<https://x.com/nettofarah/status/2138746628949639177>)
+
 - **2026-12-31 (morning)** DeerFlow combines memory, sandboxes and subagents for research and coding tasks that can last hours. [github_trending](<https://github.com/bytedance/deer-flow>)
 
 - **2026-12-30 (evening)** Impeccable lists critique and audit as design review commands for coding agents. [github_trending](<https://github.com/pbakaus/impeccable>)
