@@ -1,0 +1,177 @@
+{
+  "generated_at": "2027-01-01T00:20:28.647288+00:00",
+  "tldr": "Grok 5 reportedly drove laps to tune a browser racer. Its benchmark price leaves the cost of that whole job open. Researchers are asking how to judge unusual AI math, and five tech executives are expected before Congress in February.",
+  "stories": [
+    {
+      "heading": "Grok 5 took its own racing game for a test drive",
+      "text": "Developer @nettofarah says a single Grok 5 session built Grand Detour, a browser racing game. In a December 31 post reposted by [[elonmusk]], the developer describes more than 2,000 agents working across more than 20 rounds. They built tracks and cars, drove full laps, reviewed the visuals and adjusted handling, sound and frame rate.\n\nThe useful detail for [[agentic-ai]] is what the agents could test. A game can load successfully and still handle poorly on a turn. Driving a lap gives the next round of edits a concrete problem to solve. To see whether that approach transfers to a codebase, I’d compare two runs on the same bug, one with a replay of the failing user interaction and one with only the bug report. The developer gives no comparison that isolates the benefit of the agent count.",
+      "urls": [
+        "https://x.com/nettofarah/status/2138746628949639177"
+      ],
+      "entities": [
+        "topics/agentic-ai",
+        "people/elonmusk"
+      ]
+    },
+    {
+      "heading": "What does a $6.97 benchmark task buy?",
+      "text": "A 9to5Mac headline reports the Grok 5 beta launch and faster replies in Grok Bot. In a December 31 post reposted by [[elonmusk]], @kmurakmi cites an Artificial Analysis score of 60 for Grok 5 at $6.97 per task. The same post puts Sonnet 5.6 Max at $7.96 and Gemini 4 Neon at $10.79 per task, with Opus 5.6 leading on score at 65.\n\nFor teams comparing [[model-releases]], the missing number is the cost of a change that passes review. The post gives no bill for Grand Detour and no way to convert one agent into one benchmark task. On a trial set of tickets, count spending on retries and failed attempts, then divide by the number of accepted changes.",
+      "urls": [
+        "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+        "https://x.com/kmurakmi/status/2138747550505284073"
+      ],
+      "entities": [
+        "topics/model-releases",
+        "people/elonmusk"
+      ]
+    },
+    {
+      "heading": "Unfamiliar math raises two separate questions",
+      "text": "TechCrunch reports that AI systems are producing mathematics that even experts find strange. Yesterday’s context from Scientific American points to reinforcement learning, where feedback guides what a model learns to do, as a likely reason for this year’s gains in math.\n\nThat explanation addresses performance. The harder question for [[ai-research]] is how to establish originality. I’d look for a proof that other mathematicians can check, followed by a comparison with known methods. An unfamiliar argument could still be a new way to express an old result.",
+      "urls": [
+        "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/"
+      ],
+      "entities": [
+        "topics/ai-research"
+      ]
+    },
+    {
+      "heading": "Five tech executives are expected in Congress on February 9",
+      "text": "Yesterday’s context from RTÉ and Biztoc puts [[elonmusk]], [[sama]], Mark Zuckerberg, Sundar Pichai and [[darioamodei]] on the witness list for a February 9, 2027 hearing on AI. Biztoc reports that Rep. Frank Pallone named the witnesses on December 29.\n\nSeparately, a December 31 PYMNTS headline says five governors outlined an AI safety proposal. The headline gives no details about its requirements. The question to watch is whether the governors and federal lawmakers agree on who should have to demonstrate that a model is safe and what evidence would count.",
+      "urls": [
+        "https://www.rte.ie/news/business/2026/1230/1604334-musk-zuckerberg-altman-to-face-us-congress-ai-hearing/",
+        "https://biztoc.com/x/ee8a8f3af5377b38",
+        "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/"
+      ],
+      "entities": [
+        "people/elonmusk",
+        "people/sama",
+        "people/darioamodei"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "topics/agentic-ai",
+      "text": "@nettofarah reported that Grok 5 agents drove full laps while tuning Grand Detour over more than 20 rounds.",
+      "url": "https://x.com/nettofarah/status/2138746628949639177"
+    },
+    {
+      "entity": "topics/model-releases",
+      "text": "A 9to5Mac headline reported a Grok 5 beta launch with faster replies in Grok Bot.",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+      "entity": "topics/ai-research",
+      "text": "TechCrunch reported that AI systems were producing mathematics that experts found unfamiliar.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "entity": "people/elonmusk",
+      "text": "Yesterday’s Biztoc report named Elon Musk as a witness for the February 9, 2027 congressional AI hearing.",
+      "url": "https://biztoc.com/x/ee8a8f3af5377b38"
+    },
+    {
+      "entity": "people/sama",
+      "text": "Yesterday’s Biztoc report named Sam Altman as a witness for the February 9, 2027 congressional AI hearing.",
+      "url": "https://biztoc.com/x/ee8a8f3af5377b38"
+    },
+    {
+      "entity": "people/darioamodei",
+      "text": "Yesterday’s Biztoc report named Dario Amodei as a witness for the February 9, 2027 congressional AI hearing.",
+      "url": "https://biztoc.com/x/ee8a8f3af5377b38"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2026-12-31",
+    "session": "evening",
+    "tldr": "A lap around Grand Detour gave Grok 5 a way to test its own work.",
+    "stories": [
+      {
+        "id": "grand-detour",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "How did Grok 5 test a racing game while building it?",
+        "sources": [
+          {
+            "label": "@nettofarah on X",
+            "url": "https://x.com/nettofarah/status/2138746628949639177"
+          }
+        ],
+        "actors": [
+          {
+            "id": "agents",
+            "label": "Grok 5 agents",
+            "kind": "thing",
+            "fact": "The developer reports that one session coordinated over 2,000 agents."
+          },
+          {
+            "id": "game",
+            "label": "Grand Detour",
+            "kind": "thing",
+            "fact": "Grand Detour is a browser racing game."
+          }
+        ],
+        "beats": [
+          {
+            "say": "How did Grok 5 test a racing game while building it?"
+          },
+          {
+            "say": "The developer says Grok 5 agents built the cars and tracks for Grand Detour. (@nettofarah on X)",
+            "draw": [
+              {
+                "actor": "agents"
+              },
+              {
+                "actor": "game"
+              },
+              {
+                "flow": [
+                  "agents",
+                  "game"
+                ],
+                "label": "cars and tracks"
+              }
+            ]
+          },
+          {
+            "say": "The agents also drove full laps and critiqued the visuals. (@nettofarah on X)",
+            "draw": [
+              {
+                "flow": [
+                  "game",
+                  "agents"
+                ],
+                "label": "test laps"
+              }
+            ]
+          },
+          {
+            "say": "They tuned the handling and audio mix and worked on frame rate. The session ran for over 20 rounds. (@nettofarah on X)",
+            "draw": [
+              {
+                "stamp": "20+ rounds",
+                "on": "game"
+              }
+            ]
+          },
+          {
+            "say": "How much did the session cost, and how much did handling improve between the first lap and the last?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "session cost",
+            "near": "agents"
+          },
+          {
+            "label": "handling gains",
+            "near": "game"
+          }
+        ]
+      }
+    ]
+  }
+}
