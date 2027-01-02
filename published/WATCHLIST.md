@@ -8,7 +8,7 @@
 - Texas data-center demand, ERCOT audit finds only 143 of 429 large-load applicants have a customer (Tom's Hardware), watching the grid operator's response and any price impact
 - Google vs. Anthropic on OpenRouter, OpenRouter says users spent more on Google's models than Anthropic's on Nov 29, a first in 2026, with Gemini 4 Neon out about 12 days, watching whether the lead holds
 - [[jensenhuang]] at [[nvidia]]. Watch succession, Kress and Jones, S&P, litigation and regulatory responses. A Dec 16 Cyprus Mail headline citing WSJ reports a New York AG inquiry into board knowledge of customer dealings and personal relationships. Await confirmation.
-- SpaceX Starmind. Watch launch timing, financing, fuel cell permits and competing satellite approvals.
+- SpaceX Starmind and Starcloud. The Times of India reports FCC approval for up to 88,000 Starcloud satellites. Watch launch dates, operating capacity, financing, fuel cell permits and further competing approvals.
 - Character.AI bankruptcy. Watch buyer identity, court ruling and whether chat data is excluded.
 - SoftBank's Masayoshi Son explored a $1T buyout of [[sk-hynix]], per The Information as relayed by Reuters (headline only in the record), watching for comment from SoftBank or SK Hynix and whether talks are current or past
 - UN autonomous-weapons talks, diplomats in Geneva left a largely fruitless week agreeing only to "start discussing options" on rules for "killer robots" (The Verge, citing NPR), watching for a draft text or a scheduled next round

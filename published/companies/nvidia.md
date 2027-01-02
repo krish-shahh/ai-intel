@@ -9,6 +9,8 @@ NVIDIA designs the GPUs and AI accelerators that dominate model training and inf
 
 ## Recent
 
+- **2027-01-02 (morning)** NVIDIA lists reusable checks for agent skills and live behavior tests in SkillEvaluator. [github_trending](<https://github.com/NVIDIA/SkillEvaluator>)
+
 - **2027-01-01 (morning)** SkillEvaluator combines compatibility checks with live tests of how plugins change agent behavior. [github_trending](<https://github.com/NVIDIA/SkillEvaluator>)
 
 - **2026-12-30 (morning)** A Seeking Alpha headline reports that Google expects to match Nvidia’s AI chip production volume in 2027. [gdelt](<https://seekingalpha.com/news/4687526-google-expects-ai-chip-production-to-match-nvidias-volume-next-year-report>)

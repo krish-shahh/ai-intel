@@ -188,6 +188,8 @@ Agentic AI covers systems where LLMs plan and act over multiple steps with tools
 
 ## Recent
 
+- **2027-01-02 (morning)** SkillEvaluator combines checks for overlapping skills with live tests of how skills change agent behavior. [github_trending](<https://github.com/NVIDIA/SkillEvaluator>)
+
 - **2027-01-01 (morning)** Nvidia’s SkillEvaluator generates synthetic test cases for evaluating agent skills. [github_trending](<https://github.com/NVIDIA/SkillEvaluator>)
 
 - **2026-12-31 (evening)** @nettofarah reported that Grok 5 agents drove full laps while tuning Grand Detour over more than 20 rounds. [x](<https://x.com/nettofarah/status/2138746628949639177>)

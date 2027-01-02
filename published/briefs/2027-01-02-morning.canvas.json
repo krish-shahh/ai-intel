@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "date": "2027-01-02",
+  "session": "morning",
+  "tldr": "How can you tell whether a skill helps an agent?",
+  "stories": [
+    {
+      "id": "skill-test",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "How can you tell whether a skill helps an agent?",
+      "sources": [
+        {
+          "label": "NVIDIA on GitHub",
+          "url": "https://github.com/NVIDIA/SkillEvaluator"
+        }
+      ],
+      "actors": [
+        {
+          "id": "skill",
+          "kind": "thing",
+          "label": "Agent skill",
+          "fact": "SkillEvaluator checks skills and plugins for compatibility."
+        },
+        {
+          "id": "tester",
+          "kind": "thing",
+          "label": "SkillEvaluator",
+          "fact": "NVIDIA provides reusable templates to run the checks in a repository."
+        },
+        {
+          "id": "agent",
+          "kind": "thing",
+          "label": "Live agent",
+          "fact": "The framework measures how skills affect agent behavior."
+        }
+      ],
+      "beats": [
+        {
+          "say": "How can you tell whether a skill helps an agent?"
+        },
+        {
+          "say": "Take one agent skill. NVIDIA’s SkillEvaluator checks it for security issues. (NVIDIA on GitHub)",
+          "draw": [
+            {
+              "actor": "skill"
+            },
+            {
+              "actor": "tester"
+            },
+            {
+              "flow": [
+                "skill",
+                "tester"
+              ],
+              "label": "security scan"
+            }
+          ]
+        },
+        {
+          "say": "It also checks whether the skill does the same job as another skill. (NVIDIA on GitHub)",
+          "draw": [
+            {
+              "stamp": "Overlap check",
+              "on": "tester"
+            }
+          ]
+        },
+        {
+          "say": "The framework can generate test cases and measure how a live agent behaves when it uses the skill. (NVIDIA on GitHub)",
+          "draw": [
+            {
+              "actor": "agent"
+            },
+            {
+              "flow": [
+                "tester",
+                "agent"
+              ],
+              "label": "live tests"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: Run the same task with the skill on and off. Count how often the agent finishes correctly.",
+          "draw": [
+            {
+              "note": "Compare success rates with the skill on and off",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Does the agent choose the right tool more often? Does it finish with fewer retries?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Tool choice",
+          "near": "skill"
+        },
+        {
+          "label": "Retry count",
+          "near": "agent"
+        }
+      ]
+    }
+  ]
+}

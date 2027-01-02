@@ -140,6 +140,8 @@ Dev tools covers the editors, CLIs, and services developers use to build with AI
 
 ## Recent
 
+- **2027-01-02 (morning)** Stanford NLP describes DSPy as a framework for programming language models. [github_trending](<https://github.com/stanfordnlp/dspy>)
+
 - **2027-01-01 (evening)** Hugging Face’s speech-to-speech project appeared on GitHub Trending as a tool for building voice agents with open-source models. [github_trending](<https://github.com/huggingface/speech-to-speech>)
 
 - **2027-01-01 (morning)** SkillEvaluator provides reusable continuous integration templates for checking agent skills and plugins. [github_trending](<https://github.com/NVIDIA/SkillEvaluator>)
