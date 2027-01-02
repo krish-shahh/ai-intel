@@ -1,0 +1,157 @@
+{
+  "generated_at": "2027-01-02T00:20:28.780190+00:00",
+  "tldr": "Anthropic says it sent Claude chat titles and location data to Sift for over two years. Grok 5’s beta is expanding tenfold. Six developers reportedly joined New York’s AI register, and two GitHub projects offer starting points for voice agents.",
+  "stories": [
+    {
+      "heading": "Claude chat titles reached a fraud prevention vendor",
+      "text": "Anthropic says it unintentionally sent Claude conversation titles and location data to Sift for more than two years, according to The Verge. Anthropic said the fraud prevention service didn’t need all the data it received. The disclosure identifies titles and location data. It leaves open whether Sift still holds those records.\n\nA title alone can reveal what someone asked about. For teams integrating a fraud service, a useful test is to start a chat with a distinctive fictional topic and check which outgoing events contain it.",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Grok 5’s beta expands from 1,000 to 10,000 users",
+      "text": "In a January 1 post, [[elonmusk]] said the Grok 5 beta was expanding and fixes were landing several times a day. That pace makes the test date especially important when comparing [[model-releases]].\n\nIn a post reposted by Musk, Theo said Grok 5 caught mistakes Opus 5.6 had made in following his intent. That’s one user’s experience. A useful test would give each model the same original request and proposed solution, then count both missed requirements and false alarms.",
+      "urls": [
+        "https://x.com/elonmusk/status/2139127433043341772",
+        "https://x.com/theo/status/2139131456454799731"
+      ],
+      "entities": [
+        "people/elonmusk",
+        "topics/model-releases"
+      ]
+    },
+    {
+      "heading": "Six developers reportedly join New York’s AI register",
+      "text": "The Verge reports that new state laws taking effect January 1 include transparency requirements for frontier AI companies. Two headlines give a narrower view of New York. News.Az describes mandatory safety reporting, and The Next Web says six major developers joined the register as public reporting opened.\n\nThe headlines leave the six names and filing details unclear. The practical question is whether readers can compare how different developers tested for the same risk.",
+      "urls": [
+        "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "https://news.az/news/new-york-introduces-mandatory-safety-reporting-rules-for-ai-developers",
+        "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports"
+      ],
+      "entities": []
+    },
+    {
+      "heading": "Two starting points for a voice agent prototype",
+      "text": "Hugging Face’s speech-to-speech project focuses on building voice agents with open-source models. OpenBMB describes MiniCPM-o as able to see, listen and speak while reasoning and acting. Both appeared on GitHub Trending.\n\nFor a team evaluating [[dev-tools]], start with the interaction you need. Try speech-to-speech for a voice-only task. If the user needs to point at something while speaking, put MiniCPM-o on the shortlist. The project descriptions supply no comparable latency figures, so time the wait from the user’s last word to the first audible reply.",
+      "urls": [
+        "https://github.com/huggingface/speech-to-speech",
+        "https://github.com/OpenBMB/MiniCPM-o"
+      ],
+      "entities": [
+        "topics/dev-tools"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "entity": "people/elonmusk",
+      "text": "Musk said the Grok 5 beta was expanding from 1,000 to 10,000 users.",
+      "url": "https://x.com/elonmusk/status/2139127433043341772"
+    },
+    {
+      "entity": "topics/model-releases",
+      "text": "Musk reported multiple daily fixes during the Grok 5 beta expansion.",
+      "url": "https://x.com/elonmusk/status/2139127433043341772"
+    },
+    {
+      "entity": "topics/dev-tools",
+      "text": "Hugging Face’s speech-to-speech project appeared on GitHub Trending as a tool for building voice agents with open-source models.",
+      "url": "https://github.com/huggingface/speech-to-speech"
+    }
+  ],
+  "canvas": {
+    "version": 2,
+    "date": "2027-01-01",
+    "session": "evening",
+    "tldr": "A conversation title can reveal a private topic even when the message stays out of sight.",
+    "stories": [
+      {
+        "id": "claude-titles",
+        "scene": "flow",
+        "confidence": "Reported",
+        "question": "Why does a Claude chat title matter for privacy?",
+        "sources": [
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          }
+        ],
+        "actors": [
+          {
+            "id": "claude",
+            "kind": "thing",
+            "label": "Claude",
+            "fact": "Anthropic identified Claude chat titles among the data it sent to Sift."
+          },
+          {
+            "id": "sift",
+            "kind": "company",
+            "label": "Sift",
+            "fact": "Sift provides fraud prevention services."
+          }
+        ],
+        "beats": [
+          {
+            "say": "Why does a Claude chat title matter for privacy?"
+          },
+          {
+            "say": "Start with the title of a single Claude conversation. Anthropic says it sent chat titles to a third party. (The Verge)",
+            "draw": [
+              {
+                "actor": "claude"
+              }
+            ]
+          },
+          {
+            "say": "The recipient was Sift, a fraud prevention service. Anthropic also sent location data. (The Verge)",
+            "draw": [
+              {
+                "actor": "sift"
+              },
+              {
+                "flow": [
+                  "claude",
+                  "sift"
+                ],
+                "label": "titles and location"
+              }
+            ]
+          },
+          {
+            "say": "Anthropic says the transfers continued for more than two years and Sift didn’t need all that data. (The Verge)",
+            "draw": [
+              {
+                "stamp": "Over two years",
+                "on": "sift"
+              }
+            ]
+          },
+          {
+            "say": "The brief's own read: A title can give away the subject of a private conversation on its own.",
+            "draw": [
+              {
+                "note": "A title can reveal the topic",
+                "view": true
+              }
+            ]
+          },
+          {
+            "say": "Which fields does Claude send now, and has Sift deleted the old records?"
+          }
+        ],
+        "watch": [
+          {
+            "label": "Fields sent today",
+            "near": "claude"
+          },
+          {
+            "label": "Record deletion",
+            "near": "sift"
+          }
+        ]
+      }
+    ]
+  }
+}
