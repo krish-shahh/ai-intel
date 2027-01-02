@@ -250,6 +250,8 @@ Model releases tracks new frontier and open models as they ship, along with thei
 
 ## Recent
 
+- **2027-01-01 (evening)** Musk reported multiple daily fixes during the Grok 5 beta expansion. [x](<https://x.com/elonmusk/status/2139127433043341772>)
+
 - **2026-12-31 (evening)** A 9to5Mac headline reported a Grok 5 beta launch with faster replies in Grok Bot. [gdelt](<https://9to5mac.com/2026/12/31/grok-5-beta-access/>)
 
 - **2026-12-29 (morning)** Wccftech cites George Grigorev on a Nemotron model in development and projects a 2027 release. [newsapi](<https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/>)

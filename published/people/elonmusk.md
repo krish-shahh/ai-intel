@@ -10,6 +10,8 @@ Elon Musk is the founder and CEO of xAI, the AI company he started in 2023 that 
 
 ## Recent
 
+- **2027-01-01 (evening)** Musk said the Grok 5 beta was expanding from 1,000 to 10,000 users. [x](<https://x.com/elonmusk/status/2139127433043341772>)
+
 - **2026-12-31 (evening)** Yesterday’s Biztoc report named Elon Musk as a witness for the February 9, 2027 congressional AI hearing. [newsapi](<https://biztoc.com/x/ee8a8f3af5377b38>)
 
 - **2026-12-29 (evening)** The Journal's headline names Elon Musk among executives expected at a US congressional AI hearing. [gdelt](<https://www.thejournal.ie:443/tech-executives-to-face-us-congress-ai-hearing-7271186-Dec2026/>)

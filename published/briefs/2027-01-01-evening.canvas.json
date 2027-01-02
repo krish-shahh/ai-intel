@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "date": "2027-01-01",
+  "session": "evening",
+  "tldr": "A conversation title can reveal a private topic even when the message stays out of sight.",
+  "stories": [
+    {
+      "id": "claude-titles",
+      "scene": "flow",
+      "confidence": "Reported",
+      "question": "Why does a Claude chat title matter for privacy?",
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ],
+      "actors": [
+        {
+          "id": "claude",
+          "kind": "thing",
+          "label": "Claude",
+          "fact": "Anthropic identified Claude chat titles among the data it sent to Sift."
+        },
+        {
+          "id": "sift",
+          "kind": "company",
+          "label": "Sift",
+          "fact": "Sift provides fraud prevention services."
+        }
+      ],
+      "beats": [
+        {
+          "say": "Why does a Claude chat title matter for privacy?"
+        },
+        {
+          "say": "Start with the title of a single Claude conversation. Anthropic says it sent chat titles to a third party. (The Verge)",
+          "draw": [
+            {
+              "actor": "claude"
+            }
+          ]
+        },
+        {
+          "say": "The recipient was Sift, a fraud prevention service. Anthropic also sent location data. (The Verge)",
+          "draw": [
+            {
+              "actor": "sift"
+            },
+            {
+              "flow": [
+                "claude",
+                "sift"
+              ],
+              "label": "titles and location"
+            }
+          ]
+        },
+        {
+          "say": "Anthropic says the transfers continued for more than two years and Sift didn’t need all that data. (The Verge)",
+          "draw": [
+            {
+              "stamp": "Over two years",
+              "on": "sift"
+            }
+          ]
+        },
+        {
+          "say": "The brief's own read: A title can give away the subject of a private conversation on its own.",
+          "draw": [
+            {
+              "note": "A title can reveal the topic",
+              "view": true
+            }
+          ]
+        },
+        {
+          "say": "Which fields does Claude send now, and has Sift deleted the old records?"
+        }
+      ],
+      "watch": [
+        {
+          "label": "Fields sent today",
+          "near": "claude"
+        },
+        {
+          "label": "Record deletion",
+          "near": "sift"
+        }
+      ]
+    }
+  ]
+}
